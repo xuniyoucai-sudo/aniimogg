@@ -47,6 +47,12 @@ const toTraditional=value=>typeof value==='string'?Array.from(value,c=>twCharact
 const zhTwLocale=source=>({...toTraditional(source),lang:'zh-TW',label:'繁體中文',prefix:'zh-tw',locale:'zh_TW'});
 const locales=[...baseLocales,zhTwLocale(baseLocales.find(l=>l.lang==='zh-CN'))];
 applyAscensionLocalization({locales});
+// Human-reviewed Traditional Chinese for the new reward distinction only.
+const eggRewardsTw=JSON.parse(fs.readFileSync(path.join(root,'src/locales/egg-heist-rewards-tw.json'),'utf8'));
+const eggGuideTw=locales.find(l=>l.lang==='zh-TW').guides['egg-heist'];
+eggGuideTw.body.splice(0,2,...eggRewardsTw.body);eggGuideTw.faq[0]=eggRewardsTw.faq;
+eggGuideTw.sources[0][0]=eggRewardsTw.sourceLabel;eggGuideTw.changeLog=eggRewardsTw.changeLog;
+
 applyGuideExpansion({locales});
 const localizedCopy=(copy,lang)=>copy[lang]??(lang==='zh-TW'?toTraditional(copy['zh-CN']):copy.en);
 const newsLocale=(item,lang)=>lang==='zh-TW'?toTraditional(item.locales['zh-CN']):item.locales[lang];
