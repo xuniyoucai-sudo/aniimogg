@@ -23,3 +23,5 @@
 | Team Builder | 86 | 技能库入口及现有资料对照；原生 WebKit 异常待归因 |
 
 57 个重点页面均分 86.60。质量门仍未达到，不合入生产。角色重点缺口为逐技能效果、实际获取条件、捕捉坐标和客户端复现。
+
+`npm run audit:local` 与 `git diff --check` 通过。228 个预览页面正文、canonical、hreflang、robots、JSON-LD、sitemap 及六项资源 SHA-256 已核对。浏览器预览检查包括 40 个代表路由与视口组合及技能库 Chromium、WebKit 各 8 个四语桌面/手机场景。技能库用例覆盖同类比较、拒绝跨组、英语技能名查询、属性和效果筛选、角色深链与零值。WebKit 原生配队未通过，细节见专项报告。日文图鉴 HTML 约 244.0 KiB，仍在 244.1 KiB 现有预算内。
