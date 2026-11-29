@@ -1,0 +1,72 @@
+{
+  "free-to-play": {
+    "links":["events","guides/regions-world"], "source":"https://www.aniimo.com/newslist/detail/100312",
+    "en":["Claim the free box before comparing event bundles","Check your server’s Annual Carnival window and Student I eligibility. Open Shop → Pack and claim the free gratitude box before comparing any paid items.","The announced box gives one collectible blind box, 100 Wonder Sugar Crystals and five Vein Essence. Check what arrived, then decide whether the daily event reward fills a remaining need.","Do I need to spend crystals for the free box?","The notice lists the box as free. Starlight Echoes has separate spending tiers."],
+    "zh-CN":["先领免费礼盒，再比较活动礼包","核对本服年度嘉年华时段和 Student I 资格。进入商店的礼包页，先领免费感谢礼盒，再比较付费商品。","公告列出的礼盒含收藏品盲盒1个、Wonder Sugar Crystal 100个及 Vein Essence 5个。先核对到账，再看每日活动奖励能否补足所需资源。","免费礼盒需要花晶体吗？","公告将礼盒列为免费，Starlight Echoes 另有消费档位。"],
+    "zh-TW":["先領免費禮盒，再比較活動商品","確認本服年度嘉年華時段及 Student I 資格，到商店禮包頁領取免費感謝禮盒，再考慮付費品項。","公告列明內含收藏品盲盒1個、Wonder Sugar Crystal 100個及 Vein Essence 5個。確認入帳後，再看每日活動獎勵能否補足所需。","免費禮盒需要消費晶體嗎？","公告列為免費，Starlight Echoes 的消費級距另行計算。"],
+    "ja":["有料パックを比べる前に無料ギフトを受け取る","サーバーの開催時間とStudent Iの参加資格を確認し、ショップのパック画面で無料ギフトを先に受け取ります。","告知の内容はコレクション用ブラインドボックス1個、Wonder Sugar Crystal 100個、Vein Essence 5個です。受取後、足りない素材をデイリー報酬で補えるか確認します。","無料ギフトに結晶の消費は必要ですか？","告知では無料です。Starlight Echoesの消費段階は別にあります。"]
+  },
+  "photo-mode": {
+    "links":["events","guides/research-aniilog"], "source":"https://www.aniimo.com/newslist/detail/100298",
+    "en":["Decide which Snapshot target to photograph next","Check Student II, the current phase and its featured form. For regular progress, photograph a type from that phase that you have not already recorded.","If you already have five different regular types, look for an unrecorded special type instead. Dazzling and Shadow each have a first-photo reward, and the extra special reward is shared once per phase.","Does a special photo finish my fifth regular slot?","No. Check the separate regular counter; a duplicate photo does not advance either counter."],
+    "zh-CN":["拍摄前先看本轮还差哪一类","确认 Student II、当前轮次和指定形态。要补普通进度，就拍本轮尚未记录的普通类型。","普通类型满五种后，可改找未记录的特殊类型。炫彩和暗影各有首次拍摄奖励，额外特殊奖励每轮共领一次。","拍到特殊类型能补第五个普通名额吗？","不能。请看独立的普通计数，重复拍摄也不会推进任一计数。"],
+    "zh-TW":["拍攝前確認本輪缺少哪一類","確認 Student II、目前輪次及指定形態。要增加一般進度，就拍本輪尚未登錄的一般類型。","一般類型滿五種後，可改找未登錄的特殊類型。炫彩和暗影均有首拍獎勵，額外的特殊獎勵每輪合計一次。","特殊照片能補第五個一般名額嗎？","不能。請查看獨立的一般計數，反覆拍同一類也不會增加進度。"],
+    "ja":["今期に次に撮るタイプを決める","Student II、開催中の期間、指定フォルムを確認します。通常枠を進めるには、今期未記録の通常タイプを撮ります。","通常が5種類に達したら、未記録の特殊タイプを探します。2種類の特殊タイプにはそれぞれ初回報酬があり、追加報酬は期間ごとに合計1回です。","特殊タイプで通常枠の5枚目を埋められますか？","埋められません。通常枠は別に確認してください。同じタイプの再撮影でも進みません。"]
+  },
+  "prismana-rare-forms": {
+    "links":["map","guides/research-aniilog"], "source":"https://www.aniimo.com/newslist/detail/100244",
+    "en":["Choose the route for the form you actually want","Check the exact form in the official entry. The October 29 notice puts regional forms such as Gachapus and Jabster in Whisperwake Isles, and Hypnyto on the Companion Handbook route.","For a regional form, check the game’s distribution panel and the area gate before leaving. For Hypnyto, inspect the Handbook objective before spending capture items.","Can I use the same route for seasonal forms?","Check the dedicated seasonal event entry. Regional, Handbook and seasonal availability are listed separately."],
+    "zh-CN":["先确认目标形态走哪条路线","打开对应的官方形态条目。10月29日公告将 Gachapus、Jabster 等地区形态列在潮音群岛，将 Hypnyto 列入伙伴手册路线。","找地区形态时，出发前核对游戏内分布和区域条件。找 Hypnyto 时，先看手册目标，再决定是否需要捕捉道具。","赛季形态能照同一条路线找吗？","先查对应赛季活动。地区、手册和赛季的获取路线分别列出。"],
+    "zh-TW":["依想要的形態選擇查找路線","先打開相應的官方形態條目。10月29日公告把 Gachapus、Jabster 等地區形態列在潮音群島，Hypnyto 則列為夥伴手冊路線。","找地區形態時，出發前比對遊戲內分布與地區條件；想找 Hypnyto，先查看手冊目標再使用捕捉道具。","賽季形態能沿同一條路線找嗎？","請看對應的賽季活動。地區、手冊和賽季各有獨立入口。"],
+    "ja":["欲しいフォルムに合う入手経路を選ぶ","対象の公式図鑑を開きます。10月29日の告知ではGachapusやJabsterなどの地域枠はシオサイ群島、Hypnytoはコンパニオンハンドブック枠です。","地域枠なら出発前にゲーム内の分布と地域条件を確認します。Hypnytoなら捕獲アイテムを使う前にハンドブックの目標を確認します。","シーズン枠も同じ経路で探せますか？","対応イベントを確認してください。地域、ハンドブック、シーズンで案内が分かれています。"]
+  },
+  "potential-personality": {
+    "links":["guides/inherit-training","team-builder"], "source":"https://www.aniimo.com/newslist/detail/100312",
+    "en":["Recheck the displayed grade after separating training","Record the current form and Acquired Potential grade before using Aniimo Exchange. The November 26 notice describes a fix for a stale grade after separating Training and Acquired Potential.","After the operation, reopen the grade panel and confirm both fields. If the display still looks stale, keep the before-and-after record and check the client version before repeating the operation.","Does the patch note establish a new probability for a higher grade?","No probability is given in that fix. Use the live item or system disclosure if you need the odds."],
+    "zh-CN":["分离培养后重新确认潜能等级","用伊莫交换前，先记下形态和后天潜能等级。11月26日公告修复了分离培养与后天潜能后评级未刷新的问题。","完成后重新打开评级面板，核对两个字段。如果显示仍旧，保留前后记录并核对客户端版本，再决定是否重试。","这份修复说明给出更高评级的概率了吗？","该修复未公布概率。需要概率时，请查看游戏内系统或道具说明。"],
+    "zh-TW":["分離培養後重新核對潛能評級","使用伊莫交換前，先記下形態與後天潛能評級。11月26日公告修正分離培養和後天潛能後評級未更新的問題。","完成後重開評級面板並核對兩個欄位。若仍顯示舊值，先保存前後紀錄並確認用戶端版本，再決定要不要重試。","修正公告有說明取得更高評級的機率嗎？","這項修正沒有公布機率。請查遊戲內的系統或道具說明。"],
+    "ja":["分離後に後天潜能の表示を見直す","交換前にフォルムと後天潜能の評価を控えます。11月26日の告知では、育成と後天潜能を分けた後に評価が更新されない問題が修正されています。","操作後に評価画面を開き直し、両方の項目を確認します。表示が古いままなら前後の記録とクライアントの版を確認し、操作を繰り返すか判断します。","評価が上がる確率は告知にありますか？","この修正に確率は示されていません。必要ならゲーム内のシステム・アイテムの説明を確認します。"]
+  },
+  "research-aniilog": {
+    "links":["aniimo/celestis","map"], "source":"https://wiki.aniimo.com/item/005/basic-form",
+    "en":["Use a habitat clue to narrow down a research trip","Open the exact form’s Wiki record and find its Habitats section. Celestis’s basic-form entry provides named habitats; pick one that your client can reach now.","Compare that named area with your distribution display and current research objective before leaving. If the clue points to a different form, restart the lookup on that form’s record.","Is the habitat a guaranteed spawn point?","Treat it as a search area. Exact spawn coordinates and conditions require separate confirmation."],
+    "zh-CN":["用栖息地线索缩小调查范围","打开目标形态的官方条目，查看出现地区。Celestis 基础形态列出了多个地名，先选客户端目前能到达的一个。","出发前对照游戏内分布和当前调查目标；如果线索指向另一形态，就改查该形态的条目。","栖息地是保证刷新的点位吗？","它用于缩小搜索范围，坐标和刷新条件需另行确认。"],
+    "zh-TW":["用棲息地線索縮小調查範圍","先開啟目標形態的官方條目，查看出現地區。Celestis 基礎形態列有多處地名，先挑目前能到達的一區。","出發前和遊戲內分布、目前調查目標比對。若線索指向另一形態，就改查該形態的條目。","棲息地是保證刷新的位置嗎？","棲息地用來縮小搜尋區域，座標及刷新條件仍要另行查證。"],
+    "ja":["生息地を手掛かりに調査範囲を絞る","対象フォルムの公式図鑑で生息地を確認します。Celestisの基本フォルムには複数の地名があり、今行ける地域を先に選べます。","出発前にゲーム内の分布と現在の調査目標を照合します。別フォルムの手掛かりなら該当フォルムを開き直します。","生息地で必ず出現しますか？","探索範囲を絞る情報です。座標と出現条件は別に確認します。"]
+  },
+  "beginner-mistakes": {
+    "links":["guides/getting-started","guides/egg-heist"], "source":"https://www.aniimo.com/newslist/detail/100312",
+    "en":["Avoid applying a Team Mode bonus to the wrong queue","Before using an Egg Heist route from another version, check the server’s event tab and your selected mode. The November 26 bonus notice names Team Mode and applies across its difficulties.","If your goal is the boosted drops, use the queue the notice covers and check the clock before committing. If you only want to learn the layout, pick a mode you can enter and leave bonus assumptions out of your practice.","Does the bonus guarantee an item every run?","The notice describes rates for specified sources. Check the separate guarantee conditions in the Egg Heist guide."],
+    "zh-CN":["别把组队模式的奖励套到其他队列","照着其他版本路线进 Egg Heist 前，先看本服活动页和当前模式。11月26日公告写明加成用于各难度的组队模式。","想拿掉率加成，就在时段内选公告覆盖的队列。只练地图时，可选已解锁的模式，无需按奖励加成来规划。","加成是不是每局必出？","公告提高指定来源的掉率。保底条件另看 Egg Heist 攻略。"],
+    "zh-TW":["避免把組隊加成套用到其他佇列","照著其他版本的路線進 Egg Heist 前，先看本服活動與選定模式。11月26日公告列出各難度的組隊模式。","要利用掉率加成，就在有效時段選適用的佇列。若只是練路線，選已解鎖模式即可，不必假設獎勵加成。","有加成就每場保底嗎？","公告提高指定來源的掉率，保底條件另見 Egg Heist 攻略。"],
+    "ja":["チームモードの特典を別のキューと混同しない","別バージョンの手順を使う前に、サーバーのイベント画面と選択モードを確認します。11月26日の告知の対象はチームモードの全難易度です。","ドロップ増加が目的なら、時間と対象キューを確認してから入ります。地形の練習なら、入場可能なモードで特典を前提にせず試します。","増加中は毎回入手できますか？","告知は指定された入手元の確率についてです。確定条件はEgg Heistガイドを確認します。"]
+  },
+  "alpha-omega-boss-preparation": {
+    "links":["aniimo/bouldus","aniimo/waleetle","team-builder"], "source":"https://wiki.aniimo.com/item/058/basic-form",
+    "en":["Practice the two-form rock setup before taking it to a boss","Bouldus’s Wiki describes Rock Tackle placing four rock piles, and Waleetle’s drift breaking piles to apply Disintegration. Put both forms into a plan and check the skills on the exact forms.","Try it first in an encounter you can repeat. Watch for the piles, swap and check whether the drift passes through them. If repositioning breaks the sequence, practice the movement or use a simpler plan.","Does this prove it works against every Alpha?","No. The source describes the skill interaction; boss-specific hitboxes and resistance need a separate check."],
+    "zh-CN":["首领战前先练两种形态的岩块配合","官方图鉴描述 Bouldus 冲撞布四堆岩块，Waleetle 漂移破岩可施加瓦解。先把两种形态放进配队计划，核对技能。","先找能复练的战斗。确认岩块生成后再换人，观察漂移是否穿过岩块。若走位总打断流程，可先练移动或换更简单的方案。","能证明对所有 Alpha 都有效吗？","该来源只说明技能联动，首领碰撞范围和抗性需另行验证。"],
+    "zh-TW":["打首領前先練兩種形態的岩塊配合","官方圖鑑說明，Bouldus 衝撞能放四堆岩塊，Waleetle 漂移破岩可施加瓦解。先在隊伍規劃器選定兩種形態及技能。","找能重複練習的戰鬥。看到岩塊再換人，確認漂移路線是否穿過岩塊。若走位打斷流程，可先練移動或採用較簡單方案。","能證明所有 Alpha 都適用嗎？","來源只列出技能搭配，首領的判定範圍與抗性要另查。"],
+    "ja":["ボス戦の前に2体の岩塊連携を試す","公式図鑑ではBouldusが岩塊4つを置き、Waleetleのドリフトで壊すと弱体効果を付けられます。先に編成でフォルムと技を確認します。","繰り返し挑める戦闘で練習します。岩塊を見て交代し、ドリフトが通ったか確認します。位置調整が難しければ移動を先に練習するか、別の構成を試します。","すべてのAlphaに使えると確認済みですか？","確認できるのは技の連携です。ボスの当たり判定と耐性は個別に確認します。"]
+  },
+  "crossplay-cross-save": {
+    "links":["guides/multiplayer","guides/potential-personality"], "source":"https://www.aniimo.com/newslist/detail/100312",
+    "en":["Check connection and character before investigating an exchange issue","After changing platform, verify server and character first. If the character matches but multiplayer is unstable, open the Function Menu network status added in the November 26 update.","If the exchange completed but the displayed Acquired Potential grade looks unchanged, reopen that panel and check the version before changing account links or trying the exchange again.","Does a working connection establish trade eligibility?","No. Verify the actual exchange menu and conditions for your recipient in game."],
+    "zh-CN":["交易排障先查角色与连接","换平台后先核对服务器和角色。角色正确但多人不稳定时，打开11月26日更新加入的功能菜单网络状态。","若交换完成但后天潜能评级没变化，先重开面板并确认版本，再决定是否调整账号绑定或重试。","网络正常就说明符合交易条件吗？","不能。仍需在游戏内核对收件方和交换条件。"],
+    "zh-TW":["排查交換問題時先查角色和連線","換平台後先確認伺服器與角色。角色正確但多人連線不穩時，可開啟11月26日更新加入的功能選單網路狀態。","若交換已完成但後天潛能評級仍舊，先重開面板並核對版本，再考慮解除綁定或重試。","連線正常就代表可以交換嗎？","不能。請在遊戲內確認對方及交換條件。"],
+    "ja":["交換トラブルではキャラクターと回線を先に確認する","プラットフォーム切替後はサーバーとキャラクターを確認します。正しいのにマルチプレイが不安定なら、11月26日更新で追加された機能メニューの通信状態を見ます。","交換が完了して後天潜能の評価だけ古いようなら、連携解除や再交換の前に画面を開き直して版を確認します。","接続できれば交換できますか？","接続と交換資格は別です。ゲーム内で相手と条件を確認してください。"]
+  },
+  "launch-troubleshooting": {
+    "links":["guides/evolution-forms","aniimo/inferlupa"], "source":"https://www.aniimo.com/newslist/detail/100275",
+    "en":["Distinguish a missing evolution control from a locked branch","The November 4 fix covers an evolution screen issue. First reopen the exact form’s Attributes screen on a current client and check whether the control is absent or visible with a requirement.","If it is visible, check the shown requirement before spending. If it is absent, record the form, platform and build and compare the official notice before filing a report.","Should I use the family tree to infer the missing condition?","Use it to identify the branch. Confirm its actual unlock requirement in game."],
+    "zh-CN":["区分进化按钮消失和分支未解锁","11月4日公告公布了进化界面修复。先用当前客户端重开目标形态的属性页，看按钮是缺失还是显示条件。","能看见条件时先核对，再决定是否消耗材料。按钮缺失时记录形态、平台和版本，对照公告后再反馈。","能用进化树推断缺失条件吗？","进化树可识别分支，具体解锁以游戏内显示为准。"],
+    "zh-TW":["分辨進化控制項消失與分支尚未解鎖","11月4日公告有進化介面的修正。先在目前用戶端重開目標形態的屬性頁，確認控制項消失或仍顯示條件。","條件可見時先核對，再決定是否投入素材。若控制項不見，記下形態、平台及版本，對照公告後回報。","能用進化樹推導缺少的條件嗎？","進化樹可以辨認分支，實際解鎖條件以遊戲顯示為準。"],
+    "ja":["進化ボタンの欠落と分岐の未解放を切り分ける","11月4日の告知に進化画面の修正があります。現行クライアントで対象フォルムの属性画面を開き、ボタンがないのか条件が表示されているのか確認します。","条件が表示されるなら消費前に確認します。ボタンがないならフォルム、機種、版を控え、告知を確認してから報告します。","系統図から解放条件も推測できますか？","系統図は進化先の特定に使い、実際の解放条件はゲーム内で確認してください。"]
+  },
+  "controls-keyboard-controller-mobile": {
+    "links":["aniimo/pomawk","team-builder"], "source":"https://wiki.aniimo.com/item/037/basic-form",
+    "en":["Practice hold and release as separate inputs","Use Pomawk’s Wild Show as a timing example. Confirm the skill on your selected form, hold to charge and release in a repeatable opening.","Keep the target and input device unchanged while comparing early release with a timed release. If the skill fires early, check the binding and hold behavior before altering your build.","Is a quick tap equivalent?","Wild Show’s description specifically ties extra BREAK damage to a timed release. Use the game’s displayed input for your platform."],
+    "zh-CN":["把按住和松开当作两个动作练习","可用 Pomawk 的麦克风技能练时机。核对当前形态的技能，在可重复的空档里按住蓄力，再松开。","用同一目标和输入设备比较提前松开与适时松开。如果技能提前释放，先查按键设置和长按行为，再考虑改配装。","轻点和长按等效吗？","额外击破伤害与适时松开有关。请用游戏显示的本平台操作。"],
+    "zh-TW":["分開練習按住與放開","可用 Pomawk 的麥克風技能練時機。先核對目前形態的技能，在可重複的空檔按住蓄力再放開。","用相同目標與輸入裝置，對照提前和適時放開。如果提早出招，先檢查設定及長按行為，再考慮改配裝。","輕點和長按一樣嗎？","額外擊破傷害與適時放開有關，操作請看遊戲顯示的平台提示。"],
+    "ja":["長押しと離す操作を分けて練習する","Pomawkのマイク技を例に、フォルムの技を確認してから、繰り返せる隙で長押しして離します。","対象と入力機器をそろえ、早く離した場合とタイミングを合わせた場合を比較します。早く発動するなら装備を変える前に割り当てと長押しを確認します。","短く押すだけで同じですか？","追加ブレイクは離すタイミングが条件です。操作は機種ごとのゲーム内表示を確認してください。"]
+  }
+}

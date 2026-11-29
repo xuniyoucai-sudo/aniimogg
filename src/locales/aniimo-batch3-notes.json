@@ -1,0 +1,92 @@
+{
+  "10008962": {
+    "en":["Each skill adds a Sword Dance stack, up to four; basic attacks spend stacks. A counter timed at cast grants critical rate with Thorny Defense or applies Lockdown with Aqua Defense.","Cast a skill before following with basic attacks. Against a clear telegraph, choose the defense that matches the need for damage or control."],
+    "zh-CN":["施放技能叠剑舞，最多四层；普攻会消耗层数。出招瞬间受到攻击时，荆棘防御加暴击率，水之防御施加限制。","用技能铺垫后再接普攻。遇到前摇明显的攻击，可按输出或控制需求选择防御技能。"],
+    "zh-TW":["施放技能會疊劍舞，最多四層；普攻消耗層數。出招瞬間受擊時，荊棘防禦提升暴擊率，水之防禦則限制敵人。","先施放技能再接普攻。敵人招式前兆明顯時，可依後續需要輸出或控制來選防禦技。"],
+    "ja":["スキルで剣舞が最大4スタックまでたまり、通常攻撃で消費します。発動直後の被弾で、一方は会心率を上げ、もう一方は敵を拘束します。","スキルから通常攻撃につなぎ、予備動作を読める相手には火力と拘束のどちらが必要かで構えを選びます。"]
+  },
+  "10008846": {
+    "en":["Six critical hits from skills trigger Overcharged for six seconds. It grants a shield and reduces skill costs by 12 EP; UP cannot be gained during that window.","Build the six hits before spending the discounted skills. If the plan depends on gaining UP first, wait for the window to end."],
+    "zh-CN":["技能造成六次暴击后进入六秒超载，获得护盾，技能少消耗12点 EP；期间无法获得 UP。","先凑足暴击，再使用低消耗技能。如果这轮要先积累 UP，等超载结束。"],
+    "zh-TW":["技能造成六次暴擊後進入六秒超載，取得護盾，技能少消耗12點 EP；期間無法獲得 UP。","先湊足暴擊，再安排低消耗技能。若需要先累積 UP，可等超載結束。"],
+    "ja":["スキルの会心6回で6秒間の過充電が発動し、シールドを得て消費EPが12下がります。この間はUPを獲得できません。","会心をためてから低コストの技を使います。UPを先にためたいなら効果が切れるのを待ちます。"]
+  },
+  "10008896": {
+    "en":["Thunderbond reaches its threshold at 30 hit stacks and activates on the next skill or Ultimate. Thunder Field follows its target and reacts to Lightning hits with an extra strike and debuff.","Count the stacks before spending the activation. Coordinate Lightning attacks during the field instead of assuming its trigger has no interval."],
+    "zh-CN":["雷之羁绊达到30层后，由下次技能或终结技触发。雷场跟随目标，场内雷属性命中可追加雷击及减益。","先数层数再用技能触发；雷场期间配合队友的雷攻击，并留意触发间隔。"],
+    "zh-TW":["雷之羈絆達30層後，由下一次技能或終結技觸發。雷場會跟隨目標，雷屬性命中可追加雷擊和減益。","先確認層數再觸發，讓隊友在雷場期間出手，並留意追加攻擊有觸發間隔。"],
+    "ja":["雷の絆は30スタックに達した後、次のスキルか必殺技で発動します。雷のフィールドは対象を追い、範囲内の雷攻撃で追撃と弱体効果が発生します。","スタックを確認してから発動し、味方の雷攻撃を効果中に合わせます。追撃には発動間隔があります。"]
+  },
+  "10008988": {
+    "en":["Guardbreak Slam allows up to three consecutive smashes. The third stuns for one second. Detection reveals nearby cloaked Aniimo and metal objects.","Start the sequence when you can stay near the target. Use Detection separately when finding a hidden target is the priority."],
+    "zh-CN":["击破重砸最多可连续施放三次，第三次可使目标眩晕一秒。探测可发现附近隐匿伊莫和金属物。","能保持近身时再开始连砸。当前目标是寻找隐藏对象时，先用探测。"],
+    "zh-TW":["擊破重砸最多可連續出手三次，第三次使目標暈眩一秒。偵測能發現附近隱匿伊莫和金屬物。","能維持近身時再開始連砸。若現在要找隱藏目標，則先用偵測。"],
+    "ja":["たたきつけは最大3回続けられ、3回目で1秒間スタンさせます。探知では付近の隠れたアニモや金属を見つけられます。","敵のそばにとどまれるときに連続攻撃を始めます。隠れた対象を探すなら探知を使います。"]
+  },
+  "10009045": {
+    "en":["Rage comes from basics, EP spending and taking damage. At 100 it triggers a 20-second Enraged window that boosts skill damage and REGEN, with further Rage gain paused.","Check the meter before committing a high-cost skill, and reserve a sustained attack window for Enraged."],
+    "zh-CN":["普攻、耗 EP 和受伤会累积怒气。达到100后进入20秒狂怒，技能伤害和回能提高，期间暂停累积怒气。","高消耗技能出手前先看怒气条，尽量把能够持续输出的时间留给狂怒。"],
+    "zh-TW":["普攻、消耗 EP 和受傷會累積怒氣。達100後進入20秒狂怒，提高技能傷害與回能，期間暫停累積怒氣。","施放高消耗技能前先看怒氣條，盡量把可持續攻擊的時機留給狂怒。"],
+    "ja":["通常攻撃、EP消費、被ダメージで怒りがたまります。100で20秒間の強化が発動し、スキルダメージとエナジー回復が上がり、その間は怒りが増えません。","高コスト技の前にゲージを見て、攻撃を続けられる場面に強化を合わせます。"]
+  },
+  "10008928": {
+    "en":["Eight basic attacks fill Full Energy and empower the next skill, whose damage counts as basic-attack damage. Blazing Wolf Assault summons an extra clone under this condition.","Use the charge when an extra clone can reach the planned area, rather than spending it on an incidental cast."],
+    "zh-CN":["普攻八次进入满能状态，下次技能得到强化，伤害视为普攻伤害。该状态下狼群袭击多召唤一个分身。","把强化留给额外分身能打到目标的位置，避免随手放其他技能提前消耗。"],
+    "zh-TW":["普攻八次後進入滿能，下一招獲得強化，其傷害視為普攻傷害。此時施放狼群突襲會多召喚一個分身。","先確認額外分身能攻擊到目標，再消耗滿能，避免用到無關技能上。"],
+    "ja":["通常攻撃8回で次の技が強化され、そのダメージは通常攻撃扱いになります。この状態の狼の技は分身を1体多く出します。","追加の分身が狙った場所に届くときに使い、別の技で先に消費しないようにします。"]
+  },
+  "10008267": {
+    "en":["Grand Sorcerer adds damage to basic hits for five seconds after a skill. Three Star Glide hits on the same target increase EP recovery.","Pick one target for Star Glide, then use the short follow-up window for basics when it is safe."],
+    "zh-CN":["施放技能后五秒内，普攻命中附加伤害。星滑对同一目标命中三次后提高 EP 回复。","先选一个目标打出星滑条件，随后在安全时利用短窗口接普攻。"],
+    "zh-TW":["施放技能後五秒內，普攻命中附加傷害。星滑三次命中同一目標後提高 EP 回復。","星滑先鎖定同一目標，再趁安全的短窗口接普攻。"],
+    "ja":["スキル使用後5秒間は通常攻撃に追加ダメージが乗ります。星の滑空技を同じ敵に3回当てるとEP回復が上がります。","滑空技では1体に狙いを定め、安全なら短い強化時間に通常攻撃をつなげます。"]
+  },
+  "10008976": {
+    "en":["On Turf the trait boosts damage. In battle each qualifying skill hit grants Dance Power; hitting several targets at once does not multiply the gain. At 24, the next skill costs no EP.","Track the charge even in a crowd. Save the free cast for a skill you actually want to use next."],
+    "zh-CN":["草地上该特性增伤。战斗中技能命中可积累舞力，同时命中多名敌人不会额外积累。达到24点后，下一个技能不消耗 EP。","即使面对一群敌人也按实际叠层安排，把免费施放留给下一招真正需要的技能。"],
+    "zh-TW":["草地上這項特性會增傷。戰鬥中技能命中可累積舞力，同時命中多個敵人不會額外疊加。達24點後，下一招免耗 EP。","打群怪時仍要看實際層數，把免耗機會留給下一個真正需要的技能。"],
+    "ja":["草地では特性でダメージが上がります。戦闘中のスキル命中で踊りの力がたまりますが、同時に複数体に当てても増加量は増えません。24で次の技のEP消費がなくなります。","敵が多くてもゲージを確認し、無料になる効果を必要な技に合わせます。"]
+  },
+  "10008847": {
+    "en":["Water terrain reduces skill EP costs by 16%. Healing Water restores team HP and provides a separate heal over time to the caster.","Check whether you are standing in water before budgeting EP. Choose the team heal when several allies need it."],
+    "zh-CN":["水域地形中技能 EP 消耗降低16%。治疗水为队友恢复生命，并额外为施放者持续回复。","规划 EP 前先确认自己是否站在水域。多位队友需要回血时再用群体治疗。"],
+    "zh-TW":["在水域地形中，技能 EP 消耗降低16%。治療之水回復全隊生命，施放者另有持續回血。","先確認腳下是不是水域再估算 EP。多名隊友需要回血時可選群體治療。"],
+    "ja":["水地形ではスキルの消費EPが16%下がります。回復の水は味方を回復し、使用者には別途継続回復が入ります。","EPを計算する前に足元が水地形かを確認し、複数の味方が傷ついているときに全体回復を使います。"]
+  },
+  "10008794": {
+    "en":["Keeping the weakness centered for 0.8 seconds applies Weakness Mark. Arc Strike stuns marked targets; applying a debuff can also trigger the team’s Wind damage benefit.","Aim steadily before using Arc Strike. When planning Wind follow-up, check whether the mark has actually appeared."],
+    "zh-CN":["弱点保持在画面中央0.8秒可标记目标；弧形打击可眩晕带标记的目标。施加减益还可触发队伍风伤增益。","先稳住瞄准，再接弧形打击。队伍准备接风伤前确认标记已经出现。"],
+    "zh-TW":["弱點維持在畫面中央0.8秒即可標記；弧形打擊可暈眩帶標記的對象。施加減益也能觸發全隊風傷加成。","先瞄穩再接弧形打擊。隊伍要接風屬性攻擊前，確認標記已出現。"],
+    "ja":["弱点を中央に0.8秒捉えると印が付きます。弧を描く技は印付きの敵をスタンさせ、弱体効果の付与で味方の風ダメージも上がります。","狙いを安定させてから攻撃し、風属性で追撃する前に印を確認します。"]
+  },
+  "10008954": {
+    "en":["Tuning gains one Volume stack per skill cast, up to six; six grants a temporary critical bonus. Wild Show adds BREAK damage on a well-timed release.","Use a predictable enemy opening to practice the release timing. Count casts for the critical window separately."],
+    "zh-CN":["每次施放技能叠一层音量，六层时暂时提高暴击率。麦克风技能在合适时机释放时额外造成击破伤害。","选敌方动作可预判的空档练习松键；暴击窗口要另行按施放次数计算。"],
+    "zh-TW":["每次施放技能疊一層音量，達六層會暫時提高暴擊率。麥克風技能在適時放開時額外造成擊破傷害。","選擇敵人動作可預期的空檔練習放開按鍵，並另行計算暴擊窗口。"],
+    "ja":["技を使うたびに音量が1ずつたまり、6で会心率が一時的に上がります。マイクの技は適切なタイミングで離すとブレイクダメージが増えます。","敵の動きを読みやすい場面で離すタイミングを練習し、会心強化の回数は別に数えます。"]
+  },
+  "10008987": {
+    "en":["Damage lowers the enemy’s Dark Resistance. Withering Bloom heals the team, and its healing doubles if only one target is in range.","Use the Dark Resistance window for teammates’ follow-up. If the group needs stronger healing, position so only one enemy is in Bloom range."],
+    "zh-CN":["造成伤害后可降低敌方暗抗；花香技能治疗全队，范围内只有一个目标时治疗量翻倍。","队友接暗伤可利用降抗窗口。需要更强治疗时，调整站位让花香范围内只有一个敌人。"],
+    "zh-TW":["造成傷害後可降低敵方暗抗；花香技能回復全隊，範圍內僅有一個目標時治療量加倍。","可讓隊友利用降抗窗口接暗屬性攻擊。若需要較強治療，可調整位置讓花香只涵蓋一個敵人。"],
+    "ja":["ダメージを与えると敵の闇耐性が下がります。香りの技は味方全体を回復し、範囲内の敵が1体だけなら回復量が倍になります。","耐性低下に闇攻撃を合わせます。回復量を優先するなら敵1体だけを範囲に入れます。"]
+  },
+  "10008821": {
+    "en":["Ice Strikes applies five Ice Debuff stacks. Biting Wind increases critical rate only against targets with more than five stacks.","After applying the first five, check the target’s current total before relying on the critical bonus."],
+    "zh-CN":["冰击施加五层冰减益。寒风特性只在目标冰减益超过五层时提高暴击率。","先打出五层，再看目标总层数是否超过五，达标后才按暴击增益安排输出。"],
+    "zh-TW":["冰擊可施加五層冰減益。寒風特性只在目標冰減益超過五層時提高暴擊率。","先施加五層，再確認總層數是否已超過五，符合條件才利用暴擊加成。"],
+    "ja":["氷の斬撃は氷デバフを5スタック付けます。特性の会心率上昇は、対象の氷デバフが5を超えた場合に発動します。","まず5スタック付け、追撃の会心効果を見込む前に合計を確認します。"]
+  },
+  "10008860": {
+    "en":["The Ice Strikes application gives five stacks; Biting Wind's critical condition is strictly above five.","Coordinate another Ice Debuff source before using a damage window. Compare with Bonesky on the published trigger, while checking your form’s listed costs separately."],
+    "zh-CN":["冰击为目标叠五层；寒风暴击条件是严格超过五层。","安排另一项能叠冰减益的技能后再集中输出。可对照 Bonesky 的触发条件，但消耗以各自条目为准。"],
+    "zh-TW":["冰擊會疊五層，寒風的暴擊條件則是嚴格超過五層。","搭配另一個能叠冰減益的技能再集中輸出。可和 Bonesky 對照條件，消耗仍分別依各自的圖鑑。"],
+    "ja":["氷の斬撃で5スタックが付きます。会心条件は5を超えた場合です。","別の氷デバフを合わせてから火力を集中させます。Boneskyとの比較では条件をそろえ、技の消費は各図鑑で確認します。"]
+  },
+  "10009038": {
+    "en":["Rock Tackle creates four Rock Piles. The trait describes Waleetle’s drift breaking those piles to release a shock wave and apply Disintegration.","Place the piles around the priority target, then coordinate Waleetle’s drift through that area. Confirm the piles are present before swapping."],
+    "zh-CN":["岩石冲撞会生成四堆岩块。特性说明 Waleetle 的漂移击破岩块时会产生冲击并施加瓦解。","先在优先目标附近布岩块，再与 Waleetle 配合漂移穿过该区域。换人前确认岩块已经生成。"],
+    "zh-TW":["岩石衝撞會在目標周圍產生四堆岩塊。依特性，Waleetle 漂移打碎岩塊可釋出衝擊並施加瓦解。","先在優先目標周圍放岩塊，再配合 Waleetle 漂移穿過。切換角色前確認岩塊還在。"],
+    "ja":["岩の突進で対象の周りに岩塊を4つ作ります。特性によるとWaleetleのドリフトで岩塊を壊すと衝撃波が出て弱体効果を付けます。","優先する敵の周囲に岩塊を作り、Waleetleでその場所を通ります。交代前に岩塊があるか確認します。"]
+  }
+}

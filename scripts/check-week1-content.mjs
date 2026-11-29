@@ -13,7 +13,7 @@ for(const [prefix,lang]of [['','en'],['zh-cn/','zh-CN'],['zh-tw/','zh-TW'],['ja/
   const head=html.split('</head>')[0];assert.equal([...head.matchAll(/hreflang=/g)].length,5);assert.ok(!head.includes('noindex'));
   const h1=html.match(/<h1>(.*?)<\/h1>/s)[1];assert.ok(head.includes(h1),'final title/H1 must agree: '+url);
   const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(m=>JSON.parse(m[1]));
-  const article=schemas.find(s=>s['@type']==='Article'&&s.headline);const expectedDate=['multiplayer','inherit-training','elements-roles'].includes(slug)?'2026-11-29':contentDate;assert.equal(article.dateModified,expectedDate);assert.equal(article.headline,h1.replaceAll('&amp;','&'));
+  const article=schemas.find(s=>s['@type']==='Article'&&s.headline);const expectedDate=['multiplayer','inherit-training','elements-roles','crossplay-cross-save'].includes(slug)?'2026-11-29':contentDate;assert.equal(article.dateModified,expectedDate);assert.equal(article.headline,h1.replaceAll('&amp;','&'));
   const faq=schemas.find(s=>s['@type']==='FAQPage');if(faq)for(const q of faq.mainEntity){const escaped=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));assert.ok(html.includes(escaped(q.name)));assert.ok(html.includes(escaped(q.acceptedAnswer.text)));}
   assert.ok(sitemap.includes(`<loc>${url}</loc><lastmod>${expectedDate}</lastmod>`));
   if(slug==='inherit-training'){assert.ok(html.includes('UNKNOWN'));assert.ok(!/20[,.]?000/.test(html));assert.ok(html.indexOf('<h2>')<html.indexOf('class="support-matrix"'));for(const route of ['guides/resonance-ascension/','guides/confirmed-aniimo/','team-builder/'])assert.ok(html.includes(`href="/${prefix}${route}"`));}
@@ -30,5 +30,5 @@ for(const [prefix,lang]of [['','en'],['zh-cn/','zh-CN'],['zh-tw/','zh-TW'],['ja/
 const tw=fs.readFileSync('zh-tw/guides/elements-roles/index.html','utf8');
 for(const s of ['光','火','冰','暗','電','草','水','土','風','輸出','治療','輔助','擊破','回能'])assert.ok(tw.includes(`<td>${s}</td>`));
 assert.ok(tw.includes('https://wiki.aniimo.com/tw'));assert.ok(!tw.includes('岩石'));assert.ok(!tw.includes('雷電'));assert.ok(!tw.includes('中文是本站譯名'));
-for(const slug of contentSlugs){assert.equal(site.guideMeta[slug].modifiedAt,['multiplayer','inherit-training','elements-roles'].includes(slug)?'2026-11-29':contentDate);assert.equal(site.guideMeta[slug].updated,contentDate);}
+for(const slug of contentSlugs){assert.equal(site.guideMeta[slug].modifiedAt,['multiplayer','inherit-training','elements-roles','crossplay-cross-save'].includes(slug)?'2026-11-29':contentDate);assert.equal(site.guideMeta[slug].updated,contentDate);}
 console.log('PASS Week 1.2: 24 final title/H1/FAQ/schema/lastmod, evidence UNKNOWN, same-locale links, 130 stable localized identities, TW official terms and unchanged tool indexing.');

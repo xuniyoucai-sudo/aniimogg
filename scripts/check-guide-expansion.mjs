@@ -11,7 +11,7 @@ for(const [lang,prefix] of [['en',''],['zh-CN','zh-cn/'],['zh-TW','zh-tw/'],['ja
  assert.ok(head.includes(esc(g.title)));assert.ok(h.includes('<h1>'+esc(g.h1)+'</h1>'));assert.ok(head.includes(`<link rel="canonical" href="${url}">`));assert.equal([...head.matchAll(/hreflang=/g)].length,5);assert.ok(!head.includes('noindex'));assert.equal((h.match(/<h1>/g)||[]).length,1);
  for(const [heading,text] of g.body){assert.ok(h.includes(esc(heading)));assert.ok(h.includes(esc(text)));}assert.ok(g.body.length>=6&&g.faq.length>=4&&g.matrix.rows.length>=3);
  const schemas=[...h.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(x=>JSON.parse(x[1])),a=schemas.find(x=>x['@type']==='Article'),faq=schemas.find(x=>x['@type']==='FAQPage');
- const expectedModified=id==='alpha-omega-boss-preparation'?'2026-11-29':'2026-11-16';
+ const expectedModified='2026-11-29';
  assert.equal(a.datePublished,'2026-11-16');assert.equal(a.dateModified,expectedModified);assert.equal(a.headline,g.h1);assert.equal(a.inLanguage,lang);assert.equal(faq.mainEntity.length,g.faq.length);
  for(const q of faq.mainEntity){assert.ok(h.includes(esc(q.name)));assert.ok(h.includes(esc(q.acceptedAnswer.text)));}
  assert.ok(sitemap.includes(`<loc>${url}</loc><lastmod>${expectedModified}</lastmod>`));assert.ok(fs.readFileSync(`${prefix}guides/index.html`,'utf8').includes(`href="/${prefix}guides/${id}/"`));

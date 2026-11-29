@@ -1,0 +1,5679 @@
+{
+  "verifiedAt": "2026-11-29",
+  "profiles": {
+    "10008267": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/005/basic-form",
+        "sourceRecordId": "10008267",
+        "sha256": "c79742e9ef09fb243f763731e9da01d0b6f46f0ddfff10d73738f5a6d3c5b262",
+        "name": "Celestis",
+        "stats": {
+          "hp": 81,
+          "physicalAttack": 106,
+          "magicAttack": 46,
+          "physicalDefense": 58,
+          "magicDefense": 58,
+          "haste": 80
+        },
+        "habitats": [
+          "Nimbus Fields",
+          "The Argent Strait",
+          "Echoback Landing",
+          "Forest of Falling Stars"
+        ],
+        "evolution": {
+          "name": "Celestis",
+          "children": [
+            {
+              "name": "Stellarys",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Grand Sorcerer"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Shooting Stars",
+              "Star Glide"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Grand Sorcerer",
+            null,
+            null
+          ],
+          [
+            "Shooting Stars",
+            20,
+            61
+          ],
+          [
+            "Star Glide",
+            20,
+            74
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/005/basic-form",
+        "sourceRecordId": "10008269",
+        "sha256": "824ee911fe344fd0ed8485512e32fd58a51fc2147f5afa137efd09146f38ab25",
+        "name": "ホシモモン",
+        "stats": {
+          "hp": 81,
+          "physicalAttack": 106,
+          "magicAttack": 46,
+          "physicalDefense": 58,
+          "magicDefense": 58,
+          "haste": 80
+        },
+        "habitats": [
+          "ムラクモ草原",
+          "カモメ湾",
+          "クジラ浜",
+          "ホシフル林"
+        ],
+        "evolution": {
+          "name": "ホシモモン",
+          "children": [
+            {
+              "name": "ステラメイジ",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "魔法マスター"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "流星弾",
+              "スターグライド"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "魔法マスター",
+            null,
+            null
+          ],
+          [
+            "流星弾",
+            20,
+            61
+          ],
+          [
+            "スターグライド",
+            20,
+            74
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/005/basic-form",
+        "sourceRecordId": "10008265",
+        "sha256": "b9eac7bdb95e016f3b32883827efadc9416a19564c9b28d82741a7547b87287f",
+        "name": "星乐蒂",
+        "stats": {
+          "hp": 81,
+          "physicalAttack": 106,
+          "magicAttack": 46,
+          "physicalDefense": 58,
+          "magicDefense": 58,
+          "haste": 80
+        },
+        "habitats": [
+          "云上草原",
+          "鸥鸣湾",
+          "鲸落浅滩",
+          "星落林"
+        ],
+        "evolution": {
+          "name": "星乐蒂",
+          "children": [
+            {
+              "name": "星魔师",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "魔法大师"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "流星弹",
+              "星星滑翔"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "魔法大师",
+            null,
+            null
+          ],
+          [
+            "流星弹",
+            20,
+            61
+          ],
+          [
+            "星星滑翔",
+            20,
+            74
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/005/basic-form",
+        "sourceRecordId": "10008266",
+        "sha256": "8e40a46a1805e3df5f637fe4a1323a2f35982cf764b9024f72302103640a1a34",
+        "name": "星樂蒂",
+        "stats": {
+          "hp": 81,
+          "physicalAttack": 106,
+          "magicAttack": 46,
+          "physicalDefense": 58,
+          "magicDefense": 58,
+          "haste": 80
+        },
+        "habitats": [
+          "雲上草原",
+          "鷗鳴灣",
+          "鯨落淺灘",
+          "星落林"
+        ],
+        "evolution": {
+          "name": "星樂蒂",
+          "children": [
+            {
+              "name": "星法師",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "魔法大師"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "流星彈",
+              "星星滑翔"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "魔法大師",
+            null,
+            null
+          ],
+          [
+            "流星彈",
+            20,
+            61
+          ],
+          [
+            "星星滑翔",
+            20,
+            74
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008794": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/032/basic-form",
+        "sourceRecordId": "10008794",
+        "sha256": "41b4a1af3d93a90f0ea02b5741a13a7f07d13138bc5432bd04a20ab62e911b24",
+        "name": "Eklue",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 120,
+          "magicAttack": 49,
+          "physicalDefense": 83,
+          "magicDefense": 67,
+          "haste": 91
+        },
+        "habitats": [
+          "Cloudreach Falls",
+          "Forest of Falling Stars"
+        ],
+        "evolution": {
+          "name": "Eko",
+          "children": [
+            {
+              "name": "Ekrim",
+              "children": []
+            },
+            {
+              "name": "Eklue",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Judgment Storm"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Detect Weakness",
+              "Arc Strike",
+              "Tactical Kick"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK",
+              "Target Weakness"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Judgment Storm",
+            null,
+            null
+          ],
+          [
+            "Detect Weakness",
+            0,
+            0
+          ],
+          [
+            "Arc Strike",
+            10,
+            20
+          ],
+          [
+            "Tactical Kick",
+            20,
+            45
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ],
+          [
+            "Target Weakness",
+            0,
+            0
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/032/basic-form",
+        "sourceRecordId": "10009310",
+        "sha256": "8462ea6ab7787089a3259d7833e71defc6279b4a7fba7ee01f96a381a31fc6be",
+        "name": "タンテイバット",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 120,
+          "magicAttack": 49,
+          "physicalDefense": 83,
+          "magicDefense": 67,
+          "haste": 91
+        },
+        "habitats": [
+          "天架ける大滝",
+          "ホシフル林"
+        ],
+        "evolution": {
+          "name": "ウサバット",
+          "children": [
+            {
+              "name": "カイトウバット",
+              "children": []
+            },
+            {
+              "name": "タンテイバット",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "正義の裁き"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "弱点探し",
+              "アークアタック",
+              "戦術キック"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃",
+              "弱点ロック"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "正義の裁き",
+            null,
+            null
+          ],
+          [
+            "弱点探し",
+            0,
+            0
+          ],
+          [
+            "アークアタック",
+            10,
+            20
+          ],
+          [
+            "戦術キック",
+            20,
+            45
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ],
+          [
+            "弱点ロック",
+            0,
+            0
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/032/basic-form",
+        "sourceRecordId": "10006985",
+        "sha256": "2fe8389f5fb1fd82e36e226bdf9fc5dba159d45b5bdc47af7746688e0600b2fd",
+        "name": "侦探蝠",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 120,
+          "magicAttack": 49,
+          "physicalDefense": 83,
+          "magicDefense": 67,
+          "haste": 91
+        },
+        "habitats": [
+          "垂天崖瀑",
+          "星落林"
+        ],
+        "evolution": {
+          "name": "大耳蝠",
+          "children": [
+            {
+              "name": "怪盗蝠",
+              "children": []
+            },
+            {
+              "name": "侦探蝠",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "正义审判"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "弱点探测",
+              "圆弧攻击",
+              "战术踢击"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击",
+              "弱点锁定"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "正义审判",
+            null,
+            null
+          ],
+          [
+            "弱点探测",
+            0,
+            0
+          ],
+          [
+            "圆弧攻击",
+            10,
+            20
+          ],
+          [
+            "战术踢击",
+            20,
+            45
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ],
+          [
+            "弱点锁定",
+            0,
+            0
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/032/basic-form",
+        "sourceRecordId": "10008536",
+        "sha256": "4e899697f5a281db05508f36a22cebe19a086729c98caa4507b9eedea7f52baf",
+        "name": "偵探蝠",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 120,
+          "magicAttack": 49,
+          "physicalDefense": 83,
+          "magicDefense": 67,
+          "haste": 91
+        },
+        "habitats": [
+          "垂天崖瀑",
+          "星落林"
+        ],
+        "evolution": {
+          "name": "大耳蝠",
+          "children": [
+            {
+              "name": "怪盜蝠",
+              "children": []
+            },
+            {
+              "name": "偵探蝠",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "風之審判"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "弱點探測",
+              "弧光閃",
+              "卸甲踢擊"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊",
+              "弱點鎖定"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "風之審判",
+            null,
+            null
+          ],
+          [
+            "弱點探測",
+            0,
+            0
+          ],
+          [
+            "弧光閃",
+            10,
+            20
+          ],
+          [
+            "卸甲踢擊",
+            20,
+            45
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ],
+          [
+            "弱點鎖定",
+            0,
+            0
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008821": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/042/basic-form",
+        "sourceRecordId": "10008821",
+        "sha256": "16dda48932cee7f1362ce4588b0a9db28a51ab6e87a1f89884c38ecf56035c9e",
+        "name": "Bonesky",
+        "stats": {
+          "hp": 71,
+          "physicalAttack": 88,
+          "magicAttack": 38,
+          "physicalDefense": 56,
+          "magicDefense": 57,
+          "haste": 67
+        },
+        "habitats": [
+          "Beast Fang Ridge",
+          "Driftwise Meadow"
+        ],
+        "evolution": {
+          "name": "Bonesky",
+          "children": [
+            {
+              "name": "Fenrier",
+              "children": [
+                {
+                  "name": "Glynsera",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "Hustle"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Biting Wind"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Ice Strikes",
+              "Night Slash",
+              "Boomerang Blade"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Hustle",
+            null,
+            null
+          ],
+          [
+            "Biting Wind",
+            null,
+            null
+          ],
+          [
+            "Ice Strikes",
+            20,
+            55
+          ],
+          [
+            "Night Slash",
+            20,
+            55
+          ],
+          [
+            "Boomerang Blade",
+            20,
+            39
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/042/basic-form",
+        "sourceRecordId": "10009337",
+        "sha256": "f5331c277c39c567482667b0404a7fdfb920ba2b7b8340db6c0f1b646eb66309",
+        "name": "ボーンスキー",
+        "stats": {
+          "hp": 71,
+          "physicalAttack": 88,
+          "magicAttack": 38,
+          "physicalDefense": 56,
+          "magicDefense": 57,
+          "haste": 67
+        },
+        "habitats": [
+          "ロウガ峰",
+          "雪麓草原"
+        ],
+        "evolution": {
+          "name": "ボーンスキー",
+          "children": [
+            {
+              "name": "フェンリル",
+              "children": [
+                {
+                  "name": "グレイシャー",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "スパート"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "骨を蝕む霜風"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "氷霜斬り",
+              "夜魔斬",
+              "氷刃ブーメラン"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "スパート",
+            null,
+            null
+          ],
+          [
+            "骨を蝕む霜風",
+            null,
+            null
+          ],
+          [
+            "氷霜斬り",
+            20,
+            55
+          ],
+          [
+            "夜魔斬",
+            20,
+            55
+          ],
+          [
+            "氷刃ブーメラン",
+            20,
+            39
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/042/basic-form",
+        "sourceRecordId": "10008305",
+        "sha256": "7437935418c7d901c87b7c12ba165129dfeedfef4c8dac159146c64c9b9e5cb4",
+        "name": "冰骨崽",
+        "stats": {
+          "hp": 71,
+          "physicalAttack": 88,
+          "magicAttack": 38,
+          "physicalDefense": 56,
+          "magicDefense": 57,
+          "haste": 67
+        },
+        "habitats": [
+          "狼牙岭",
+          "雪麓草甸"
+        ],
+        "evolution": {
+          "name": "冰骨崽",
+          "children": [
+            {
+              "name": "冰刃狼",
+              "children": [
+                {
+                  "name": "霜锋狼",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "疾行"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "蚀骨霜风"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "寒冰斩",
+              "夜魔斩",
+              "回旋冰刃"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "疾行",
+            null,
+            null
+          ],
+          [
+            "蚀骨霜风",
+            null,
+            null
+          ],
+          [
+            "寒冰斩",
+            20,
+            55
+          ],
+          [
+            "夜魔斩",
+            20,
+            55
+          ],
+          [
+            "回旋冰刃",
+            20,
+            39
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/042/basic-form",
+        "sourceRecordId": "10008563",
+        "sha256": "0c98bc483775ab55e4cb520318ad309a44c4831da98c41d0c582b6e676eafd87",
+        "name": "冰骨狼",
+        "stats": {
+          "hp": 71,
+          "physicalAttack": 88,
+          "magicAttack": 38,
+          "physicalDefense": 56,
+          "magicDefense": 57,
+          "haste": 67
+        },
+        "habitats": [
+          "狼牙嶺",
+          "雪麓草甸"
+        ],
+        "evolution": {
+          "name": "冰骨狼",
+          "children": [
+            {
+              "name": "冰刃狼",
+              "children": [
+                {
+                  "name": "霜鋒狼",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "疾行"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "蝕骨霜風"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "寒冰斬",
+              "夜魔斬",
+              "迴旋冰刃"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "疾行",
+            null,
+            null
+          ],
+          [
+            "蝕骨霜風",
+            null,
+            null
+          ],
+          [
+            "寒冰斬",
+            20,
+            55
+          ],
+          [
+            "夜魔斬",
+            20,
+            55
+          ],
+          [
+            "迴旋冰刃",
+            20,
+            39
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008846": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/046/basic-form",
+        "sourceRecordId": "10008846",
+        "sha256": "81899613afbfde63f03874ac1adcbaad4973a38f38dba90dba917f6529aadb0f",
+        "name": "Blazen",
+        "stats": {
+          "hp": 112,
+          "physicalAttack": 90,
+          "magicAttack": 104,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 98
+        },
+        "habitats": [
+          "Blitzwood"
+        ],
+        "evolution": {
+          "name": "Bolty",
+          "children": [
+            {
+              "name": "Hoptail",
+              "children": []
+            },
+            {
+              "name": "Blazen",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "High Jump"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Power Sustain"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Lightning Cross",
+              "Electrified Impact",
+              "Dark Claw",
+              "Lightning Claw"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK",
+              "Lightning Flash"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "High Jump",
+            null,
+            null
+          ],
+          [
+            "Power Sustain",
+            null,
+            null
+          ],
+          [
+            "Lightning Cross",
+            20,
+            45
+          ],
+          [
+            "Electrified Impact",
+            20,
+            33
+          ],
+          [
+            "Dark Claw",
+            20,
+            30
+          ],
+          [
+            "Lightning Claw",
+            20,
+            20
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ],
+          [
+            "Lightning Flash",
+            0,
+            135
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/046/basic-form",
+        "sourceRecordId": "10009362",
+        "sha256": "e92d6c43c629e7de03f37c8b46739b7e28b1445dea134e4d6e82ca929cbcd5b6",
+        "name": "ボルトミンク",
+        "stats": {
+          "hp": 112,
+          "physicalAttack": 90,
+          "magicAttack": 104,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 98
+        },
+        "habitats": [
+          "イナズマの森"
+        ],
+        "evolution": {
+          "name": "イナズマミンク",
+          "children": [
+            {
+              "name": "ジャンプミンク",
+              "children": []
+            },
+            {
+              "name": "ボルトミンク",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "高く飛ぶ"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "エナジー持続"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "雷光クロス",
+              "チャージインパクト",
+              "シャドウクロー",
+              "サンダークロー"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃",
+              "電光石火"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "高く飛ぶ",
+            null,
+            null
+          ],
+          [
+            "エナジー持続",
+            null,
+            null
+          ],
+          [
+            "雷光クロス",
+            20,
+            45
+          ],
+          [
+            "チャージインパクト",
+            20,
+            33
+          ],
+          [
+            "シャドウクロー",
+            20,
+            30
+          ],
+          [
+            "サンダークロー",
+            20,
+            20
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ],
+          [
+            "電光石火",
+            0,
+            135
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/046/basic-form",
+        "sourceRecordId": "10008330",
+        "sha256": "3bd4dcd983921169523c83aa5b03bdf5cc8a470fbae286e7701d2228e64c7d8e",
+        "name": "雷光貂",
+        "stats": {
+          "hp": 112,
+          "physicalAttack": 90,
+          "magicAttack": 104,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 98
+        },
+        "habitats": [
+          "闪电之森"
+        ],
+        "evolution": {
+          "name": "闪电貂",
+          "children": [
+            {
+              "name": "蹦蹦貂",
+              "children": []
+            },
+            {
+              "name": "雷光貂",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "高跳"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "电力续航"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "雷光十字",
+              "充能冲击",
+              "暗爪",
+              "雷爪"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击",
+              "电光石火"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "高跳",
+            null,
+            null
+          ],
+          [
+            "电力续航",
+            null,
+            null
+          ],
+          [
+            "雷光十字",
+            20,
+            45
+          ],
+          [
+            "充能冲击",
+            20,
+            33
+          ],
+          [
+            "暗爪",
+            20,
+            30
+          ],
+          [
+            "雷爪",
+            20,
+            20
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ],
+          [
+            "电光石火",
+            0,
+            135
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/046/basic-form",
+        "sourceRecordId": "10008588",
+        "sha256": "7055399fff6006b8c5caf914293f4db6676850f665dc4abb60c04da913feb1b5",
+        "name": "雷光貂",
+        "stats": {
+          "hp": 112,
+          "physicalAttack": 90,
+          "magicAttack": 104,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 98
+        },
+        "habitats": [
+          "閃電之森"
+        ],
+        "evolution": {
+          "name": "閃電貂",
+          "children": [
+            {
+              "name": "蹦蹦貂",
+              "children": []
+            },
+            {
+              "name": "雷光貂",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "跳高高"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "電力續航"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "雷光十字",
+              "充能衝擊",
+              "暗爪",
+              "雷爪"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊",
+              "電光石火"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "跳高高",
+            null,
+            null
+          ],
+          [
+            "電力續航",
+            null,
+            null
+          ],
+          [
+            "雷光十字",
+            20,
+            45
+          ],
+          [
+            "充能衝擊",
+            20,
+            33
+          ],
+          [
+            "暗爪",
+            20,
+            30
+          ],
+          [
+            "雷爪",
+            20,
+            20
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ],
+          [
+            "電光石火",
+            0,
+            135
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008847": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/013/basic-form",
+        "sourceRecordId": "10008847",
+        "sha256": "e8976dfafcd0791c15f406b7add9bfaf20ad2b5d9cca6a9895b6bc4ddb66776b",
+        "name": "Skippy",
+        "stats": {
+          "hp": 80,
+          "physicalAttack": 70,
+          "magicAttack": 50,
+          "physicalDefense": 66,
+          "magicDefense": 76,
+          "haste": 60
+        },
+        "habitats": [
+          "Nimbus Fields",
+          "The Mistwoods",
+          "Forest of Falling Stars"
+        ],
+        "evolution": {
+          "name": "Skippy",
+          "children": [
+            {
+              "name": "Pranky",
+              "children": [
+                {
+                  "name": "Glacy",
+                  "children": []
+                },
+                {
+                  "name": "Leafy",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Water Spirit"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Healing Water",
+              "Water Orb",
+              "Ice Orb"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Water Spirit",
+            null,
+            null
+          ],
+          [
+            "Healing Water",
+            20,
+            0
+          ],
+          [
+            "Water Orb",
+            10,
+            30
+          ],
+          [
+            "Ice Orb",
+            10,
+            20
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/013/basic-form",
+        "sourceRecordId": "10009363",
+        "sha256": "57d84a3e7464e5115433a6221fda1dd6b9d9dfa017889263688165794b48d271",
+        "name": "ハスイモリ",
+        "stats": {
+          "hp": 80,
+          "physicalAttack": 70,
+          "magicAttack": 50,
+          "physicalDefense": 66,
+          "magicDefense": 76,
+          "haste": 60
+        },
+        "habitats": [
+          "ムラクモ草原",
+          "サギリの森",
+          "ホシフル林"
+        ],
+        "evolution": {
+          "name": "ハスイモリ",
+          "children": [
+            {
+              "name": "ワンパクイモリ",
+              "children": [
+                {
+                  "name": "ロータウス",
+                  "children": []
+                },
+                {
+                  "name": "ロータスドラゴン",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "水の精"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "癒しの水",
+              "水弾",
+              "氷弾"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "水の精",
+            null,
+            null
+          ],
+          [
+            "癒しの水",
+            20,
+            0
+          ],
+          [
+            "水弾",
+            10,
+            30
+          ],
+          [
+            "氷弾",
+            10,
+            20
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/013/basic-form",
+        "sourceRecordId": "10008331",
+        "sha256": "5904a8cd2fe24e53a931fe45a762d2c2b048199b8cb9abe01f5663264633c275",
+        "name": "莲顶鱼",
+        "stats": {
+          "hp": 80,
+          "physicalAttack": 70,
+          "magicAttack": 50,
+          "physicalDefense": 66,
+          "magicDefense": 76,
+          "haste": 60
+        },
+        "habitats": [
+          "云上草原",
+          "迷雾森林",
+          "星落林"
+        ],
+        "evolution": {
+          "name": "莲顶鱼",
+          "children": [
+            {
+              "name": "顽皮鱼",
+              "children": [
+                {
+                  "name": "莹冰龙",
+                  "children": []
+                },
+                {
+                  "name": "莲冠龙",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "水之灵"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "治愈之水",
+              "流水弹",
+              "寒冰弹"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "水之灵",
+            null,
+            null
+          ],
+          [
+            "治愈之水",
+            20,
+            0
+          ],
+          [
+            "流水弹",
+            10,
+            30
+          ],
+          [
+            "寒冰弹",
+            10,
+            20
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/013/basic-form",
+        "sourceRecordId": "10008589",
+        "sha256": "da503735f111657d3fdb5bf36560a3098afacbd3032f8761edeaa73bf335e4a5",
+        "name": "蓮頂魚",
+        "stats": {
+          "hp": 80,
+          "physicalAttack": 70,
+          "magicAttack": 50,
+          "physicalDefense": 66,
+          "magicDefense": 76,
+          "haste": 60
+        },
+        "habitats": [
+          "雲上草原",
+          "迷霧森林",
+          "星落林"
+        ],
+        "evolution": {
+          "name": "蓮頂魚",
+          "children": [
+            {
+              "name": "搗蛋魚",
+              "children": [
+                {
+                  "name": "熒冰龍",
+                  "children": []
+                },
+                {
+                  "name": "蓮冠龍",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "水之靈"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "治癒之水",
+              "流水彈",
+              "寒冰彈"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "水之靈",
+            null,
+            null
+          ],
+          [
+            "治癒之水",
+            20,
+            0
+          ],
+          [
+            "流水彈",
+            10,
+            30
+          ],
+          [
+            "寒冰彈",
+            10,
+            20
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008860": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/043/basic-form",
+        "sourceRecordId": "10008860",
+        "sha256": "4be6a3bd4e1ecd50478986b54227edb1fc87b1a7215b893cdf91e876025d5565",
+        "name": "Fenrier",
+        "stats": {
+          "hp": 86,
+          "physicalAttack": 105,
+          "magicAttack": 45,
+          "physicalDefense": 68,
+          "magicDefense": 68,
+          "haste": 81
+        },
+        "habitats": [
+          "Beast Fang Ridge",
+          "Driftwise Meadow"
+        ],
+        "evolution": {
+          "name": "Bonesky",
+          "children": [
+            {
+              "name": "Fenrier",
+              "children": [
+                {
+                  "name": "Glynsera",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "Hustle"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Biting Wind"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Ice Strikes",
+              "Night Slash",
+              "Boomerang Blade"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Hustle",
+            null,
+            null
+          ],
+          [
+            "Biting Wind",
+            null,
+            null
+          ],
+          [
+            "Ice Strikes",
+            20,
+            55
+          ],
+          [
+            "Night Slash",
+            20,
+            55
+          ],
+          [
+            "Boomerang Blade",
+            20,
+            39
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/043/basic-form",
+        "sourceRecordId": "10009376",
+        "sha256": "a8da1fedfbb5aea89058fdb0d65acb931f2056510cd5378e8d23474c6069bac8",
+        "name": "フェンリル",
+        "stats": {
+          "hp": 86,
+          "physicalAttack": 105,
+          "magicAttack": 45,
+          "physicalDefense": 68,
+          "magicDefense": 68,
+          "haste": 81
+        },
+        "habitats": [
+          "ロウガ峰",
+          "雪麓草原"
+        ],
+        "evolution": {
+          "name": "ボーンスキー",
+          "children": [
+            {
+              "name": "フェンリル",
+              "children": [
+                {
+                  "name": "グレイシャー",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "スパート"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "骨を蝕む霜風"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "氷霜斬り",
+              "夜魔斬",
+              "氷刃ブーメラン"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "スパート",
+            null,
+            null
+          ],
+          [
+            "骨を蝕む霜風",
+            null,
+            null
+          ],
+          [
+            "氷霜斬り",
+            20,
+            55
+          ],
+          [
+            "夜魔斬",
+            20,
+            55
+          ],
+          [
+            "氷刃ブーメラン",
+            20,
+            39
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/043/basic-form",
+        "sourceRecordId": "10008344",
+        "sha256": "12aad4e77b35801509af3dffad11fdbd089a2e280bc22a736022265ef1120c7e",
+        "name": "冰刃狼",
+        "stats": {
+          "hp": 86,
+          "physicalAttack": 105,
+          "magicAttack": 45,
+          "physicalDefense": 68,
+          "magicDefense": 68,
+          "haste": 81
+        },
+        "habitats": [
+          "狼牙岭",
+          "雪麓草甸"
+        ],
+        "evolution": {
+          "name": "冰骨崽",
+          "children": [
+            {
+              "name": "冰刃狼",
+              "children": [
+                {
+                  "name": "霜锋狼",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "疾行"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "蚀骨霜风"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "寒冰斩",
+              "夜魔斩",
+              "回旋冰刃"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "疾行",
+            null,
+            null
+          ],
+          [
+            "蚀骨霜风",
+            null,
+            null
+          ],
+          [
+            "寒冰斩",
+            20,
+            55
+          ],
+          [
+            "夜魔斩",
+            20,
+            55
+          ],
+          [
+            "回旋冰刃",
+            20,
+            39
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/043/basic-form",
+        "sourceRecordId": "10008602",
+        "sha256": "2ea053c1047e5f11dc3d07d3c075b01ea9e147b1b464c591ad33f79a5a6cb4d1",
+        "name": "冰刃狼",
+        "stats": {
+          "hp": 86,
+          "physicalAttack": 105,
+          "magicAttack": 45,
+          "physicalDefense": 68,
+          "magicDefense": 68,
+          "haste": 81
+        },
+        "habitats": [
+          "狼牙嶺",
+          "雪麓草甸"
+        ],
+        "evolution": {
+          "name": "冰骨狼",
+          "children": [
+            {
+              "name": "冰刃狼",
+              "children": [
+                {
+                  "name": "霜鋒狼",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "疾行"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "蝕骨霜風"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "寒冰斬",
+              "夜魔斬",
+              "迴旋冰刃"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "疾行",
+            null,
+            null
+          ],
+          [
+            "蝕骨霜風",
+            null,
+            null
+          ],
+          [
+            "寒冰斬",
+            20,
+            55
+          ],
+          [
+            "夜魔斬",
+            20,
+            55
+          ],
+          [
+            "迴旋冰刃",
+            20,
+            39
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008896": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/060/basic-form",
+        "sourceRecordId": "10008896",
+        "sha256": "2e25b1c61b21a7daa64276fe1c03c697c602b9537bf16cc0bc7e6e13a6ef6a4e",
+        "name": "Fenmane",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 125,
+          "magicAttack": 50,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 90
+        },
+        "habitats": [
+          "Driftwise Meadow"
+        ],
+        "evolution": {
+          "name": "Fentuft",
+          "children": [
+            {
+              "name": "Fenmane",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "Scurry"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Thunderbond"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Thunder Field",
+              "Lightning Dart",
+              "Thunder Imprint",
+              "Radiant Dart"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK",
+              "Thunderfeather Volley"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Scurry",
+            null,
+            null
+          ],
+          [
+            "Thunderbond",
+            null,
+            null
+          ],
+          [
+            "Thunder Field",
+            20,
+            1
+          ],
+          [
+            "Lightning Dart",
+            20,
+            50
+          ],
+          [
+            "Thunder Imprint",
+            30,
+            2
+          ],
+          [
+            "Radiant Dart",
+            20,
+            35
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ],
+          [
+            "Thunderfeather Volley",
+            0,
+            100
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/060/basic-form",
+        "sourceRecordId": "10009412",
+        "sha256": "0ed96c3a98bb12657385e6ecbcce0bb812f4344cbe4a06b82fc2ac29b52cf250",
+        "name": "パビリビリ",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 125,
+          "magicAttack": 50,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 90
+        },
+        "habitats": [
+          "雪麓草原"
+        ],
+        "evolution": {
+          "name": "パピッピ",
+          "children": [
+            {
+              "name": "パビリビリ",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "ダッシュ"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "雷契約"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "雷電フィールド",
+              "イナズマダーツ",
+              "雷の刻印",
+              "聖光ダーツ"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃",
+              "サンダーアロー"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "ダッシュ",
+            null,
+            null
+          ],
+          [
+            "雷契約",
+            null,
+            null
+          ],
+          [
+            "雷電フィールド",
+            20,
+            1
+          ],
+          [
+            "イナズマダーツ",
+            20,
+            50
+          ],
+          [
+            "雷の刻印",
+            30,
+            2
+          ],
+          [
+            "聖光ダーツ",
+            20,
+            35
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ],
+          [
+            "サンダーアロー",
+            0,
+            100
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/060/basic-form",
+        "sourceRecordId": "10008380",
+        "sha256": "075dd9fb88a41999312c8df3a3ebf0a3b1e87f991bf4f66fa346953e01633e49",
+        "name": "疾雷耶",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 125,
+          "magicAttack": 50,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 90
+        },
+        "habitats": [
+          "雪麓草甸"
+        ],
+        "evolution": {
+          "name": "天使耶",
+          "children": [
+            {
+              "name": "疾雷耶",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "疾冲"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "空雷契约"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "雷电场",
+              "闪电镖",
+              "雷霆刻印",
+              "圣光镖"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击",
+              "雷羽箭阵"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "疾冲",
+            null,
+            null
+          ],
+          [
+            "空雷契约",
+            null,
+            null
+          ],
+          [
+            "雷电场",
+            20,
+            1
+          ],
+          [
+            "闪电镖",
+            20,
+            50
+          ],
+          [
+            "雷霆刻印",
+            30,
+            2
+          ],
+          [
+            "圣光镖",
+            20,
+            35
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ],
+          [
+            "雷羽箭阵",
+            0,
+            100
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/060/basic-form",
+        "sourceRecordId": "10008638",
+        "sha256": "b123c816eb9a9e16f8a9467fdc27ce173b8eebf038000c323c4bb8a64f3c7350",
+        "name": "疾電茸",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 125,
+          "magicAttack": 50,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 90
+        },
+        "habitats": [
+          "雪麓草甸"
+        ],
+        "evolution": {
+          "name": "天使茸",
+          "children": [
+            {
+              "name": "疾電茸",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "疾馳"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "空雷契約"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "雷電場",
+              "閃電鏢",
+              "雷霆刻印",
+              "聖光鏢"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊",
+              "雷羽箭陣"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "疾馳",
+            null,
+            null
+          ],
+          [
+            "空雷契約",
+            null,
+            null
+          ],
+          [
+            "雷電場",
+            20,
+            1
+          ],
+          [
+            "閃電鏢",
+            20,
+            50
+          ],
+          [
+            "雷霆刻印",
+            30,
+            2
+          ],
+          [
+            "聖光鏢",
+            20,
+            35
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ],
+          [
+            "雷羽箭陣",
+            0,
+            100
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008928": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/004/basic-form",
+        "sourceRecordId": "10008928",
+        "sha256": "b338caf3f57e95d788db96830247b2ad288e8f0de051febe9c2d56d3373d3149",
+        "name": "Inferlupa",
+        "stats": {
+          "hp": 95,
+          "physicalAttack": 89,
+          "magicAttack": 108,
+          "physicalDefense": 70,
+          "magicDefense": 80,
+          "haste": 99
+        },
+        "habitats": [],
+        "evolution": {
+          "name": "Emberpup",
+          "children": [
+            {
+              "name": "Flameruff",
+              "children": [
+                {
+                  "name": "Scorchhowl",
+                  "children": []
+                },
+                {
+                  "name": "Inferlupa",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "Hustle"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Full Energy"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Blazing Wolf Assault",
+              "Hunting Pack",
+              "Crossfire",
+              "Unbroken Flameruff Spirit"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK",
+              "Wolfpack Onslaught"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Hustle",
+            null,
+            null
+          ],
+          [
+            "Full Energy",
+            null,
+            null
+          ],
+          [
+            "Blazing Wolf Assault",
+            15,
+            60
+          ],
+          [
+            "Hunting Pack",
+            20,
+            60
+          ],
+          [
+            "Crossfire",
+            20,
+            65
+          ],
+          [
+            "Unbroken Flameruff Spirit",
+            20,
+            60
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ],
+          [
+            "Wolfpack Onslaught",
+            0,
+            194
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/004/basic-form",
+        "sourceRecordId": "10009444",
+        "sha256": "4b431a81f2ec0371ef54652e997faa6804c1eafa3491564760b3a6bafddbb19c",
+        "name": "ウルファントム",
+        "stats": {
+          "hp": 95,
+          "physicalAttack": 89,
+          "magicAttack": 108,
+          "physicalDefense": 70,
+          "magicDefense": 80,
+          "haste": 99
+        },
+        "habitats": [],
+        "evolution": {
+          "name": "ワンタ",
+          "children": [
+            {
+              "name": "ウルフィ",
+              "children": [
+                {
+                  "name": "ウルファイター",
+                  "children": []
+                },
+                {
+                  "name": "ウルファントム",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "スパート"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "フルソウル"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "炎狼突撃",
+              "ウルフパック",
+              "クロスファイヤー",
+              "不滅の狼魂"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃",
+              "群狼の襲撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "スパート",
+            null,
+            null
+          ],
+          [
+            "フルソウル",
+            null,
+            null
+          ],
+          [
+            "炎狼突撃",
+            15,
+            60
+          ],
+          [
+            "ウルフパック",
+            20,
+            60
+          ],
+          [
+            "クロスファイヤー",
+            20,
+            65
+          ],
+          [
+            "不滅の狼魂",
+            20,
+            60
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ],
+          [
+            "群狼の襲撃",
+            0,
+            194
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/004/basic-form",
+        "sourceRecordId": "10008412",
+        "sha256": "8ae5e2ede45aff796d1b69ba48ad3b9e163ee9d774721456c75fd304215a0df2",
+        "name": "狱魂狼",
+        "stats": {
+          "hp": 95,
+          "physicalAttack": 89,
+          "magicAttack": 108,
+          "physicalDefense": 70,
+          "magicDefense": 80,
+          "haste": 99
+        },
+        "habitats": [],
+        "evolution": {
+          "name": "小炭犬",
+          "children": [
+            {
+              "name": "焚火狼",
+              "children": [
+                {
+                  "name": "狼斗士",
+                  "children": []
+                },
+                {
+                  "name": "狱魂狼",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "疾行"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "魂能充盈"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "炎狼突击",
+              "狼群突击",
+              "交叉火焰",
+              "不灭狼魂"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击",
+              "群狼奔袭"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "疾行",
+            null,
+            null
+          ],
+          [
+            "魂能充盈",
+            null,
+            null
+          ],
+          [
+            "炎狼突击",
+            15,
+            60
+          ],
+          [
+            "狼群突击",
+            20,
+            60
+          ],
+          [
+            "交叉火焰",
+            20,
+            65
+          ],
+          [
+            "不灭狼魂",
+            20,
+            60
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ],
+          [
+            "群狼奔袭",
+            0,
+            194
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/004/basic-form",
+        "sourceRecordId": "10008670",
+        "sha256": "78f268382ad0e043edeb31f343c282b44daa5c0f74c94f0dc822d47667ea9a47",
+        "name": "獄魂狼",
+        "stats": {
+          "hp": 95,
+          "physicalAttack": 89,
+          "magicAttack": 108,
+          "physicalDefense": 70,
+          "magicDefense": 80,
+          "haste": 99
+        },
+        "habitats": [],
+        "evolution": {
+          "name": "小炭狗",
+          "children": [
+            {
+              "name": "焚火狼",
+              "children": [
+                {
+                  "name": "狼鬥士",
+                  "children": []
+                },
+                {
+                  "name": "獄魂狼",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "疾行"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "魂能充盈"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "炎狼突擊",
+              "狼群突擊",
+              "貫穿火焰",
+              "不滅狼魂"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊",
+              "群狼奔襲"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "疾行",
+            null,
+            null
+          ],
+          [
+            "魂能充盈",
+            null,
+            null
+          ],
+          [
+            "炎狼突擊",
+            15,
+            60
+          ],
+          [
+            "狼群突擊",
+            20,
+            60
+          ],
+          [
+            "貫穿火焰",
+            20,
+            65
+          ],
+          [
+            "不滅狼魂",
+            20,
+            60
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ],
+          [
+            "群狼奔襲",
+            0,
+            194
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008954": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/037/basic-form",
+        "sourceRecordId": "10008954",
+        "sha256": "7f0e76ca4dd7b6d51db37b5d76199c37d048e1cc39071532502b5f6215dd1dd6",
+        "name": "Pomawk",
+        "stats": {
+          "hp": 87,
+          "physicalAttack": 90,
+          "magicAttack": 107,
+          "physicalDefense": 80,
+          "magicDefense": 76,
+          "haste": 100
+        },
+        "habitats": [
+          "Rosetower Woods"
+        ],
+        "evolution": {
+          "name": "Pomegg",
+          "children": [
+            {
+              "name": "Dazmand",
+              "children": []
+            },
+            {
+              "name": "Pomawk",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Tuning"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Wild Show",
+              "Frost Strike",
+              "Jittering Beats",
+              "Rhythm Combo"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK",
+              "Sonic Boom"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Tuning",
+            null,
+            null
+          ],
+          [
+            "Wild Show",
+            20,
+            70
+          ],
+          [
+            "Frost Strike",
+            20,
+            45
+          ],
+          [
+            "Jittering Beats",
+            20,
+            45
+          ],
+          [
+            "Rhythm Combo",
+            10,
+            36
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ],
+          [
+            "Sonic Boom",
+            0,
+            176
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/037/basic-form",
+        "sourceRecordId": "10009470",
+        "sha256": "02ac554c20fc1905e142bb828fcc3bed12fd807d5da1b666b95b10b485bf55ff",
+        "name": "シャウトカゲ",
+        "stats": {
+          "hp": 87,
+          "physicalAttack": 90,
+          "magicAttack": 107,
+          "physicalDefense": 80,
+          "magicDefense": 76,
+          "haste": 100
+        },
+        "habitats": [
+          "バラの塔の林"
+        ],
+        "evolution": {
+          "name": "チアトカゲ",
+          "children": [
+            {
+              "name": "ブレイクトカゲ",
+              "children": []
+            },
+            {
+              "name": "シャウトカゲ",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "チューニング"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "フィーバー",
+              "アイスストライク",
+              "ジッタリィビート",
+              "リズムコンボ"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃",
+              "爆音ショック"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "チューニング",
+            null,
+            null
+          ],
+          [
+            "フィーバー",
+            20,
+            70
+          ],
+          [
+            "アイスストライク",
+            20,
+            45
+          ],
+          [
+            "ジッタリィビート",
+            20,
+            45
+          ],
+          [
+            "リズムコンボ",
+            10,
+            36
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ],
+          [
+            "爆音ショック",
+            0,
+            176
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/037/basic-form",
+        "sourceRecordId": "10008438",
+        "sha256": "337515f4eb2eec4bc123a523624b5de463ddbd5075d2691501381c5f19764687",
+        "name": "吼尾蜥",
+        "stats": {
+          "hp": 87,
+          "physicalAttack": 90,
+          "magicAttack": 107,
+          "physicalDefense": 80,
+          "magicDefense": 76,
+          "haste": 100
+        },
+        "habitats": [
+          "玫瑰塔林"
+        ],
+        "evolution": {
+          "name": "拉拉蛋",
+          "children": [
+            {
+              "name": "霹雳蜥",
+              "children": []
+            },
+            {
+              "name": "吼尾蜥",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "调音"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "狂热演出",
+              "寒冰打击",
+              "躁动打击",
+              "节奏连打"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击",
+              "爆音冲击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "调音",
+            null,
+            null
+          ],
+          [
+            "狂热演出",
+            20,
+            70
+          ],
+          [
+            "寒冰打击",
+            20,
+            45
+          ],
+          [
+            "躁动打击",
+            20,
+            45
+          ],
+          [
+            "节奏连打",
+            10,
+            36
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ],
+          [
+            "爆音冲击",
+            0,
+            176
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/037/basic-form",
+        "sourceRecordId": "10008696",
+        "sha256": "de2fa8e612aa52b82fce9db84044fba2acfe46952d3916559793ecc4e4f0e5b9",
+        "name": "咆尾蜥",
+        "stats": {
+          "hp": 87,
+          "physicalAttack": 90,
+          "magicAttack": 107,
+          "physicalDefense": 80,
+          "magicDefense": 76,
+          "haste": 100
+        },
+        "habitats": [
+          "玫瑰塔林"
+        ],
+        "evolution": {
+          "name": "啦啦蛋",
+          "children": [
+            {
+              "name": "霹靂蜥",
+              "children": []
+            },
+            {
+              "name": "咆尾蜥",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "調音"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "狂熱演出",
+              "寒冰打擊",
+              "躁動打擊",
+              "節奏連打"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊",
+              "音爆衝擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "調音",
+            null,
+            null
+          ],
+          [
+            "狂熱演出",
+            20,
+            70
+          ],
+          [
+            "寒冰打擊",
+            20,
+            45
+          ],
+          [
+            "躁動打擊",
+            20,
+            45
+          ],
+          [
+            "節奏連打",
+            10,
+            36
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ],
+          [
+            "音爆衝擊",
+            0,
+            176
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008962": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/034/basic-form",
+        "sourceRecordId": "10008962",
+        "sha256": "04c9bb25361f2bfb815c4281e3b8ea3202df9c302c3dbaff7216616abd16f32a",
+        "name": "Thornblade",
+        "stats": {
+          "hp": 96,
+          "physicalAttack": 121,
+          "magicAttack": 53,
+          "physicalDefense": 74,
+          "magicDefense": 73,
+          "haste": 92
+        },
+        "habitats": [
+          "Sea of Flowers"
+        ],
+        "evolution": {
+          "name": "Budsquire",
+          "children": [
+            {
+              "name": "Thornblade",
+              "children": []
+            },
+            {
+              "name": "Melloblum",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Sword Dance"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Thorny Defense",
+              "Aqua Defense",
+              "Thorny Impact",
+              "Lightning Impact",
+              "Thorny Rain"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "Elegant Waltz",
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Sword Dance",
+            null,
+            null
+          ],
+          [
+            "Thorny Defense",
+            20,
+            75
+          ],
+          [
+            "Aqua Defense",
+            20,
+            75
+          ],
+          [
+            "Thorny Impact",
+            20,
+            57
+          ],
+          [
+            "Lightning Impact",
+            20,
+            57
+          ],
+          [
+            "Thorny Rain",
+            10,
+            30
+          ],
+          [
+            "Elegant Waltz",
+            0,
+            172
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/034/basic-form",
+        "sourceRecordId": "10009478",
+        "sha256": "7d084418eff264ae25959b30adf716759fe0a4f06b7c35add903d3aa4bdcf84e",
+        "name": "トゲイバラ",
+        "stats": {
+          "hp": 96,
+          "physicalAttack": 121,
+          "magicAttack": 53,
+          "physicalDefense": 74,
+          "magicDefense": 73,
+          "haste": 92
+        },
+        "habitats": [
+          "アイリス花畑"
+        ],
+        "evolution": {
+          "name": "ナキツボミン",
+          "children": [
+            {
+              "name": "トゲイバラ",
+              "children": []
+            },
+            {
+              "name": "メリーメリー",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "剣舞"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "イバラの守り",
+              "流水ガード",
+              "イバラの衝撃",
+              "稲妻インパクト",
+              "イバラの雨"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "ロマンチック・ワルツ",
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "剣舞",
+            null,
+            null
+          ],
+          [
+            "イバラの守り",
+            20,
+            75
+          ],
+          [
+            "流水ガード",
+            20,
+            75
+          ],
+          [
+            "イバラの衝撃",
+            20,
+            57
+          ],
+          [
+            "稲妻インパクト",
+            20,
+            57
+          ],
+          [
+            "イバラの雨",
+            10,
+            30
+          ],
+          [
+            "ロマンチック・ワルツ",
+            0,
+            172
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/034/basic-form",
+        "sourceRecordId": "10008446",
+        "sha256": "80ab2ce8554fa24d69e646da110464ece31d8e3678e2ab92e9ac899bebed0693",
+        "name": "刺剑玫",
+        "stats": {
+          "hp": 96,
+          "physicalAttack": 121,
+          "magicAttack": 53,
+          "physicalDefense": 74,
+          "magicDefense": 73,
+          "haste": 92
+        },
+        "habitats": [
+          "鸢尾花海"
+        ],
+        "evolution": {
+          "name": "小哭苞",
+          "children": [
+            {
+              "name": "刺剑玫",
+              "children": []
+            },
+            {
+              "name": "魅乐薇",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "剑舞"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "荆棘防守",
+              "流水防守",
+              "荆棘冲击",
+              "电光冲击",
+              "荆棘之雨"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "浪漫华尔兹",
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "剑舞",
+            null,
+            null
+          ],
+          [
+            "荆棘防守",
+            20,
+            75
+          ],
+          [
+            "流水防守",
+            20,
+            75
+          ],
+          [
+            "荆棘冲击",
+            20,
+            57
+          ],
+          [
+            "电光冲击",
+            20,
+            57
+          ],
+          [
+            "荆棘之雨",
+            10,
+            30
+          ],
+          [
+            "浪漫华尔兹",
+            0,
+            172
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/034/basic-form",
+        "sourceRecordId": "10008704",
+        "sha256": "b5b805e3999187abf5b9df76c71c2952113c1b60f4a7926b584d4a3f156532ab",
+        "name": "刺劍玫",
+        "stats": {
+          "hp": 96,
+          "physicalAttack": 121,
+          "magicAttack": 53,
+          "physicalDefense": 74,
+          "magicDefense": 73,
+          "haste": 92
+        },
+        "habitats": [
+          "鳶尾花海"
+        ],
+        "evolution": {
+          "name": "小哭苞",
+          "children": [
+            {
+              "name": "刺劍玫",
+              "children": []
+            },
+            {
+              "name": "魅樂薇",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "劍舞"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "荊棘防守",
+              "流水防守",
+              "荊棘衝擊",
+              "電光衝擊",
+              "荊棘之雨"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "浪漫華爾滋",
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "劍舞",
+            null,
+            null
+          ],
+          [
+            "荊棘防守",
+            20,
+            75
+          ],
+          [
+            "流水防守",
+            20,
+            75
+          ],
+          [
+            "荊棘衝擊",
+            20,
+            57
+          ],
+          [
+            "電光衝擊",
+            20,
+            57
+          ],
+          [
+            "荊棘之雨",
+            10,
+            30
+          ],
+          [
+            "浪漫華爾滋",
+            0,
+            172
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008976": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/012/basic-form",
+        "sourceRecordId": "10008976",
+        "sha256": "5dda8887d7c358d54ae21d413a290a04bd0454229660611843dd454ca9090034",
+        "name": "Irisal",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 118,
+          "magicAttack": 52,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 94
+        },
+        "habitats": [
+          "Sea of Flowers"
+        ],
+        "evolution": {
+          "name": "Iris",
+          "children": [
+            {
+              "name": "Irisal",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "Blooming"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Disco Aniimo"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Focused Beam",
+              "Floral Storm",
+              "Vortex of Petals"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "Dancing Petals",
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Blooming",
+            null,
+            null
+          ],
+          [
+            "Disco Aniimo",
+            null,
+            null
+          ],
+          [
+            "Focused Beam",
+            50,
+            120
+          ],
+          [
+            "Floral Storm",
+            13,
+            30
+          ],
+          [
+            "Vortex of Petals",
+            20,
+            60
+          ],
+          [
+            "Dancing Petals",
+            0,
+            187
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/012/basic-form",
+        "sourceRecordId": "10009492",
+        "sha256": "0aba10ebd9a8a2d0d6323a3fa60bd90e6db5c9fcbb0e9dfd928d1ff99c4c3620",
+        "name": "フラフラワー",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 118,
+          "magicAttack": 52,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 94
+        },
+        "habitats": [
+          "アイリス花畑"
+        ],
+        "evolution": {
+          "name": "ヒラヒラン",
+          "children": [
+            {
+              "name": "フラフラワー",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "開花"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "ダンスフィーバー"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "フォーカスビーム",
+              "フローラルストーム",
+              "ペタルスパイラル"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "ダンシングペタル",
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "開花",
+            null,
+            null
+          ],
+          [
+            "ダンスフィーバー",
+            null,
+            null
+          ],
+          [
+            "フォーカスビーム",
+            50,
+            120
+          ],
+          [
+            "フローラルストーム",
+            13,
+            30
+          ],
+          [
+            "ペタルスパイラル",
+            20,
+            60
+          ],
+          [
+            "ダンシングペタル",
+            0,
+            187
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/012/basic-form",
+        "sourceRecordId": "10008460",
+        "sha256": "48b8161ff66865007d39acbb34b89e07ded10be8f9d500b88add081957b89ea1",
+        "name": "花舞兰",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 118,
+          "magicAttack": 52,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 94
+        },
+        "habitats": [
+          "鸢尾花海"
+        ],
+        "evolution": {
+          "name": "飘飘花",
+          "children": [
+            {
+              "name": "花舞兰",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "开花"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "舞力四射"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "聚能光束",
+              "花舞风暴",
+              "花瓣漩涡"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "花舞纷飞",
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "开花",
+            null,
+            null
+          ],
+          [
+            "舞力四射",
+            null,
+            null
+          ],
+          [
+            "聚能光束",
+            50,
+            120
+          ],
+          [
+            "花舞风暴",
+            13,
+            30
+          ],
+          [
+            "花瓣漩涡",
+            20,
+            60
+          ],
+          [
+            "花舞纷飞",
+            0,
+            187
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/012/basic-form",
+        "sourceRecordId": "10008718",
+        "sha256": "92622cd507fc89f062315261b3997e142d150d5129f56a56e830744374652bc0",
+        "name": "花舞蘭",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 118,
+          "magicAttack": 52,
+          "physicalDefense": 70,
+          "magicDefense": 70,
+          "haste": 94
+        },
+        "habitats": [
+          "鳶尾花海"
+        ],
+        "evolution": {
+          "name": "飄飄花",
+          "children": [
+            {
+              "name": "花舞蘭",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "步步生花"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "舞力四射"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "聚能光束",
+              "花葉風暴",
+              "花瓣漩渦"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "花舞紛飛",
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "步步生花",
+            null,
+            null
+          ],
+          [
+            "舞力四射",
+            null,
+            null
+          ],
+          [
+            "聚能光束",
+            50,
+            120
+          ],
+          [
+            "花葉風暴",
+            13,
+            30
+          ],
+          [
+            "花瓣漩渦",
+            20,
+            60
+          ],
+          [
+            "花舞紛飛",
+            0,
+            187
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008987": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/039/basic-form",
+        "sourceRecordId": "10008987",
+        "sha256": "2bb95a64c2f7e76cc5103556fb61946cedc78d28092183fccbfbb3e58719a726",
+        "name": "Fragrancier",
+        "stats": {
+          "hp": 84,
+          "physicalAttack": 111,
+          "magicAttack": 81,
+          "physicalDefense": 68,
+          "magicDefense": 65,
+          "haste": 110
+        },
+        "habitats": [
+          "Sea of Flowers"
+        ],
+        "evolution": {
+          "name": "Dewy",
+          "children": [
+            {
+              "name": "Fragrancier",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "Take Off"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Dangerous Fragrance"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Withering Bloom",
+              "Blossoming Moment",
+              "Secret Fragrance Mark"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "Fragrance Bomb",
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Take Off",
+            null,
+            null
+          ],
+          [
+            "Dangerous Fragrance",
+            null,
+            null
+          ],
+          [
+            "Withering Bloom",
+            20,
+            22
+          ],
+          [
+            "Blossoming Moment",
+            10,
+            38
+          ],
+          [
+            "Secret Fragrance Mark",
+            0,
+            30
+          ],
+          [
+            "Fragrance Bomb",
+            0,
+            0
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/039/basic-form",
+        "sourceRecordId": "10009503",
+        "sha256": "c03dde29c18a5f3fd4c7028d0ba0d9ccbd5c682d34f1eda3ea633fe7559137f9",
+        "name": "アロマドリ",
+        "stats": {
+          "hp": 84,
+          "physicalAttack": 111,
+          "magicAttack": 81,
+          "physicalDefense": 68,
+          "magicDefense": 65,
+          "haste": 110
+        },
+        "habitats": [
+          "アイリス花畑"
+        ],
+        "evolution": {
+          "name": "ミツドリ",
+          "children": [
+            {
+              "name": "アロマドリ",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "飛び立つ"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "毒香"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "花あられ",
+              "芳香突き",
+              "闇の香りの刻印"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "魅惑の香り",
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "飛び立つ",
+            null,
+            null
+          ],
+          [
+            "毒香",
+            null,
+            null
+          ],
+          [
+            "花あられ",
+            20,
+            22
+          ],
+          [
+            "芳香突き",
+            10,
+            38
+          ],
+          [
+            "闇の香りの刻印",
+            0,
+            30
+          ],
+          [
+            "魅惑の香り",
+            0,
+            0
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/039/basic-form",
+        "sourceRecordId": "10008471",
+        "sha256": "9c0cbfa6ee2c2c7434a7fdb2f3e0387b942f8acf159cd9a86acb1331eab96fec",
+        "name": "香氛鸟",
+        "stats": {
+          "hp": 84,
+          "physicalAttack": 111,
+          "magicAttack": 81,
+          "physicalDefense": 68,
+          "magicDefense": 65,
+          "haste": 110
+        },
+        "habitats": [
+          "鸢尾花海"
+        ],
+        "evolution": {
+          "name": "采蜜鸟",
+          "children": [
+            {
+              "name": "香氛鸟",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "起飞"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "危险香气"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "花霰凋零",
+              "芳华瞬影",
+              "暗香铭印"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "双效香爆",
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "起飞",
+            null,
+            null
+          ],
+          [
+            "危险香气",
+            null,
+            null
+          ],
+          [
+            "花霰凋零",
+            20,
+            22
+          ],
+          [
+            "芳华瞬影",
+            10,
+            38
+          ],
+          [
+            "暗香铭印",
+            0,
+            30
+          ],
+          [
+            "双效香爆",
+            0,
+            0
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/039/basic-form",
+        "sourceRecordId": "10008729",
+        "sha256": "26b5d282b9d56bd49ca751a6b75c58277e72e38199cf9caf623670adb017ab97",
+        "name": "香氛鳥",
+        "stats": {
+          "hp": 84,
+          "physicalAttack": 111,
+          "magicAttack": 81,
+          "physicalDefense": 68,
+          "magicDefense": 65,
+          "haste": 110
+        },
+        "habitats": [
+          "鳶尾花海"
+        ],
+        "evolution": {
+          "name": "採蜜鳥",
+          "children": [
+            {
+              "name": "香氛鳥",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "起飛"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "危險香氣"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "花霰凋零",
+              "芳華瞬影",
+              "暗滅刻印"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "蝶香魅惑",
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "起飛",
+            null,
+            null
+          ],
+          [
+            "危險香氣",
+            null,
+            null
+          ],
+          [
+            "花霰凋零",
+            20,
+            22
+          ],
+          [
+            "芳華瞬影",
+            10,
+            38
+          ],
+          [
+            "暗滅刻印",
+            0,
+            30
+          ],
+          [
+            "蝶香魅惑",
+            0,
+            0
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10008988": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/063/basic-form",
+        "sourceRecordId": "10008988",
+        "sha256": "eeaf4bd0202e8c2df1ab7f40de5f6e4ab508a8fe1b95726f3ef0742c99e5b3b1",
+        "name": "Rookey",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 90,
+          "magicAttack": 105,
+          "physicalDefense": 100,
+          "magicDefense": 70,
+          "haste": 75
+        },
+        "habitats": [
+          "Russet Highlands"
+        ],
+        "evolution": {
+          "name": "Helmut",
+          "children": [
+            {
+              "name": "Pawney",
+              "children": []
+            },
+            {
+              "name": "Rookey",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "Detection"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Guardbreak Resonance"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Guardbreak Slam",
+              "Bouncy Sling",
+              "Ballistic Guard",
+              "Guardbreak Smash"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "ATK",
+              "Heavy Slam"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Detection",
+            null,
+            null
+          ],
+          [
+            "Guardbreak Resonance",
+            null,
+            null
+          ],
+          [
+            "Guardbreak Slam",
+            15,
+            45
+          ],
+          [
+            "Bouncy Sling",
+            20,
+            55
+          ],
+          [
+            "Ballistic Guard",
+            20,
+            52
+          ],
+          [
+            "Guardbreak Smash",
+            15,
+            45
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ],
+          [
+            "Heavy Slam",
+            0,
+            196
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/063/basic-form",
+        "sourceRecordId": "10009504",
+        "sha256": "3fa919e8916547792e1bc1cf02b15dd814d596dcd918898676779463c0c176d0",
+        "name": "メットガード",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 90,
+          "magicAttack": 105,
+          "physicalDefense": 100,
+          "magicDefense": 70,
+          "haste": 75
+        },
+        "habitats": [
+          "ニイロ高地"
+        ],
+        "evolution": {
+          "name": "モノアイメット",
+          "children": [
+            {
+              "name": "メットユウシ",
+              "children": []
+            },
+            {
+              "name": "メットガード",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "探索ビジョン"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "ブレイク共鳴"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "クラッシュ猛撃",
+              "バウンドスリング",
+              "立体防御",
+              "フロストクラッシュ"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "攻撃",
+              "ハンマーアタック"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "探索ビジョン",
+            null,
+            null
+          ],
+          [
+            "ブレイク共鳴",
+            null,
+            null
+          ],
+          [
+            "クラッシュ猛撃",
+            15,
+            45
+          ],
+          [
+            "バウンドスリング",
+            20,
+            55
+          ],
+          [
+            "立体防御",
+            20,
+            52
+          ],
+          [
+            "フロストクラッシュ",
+            15,
+            45
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ],
+          [
+            "ハンマーアタック",
+            0,
+            196
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/063/basic-form",
+        "sourceRecordId": "10008472",
+        "sha256": "2909fcc69c59dac1fee146ef7b342ecf86bfb9634087bfc5338901ca4203efe3",
+        "name": "盔卫士",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 90,
+          "magicAttack": 105,
+          "physicalDefense": 100,
+          "magicDefense": 70,
+          "haste": 75
+        },
+        "habitats": [
+          "丹岩高地"
+        ],
+        "evolution": {
+          "name": "大眼盔",
+          "children": [
+            {
+              "name": "盔勇士",
+              "children": []
+            },
+            {
+              "name": "盔卫士",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "探查视野"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "防破共鸣"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "破防猛击",
+              "弹射弹弓",
+              "立体防御",
+              "破防冰击"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻击",
+              "重锤猛击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "探查视野",
+            null,
+            null
+          ],
+          [
+            "防破共鸣",
+            null,
+            null
+          ],
+          [
+            "破防猛击",
+            15,
+            45
+          ],
+          [
+            "弹射弹弓",
+            20,
+            55
+          ],
+          [
+            "立体防御",
+            20,
+            52
+          ],
+          [
+            "破防冰击",
+            15,
+            45
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ],
+          [
+            "重锤猛击",
+            0,
+            196
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/063/basic-form",
+        "sourceRecordId": "10008730",
+        "sha256": "567578c92fda54e7c648c9ee69d106c3299ca223b5faf4369b942a17ad2b280a",
+        "name": "盔衛士",
+        "stats": {
+          "hp": 100,
+          "physicalAttack": 90,
+          "magicAttack": 105,
+          "physicalDefense": 100,
+          "magicDefense": 70,
+          "haste": 75
+        },
+        "habitats": [
+          "丹巖高地"
+        ],
+        "evolution": {
+          "name": "大眼盔",
+          "children": [
+            {
+              "name": "盔勇士",
+              "children": []
+            },
+            {
+              "name": "盔衛士",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "探查視野"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "防破共鳴"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "破防猛擊",
+              "彈射彈弓",
+              "立體防禦",
+              "破防冰擊"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "攻擊",
+              "重錘猛擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "探查視野",
+            null,
+            null
+          ],
+          [
+            "防破共鳴",
+            null,
+            null
+          ],
+          [
+            "破防猛擊",
+            15,
+            45
+          ],
+          [
+            "彈射彈弓",
+            20,
+            55
+          ],
+          [
+            "立體防禦",
+            20,
+            52
+          ],
+          [
+            "破防冰擊",
+            15,
+            45
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ],
+          [
+            "重錘猛擊",
+            0,
+            196
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10009038": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/058/basic-form",
+        "sourceRecordId": "10009038",
+        "sha256": "4bba96e60cdd7ffb78bf827a89b9833756fba71207e147b3ba09c582e87e8904",
+        "name": "Bouldus",
+        "stats": {
+          "hp": 91,
+          "physicalAttack": 114,
+          "magicAttack": 52,
+          "physicalDefense": 101,
+          "magicDefense": 54,
+          "haste": 104
+        },
+        "habitats": [
+          "Berylline Vale"
+        ],
+        "evolution": {
+          "name": "Baleetle",
+          "children": [
+            {
+              "name": "Waleetle",
+              "children": []
+            },
+            {
+              "name": "Bouldus",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Rock Empowerment"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Clay Ball",
+              "Rock Tackle",
+              "Ice Sphere",
+              "Rolling Ball"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "Boulder Blast",
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Rock Empowerment",
+            null,
+            null
+          ],
+          [
+            "Clay Ball",
+            10,
+            40
+          ],
+          [
+            "Rock Tackle",
+            0,
+            30
+          ],
+          [
+            "Ice Sphere",
+            40,
+            10
+          ],
+          [
+            "Rolling Ball",
+            40,
+            10
+          ],
+          [
+            "Boulder Blast",
+            0,
+            175
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/058/basic-form",
+        "sourceRecordId": "10009554",
+        "sha256": "1188f8c7600495bd68d6cf0143fa4e0b347096137d358367a8bea91d1df1bc29",
+        "name": "ロックン",
+        "stats": {
+          "hp": 91,
+          "physicalAttack": 114,
+          "magicAttack": 52,
+          "physicalDefense": 101,
+          "magicDefense": 54,
+          "haste": 104
+        },
+        "habitats": [
+          "アオイシ台地"
+        ],
+        "evolution": {
+          "name": "タマコロン",
+          "children": [
+            {
+              "name": "タマローラー",
+              "children": []
+            },
+            {
+              "name": "ロックン",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "岩石エンパワー"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "粘土玉",
+              "岩クラッシュ",
+              "アイスボウリング",
+              "ごろごろボール"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "ロック大爆発",
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "岩石エンパワー",
+            null,
+            null
+          ],
+          [
+            "粘土玉",
+            10,
+            40
+          ],
+          [
+            "岩クラッシュ",
+            0,
+            30
+          ],
+          [
+            "アイスボウリング",
+            40,
+            10
+          ],
+          [
+            "ごろごろボール",
+            40,
+            10
+          ],
+          [
+            "ロック大爆発",
+            0,
+            175
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/058/basic-form",
+        "sourceRecordId": "10008522",
+        "sha256": "66d31d7a63bf5ddb591853bab9f3f4c4ac7073c4bd17ea792b7b5156e8c40aca",
+        "name": "岩球郎",
+        "stats": {
+          "hp": 91,
+          "physicalAttack": 114,
+          "magicAttack": 52,
+          "physicalDefense": 101,
+          "magicDefense": 54,
+          "haste": 104
+        },
+        "habitats": [
+          "青石台"
+        ],
+        "evolution": {
+          "name": "滚滚郎",
+          "children": [
+            {
+              "name": "摩托郎",
+              "children": []
+            },
+            {
+              "name": "岩球郎",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "岩石赋能"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "粘土球",
+              "岩岩冲撞",
+              "冰滚球",
+              "滚滚球"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "岩球大爆炸",
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "岩石赋能",
+            null,
+            null
+          ],
+          [
+            "粘土球",
+            10,
+            40
+          ],
+          [
+            "岩岩冲撞",
+            0,
+            30
+          ],
+          [
+            "冰滚球",
+            40,
+            10
+          ],
+          [
+            "滚滚球",
+            40,
+            10
+          ],
+          [
+            "岩球大爆炸",
+            0,
+            175
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/058/basic-form",
+        "sourceRecordId": "10008780",
+        "sha256": "e1d71cf16cbd8c34cb434233097491586a4d3f5230ff054f09107bcbb68d145a",
+        "name": "巖球郎",
+        "stats": {
+          "hp": 91,
+          "physicalAttack": 114,
+          "magicAttack": 52,
+          "physicalDefense": 101,
+          "magicDefense": 54,
+          "haste": 104
+        },
+        "habitats": [
+          "青石台"
+        ],
+        "evolution": {
+          "name": "滾滾郎",
+          "children": [
+            {
+              "name": "機車郎",
+              "children": []
+            },
+            {
+              "name": "巖球郎",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "岩石賦能"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "黏土球",
+              "岩突撞擊",
+              "冰滾球",
+              "滾滾球"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "爆炸岩球",
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "岩石賦能",
+            null,
+            null
+          ],
+          [
+            "黏土球",
+            10,
+            40
+          ],
+          [
+            "岩突撞擊",
+            0,
+            30
+          ],
+          [
+            "冰滾球",
+            40,
+            10
+          ],
+          [
+            "滾滾球",
+            40,
+            10
+          ],
+          [
+            "爆炸岩球",
+            0,
+            175
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    },
+    "10009045": {
+      "en": {
+        "source": "https://wiki.aniimo.com/item/069/basic-form",
+        "sourceRecordId": "10009045",
+        "sha256": "d843fe8f69f151a3387b3ef73aa8ec656fb86f124677cea04c6fd15b7d167047",
+        "name": "Grizbo",
+        "stats": {
+          "hp": 104,
+          "physicalAttack": 124,
+          "magicAttack": 50,
+          "physicalDefense": 83,
+          "magicDefense": 70,
+          "haste": 75
+        },
+        "habitats": [
+          "Rosetower Woods"
+        ],
+        "evolution": {
+          "name": "Cubbo",
+          "children": [
+            {
+              "name": "Grizbo",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "Mobility",
+            "skills": [
+              "Head Hammer"
+            ]
+          },
+          {
+            "heading": "Aniimo Traits",
+            "skills": [
+              "Raging Rampage"
+            ]
+          },
+          {
+            "heading": "Combat Skills",
+            "skills": [
+              "Claw of Madness",
+              "Fanatic Clawing",
+              "Earthquake",
+              "Critical Hit"
+            ]
+          },
+          {
+            "heading": "Innate Skills",
+            "skills": [
+              "Rock Smash",
+              "ATK"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "Head Hammer",
+            null,
+            null
+          ],
+          [
+            "Raging Rampage",
+            null,
+            null
+          ],
+          [
+            "Claw of Madness",
+            10,
+            30
+          ],
+          [
+            "Fanatic Clawing",
+            10,
+            30
+          ],
+          [
+            "Earthquake",
+            20,
+            38
+          ],
+          [
+            "Critical Hit",
+            30,
+            90
+          ],
+          [
+            "Rock Smash",
+            0,
+            260
+          ],
+          [
+            "ATK",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "ja": {
+        "source": "https://wiki.aniimo.com/ja/item/069/basic-form",
+        "sourceRecordId": "10009561",
+        "sha256": "504d032e4132dbd2d27ef14ccfc1895fe595aaac923668e9f873b1ce131b1d76",
+        "name": "ヒスクマ",
+        "stats": {
+          "hp": 104,
+          "physicalAttack": 124,
+          "magicAttack": 50,
+          "physicalDefense": 83,
+          "magicDefense": 70,
+          "haste": 75
+        },
+        "habitats": [
+          "バラの塔の林"
+        ],
+        "evolution": {
+          "name": "ユメミグマ",
+          "children": [
+            {
+              "name": "ヒスクマ",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索スキル",
+            "skills": [
+              "頭突き"
+            ]
+          },
+          {
+            "heading": "アニモの特性",
+            "skills": [
+              "狂暴な怒り"
+            ]
+          },
+          {
+            "heading": "戦闘スキル",
+            "skills": [
+              "ダーククロー",
+              "ひっかきパンチ",
+              "グラグラ大地",
+              "致命的な一撃"
+            ]
+          },
+          {
+            "heading": "固有スキル",
+            "skills": [
+              "岩獄クラッシュ",
+              "攻撃"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "頭突き",
+            null,
+            null
+          ],
+          [
+            "狂暴な怒り",
+            null,
+            null
+          ],
+          [
+            "ダーククロー",
+            10,
+            30
+          ],
+          [
+            "ひっかきパンチ",
+            10,
+            30
+          ],
+          [
+            "グラグラ大地",
+            20,
+            38
+          ],
+          [
+            "致命的な一撃",
+            30,
+            90
+          ],
+          [
+            "岩獄クラッシュ",
+            0,
+            260
+          ],
+          [
+            "攻撃",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-CN": {
+        "source": "https://wiki.yimo.com/item/069/basic-form",
+        "sourceRecordId": "10008529",
+        "sha256": "7d6aa651015b9ddb33692c3e816dce92fc17fbb1973b9eec01943f6d05f1d3f2",
+        "name": "暴睡熊",
+        "stats": {
+          "hp": 104,
+          "physicalAttack": 124,
+          "magicAttack": 50,
+          "physicalDefense": 83,
+          "magicDefense": 70,
+          "haste": 75
+        },
+        "habitats": [
+          "玫瑰塔林"
+        ],
+        "evolution": {
+          "name": "迷梦崽",
+          "children": [
+            {
+              "name": "暴睡熊",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "头撞"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "怒气狂暴"
+            ]
+          },
+          {
+            "heading": "战斗技能",
+            "skills": [
+              "疯狂暗爪",
+              "疯狂爪击",
+              "震撼大地",
+              "致命一击"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "岩狱崩击",
+              "攻击"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "头撞",
+            null,
+            null
+          ],
+          [
+            "怒气狂暴",
+            null,
+            null
+          ],
+          [
+            "疯狂暗爪",
+            10,
+            30
+          ],
+          [
+            "疯狂爪击",
+            10,
+            30
+          ],
+          [
+            "震撼大地",
+            20,
+            38
+          ],
+          [
+            "致命一击",
+            30,
+            90
+          ],
+          [
+            "岩狱崩击",
+            0,
+            260
+          ],
+          [
+            "攻击",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      },
+      "zh-TW": {
+        "source": "https://wiki.aniimo.com/tw/item/069/basic-form",
+        "sourceRecordId": "10008787",
+        "sha256": "c76cf8dde5ee53ffd52ee888e48bf7671f1b3317a42ac5e9346aa9f6a5849f2b",
+        "name": "暴睡熊",
+        "stats": {
+          "hp": 104,
+          "physicalAttack": 124,
+          "magicAttack": 50,
+          "physicalDefense": 83,
+          "magicDefense": 70,
+          "haste": 75
+        },
+        "habitats": [
+          "玫瑰塔林"
+        ],
+        "evolution": {
+          "name": "迷夢仔",
+          "children": [
+            {
+              "name": "暴睡熊",
+              "children": []
+            }
+          ]
+        },
+        "groups": [
+          {
+            "heading": "探索技能",
+            "skills": [
+              "頭錘"
+            ]
+          },
+          {
+            "heading": "伊莫特性",
+            "skills": [
+              "怒氣狂暴"
+            ]
+          },
+          {
+            "heading": "戰鬥技能",
+            "skills": [
+              "瘋狂暗爪",
+              "瘋狂爪擊",
+              "大地震撼",
+              "致命一擊"
+            ]
+          },
+          {
+            "heading": "固有技能",
+            "skills": [
+              "岩獄崩擊",
+              "攻擊"
+            ]
+          }
+        ],
+        "skills": [
+          [
+            "頭錘",
+            null,
+            null
+          ],
+          [
+            "怒氣狂暴",
+            null,
+            null
+          ],
+          [
+            "瘋狂暗爪",
+            10,
+            30
+          ],
+          [
+            "瘋狂爪擊",
+            10,
+            30
+          ],
+          [
+            "大地震撼",
+            20,
+            38
+          ],
+          [
+            "致命一擊",
+            30,
+            90
+          ],
+          [
+            "岩獄崩擊",
+            0,
+            260
+          ],
+          [
+            "攻擊",
+            0,
+            6
+          ]
+        ],
+        "resonance": true
+      }
+    }
+  }
+}
