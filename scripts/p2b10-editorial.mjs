@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+
+const updates=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b10-update-guides.json',import.meta.url)));
 const source='https://www.aniimo.com/newslist/detail/100312';
 const islandLevels=[
   ['crescent-bay','Crescent Bay','50–55'],
@@ -44,6 +47,11 @@ export function p2b10Editorial(locale,e,urlPath){
   return {
     atlas:`<section class="support-matrix"><h2>${e(heading)}</h2><p>${e(scope)}</p><div><table><thead><tr><th scope="col">${e(area)}</th><th scope="col">${e(level)}</th></tr></thead><tbody>${islandLevels.map(([id,name,range])=>`<tr><th scope="row">${link('map',name,'#'+id)}</th><td>${range}</td></tr>`).join('')}</tbody></table></div><p>${cite}</p></section>`,
     guide(id){
+      const announced=updates[id]?.[locale.lang];
+      if(announced){
+        const [title,...steps]=announced;
+        return `<section class="november-update"><h2>${e(title)}</h2><ol>${steps.map(step=>`<li>${e(step)}</li>`).join('')}</ol><p>${cite} · ${link('patch-notes',locale.pages['patch-notes']?.h1||locale.nav.patch||credit,'#november-26')}</p></section>`;
+      }
       const spec=guideSpecs[id];
       if(!spec)return '';
       const [key,route,fragment]=spec;

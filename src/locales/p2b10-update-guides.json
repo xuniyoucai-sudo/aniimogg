@@ -1,0 +1,26 @@
+{
+  "regions-world": {
+    "en": ["Before upgrading your RV or watering crops", "Check the RV’s own level. In the November 26 notice, the largest model and skin changes unlock at RV Lv. 16.", "When it rains at Home, check the crop state before assigning a watering task. The update adds automatic watering in rain.", "During the November 27–December 2 window, use Home Shop → Resource Exchange to check the limited stock in your server’s time."],
+    "zh-CN": ["升级房车或浇水前先核对什么", "看房车自身等级。11月26日公告列明，最大的房车型号及换皮肤功能在房车16级开放。", "家园下雨时先确认作物状态再分配浇水任务。公告明确雨水会自动浇灌。", "在11月27日至12月2日的公告活动窗口内，可按各服时间到家园商店的资源兑换查看限时库存。"],
+    "zh-TW": ["升級房車或澆水前的檢查順序", "先看房車等級。11月26日公告指出，房車達16級時可使用最大型號和更換外觀。", "家園下雨時，先確認作物狀態再分配澆水工作。公告列明雨天會自動澆灌。", "11月27日至12月2日的公告期間，可依各伺服器時間到家園商店的資源兌換頁確認限時庫存。"],
+    "ja": ["RVの強化と畑の水やりを確認する", "RV自体のレベルを見ます。11月26日の告知では、RVがLv.16に達すると最大のモデルと外観変更が解放されます。", "ホームで雨が降る日は、作業を割り振る前に作物を確認します。このアップデートでは雨による自動水やりが追加されました。", "11月27日から12月2日までの告知期間中は、サーバー時刻に合わせてホームショップの資源交換で期間限定の在庫を確認してください。"]
+  },
+  "multiplayer": {
+    "en": ["Check the returning player bonus before choosing a party", "For Return to Idyll, check Student I, 14 consecutive days away and at least 42 days since your previous activation.", "The event starts on eligible login. Check the personal timer before planning a session; the notice places the cutoff at 04:00 on day 15 after activation.", "One returning Pathfinder can share the Reunion Blessing. Adding another returning player or a newcomer does not stack the corresponding buffs."],
+    "zh-CN": ["组队前检查回归加成", "先核对回归资格：称号 Student I、连续未登录至少14天、距离上次开启至少42天。", "符合条件时登录即开启。组队前先看自己的活动计时，公告截止为开启后第15天04:00。", "一名回归探路者可共享回归祝福。再加入回归玩家或新玩家时，相应加成不会叠加。"],
+    "zh-TW": ["組隊前確認回歸加成", "先確認回歸資格：稱號 Student I、連續未登入至少14天，距上次啟動至少42天。", "符合資格的玩家登入後即啟動。安排組隊前請查看個人活動倒數，公告列出的截止時間是啟動後第15天04:00。", "一名回歸探路者即可共享回歸祝福，再加入回歸或新玩家也不會疊加對應加成。"],
+    "ja": ["編成前に復帰プレイヤーの特典を確認する", "復帰条件を確認します。称号Student I、14日以上連続で未ログイン、前回の有効化から42日以上が条件です。", "対象者がログインすると開始します。告知上は開始後15日目の04:00までなので、参加前に個人の残り時間を確認してください。", "復帰者1人で復帰特典を共有できます。復帰者や新規プレイヤーを増やしても該当の効果は重複しません。"]
+  },
+  "inherit-training": {
+    "en": ["Gracewing reset: decide before confirming", "Check when you obtained the form. The notice covers pre-balance-update Gracewing in Basic, Sea of Flowers, Nighttime and Mountain Woods forms.", "Review what comes off the form: EXP corresponding to refunded items, Star Up, Capability Awakening and applied Capafruit effects.", "Check the server cutoff: Europe December 10 at 20:00 (UTC+0), Americas December 10 at 16:00 (UTC−4), APAC December 11 at 04:00 (UTC+8)."],
+    "zh-CN": ["确认 Gracewing 重置前的检查顺序", "先核对获取时间。公告针对平衡更新前取得的 Gracewing，包含基础、花海、夜间与山林形态。", "确认重置会移除哪些培养成果：返还道具对应的经验、升星、能力觉醒以及已生效的 Capafruit 效果。", "再核对服务器截止时间：欧洲服12月10日20:00（UTC+0），美洲服12月10日16:00（UTC−4），亚太服12月11日04:00（UTC+8）。"],
+    "zh-TW": ["確認 Gracewing 重置前要檢查什麼", "先確認取得時間。公告涵蓋平衡更新前取得的 Gracewing 基礎、花海、夜間及山林形態。", "確認重置會扣除哪些培養成果：退還道具所對應的經驗、升星、能力覺醒與 Capafruit 的既有效果。", "核對各服截止時間：歐洲服12月10日20:00（UTC+0），美洲服12月10日16:00（UTC−4），亞太服12月11日04:00（UTC+8）。"],
+    "ja": ["Gracewingをリセットする前の確認手順", "入手時期を確認します。告知対象は調整前に入手したGracewingで、基本、花畑、夜間、山林の各フォルムを含みます。", "返却アイテムに対応する経験値、星上げ、能力覚醒、Capafruitの適用済み効果を確認してから実行してください。", "期限は欧州12月10日20:00（UTC+0）、米州12月10日16:00（UTC−4）、アジア太平洋12月11日04:00（UTC+8）です。"]
+  },
+  "egg-heist": {
+    "en": ["Check whether the timed collectible bonus applies to your run", "The November 26 notice announces doubled common and prized collectible drop rates in Team Mode across difficulties, from chests and Umbral Aniimo.", "Check your server’s event tab before queuing. The endpoint is December 9 at 23:59 on each server’s clock.", "Track the two guaranteed-collectible rules separately. The announced event changes rates from specified sources; the guarantees above have their own conditions."],
+    "zh-CN": ["确认本局是否适用限时收藏品掉率加成", "11月26日公告针对任意难度的组队模式，从宝箱或击败 Umbral Aniimo 获得常见和珍贵收藏品的掉率均翻倍。", "排队前查看所在服务器的活动页。公告截止为各服12月9日23:59。", "同时单独核对上文两项保底。限时公告提高指定来源的掉率，保底另有触发条件。"],
+    "zh-TW": ["確認這場行動是否適用收藏品掉率加成", "11月26日公告列出，在各難度的組隊模式，透過寶箱或擊敗 Umbral Aniimo 取得普通及珍貴收藏品的掉率翻倍。", "排隊前先查看所在伺服器的活動頁，公告期限是各服12月9日23:59。", "另行核對上方兩項保底條件。限時活動調高指定來源的掉率，保底仍有各自的觸發條件。"],
+    "ja": ["今回の出撃に期間限定のドロップ率アップが適用されるか", "11月26日の告知では、チームモードの全難易度で、宝箱とUmbral Aniimoの討伐から出る通常・希少コレクションのドロップ率が2倍になります。", "参加前にサーバーのイベント画面を確認します。告知上の終了は各サーバー時刻の12月9日23:59です。", "上の2種類の確定入手条件も個別に確認してください。期間限定イベントは指定の入手元の確率を上げるもので、確定入手にはそれぞれの条件があります。"]
+  }
+}
