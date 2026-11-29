@@ -29,7 +29,7 @@ for(const [prefix,html]of pages){
   assert.equal(Object.keys(formDetails).length,130);
   assert.equal(new Set(Object.values(formDetails).map(form=>form.profile)).size,130);
   assert.ok(rows.length>=800);
-  assert.ok(rows.filter(row=>row.effect&&row.trigger).length>=405);
+  assert.ok(rows.filter(row=>row.effect&&row.trigger).length>=404);
   assert.ok(rows.filter(row=>row.original).length>=225);
   for(const profile of Object.values({...batch4,...batch5,...batch6,...finish})){
     const selected=rows.filter(row=>row.source===profile[prefix==='zh-cn/'?'zh-CN':prefix==='zh-tw/'?'zh-TW':prefix==='ja/'?'ja':'en'].source);

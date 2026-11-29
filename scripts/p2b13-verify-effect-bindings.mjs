@@ -32,11 +32,13 @@ for(const [id,p]of Object.entries(profiles)){
 }
 const bindings={};
 for(const [id,note]of Object.entries(notes)){
-  const evidence=descriptions[id.split(':')[0]][note.skill];
+  const origin=id.split(':')[0];
+  const evidence=descriptions[origin][note.skill];
   const digest=evidence?.sha256;
   assert.match(digest,/^[a-f0-9]{64}$/,id+' '+note.skill);
   for(const [target,fields]of Object.entries(descriptions)){
     if(fields[note.skill]?.sha256!==digest)continue;
+    if(note.sameNamedFormOnly&&profiles[target].en.name!==profiles[origin].en.name)continue;
     const entry=bindings[target]??={};
     entry[note.skill]??={note:id,sha256:digest,...(note.original===true?{original:evidence.original}:{})};
   }

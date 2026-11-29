@@ -3,19 +3,19 @@
     "guide": "alpha-omega-boss-preparation",
     "notes": {
       "en": [
-        "Increases Helgon’s BREAK efficiency by 25% for ten seconds. Helgon must be attacked.",
+        "Increases the caster’s BREAK efficiency by 25% for ten seconds. The caster must be attacked.",
         "After a hit, use the ten-second Counter Strike window. Check whether the next target is small before counting on Wind Tackle’s push."
       ],
       "zh-CN": [
-        "Helgon 的击破效率提高25%，持续10秒。 Helgon 受到攻击后触发。",
+        "施放者 的击破效率提高25%，持续10秒。 施放者 受到攻击后触发。",
         "受击后利用10秒反击窗口。若要用 Wind Tackle 推开目标，先确认体型。"
       ],
       "zh-TW": [
-        "Helgon 的擊破效率提高25%，維持10秒。 Helgon 受到攻擊後觸發。",
+        "施放者 的擊破效率提高25%，維持10秒。 施放者 受到攻擊後觸發。",
         "受擊後把握10秒反擊窗口。要用 Wind Tackle 推開敵人時先看體型。"
       ],
       "ja": [
-        "Helgonのブレイク効率が10秒間25%上昇します。 Helgonが攻撃を受けると発動します。",
+        "使用者のブレイク効率が10秒間25%上昇します。 使用者が攻撃を受けると発動します。",
         "被弾後10秒のCounter Strikeに合わせます。Wind Tackleで押すなら敵の大きさを確かめます。"
       ]
     },
@@ -554,19 +554,19 @@
     "guide": "team-setup",
     "notes": {
       "en": [
-        "Panpanta gains 30% BREAK efficiency for 15 seconds. The effect has a 20-second cooldown. Enter combat with an opposite-sex Susuta family member in the party.",
+        "The caster gains 30% BREAK efficiency for 15 seconds. The effect has a 20-second cooldown. Enter combat with an opposite-sex Susuta family member in the party.",
         "Check for the opposite-sex family member before battle if you need the opening BREAK boost. Use Water Cannon to place a puddle for a later water interaction."
       ],
       "zh-CN": [
-        "Panpanta 的击破效率提高30%，持续15秒，冷却20秒。 进入战斗时，队伍内要有异性的 Susuta 家族成员。",
+        "施放者 的击破效率提高30%，持续15秒，冷却20秒。 进入战斗时，队伍内要有异性的 Susuta 家族成员。",
         "想要开场击破加成，入战前先确认异性家族成员。用 Water Cannon 留水洼，供后续水域互动。"
       ],
       "zh-TW": [
-        "Panpanta 的擊破效率提高30%，維持15秒，冷卻20秒。 進入戰鬥時，隊伍內須有異性的 Susuta 家族成員。",
+        "施放者 的擊破效率提高30%，維持15秒，冷卻20秒。 進入戰鬥時，隊伍內須有異性的 Susuta 家族成員。",
         "想要開場擊破加成，進戰前確認異性家族成員。用 Water Cannon 留水窪，供後續水域互動。"
       ],
       "ja": [
-        "Panpantaのブレイク効率が15秒間30%上がります。クールダウンは20秒です。 パーティーに性別の異なるSusuta系統の仲間がいる状態で戦闘に入ります。",
+        "使用者のブレイク効率が15秒間30%上がります。クールダウンは20秒です。 パーティーに性別の異なるSusuta系統の仲間がいる状態で戦闘に入ります。",
         "開戦時のブレイク強化には性別が異なる同系統の味方を確認します。Water Cannonで後続用の水たまりを作ります。"
       ]
     },
@@ -582,19 +582,19 @@
     "guide": "team-setup",
     "notes": {
       "en": [
-        "Panpanta gains 30% BREAK efficiency for 15 seconds. The effect has a 20-second cooldown. Enter combat with an opposite-sex Susuta family member in the party.",
+        "The caster gains 30% BREAK efficiency for 15 seconds. The effect has a 20-second cooldown. Enter combat with an opposite-sex Susuta family member in the party.",
         "When planning Water Dash knockback, avoid pushing the target away from the puddle you want to use. Check the Appeal cooldown before expecting another entry bonus."
       ],
       "zh-CN": [
-        "Panpanta 的击破效率提高30%，持续15秒，冷却20秒。 进入战斗时，队伍内要有异性的 Susuta 家族成员。",
+        "施放者 的击破效率提高30%，持续15秒，冷却20秒。 进入战斗时，队伍内要有异性的 Susuta 家族成员。",
         "用 Water Dash 击退时，别把目标推离要用的水洼。想再次享受入场加成先看 Appeal 冷却。"
       ],
       "zh-TW": [
-        "Panpanta 的擊破效率提高30%，維持15秒，冷卻20秒。 進入戰鬥時，隊伍內須有異性的 Susuta 家族成員。",
+        "施放者 的擊破效率提高30%，維持15秒，冷卻20秒。 進入戰鬥時，隊伍內須有異性的 Susuta 家族成員。",
         "用 Water Dash 擊退時，別把敵人推離想用的水窪。想再次拿入場加成先查 Appeal 冷卻。"
       ],
       "ja": [
-        "Panpantaのブレイク効率が15秒間30%上がります。クールダウンは20秒です。 パーティーに性別の異なるSusuta系統の仲間がいる状態で戦闘に入ります。",
+        "使用者のブレイク効率が15秒間30%上がります。クールダウンは20秒です。 パーティーに性別の異なるSusuta系統の仲間がいる状態で戦闘に入ります。",
         "Water Dashで水たまりから敵を押し出さないようにします。開戦時の効果をもう一度使うなら再発動間隔を確認します。"
       ]
     },
@@ -722,15 +722,15 @@
     "guide": "elements-roles",
     "notes": {
       "en": [
-        "Coraliz gains four EP per Earth Aniimo on the team. The trigger has a 15-second cooldown. Count Earth teammates when entering battle.",
+        "The caster gains four EP per Earth Aniimo on the team. The trigger has a 15-second cooldown. Count Earth teammates when entering battle.",
         "Count Earth teammates before entry for the EP refund. Put Coral Thicket where the enemy stays, and use Quicksand Trap if a brief stun matters more than repeated stacks."
       ],
       "zh-CN": [
-        "阵中每有一个岩属性伊莫，Coraliz 回4点 EP，冷却15秒。 进战时按队伍岩属性数量计。",
+        "阵中每有一个岩属性伊莫，施放者 回4点 EP，冷却15秒。 进战时按队伍岩属性数量计。",
         "入场前数岩属性队友判断回能。珊瑚放在敌人会停留处；短控比叠层重要就用流沙。"
       ],
       "zh-TW": [
-        "隊伍每有一個岩屬伊莫，Coraliz 回4點 EP，冷卻15秒。 進戰時按隊伍中的岩屬數量計。",
+        "隊伍每有一個岩屬伊莫，施放者 回4點 EP，冷卻15秒。 進戰時按隊伍中的岩屬數量計。",
         "進戰前數岩屬隊友來看回能。珊瑚放在敵人會停留處；短控較重要就用流沙。"
       ],
       "ja": [
@@ -806,19 +806,19 @@
     "guide": "alpha-omega-boss-preparation",
     "notes": {
       "en": [
-        "Each pickup restores four Energy. Four pickups start eight seconds of 70% extra BREAK damage, with ten extra Energy per skill and no new Honeydew from hits. Land skill hits and collect the drops with Buffby.",
+        "Each pickup restores four Energy. Four pickups start eight seconds of 70% extra BREAK damage, with ten extra Energy per skill and no new Honeydew from hits. Land skill hits and collect the drops with the caster.",
         "Do not pick up the fourth Honeydew before a long wait. Check the eight-second window and ten extra Energy per skill before committing."
       ],
       "zh-CN": [
-        "每次拾取回4能量。拾取4个后8秒内击破伤害提高70%，每个技能多耗10能量，命中停止掉落。 用技能命中并让 Buffby 自己拾取。",
+        "每次拾取回4能量。拾取4个后8秒内击破伤害提高70%，每个技能多耗10能量，命中停止掉落。 用技能命中并让 施放者 自己拾取。",
         "等很久才开窗口就先别拾第4个蜜露。交技能前确认8秒窗口和每招多耗10能量。"
       ],
       "zh-TW": [
-        "每次拾取回4能量。撿到4個後8秒內擊破傷害提高70%，每招多耗10能量，命中暫停掉落。 用技能命中，再讓 Buffby 自己拾取。",
+        "每次拾取回4能量。撿到4個後8秒內擊破傷害提高70%，每招多耗10能量，命中暫停掉落。 用技能命中，再讓 施放者 自己拾取。",
         "要等很久才開窗口時，先別撿第4個蜜露。出招前確認8秒窗口及每招多耗10能量。"
       ],
       "ja": [
-        "拾うたびにエナジーが4回復します。4個で8秒間ブレイクダメージが70%増え、技の消費が10増えて命中での追加生成が止まります。 スキルを当て、Buffby自身が落ちた品を拾います。",
+        "拾うたびにエナジーが4回復します。4個で8秒間ブレイクダメージが70%増え、技の消費が10増えて命中での追加生成が止まります。 スキルを当て、使用者自身が落ちた品を拾います。",
         "待ち時間が長いなら4個目を拾わず、8秒間と追加消費10を確認します。"
       ]
     },

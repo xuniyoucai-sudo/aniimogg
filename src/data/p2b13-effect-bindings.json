@@ -1489,11 +1489,6 @@
     }
   },
   "10008939": {
-    "Turbo Boost": {
-      "note": "10008968:Turbo Boost",
-      "sha256": "1cfab5951d901835fe75efec5caf095b8f9bf98cba092c64bf4bc37199406698",
-      "original": "Using a skill or Ultimate grants the caster 1 stack of [Turbo Boost], causing the next Basic Attack to deal an additional 65% damage and BREAK. Up to 2 stacks can exist at a time. Upon entering combat, Jeburst gains one Ultimate that costs no resources. This refreshes every 120s."
-    },
     "Waterfall Pool": {
       "note": "10008939:Waterfall Pool",
       "sha256": "07d4a1b1876a4b0e1c1af54a1d00869062052c071aabb1966b7e1fc5ffa59909",
