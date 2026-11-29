@@ -39,32 +39,32 @@
     "skill": "Thunder Rush Claw",
     "tool": "server-status",
     "en": [
-      "Separate a historical launch time from today’s server window",
-      "Identify your region in the client, then open the latest notice for that server. In the November 26 notice the EU, Americas and APAC windows use different offsets. Convert the notice’s offset before setting a local reminder.",
-      "If login fails outside a notice window, check the live status and client build first. Use the event page for any independent deadline instead of adding maintenance time to an event period.",
-      "Does the September timestamp tell me when the server reopens today?",
-      "No. Use the newest explicitly dated regional notice or live status."
+      "Convert an announced window without mixing server clocks",
+      "As a dated example, the November 26 notice scheduled APAC maintenance from 14:00 to 19:00 UTC+8. Subtract eight hours for the corresponding 06:00 to 11:00 UTC. For a new notice, repeat the conversion using its own offset and date.",
+      "If you play on a different server, use that server’s row before doing the conversion. If login fails outside the window, check the live state and build. Check event deadlines separately.",
+      "Does this example predict today’s reopening?",
+      "It only demonstrates the conversion from the November notice. Read the latest explicitly dated regional notice or live status."
     ],
     "zh-CN": [
-      "把历史首发时刻和今天的区服窗口分开",
-      "先在游戏里认清区服，再看该服最新公告。11月26日公告的欧、美、亚太使用不同偏移。设置本地提醒前按公告时区换算。",
-      "公告时段外仍进不去时，先查实时状态和客户端版本。活动另有截止时间，以活动页为准。",
-      "9月时间能判断今天几点开服吗？",
-      "不能，查最近的带日期区服公告或实时状态。"
+      "换算公告时段时先锁定区服与时区",
+      "用11月26日做历史算例：亚太维护为14:00至19:00（UTC+8），减8小时即06:00至11:00 UTC。新公告要按自身日期和时区重算。",
+      "玩其他区服时先选该服行，再换算。窗口外登录失败就查状态和客户端版本。活动截止另查。",
+      "算例能预测今天开服吗？",
+      "它只演示11月公告怎样换算。实际状态以最新带日期的区域公告或状态页为准。"
     ],
     "zh-TW": [
-      "把歷史首發時刻和今天的區服窗口分開",
-      "先在遊戲裡認清區服，再看該服最新公告。11月26日公告的歐、美、亞太使用不同偏移。設定本地提醒前按公告時區換算。",
-      "公告時段外仍進不去時，先查即時狀態和客戶端版本。活動另有截止時間，以活動頁為準。",
-      "9月時間能判斷今天幾點開服嗎？",
-      "不能，要查最新有日期的分區公告或即時狀態。"
+      "換算公告時段前先鎖定區服與時區",
+      "以11月26日作歷史算例：亞太維護為14:00至19:00（UTC+8），減8小時即06:00至11:00 UTC。新公告依自己的日期和時區重算。",
+      "玩其他區服時先找該服那一列，再換算。窗口外登入失敗就查狀態和客戶端版本。活動截止另外查。",
+      "算例能預測今天開服嗎？",
+      "它只示範11月公告怎樣換算。實際以最新具日期的區域公告或狀態頁為準。"
     ],
     "ja": [
-      "過去の配信時刻と今日のサーバー予定を分ける",
-      "ゲーム内で地域を確認し、そのサーバーの最新告知を開きます。11月26日の告知は欧州・米州・アジア太平洋で時差が異なります。記載の時差から換算します。",
-      "告知時間外に入れない場合は稼働状況とビルドを確認します。イベントの締切は別途イベント欄を確認します。",
-      "9月の時刻で今日の再開を判断できますか。",
-      "日付と地域のある最新告知や稼働状況を使います。"
+      "サーバーと時差を確認して告知時間を換算する",
+      "11月26日の例ではアジア太平洋のメンテナンスが14:00～19:00（UTC+8）でした。8時間引くと06:00～11:00 UTCです。新しい告知はその日付と時差で換算します。",
+      "別地域のサーバーを使うなら、該当する行を選んでから換算します。時間外に入れなければ状態とビルドを確認し、イベント期限は別に調べます。",
+      "この例で今日の再開時間が分かりますか。",
+      "11月の告知を換算する例です。現行の予定は日付のある告知か稼働状況で確認します。"
     ]
   },
   "pre-registration": {
@@ -73,32 +73,32 @@
     "skill": "Blink Strike",
     "tool": "events",
     "en": [
-      "Check the Season 2 registration and mailbox separately",
-      "The November 27 notice describes Season 2 registration, ending December 10 at 14:00 UTC+8. Open that specific notice and sign in with the account you plan to use.",
-      "After the announced December 10 launch, check the in-game mailbox from that account. If the sign-in page has closed, do not substitute a historical launch or beta form. Use the latest event notice to see which claims remain.",
-      "Is registration the same as getting an Aniimo?",
+      "Troubleshoot a missing Season 2 mailbox reward",
+      "Confirm the launch has begun before diagnosing delivery. The November 27 campaign ties the reward to registration and later sends it to the game mailbox. Compare the sign-in account used for the campaign with the character’s linked account.",
+      "If the accounts match, record the server, registration confirmation if available, and time checked. Use the support route if the reward remains absent. A historical registration or beta claim does not establish eligibility for the Season 2 campaign.",
+      "Does registration guarantee an Aniimo form?",
       "The announcement promises mailbox rewards after launch. Confirm their contents in the event rather than inferring a form unlock."
     ],
     "zh-CN": [
-      "分开查第二赛季登记与游戏邮件",
-      "11月27日公告的第二赛季登记截至12月10日14:00（UTC+8）。打开该公告，用准备游玩的账号登录。",
-      "公布的12月10日上线后，用同一账号查游戏邮箱。登记页关闭后不要拿历史首发或测试表单代替，查最新活动是否还有可领取项目。",
-      "登记就能拿到角色吗？",
+      "第二赛季邮箱没有奖励时怎么查",
+      "先确认赛季已上线再排查派发。11月27日公告说明先登记、上线后发游戏邮件。对照活动登录账号与当前角色绑定账号。",
+      "账号一致时，记下服务器、可取得的登记确认和检查时间。仍未收到可联系支持。旧首发登记或测试领取记录不能证明本期资格。",
+      "登记就能拿到形态吗？",
       "公告说明上线后发邮箱奖励，具体内容以活动为准。"
     ],
     "zh-TW": [
-      "分開查第二賽季登記與遊戲信箱",
-      "11月27日公告的第二賽季登記於12月10日14:00（UTC+8）截止。打開對應公告，用要遊玩的帳號登入。",
-      "公布的12月10日上線後，登入同一帳號查看遊戲信箱。若登記已關閉，先查最新活動可領內容，別用舊的首發或測試表單。",
-      "登記就會取得角色嗎？",
+      "第二賽季信箱沒收到獎勵時怎麼查",
+      "先確認賽季已上線，再排查發放。11月27日公告寫先登記、上線後發遊戲信件。對照活動登入帳號和角色綁定帳號。",
+      "帳號一致時，記下伺服器、能取得的登記確認與檢查時間。仍未收到可聯繫支援。舊首發登記或測試領取紀錄無法證明本期資格。",
+      "登記就會取得形態嗎？",
       "公告寫上線後發信箱獎勵，內容以活動為準。"
     ],
     "ja": [
-      "シーズン2の登録とゲーム内メールを別々に確認する",
-      "11月27日の告知では、シーズン2の事前登録は12月10日14:00（UTC+8）までです。その告知を開き、使うアカウントでログインします。",
-      "告知上の12月10日開始後に同じアカウントでゲーム内メールを確認します。締切後は過去の配信・テスト用フォームではなく最新イベントを確認します。",
-      "登録すればAniimoを入手できますか。",
-      "告知は開始後のメール報酬を案内しています。具体的な内容はイベントで確認します。"
+      "シーズン2の報酬がメールに届かないとき",
+      "配信が始まったか確認してから調べます。11月27日の告知では登録後、配信開始時にゲーム内メールへ届きます。登録時とキャラクターの連携アカウントを照合します。",
+      "一致したらサーバー、登録の確認記録があればその記録、確認時刻を控え、未着ならサポートへ連絡します。過去の配信やテストの登録は今回の資格を示しません。",
+      "登録でフォルムを入手できますか。",
+      "告知は開始後のメール報酬を案内しています。中身はイベントで確認します。"
     ]
   },
   "preorder-bundles": {
@@ -107,32 +107,32 @@
     "skill": "Coin Boost",
     "tool": "launch",
     "en": [
-      "Distinguish the free client from a dated preorder pack",
-      "Open the regional PlayStation storefront and locate the base game first. If an optional pack is present, read the current product title, eligibility and contents before any purchase.",
-      "Use the September pack table only to check a past purchase. If an old pack is missing, confirm the purchasing account and platform’s purchase history before asking support.",
+      "Trace an old PlayStation pack that is missing",
+      "Confirm the regional store product title and the purchasing account. Use your transaction history to check whether you bought a separate historical pack or only installed the free base game.",
+      "For a past purchase, record the order reference and the dated product name before contacting platform support. If you want to buy something now, read the current eligibility and contents before paying instead of relying on the old table.",
       "Does the old pack price still apply?",
-      "It was tied to the original window. Rely on the currently displayed offer, or use the free base game."
+      "It was tied to the original window. Rely on the current offer shown in your region, or use the free base game."
     ],
     "zh-CN": [
-      "分清免费本体与历史预购礼包",
-      "打开本地区 PlayStation 商店，先找本体。出现可选礼包时，支付前核对当前商品名称、适用资格和内容。",
-      "只有查过去购买时才用9月礼包表。旧礼包找不到时先比购买账号与平台交易记录，再联系支持。",
+      "找不到过去购买的 PlayStation 礼包时怎么查",
+      "核对商店地区、商品名及购买账号。查交易记录，确认当时买了单独礼包，还是仅安装免费本体。",
+      "查旧购买时先记录订单参考号及当时商品名，再找平台支持。现在要购买则看商店显示的资格及内容，别照旧表付款。",
       "旧价格仍有效吗？",
-      "它对应原发售窗口。按当前商店显示判断，或先玩免费本体。"
+      "它对应当时的窗口。按本地区当前商店显示判断，或先玩免费本体。"
     ],
     "zh-TW": [
-      "分清免費本體與歷史預購禮包",
-      "打開本區 PlayStation 商店，先找本體。出現可選禮包時，付款前核對目前商品名、資格與內容。",
-      "查過去的購買才用9月禮包表。若找不到舊禮包，先對照購買帳號與交易紀錄，再聯繫支援。",
+      "找不到過去購買的 PlayStation 禮包時怎麼查",
+      "核對商店地區、商品名與購買帳號。查交易紀錄，確認當時另買禮包，還是只裝免費本體。",
+      "查舊購買前先記下訂單參考編號及當時商品名，再找平台支援。現在要買就按商店顯示的資格與內容，別照舊表付款。",
       "舊價格還適用嗎？",
-      "它只對應當時的窗口。按目前商店顯示判斷，也可先玩免費本體。"
+      "它只對應當時的窗口。按本區目前商店顯示判斷，也可先玩免費本體。"
     ],
     "ja": [
-      "無料の本編と過去の予約パックを見分ける",
-      "地域のPlayStation Storeで最初に本編を探します。追加パックがあるなら、購入前に現在の商品名、対象条件、内容を確認します。",
-      "9月の一覧は過去に買ったものの照合に使います。見つからなければ購入アカウントと履歴を確認してからサポートへ連絡します。",
+      "過去に購入したPlayStationパックが見つからないとき",
+      "ストア地域、商品名、購入アカウントを確認します。履歴で別売りパックの購入と無料本編の入手を見分けます。",
+      "過去の購入なら注文番号と当時の商品名を控えてサポートへ連絡します。これから買うなら、現在の対象条件と内容を確認してから決めます。",
       "過去の価格は今も有効ですか。",
-      "当時の期間に対応します。現在の表示を確認するか、無料の本編から始めます。"
+      "当時の期間に対応します。現行ストアの表示を確認するか、無料本編から始めます。"
     ]
   },
   "steam-deck": {
