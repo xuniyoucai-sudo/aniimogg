@@ -21,11 +21,17 @@ const metricCopy={
  'zh-TW':['篩選消耗','篩選威力','為零','大於零','官方資料說明','Wiki 英文原文'],
  ja:['消費で絞り込む','威力で絞り込む','0','0より大きい','公式資料に基づく説明','Wikiの英語原文'],
 };
+const noSharedMetrics={
+ en:'The selected skills have no common verified cost or power field.',
+ 'zh-CN':'所选技能没有共同核实的消耗或威力字段。',
+ 'zh-TW':'所選技能沒有共同查證的消耗或威力欄位。',
+ ja:'選んだスキルに共通する確認済みの消費・威力はありません。',
+};
 export function p2b13SkillCopy(lang){return {title:copy[lang][0],lead:copy[lang][1]}}
 export function p2b13SkillPage(l,forms,profileRoutes,assets,urlPath,e){
   const words=copy[l.lang],text=Object.fromEntries(names.map((name,i)=>[name,words[i]]));
   const [costFilter,powerFilter,zero,positive,official,originalText]=metricCopy[l.lang];
-  Object.assign(text,{costFilter,powerFilter,official,originalText});
+  Object.assign(text,{costFilter,powerFilter,official,originalText,noSharedMetrics:noSharedMetrics[l.lang]});
   const kinds=Object.fromEntries(classes.map((id,i)=>[id,words[names.length+i]]));
   const formDetails={};
   const rows=forms.filter(form=>profileRoutes[form.entityId]).flatMap(form=>{

@@ -38,8 +38,10 @@ const matches=row=>{
     && matchesMetric(row.power,controls.powerFilter.value);
 };
 const comparisonButton=row=>`<button type="button" data-skill-id="${esc(row.id)}" aria-pressed="${selected.has(row.id)}">${esc(selected.has(row.id)?text.remove:text.compare)}<span class="sr-only"> ${esc(row.name)} · ${esc(row.formName)}</span></button>`;
-const stats=row=>`<dl class="skill-metrics"><div><dt>${esc(text.cost)}</dt><dd>${esc(row.cost)}</dd></div><div><dt>${esc(text.power)}</dt><dd>${esc(row.power)}</dd></div></dl>`;
-const explanation=row=>`<p><strong>${esc(text.effect)}</strong> ${esc(row.effect)}</p><p><strong>${esc(text.trigger)}</strong> ${esc(row.trigger)}</p>`;
+const stats=(row,fields=['cost','power'])=>fields.length
+  ? `<dl class="skill-metrics">${fields.map(key=>`<div><dt>${esc(text[key])}</dt><dd>${esc(row[key])}</dd></div>`).join('')}</dl>`
+  : '';
+const explanation=(row,fields=['effect','trigger'])=>fields.map(key=>`<p><strong>${esc(text[key])}</strong> ${esc(row[key])}</p>`).join('');
 const card=row=>`<article><h2>${esc(row.name)}</h2><p><a href="${esc(row.profile)}">${esc(row.formName)}</a> · ${esc(row.groupName)}</p>${stats(row)}<details open><summary>${esc(row.effect?text.official:text.detail)}</summary>${explanation(row)}${row.original?`<details lang="en"><summary><span lang="${esc(document.documentElement.lang)}">${esc(text.originalText)}</span></summary><blockquote>${esc(row.original)}</blockquote></details>`:''}<p><a href="${esc(row.source)}">Wiki</a>${row.guide?` · <a href="${esc(row.guide[0])}">${esc(row.guide[1])}</a>`:''}</p></details>${comparisonButton(row)}</article>`;
 function render(message=''){
   const filtered=rows.filter(matches).sort((a,b)=>Number(Boolean(b.effect))-Number(Boolean(a.effect)));
@@ -47,7 +49,12 @@ function render(message=''){
   status.textContent=message||text.count+': '+filtered.length;
   more.hidden=filtered.length<=limit;
   comparison.hidden=selected.size===0;
-  compared.innerHTML=[...selected].map(id=>{const row=byId.get(id);return `<article><h3>${esc(row.name)} · ${esc(row.formName)}</h3><p>${esc(row.groupName)}</p>${stats(row)}${explanation(row)}${comparisonButton(row)}</article>`;}).join('');
+  const chosen=[...selected].map(id=>byId.get(id));
+  const shared=keys=>keys.filter(key=>chosen.every(row=>row[key]!=null));
+  const metrics=shared(['cost','power']);
+  const descriptions=shared(['effect','trigger']);
+  const note=chosen.length&&!metrics.length?`<p class="skill-comparison-note">${esc(text.noSharedMetrics)}</p>`:'';
+  compared.innerHTML=note+chosen.map(row=>`<article><h3>${esc(row.name)} · ${esc(row.formName)}</h3><p>${esc(row.groupName)}</p>${stats(row,metrics)}${explanation(row,descriptions)}${comparisonButton(row)}</article>`).join('');
 }
 function resetPage(){exactId=undefined;limit=pageSize;render();}
 search.addEventListener('input',resetPage);
