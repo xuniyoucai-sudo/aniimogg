@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 const {webkit,chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright');
 const providerTag=fs.readFileSync('about/index.html','utf8').match(/<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/)?.[0];
 assert.ok(providerTag,'Frozen build has an Ads by Google loader');
-const providerURL=url=>url.hostname==='ep2.adtrafficquality.google'&&url.pathname==='/sodar/sodar2.js';
+const providerURL=url=>url.href==='https://ep2.adtrafficquality.google/sodar/sodar2.js';
 const fixture='<!doctype html><meta charset="utf-8"><title>Isolated navigation diagnosis</title><h1>Isolated test fixture</h1>';
 const server=http.createServer((req,res)=>{
   res.setHeader('Content-Type','text/html; charset=utf-8');

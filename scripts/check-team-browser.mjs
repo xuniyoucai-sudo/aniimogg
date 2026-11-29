@@ -16,16 +16,17 @@ function watchNavigation(page,label,pageID){
     const parsed=new URL(value);
     return parsed.origin+parsed.pathname;
   };
+  const exactSodarURL=request=>request.url()==='https://ep2.adtrafficquality.google/sodar/sodar2.js';
   page.on('request',request=>{
     const path=url(request.url());
     if(!request.isNavigationRequest()&&!path.endsWith('/sodar/sodar2.js'))return;
     const requestID=++nextRequest;
     requests.set(request,requestID);
-    log('request',{requestID,path,navigation:request.isNavigationRequest()});
+    log('request',{requestID,path,navigation:request.isNavigationRequest(),exactSodarURL:exactSodarURL(request)});
   });
   page.on('requestfailed',request=>{
     const requestID=requests.get(request);
-    if(requestID)log('request-failed',{requestID,path:url(request.url()),reason:request.failure()?.errorText});
+    if(requestID)log('request-failed',{requestID,path:url(request.url()),reason:request.failure()?.errorText,exactSodarURL:exactSodarURL(request)});
   });
   page.on('response',response=>{
     const requestID=requests.get(response.request());
