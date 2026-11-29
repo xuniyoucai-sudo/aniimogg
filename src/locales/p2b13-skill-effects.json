@@ -3416,7 +3416,7 @@
     "group": "damage",
     "original": true,
     "en": [
-      "Tracking petals build up to three released at once while Iris spins and moves.",
+      "Tracking petals build up to three released at once while the caster spins and moves.",
       "Press the skill again to end the cast early."
     ],
     "zh-CN": [
@@ -4298,19 +4298,19 @@
     "group": "damage",
     "original": true,
     "en": [
-      "Pranky’s basic attack deals Water damage from range.",
+      "The basic attack deals Water damage from range.",
       "Use within reach. The Wiki description does not specify an added condition."
     ],
     "zh-CN": [
-      "Pranky 普攻是远程水属性攻击。",
+      "远程普攻造成水属性伤害。",
       "在攻击距离内使用，图鉴没列额外条件。"
     ],
     "zh-TW": [
-      "Pranky 普攻是遠程水屬性攻擊。",
+      "遠程普攻造成水屬性傷害。",
       "在攻擊距離內使用，圖鑑未列額外條件。"
     ],
     "ja": [
-      "Prankyの通常攻撃は遠距離の水属性です。",
+      "通常攻撃は遠距離の水属性です。",
       "届く範囲で当てます。図鑑に追加条件はありません。"
     ]
   },
@@ -4319,19 +4319,19 @@
     "group": "buff",
     "original": true,
     "en": [
-      "Flowers appear as Iris dances. The description does not identify the flowers as Turf or give them combat stats.",
+      "Flowers appear as the caster dances. The description does not identify the flowers as Turf or give them combat stats.",
       "Use the dance for the flower effect. Verify Turf separately when planning Disco Aniimo."
     ],
     "zh-CN": [
-      "Iris 跳舞时开花。描述未把花写成草地，也未列战斗数值。",
+      "施放者跳舞时开花。描述未把花写成草地，也未列战斗数值。",
       "跳舞可出花，规划 Disco Aniimo 时另查是否在草地。"
     ],
     "zh-TW": [
-      "Iris 跳舞時開花。描述未把花寫成草地，也未列戰鬥數值。",
+      "施放者跳舞時開花。描述未把花寫成草地，也未列戰鬥數值。",
       "跳舞可出花，安排 Disco Aniimo 時另查是否在草地。"
     ],
     "ja": [
-      "Irisが踊ると花が咲きます。芝生として扱うかや戦闘数値は書かれていません。",
+      "使用者が踊ると花が咲きます。芝生として扱うかや戦闘数値は書かれていません。",
       "花を出すには踊り、Disco Aniimoの芝生条件は別に確かめます。"
     ]
   },
@@ -4361,7 +4361,7 @@
     "group": "control",
     "original": true,
     "en": [
-      "A strike around Pomegg freezes hit targets for 2.5 s.",
+      "A strike around the caster freezes hit targets for 2.5 s.",
       "Move into range first when the goal is to stop a nearby enemy."
     ],
     "zh-CN": [
@@ -4382,19 +4382,19 @@
     "group": "break",
     "original": true,
     "en": [
-      "Pomegg’s close Grass basic is classified BREAK.",
+      "The close Grass basic attack is classified BREAK.",
       "Check reach before choosing this hit for a BREAK sequence."
     ],
     "zh-CN": [
-      "Pomegg 的近战草属性普攻属于击破。",
+      "近战草属性普攻属于击破。",
       "安排击破连段前确认普攻距离。"
     ],
     "zh-TW": [
-      "Pomegg 的近距離草屬性普攻屬於擊破。",
+      "近距離草屬性普攻屬於擊破。",
       "安排擊破連段前確認普攻距離。"
     ],
     "ja": [
-      "Pomeggの近距離の草属性通常攻撃はブレイク分類です。",
+      "近距離の草属性通常攻撃はブレイク分類です。",
       "ブレイク連携に入れる前に届くか確かめます。"
     ]
   }
