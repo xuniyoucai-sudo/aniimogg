@@ -7,10 +7,10 @@ const batch2 = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-batch2-evi
 const batchNotes = JSON.parse(fs.readFileSync(new URL('../src/locales/aniimo-batch2-notes.json', import.meta.url)));
 export const batch2Ids = new Set(Object.keys(batch2.profiles));
 const batchCopy = {
-  en: ['Verified skill interaction', 'Editorial combat example', 'Availability and acquisition requirements remain unknown.'],
-  'zh-CN': ['已核实的技能联动', '本站实战建议', '具体获取方式与条件仍待核实。'],
-  'zh-TW': ['已核實的技能搭配', '本站實戰建議', '具體取得方式與條件仍待查證。'],
-  ja: ['確認済みのスキルの組み合わせ', '当サイトの戦闘例', '具体的な入手方法と条件は未確認です。'],
+  en: ['Verified skill interaction', 'Editorial combat example', 'Availability and acquisition requirements remain unknown.','Phenomena Crystal'],
+  'zh-CN': ['已核实的技能联动', '本站实战建议', '具体获取方式与条件仍待核实。','万象源晶'],
+  'zh-TW': ['已核實的技能搭配', '本站實戰建議', '具體取得方式與條件仍待查證。','萬象源晶'],
+  ja: ['確認済みのスキルの組み合わせ', '当サイトの戦闘例', '具体的な入手方法と条件は未確認です。','万象クリスタル'],
 };
 const localizations = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-localizations.json', import.meta.url)));
 const reviewedTraining = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-profile-training.json', import.meta.url)));
@@ -79,7 +79,7 @@ export function speciesProfileContent(wikiId, lang, escape, trainingGuide) {
     return escape(skill)+(fields.length?' <small>'+fields.map(([label,value])=>escape(label)+' '+value).join(' · ')+'</small>':'');
   };
   const skills = section(q.skillList, `<div class="profile-skill-groups">${record.groups.map((group,groupIndex) => `<div><h3>${escape(group.heading)}</h3>${list(group.skills,(skill,index)=>skillLine(skill,groupIndex,index))}</div>`).join('')}</div>`);
-  const training = (extra&&!record.resonance)?'':section(trainingTitle,`<dl class="profile-stats">${reviewedTraining.training.map(([tier,required,quantity])=>`<div><dt>${escape(rank)} ${tier}</dt><dd>${escape(level)} ${required}</dd><p>${escape(item)}: Phenomena Crystal ×${quantity}</p></div>`).join('')}</dl><p><a href="${escape(trainingGuide)}">${escape(guideLabel)}</a></p>`);
+  const training = (extra&&!record.resonance)?'':section(trainingTitle,`<dl class="profile-stats">${reviewedTraining.training.map(([tier,required,quantity])=>`<div><dt>${escape(rank)} ${tier}</dt><dd>${escape(level)} ${required}</dd><p>${escape(item)}: ${escape(extra?batchCopy[lang][3]:'Phenomena Crystal')} ×${quantity}</p></div>`).join('')}</dl><p><a href="${escape(trainingGuide)}">${escape(guideLabel)}</a></p>`);
 
   const habitats = record.habitats.length ? section(q.habitats, list(record.habitats, escape)) : '';
   const evolution = record.evolution ? section(q.evolution, list([record.evolution], node)) : '';

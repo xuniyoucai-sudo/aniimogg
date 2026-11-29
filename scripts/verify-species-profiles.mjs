@@ -16,6 +16,7 @@ if(archive)fs.mkdirSync(archive,{recursive:true});
 const output={};
 const queue=profiles.flatMap(row=>Object.entries(loc.records[row[1]].localizationEvidence).map(([lang,evidence])=>({row,lang,evidence})));
 
+const crystalName={en:'Phenomena Crystal','zh-CN':'万象源晶','zh-TW':'萬象源晶',ja:'万象クリスタル'};
 const habitatHeading={en:'Habitats','zh-CN':'出现地区','zh-TW':'出現地區',ja:'出現エリア'};
 
 function extract(detail,lang){
@@ -43,7 +44,7 @@ function extract(detail,lang){
       .flatMap(c=>c.children||[]).filter(c=>c.type==='richText');
     fields.resonance=training?.some(c=>{
       const text=c.props.modelValue.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
-      return JSON.stringify(text.match(/\d+/g))===JSON.stringify(['6','60','1','7','65','2']);
+      return text.split(crystalName[lang]).length===3&&JSON.stringify(text.match(/\d+/g))===JSON.stringify(['6','60','1','7','65','2']);
     })||false;
   }
   return fields;

@@ -2,9 +2,9 @@
   "resonance-ascension": {
     "profile":"gracewing",
     "en":["Check the form’s material before spending","Gracewing’s basic-form Wiki table shows rank 6 at level 60 with one Phenomena Crystal, and rank 7 at level 65 with two.","Open the table for your actual form and compare the level, item name and quantity with the game screen before consuming a crystal."],
-    "zh-CN":["消耗晶体前，先核对目标形态","Gracewing 基础形态官方表列出共鸣6需要60级和1个 Phenomena Crystal，共鸣7需要65级和2个。","打开你实际使用的形态，对照官方表和游戏内所需等级、材料名称与数量，再使用晶体。"],
-    "zh-TW":["使用晶體前先核對形態","Gracewing 基礎形態的官方表列出共鳴6需60級與1個 Phenomena Crystal，共鳴7需65級與2個。","打開你要培養的形態，把表格與遊戲介面上的等級、材料名稱及數量對照後，再使用晶體。"],
-    "ja":["結晶を使う前に対象フォルムを確認する","Gracewing基本フォルムの公式表では、共鳴6はLv.60とPhenomena Crystal 1個、共鳴7はLv.65と同素材2個が条件です。","育てるフォルムのページを開き、レベル・素材名・個数をゲーム画面と照らし合わせてから使います。"]
+    "zh-CN":["消耗晶体前，先核对目标形态","Gracewing 基础形态官方表列出共鸣6需要60级和1个 万象源晶，共鸣7需要65级和2个。","打开你实际使用的形态，对照官方表和游戏内所需等级、材料名称与数量，再使用晶体。"],
+    "zh-TW":["使用晶體前先核對形態","Gracewing 基礎形態的官方表列出共鳴6需60級與1個 萬象源晶，共鳴7需65級與2個。","打開你要培養的形態，把表格與遊戲介面上的等級、材料名稱及數量對照後，再使用晶體。"],
+    "ja":["結晶を使う前に対象フォルムを確認する","Gracewing基本フォルムの公式表では、共鳴6はLv.60と万象クリスタル 1個、共鳴7はLv.65と同素材2個が条件です。","育てるフォルムのページを開き、レベル・素材名・個数をゲーム画面と照らし合わせてから使います。"]
   },
   "elements-roles": {
     "profile":"waleetle",
