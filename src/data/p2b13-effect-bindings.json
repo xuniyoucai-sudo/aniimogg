@@ -102,6 +102,11 @@
       "note": "10008802:Thorny Blessing",
       "sha256": "aa7749c8c2279c3054a9230e5b9523d2169bef438d30a5d5966637875ed2836b",
       "original": "Grants Thorny Blessing to the whole team. When dealing Grass Crit Damage to a target, creates thorns beneath it that deal damage. Triggers up to 1 time every 0.5s for 15s."
+    },
+    "ATK": {
+      "note": "10008840:ATK",
+      "sha256": "ef7a52f592b8dc8fe571b66eb048bd8bde9cf3cbdc468f83629cd2a58c0203b3",
+      "original": "Wields the power of grass to attack targets from a distance."
     }
   },
   "10008803": {
@@ -233,6 +238,11 @@
       "note": "10008833:Dark Tide Wave Assault",
       "sha256": "b1fe50443b30bb2242072e1096ba75074305419b58d36aaec447d632d1cab1e2",
       "original": "Fires a wave of bubbly water, damaging targets hit and siphoning 50% of the Shield value from every target along its path to gain a Shield that lasts 10s. While in the [Energy Full] state, the percentage of Shield siphoned increases to 80%."
+    },
+    "ATK": {
+      "note": "10008840:ATK",
+      "sha256": "ef7a52f592b8dc8fe571b66eb048bd8bde9cf3cbdc468f83629cd2a58c0203b3",
+      "original": "Wields the power of grass to attack targets from a distance."
     }
   },
   "10008840": {
@@ -250,6 +260,21 @@
       "note": "10008840:Vine Entanglement",
       "sha256": "6e1628d80445fea5cdaf31af1ffa13022d32696412b874593d1a8109bc4b66e9",
       "original": "Launches a circular magic attack around the target. If affected targets are on grass, they are bound by vines and enter a [Stunned] state for 3s."
+    },
+    "Cyclone of Leaves": {
+      "note": "10008840:Cyclone of Leaves",
+      "sha256": "21d125c74f6fb99f13d70ec46af98ae5ebff621fcd497419a3e44f5b5f18832a",
+      "original": "Swipes its tail and releases a forward-moving cyclone of leaves to attack targets. Turf is formed around the Aniimo and along the cyclone's path for 20s."
+    },
+    "Lotus Bloom": {
+      "note": "10008840:Lotus Bloom",
+      "sha256": "083ca9791d3d19979a5aaa626f6b44a4a5211be020acd8544564c18053fd3e53",
+      "original": "Quickly forms a lotus cocoon that bursts open, instantly healing the whole team for 15% of the caster’s max HP, and grants the entire team 15% Grass Elemental Boost for 30s."
+    },
+    "ATK": {
+      "note": "10008840:ATK",
+      "sha256": "ef7a52f592b8dc8fe571b66eb048bd8bde9cf3cbdc468f83629cd2a58c0203b3",
+      "original": "Wields the power of grass to attack targets from a distance."
     }
   },
   "10008842": {
@@ -318,6 +343,21 @@
       "note": "10008850:Spring Renewal",
       "sha256": "09e3cad53acafb858ac03167f306d14309e4c97442962934bf9737fc3e89de2b",
       "original": "Creates a Withered Wood zone underfoot, granting allied deployed Aniimo 16% Damage Reduction. Also, heals the deployed Grass-type Aniimo for 1% of the caster’s Max HP each second for 20s."
+    },
+    "Muddy Roll": {
+      "note": "10008850:Muddy Roll",
+      "sha256": "56d00be1cc2b0e46e9ca5f7fdf7225c6c945a90ceebc7a57d1c837414c01bd9d",
+      "original": "Leans its body to the side and rolls in the selected direction. Deals damage once at the end of the roll and leaves behind a wet muddy area, slowing targets that pass through it by 35% for 8s."
+    },
+    "Deepwater Croc King": {
+      "note": "10008850:Deepwater Croc King",
+      "sha256": "5031931ccee31df5115a239b81c8b80d443fd52c190ac99565aa33088eb714a0",
+      "original": "Increases the entire team’s Grass Elemental Boost by 16% for 30s. Triggers the [Withered Wood Attachment] effect on nearby targets and resets its duration. At the same time, applies [Withered Wood Attachment] to 1 target without this effect."
+    },
+    "ATK": {
+      "note": "10008850:ATK",
+      "sha256": "c4703614bdc5ceef84fbceea6b9fb96c4fbe6d51f3f02ff2f5f876bde5b5df11",
+      "original": "Wields the power of grass to attack targets at close range."
     }
   },
   "10008856": {
@@ -652,6 +692,13 @@
       "original": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit."
     }
   },
+  "10008962": {
+    "ATK": {
+      "note": "10008850:ATK",
+      "sha256": "c4703614bdc5ceef84fbceea6b9fb96c4fbe6d51f3f02ff2f5f876bde5b5df11",
+      "original": "Wields the power of grass to attack targets at close range."
+    }
+  },
   "10008968": {
     "Turbo Boost": {
       "note": "10008968:Turbo Boost",
@@ -708,6 +755,13 @@
       "note": "10008974:Dark Dash",
       "sha256": "3a5504ea8cea1f7fc9efe173a5b3924193da3d14a316641999dac5a0e98012d1",
       "original": "Tackles the target with the power of shadows, increasing basic attack damage by 40% for 10s after casting."
+    }
+  },
+  "10008976": {
+    "ATK": {
+      "note": "10008840:ATK",
+      "sha256": "ef7a52f592b8dc8fe571b66eb048bd8bde9cf3cbdc468f83629cd2a58c0203b3",
+      "original": "Wields the power of grass to attack targets from a distance."
     }
   },
   "10008984": {

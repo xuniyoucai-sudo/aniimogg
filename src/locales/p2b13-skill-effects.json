@@ -3011,5 +3011,131 @@
       "長押し中はEPを使い続け、泡が当たったすべての敵にダメージを与えます。",
       "継続するなら長押しし、始める前にEPを確認します。"
     ]
+  },
+  "10008840:Cyclone of Leaves": {
+    "skill": "Cyclone of Leaves",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The forward cyclone hits enemies and leaves Turf around Leafy and along its path for 20 seconds.",
+      "Aim across the space you want to cover before setting the healing field."
+    ],
+    "zh-CN": [
+      "向前的叶旋风攻击敌人，在 Leafy 周围和经过的路线生成20秒草地。",
+      "先把旋风对准想铺草的区域，再准备治疗场地。"
+    ],
+    "zh-TW": [
+      "向前的葉旋風攻擊敵人，在 Leafy 周圍和經過的路線生成20秒草地。",
+      "先把旋風對準想鋪草的區域，再準備治療場地。"
+    ],
+    "ja": [
+      "前方のつむじ風で攻撃し、Leafyの周囲と進路に20秒間芝生を作ります。",
+      "回復範囲を置く前に、芝生にしたい場所へ向けます。"
+    ]
+  },
+  "10008840:Lotus Bloom": {
+    "skill": "Lotus Bloom",
+    "group": "healing",
+    "original": true,
+    "en": [
+      "The whole team immediately heals for 15% of Leafy’s max HP and gets 15% Grass Elemental Boost for 30 seconds.",
+      "Use this Ultimate for immediate team healing when the field setup would take too long."
+    ],
+    "zh-CN": [
+      "全队立即回复 Leafy 生命上限的15%，并获得30秒的15%草属性增益。",
+      "来不及布置场地时，可以直接用这招给全队补血。"
+    ],
+    "zh-TW": [
+      "全隊立即回復 Leafy 生命上限的15%，並獲得30秒的15%草屬性增益。",
+      "來不及布置場地時，可以直接用這招替全隊補血。"
+    ],
+    "ja": [
+      "チーム全体がLeafyの最大HPの15%分を即座に回復し、草属性効果が30秒間15%上がります。",
+      "設置が間に合わない場合は、この必殺技でチームをすぐ回復できます。"
+    ]
+  },
+  "10008840:ATK": {
+    "skill": "ATK",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Leafy’s normal attack uses Grass at range.",
+      "Use the basic attack while the target is within reach. The Wiki description does not specify an added condition."
+    ],
+    "zh-CN": [
+      "Leafy 的普攻是远程草属性攻击。",
+      "目标在攻击范围内时使用。图鉴未列出额外条件。"
+    ],
+    "zh-TW": [
+      "Leafy 的普攻是遠程草屬性攻擊。",
+      "目標在攻擊範圍內時使用。圖鑑未列出額外條件。"
+    ],
+    "ja": [
+      "Leafyの通常攻撃は遠距離の草属性攻撃です。",
+      "敵が届く位置で使います。図鑑の説明には追加条件の記載がありません。"
+    ]
+  },
+  "10008850:Muddy Roll": {
+    "skill": "Muddy Roll",
+    "group": "control",
+    "original": true,
+    "en": [
+      "One hit at the end of the roll leaves a muddy area. Targets crossing it slow by 35% for eight seconds.",
+      "Roll along the path enemies need to cross."
+    ],
+    "zh-CN": [
+      "滚动结束时打一击并留下泥地。经过泥地的目标减速35%，持续8秒。",
+      "沿敌人会经过的路线出招。"
+    ],
+    "zh-TW": [
+      "滾動結束時打一擊並留下泥地。經過泥地的目標減速35%，維持8秒。",
+      "沿敵人會通過的路線出招。"
+    ],
+    "ja": [
+      "転がり終わりに1回攻撃して泥を残します。通った敵は8秒間35%減速します。",
+      "敵が通る進路に向かって転がります。"
+    ]
+  },
+  "10008850:Deepwater Croc King": {
+    "skill": "Deepwater Croc King",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The team gains 16% Grass Elemental Boost for 30 seconds. Nearby marked targets trigger their Withered Wood Attachment and get its duration reset. One unmarked target receives a mark.",
+      "Use the Ultimate near existing marks if you want to trigger and refresh them."
+    ],
+    "zh-CN": [
+      "全队草属性增益提高16%，持续30秒。附近已有枯木标记的目标结算标记并刷新时长，另给1个无标记目标上标记。",
+      "要触发并刷新现有标记，在标记目标附近放终极技。"
+    ],
+    "zh-TW": [
+      "全隊草屬性增益提高16%，維持30秒。附近已有枯木標記的目標結算標記並刷新時長，另給1個無標記目標上標記。",
+      "要觸發並刷新現有標記，在標記目標附近用終極技。"
+    ],
+    "ja": [
+      "チームの草属性効果が30秒間16%上がります。周囲の印が発動して時間が更新され、未付与の敵1体にも印を付けます。",
+      "既存の印を発動して更新するなら、その敵の近くで必殺技を使います。"
+    ]
+  },
+  "10008850:ATK": {
+    "skill": "ATK",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Crocobask uses Grass basic attacks at close range.",
+      "Use basic hits to follow a Grass damage plan while within reach."
+    ],
+    "zh-CN": [
+      "Crocobask 的普攻是近战草属性攻击。",
+      "与目标距离足够近时，可用普攻接草伤。"
+    ],
+    "zh-TW": [
+      "Crocobask 的普攻是近距離草屬性攻擊。",
+      "靠近目標時，可用普攻銜接草傷。"
+    ],
+    "ja": [
+      "Crocobaskの通常攻撃は近距離の草属性攻撃です。",
+      "届く距離なら通常攻撃で草ダメージを重ねます。"
+    ]
   }
 }

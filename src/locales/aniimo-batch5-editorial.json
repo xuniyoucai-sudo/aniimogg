@@ -4,19 +4,19 @@
     "notes": {
       "en": [
         "Creates Turf below the teammate. Leafy is off field and the teammate casts three skills.",
-        "Start Leafy off field while a teammate casts three skills. Move the Grass ally across the resulting Turf before placing Vitality Blooms."
+        "Start Leafy off field while a teammate casts three skills, or place Turf directly with Cyclone of Leaves. Put Vitality Blooms by the Turf if a Grass teammate needs EP and can stay in range. For a team that needs HP immediately, use Lotus Bloom."
       ],
       "zh-CN": [
         "在队友脚下生成草地。 Leafy 离场，队友施放3次技能。",
-        "让 Leafy 先离场，由队友施放3次技能。生成草地后，把草属性队友带到草地附近再放 Vitality Blooms。"
+        "让 Leafy 离场，由队友放3次技能，也可用 Cyclone of Leaves 直接布草地。草队友缺 EP 且能留在范围内时，在草地旁放 Vitality Blooms。全队急需补血时，可用 Lotus Bloom。"
       ],
       "zh-TW": [
         "在隊友腳下生成草地。 Leafy 離場，隊友施放3次技能。",
-        "讓 Leafy 先離場，由隊友施放3次技能。生成草地後，把草屬隊友帶到附近再用 Vitality Blooms。"
+        "讓 Leafy 離場，由隊友放3次技能，也可用 Cyclone of Leaves 直接鋪草地。草屬隊友缺 EP 且能留在範圍內時，在草地旁放 Vitality Blooms。全隊急需補血時，可用 Lotus Bloom。"
       ],
       "ja": [
         "味方の足元に芝生を作ります。 Leafyが控えにいる間に味方がスキルを3回使います。",
-        "Leafyを控えにして味方がスキルを3回使います。芝生ができたら草属性の味方を近くへ寄せてVitality Bloomsを置きます。"
+        "Leafyを控えにして味方がスキルを3回使うか、Cyclone of Leavesで直接芝生を作ります。草属性の味方を範囲に置けるならVitality BloomsでEPを補助します。チームのHPをすぐ戻す場合はLotus Bloomを使います。"
       ]
     },
     "comparison": [
