@@ -1,0 +1,1244 @@
+{
+  "10008905": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "Increases Helgon’s BREAK efficiency by 25% for ten seconds. Helgon must be attacked.",
+        "After a hit, use the ten-second Counter Strike window. Check whether the next target is small before counting on Wind Tackle’s push."
+      ],
+      "zh-CN": [
+        "Helgon 的击破效率提高25%，持续10秒。 Helgon 受到攻击后触发。",
+        "受击后利用10秒反击窗口。若要用 Wind Tackle 推开目标，先确认体型。"
+      ],
+      "zh-TW": [
+        "Helgon 的擊破效率提高25%，維持10秒。 Helgon 受到攻擊後觸發。",
+        "受擊後把握10秒反擊窗口。要用 Wind Tackle 推開敵人時先看體型。"
+      ],
+      "ja": [
+        "Helgonのブレイク効率が10秒間25%上昇します。 Helgonが攻撃を受けると発動します。",
+        "被弾後10秒のCounter Strikeに合わせます。Wind Tackleで押すなら敵の大きさを確かめます。"
+      ]
+    },
+    "comparison": [
+      "helgon",
+      "Helgon adds Wind Counter, so compare whether your plan needs an active guard.",
+      "Helgon 另有 Wind Counter，可按是否需要主动架势选择。",
+      "Helgon 另有 Wind Counter，可依是否需要主動架勢選擇。",
+      "HelgonにはWind Counterもあり、構えが必要な場合に比較できます。"
+    ]
+  },
+  "10008823": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "At 100 Rage, the 20 s window grants 30% skill damage and 25% REGEN rate but stops Rage gain. Build Rage with basics, spending EP or taking damage.",
+        "Use the third Fanatic Clawing hit to prepare the next Rage gain. Once Enraged, count Claw Marks before using Earthquake."
+      ],
+      "zh-CN": [
+        "怒气达100后进入20秒窗口，技能增伤30%、回能速度提高25%，期间不再攒怒气。 普攻、花 EP 或受伤可攒怒气。",
+        "用 Fanatic Clawing 第三击准备下次怒气。狂怒后先数爪印，再交 Earthquake。"
+      ],
+      "zh-TW": [
+        "怒氣達100後進入20秒時段，技能增傷30%、回能速度提高25%，期間不再攢怒氣。 普攻、花 EP 或受傷可攢怒氣。",
+        "用 Fanatic Clawing 第三擊準備下次怒氣。狂怒後先數爪印，再用 Earthquake。"
+      ],
+      "ja": [
+        "怒り100で20秒間スキルダメージが30%、回復速度が25%上がり、怒りは増えなくなります。 通常攻撃やEP消費、被ダメージで怒りをためます。",
+        "Fanatic Clawingの3段目で次の怒り獲得を準備します。強化後は爪の印を確認してEarthquakeを使います。"
+      ]
+    },
+    "comparison": [
+      "grizbo",
+      "Grizbo’s shared Rage window is the same, but review the exact form’s spenders.",
+      "Grizbo 的怒气窗口相同，消耗技能还要按形态查。",
+      "Grizbo 的怒氣窗口相同，消耗招式仍依形態核對。",
+      "Grizboと怒りの条件は同じですが、消費する技は別々に確認します。"
+    ]
+  },
+  "10008917": {
+    "guide": "controls-keyboard-controller-mobile",
+    "notes": {
+      "en": [
+        "Tunneling blocks ranged attacks while continuously spending stamina. Pound skills can still launch the caster. Enter Tunneling for ranged pressure and watch for pound attacks.",
+        "Align Earth Spikes down the line before tunneling. The BREAK bonus applies underground, where pound attacks can still interrupt you."
+      ],
+      "zh-CN": [
+        "钻地持续消耗体力并免疫远程攻击，仍会被重砸技能击飞。 可用钻地应付远程攻击，同时留意重砸。",
+        "钻地前把直线岩刺对准敌人。地下有击破收益，也仍会被重砸打断。"
+      ],
+      "zh-TW": [
+        "鑽地持續消耗體力並免疫遠程攻擊，仍可能被重砸技能擊飛。 可用鑽地應付遠程攻擊，同時留意重砸。",
+        "鑽地前把直線岩刺對準敵人。地下有擊破收益，也仍會被重砸打斷。"
+      ],
+      "ja": [
+        "潜行中はスタミナを使い続け、遠距離攻撃を無効化します。叩きつけでは打ち上げられます。 遠距離攻撃には潜行し、叩きつけには注意します。",
+        "潜る前にEarth Spikesの直線を合わせます。潜行中はブレイクが増えても、叩きつけには注意します。"
+      ]
+    },
+    "comparison": [
+      "minespine",
+      "Minespine also offers Seismic Wave when a target stays in range.",
+      "若能让敌人停在范围内，Minespine 还有 Seismic Wave。",
+      "若敵人能留在範圍內，Minespine 還有 Seismic Wave。",
+      "敵を範囲に残せるならMinespineのSeismic Waveも候補です。"
+    ]
+  },
+  "10009025": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "The beam hits enemies and restores 2% HP per second to Lightning teammates in range. Hold to sustain the beam and line it up with eligible teammates.",
+        "Hold Lightning Discharge only while Lightning allies remain in the beam. If the enemy pressures your position, retreat and reline the cast."
+      ],
+      "zh-CN": [
+        "光束伤害目标，并为范围内雷属性队友每秒回2%生命。 长按维持，并让合适的队友进入范围。",
+        "雷队友在光束内时才继续长按。被逼走位时先后撤，再重新对齐。"
+      ],
+      "zh-TW": [
+        "光束傷害目標，並替範圍內雷屬隊友每秒回復2%生命。 長按維持，讓符合條件的隊友進入範圍。",
+        "雷屬隊友在光束裡時才繼續長按。要走位時先後撤，再重新對齊。"
+      ],
+      "ja": [
+        "光線は敵を攻撃し、範囲内の雷属性の味方を毎秒2%回復します。 長押しで維持し、回復させたい味方を範囲に入れます。",
+        "雷属性の味方が光線にいる間だけ維持します。移動を迫られたら退いて狙い直します。"
+      ]
+    },
+    "comparison": [
+      "luminelle",
+      "Luminelle has a separate Healing Impact description with a self-cleanse condition.",
+      "Luminelle 的 Healing Impact 另有自净化条件。",
+      "Luminelle 的 Healing Impact 另有自我淨化條件。",
+      "LuminelleのHealing Impactには別途、自身を浄化する条件があります。"
+    ]
+  },
+  "10008952": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "The beam hits enemies and restores 2% HP per second to Lightning teammates in range. Hold to sustain the beam and line it up with eligible teammates.",
+        "Confirm allies received the originating buff before counting Arc Surge’s Lightning bonus. Use Swift Retreat to move away instead of holding the beam through pressure."
+      ],
+      "zh-CN": [
+        "光束伤害目标，并为范围内雷属性队友每秒回2%生命。 长按维持，并让合适的队友进入范围。",
+        "先确认队友吃到基础增益，再算 Arc Surge 的雷增益。被贴近时可先用 Swift Retreat 脱离。"
+      ],
+      "zh-TW": [
+        "光束傷害目標，並替範圍內雷屬隊友每秒回復2%生命。 長按維持，讓符合條件的隊友進入範圍。",
+        "先確認隊友拿到原本的增益，再算 Arc Surge 的雷增益。被貼近時可用 Swift Retreat 脫離。"
+      ],
+      "ja": [
+        "光線は敵を攻撃し、範囲内の雷属性の味方を毎秒2%回復します。 長押しで維持し、回復させたい味方を範囲に入れます。",
+        "味方が元の強化を受けたか見てからArc Surgeを数えます。接近されたら光線を維持せずSwift Retreatで離れます。"
+      ]
+    },
+    "comparison": [
+      "bulbly",
+      "Bulbly shares the beam description. Compare the listed stats and cost for each form.",
+      "Bulbly 的光束原文相同，面板与消耗按各自形态看。",
+      "Bulbly 的光束原文相同，面板及消耗依形態看。",
+      "Bulblyと光線の説明は同じです。数値と消費は別々に比べます。"
+    ]
+  },
+  "10008838": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "For 15 seconds, nearby enemies are slowed by 15% and recover EP 20% slower. In-range allies move 15% faster. Check who is inside before relying on either effect.",
+        "Use Here Comes the Bubble where allies can cross the affected space. Save Bubble Blast charges if the targets are already leaving the area."
+      ],
+      "zh-CN": [
+        "15秒内范围内敌人减速15%、回EP速度下降20%，范围内队友移速提高15%。 先看敌友是否位于作用范围。",
+        "把巨泡放在队友能经过的区域。敌人已离开时先留住 Bubble Blast 的充能。"
+      ],
+      "zh-TW": [
+        "15秒內範圍中敵人減速15%、EP回復速度降低20%，範圍內隊友移速提高15%。 先看敵我是否在範圍內。",
+        "把巨泡放在隊友能經過的地方。敵人要離開時先保留 Bubble Blast 的充能。"
+      ],
+      "ja": [
+        "範囲内の敵は15秒間、移動速度が15%、EP回復速度が20%下がります。範囲内の味方は移動速度が15%上がります。 味方と敵が範囲に入っているか確認します。",
+        "味方が通る場所で大きな泡を使います。敵が範囲を離れそうならBubble Blastの回数を残します。"
+      ]
+    },
+    "comparison": [
+      "erlath",
+      "Erlath’s Bubbles instead turns teammates’ Water casts into a resource.",
+      "Erlath 的 Bubbles 则把队友的水技能转为回能资源。",
+      "Erlath 的 Bubbles 則把隊友水技能轉成回能資源。",
+      "ErlathのBubblesは味方の水スキルを回復用の資源にします。"
+    ]
+  },
+  "10009014": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "The caster recovers four EP when casting below 20 EP. Check Energy before the cast if relying on the refund.",
+        "Check EP before choosing Charged Geyser or a low-EP cast. For a sustained opening, use the recovery period to plan casts after the initial return."
+      ],
+      "zh-CN": [
+        "低于20 EP 时施放技能可回4 EP。 需要这笔回能时，施放前先看能量。",
+        "先看 EP，再决定用 Charged Geyser 或低能量施放。即时回能后，用持续回能时段安排下一轮。"
+      ],
+      "zh-TW": [
+        "低於20 EP 時使用技能可回4 EP。 需要這筆回能時，出招前先看能量。",
+        "先看 EP，再決定用 Charged Geyser 或低能量出招。即時回能後，再利用持續回能排下一輪。"
+      ],
+      "ja": [
+        "EPが20未満で技を使うと4回復します。 回復を狙うなら使用前のEPを確認します。",
+        "EPを見てCharged Geyserか低EPでの使用を選びます。即時回復の後も継続回復に合わせて技を使えます。"
+      ]
+    },
+    "comparison": [
+      "bolty",
+      "Bolty’s discount has a critical-hit trigger, unlike the low-EP refund here.",
+      "Bolty 降耗依赖技能暴击，这里看低 EP。",
+      "Bolty 降耗靠技能暴擊，這裡看低 EP。",
+      "Boltyの軽減は会心が条件で、こちらはEPの残量を見ます。"
+    ]
+  },
+  "10008966": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "A hit grants four Thunderstorm stacks. During Overcharge, its damage counts as basic-attack damage. Land the forward attack and recast once when the target stays in reach.",
+        "Use the claw twice when targets stay in range, then check Overcharge before using Blink Strike for Lockdown."
+      ],
+      "zh-CN": [
+        "命中获得4层雷暴。超载时伤害归入普攻伤害。 对准前方目标，仍在范围内可再放一次。",
+        "目标仍在范围时可连用两次爪击，要用 Blink Strike 封锁再确认超载。"
+      ],
+      "zh-TW": [
+        "命中取得4層雷暴。超載時傷害算普攻傷害。 對準前方目標，仍在範圍內可再放一次。",
+        "目標仍在範圍內可連用兩次爪擊，要用 Blink Strike 封鎖前再確認超載。"
+      ],
+      "ja": [
+        "命中でThunderstormが4層増え、過充電中のダメージは通常攻撃扱いです。 前方に当て、対象が届くならもう一度使えます。",
+        "敵が届くなら爪撃を2回使い、Blink Strikeで封じたいときは過充電を確認します。"
+      ]
+    },
+    "comparison": [
+      "fentuft",
+      "Fentuft opens its stance after its own hit counter, so track each form’s stacks separately.",
+      "Fentuft 的姿态看自己的命中计数，两者分开记层。",
+      "Fentuft 的姿態看自己的命中計數，兩者分開記。",
+      "Fentuftは別の命中数で構えに入るため、層はフォルム別に数えます。"
+    ],
+    "acquisition": {
+      "source": "https://www.aniimo.com/newslist/detail/100312",
+      "en": [
+        "Dated Fantasy Resonance route",
+        "The November 26 notice lists Student I as the participation gate and daily Jaguaraun appearances at 04:00 during Fantasy Resonance, with a December 17 server-specific end. Check the current task and deadline in the event before planning the trip."
+      ],
+      "zh-CN": [
+        "版本限定活动路线",
+        "11月26日公告列学生 I 为活动门槛，Fantasy Resonance 期间每日04:00出现 Jaguaraun，按区服时区于12月17日截止。出发前在活动里核对当前任务和期限。"
+      ],
+      "zh-TW": [
+        "版本限定活動路線",
+        "11月26日公告列學生 I 為活動門檻，Fantasy Resonance 期間每日04:00出現 Jaguaraun，按區服時區於12月17日截止。出發前在活動裡核對目前任務和期限。"
+      ],
+      "ja": [
+        "告知されたイベント経由の入手",
+        "11月26日の告知では参加条件はStudent Iです。Fantasy Resonance中は毎日04:00にJaguaraunが出現し、地域別の時刻で12月17日に終了します。出発前にイベント内の課題と期限を確認します。"
+      ]
+    }
+  },
+  "10008895": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "The first skill costs no EP within five seconds of combat entry. The effect has a 15-second cooldown. Choose the opening skill before entering battle.",
+        "Choose the first skill before entry so the EP waiver lands on the intended cast. Apply Lightning stacks before planning Electricity Shock as a paralysis tool."
+      ],
+      "zh-CN": [
+        "开战5秒内第一招免 EP，冷却15秒。 入战前先确定要免耗施放的技能。",
+        "进战前选第一招，把免耗留给需要的技能。先叠雷，再把 Electricity Shock 作为麻痹手段。"
+      ],
+      "zh-TW": [
+        "開戰5秒內第一招免 EP，冷卻15秒。 進戰前先決定免耗招式。",
+        "進戰前選第一招，把免耗留給需要的技能。先疊雷，再用 Electricity Shock 麻痺。"
+      ],
+      "ja": [
+        "戦闘開始後5秒以内の最初の技はEPを使いません。クールダウンは15秒です。 入る前に最初の技を決めます。",
+        "戦闘前にEPなしで使いたい技を決めます。先に雷を重ねてからElectricity Shockで麻痺を狙います。"
+      ]
+    },
+    "comparison": [
+      "fenmane",
+      "Fenmane’s lightning window takes hits to build; it should be planned separately from the entry waiver.",
+      "Fenmane 要靠命中准备雷翼窗口，与入场免耗分开安排。",
+      "Fenmane 要靠命中準備雷翼窗口，與入場免耗分開安排。",
+      "Fenmaneは命中を重ねて強化するため、開戦時の効果とは分けて計画します。"
+    ]
+  },
+  "10008869": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "Returns 1.5 Energy to the ally who dealt the hit. It can trigger once per 0.5 seconds. An ally deals Wind critical damage.",
+        "Wait for a Broken or Bewildered target before casting Mesmerwave Recharge for the enhanced bonus. If immediate HP is the concern, the returning wind bomb serves a different job."
+      ],
+      "zh-CN": [
+        "打出这次攻击的队友回复1.5能量，每0.5秒最多触发一次。 队友造成风属性暴击伤害。",
+        "要提高回能增强幅度，就等击破或 Bewilder 后再用 Mesmerwave Recharge。若急需生命恢复，可改用回弹风弹。"
+      ],
+      "zh-TW": [
+        "打出這次攻擊的隊友回復1.5能量，每0.5秒最多觸發一次。 隊友造成風屬性暴擊傷害。",
+        "要加強回能，就等擊破或 Bewilder 再用 Mesmerwave Recharge。若急需補血，可改用回彈風彈。"
+      ],
+      "ja": [
+        "攻撃した味方がエナジーを1.5回復します。発動間隔は0.5秒です。 味方が風属性の会心ダメージを与えます。",
+        "強い回復速度補助を狙うならブレイクかBewilderにMesmerwave Rechargeを合わせます。HPが足りなければ戻る風弾を選びます。"
+      ]
+    },
+    "comparison": [
+      "mesmerowl",
+      "Mesmerowl shares these descriptions; use each form’s own skill values.",
+      "Mesmerowl 同样列出这些规则，数值按各自形态。",
+      "Mesmerowl 同樣列出這些規則，數值依各自形態。",
+      "Mesmerowlにも同じ説明があります。数値は別々に見ます。"
+    ]
+  },
+  "10008900": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "A 20-second mark transfers to a nearby enemy and refreshes, returning 16 Energy to its applier. Once per 15 seconds. The marked enemy must Break or be defeated during the mark.",
+        "Mark an enemy about to Break and check for another enemy near it before planning the transfer. Against a lone enemy, plan around the Dark-team recovery trait instead."
+      ],
+      "zh-CN": [
+        "标记持续20秒。转移到附近敌人时刷新，并为施加者回16点能量，每15秒最多触发一次。 标记期间，目标须被击破或击败。",
+        "给快要击破的敌人上标记，安排转移前确认附近还有敌人。单敌时可先按暗队回能特性安排。"
+      ],
+      "zh-TW": [
+        "標記維持20秒。轉移到附近敵人時刷新，並替施加者回復16點能量，每15秒最多觸發一次。 標記期間，目標須被擊破或打倒。",
+        "給快要擊破的敵人上標記，安排轉移前確認附近還有敵人。單敵時可依暗隊回能特性安排。"
+      ],
+      "ja": [
+        "印は20秒間持続し、近くの敵へ移ると時間を更新して付与者にエナジーを16戻します。再発動まで15秒かかります。 印がある敵がブレイクするか倒れることが条件です。",
+        "ブレイク直前の敵へ印を付け、移す先が近くにいるか確認します。単体では闇編成の回復特性を使います。"
+      ]
+    },
+    "comparison": [
+      "pouchwisp",
+      "Compare Coin Boost with the same named Pouchwisp skill using active form statistics.",
+      "与 Pouchwisp 比 Coin Boost 时要按在用形态的数值。",
+      "和 Pouchwisp 比 Coin Boost 時要按使用形態的數值。",
+      "PouchwispとのCoin Boost比較には実際のフォルムの数値を使います。"
+    ]
+  },
+  "10008875": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "In battle, gain one Bubble Energy every four seconds and three when a skill damages a target. Stored Bubble Energy reaches ten to enhance the next skill.",
+        "Charge Bubble Energy with skill hits first. Place the shield wave along the ally line instead of spending the enhanced cast while they are spread out."
+      ],
+      "zh-CN": [
+        "战斗中每4秒获得1点泡泡能量，技能造成伤害可获得3点。 泡泡能量攒到10点后强化下一招。",
+        "先靠技能命中攒泡泡能量。强化盾沿队友站位发出，别在队友分散时就交强化。"
+      ],
+      "zh-TW": [
+        "戰鬥中每4秒獲得1點泡泡能量，技能造成傷害時獲得3點。 累計10點後強化下一招。",
+        "先靠技能命中累積泡泡能量。沿隊友站位送出強化護盾，不用在隊友分散時就消耗。"
+      ],
+      "ja": [
+        "戦闘中は4秒ごとに1、スキルでダメージを与えると3バブルエナジーを得ます。 10たまると次のスキルが強化されます。",
+        "先にスキルを当ててエナジーをためます。味方が散っていたら強化を温存し、並んだ方向へシールドの波を飛ばします。"
+      ]
+    },
+    "comparison": [
+      "glameep",
+      "Glameep offers the same wave, so compare position and recorded metrics.",
+      "Glameep 也有这道波，比较站位与图鉴数值。",
+      "Glameep 也有這道波，可比較站位與圖鑑數值。",
+      "Glameepも同じ波を持ちます。位置と数値で比べます。"
+    ]
+  },
+  "10008893": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Jackpot clears the slots and gives ten seconds of 60% more basic attack damage while draws stop. Basic attacks draw a color until you get five of one color or a gold bubble.",
+        "Check the bubble slot colors before spending Rigged Draw. If the next window needs basic damage, account for Jackpot suspending new draws."
+      ],
+      "zh-CN": [
+        "Jackpot 清空颜色槽，暂停抽泡泡，普攻伤害提高60%，持续10秒。 普攻抽取颜色，凑满5个同色或抽到金色便触发。",
+        "交 Rigged Draw 前先看颜色槽。计划普攻窗口时，留意 Jackpot 期间暂停抽取。"
+      ],
+      "zh-TW": [
+        "Jackpot 清空顏色欄，暫停抽泡泡，普攻傷害提高60%，維持10秒。 普攻會抽顏色，集滿5個同色或抽到金色就觸發。",
+        "用 Rigged Draw 前先看顏色欄。安排普攻窗口時，留意 Jackpot 期間暫停抽取。"
+      ],
+      "ja": [
+        "Jackpotになると色スロットが空になり、抽選が止まり、通常攻撃ダメージが10秒間60%上がります。 通常攻撃で抽選し、同色5個か金色1個を出します。",
+        "Rigged Drawの前に色を見ます。通常攻撃を続けるなら、Jackpot中は新しい抽選が止まる点を考えます。"
+      ]
+    },
+    "comparison": [
+      "gachapus",
+      "Gachapus also uses color conditions. Compare the available skill kit before selecting either form.",
+      "Gachapus 也看颜色条件，选前比较实际可用技能。",
+      "Gachapus 也看顏色條件，先比可用技再選。",
+      "Gachapusも色条件を使いますが、選べる技は別々に確認します。"
+    ]
+  },
+  "10009002": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "Frenzied Assault grants 25% Water Elemental Boost for ten seconds. Damaging skills also add two Water Debuff stacks. Travel 40 m total to enter Frenzied Assault.",
+        "Use High-Speed Cut before moving if you need a shorter build-up. Check the five-stack Water threshold before the dash extension."
+      ],
+      "zh-CN": [
+        "狂袭提供25%水属性增益，持续10秒。技能造成伤害还会叠2层水减益。 累计移动40米进入狂袭。",
+        "需要缩短准备距离时先用 High-Speed Cut 再移动。要延伸冲刺前检查敌方是否有5层水减益。"
+      ],
+      "zh-TW": [
+        "狂襲提供25%水屬性增益，維持10秒。技能造成傷害也會疊2層水減益。 累計移動40公尺後進入狂襲。",
+        "要縮短準備距離就先用 High-Speed Cut 再移動。要延伸衝刺前查敵方是否有5層水減益。"
+      ],
+      "ja": [
+        "Frenzied Assaultは10秒間、水属性効果を25%上げます。スキルでダメージを与えると水デバフも2層付けます。 合計40 m移動すると発動します。",
+        "短い移動で準備するなら先にHigh-Speed Cutを使います。突進の追加効果を狙うなら敵の水デバフ5層を確認します。"
+      ]
+    },
+    "comparison": [
+      "whirlbite",
+      "Whirlbite shares the movement mechanic, but read current form’s other slots before importing a plan.",
+      "Whirlbite 也按移动触发，其余技能应分形态核对。",
+      "Whirlbite 也按移動觸發，其餘招式分開核對。",
+      "Whirlbiteにも移動条件がありますが、他の枠は個別に確認します。"
+    ]
+  },
+  "10008944": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Skills add Fire Debuff. Trick Fire Ring adds four stacks, while Fire Orb adds three. The caster permanently holds 20 stacks. Read the target’s stacks separately from the caster’s own stacks.",
+        "Use the ring’s reach to start stacking Fire on the enemy. Check the enemy’s stacks independently from the passive’s stacks on the caster."
+      ],
+      "zh-CN": [
+        "技能叠火。Trick Fire Ring 加4层，Fire Orb 加3层。施放者自身常驻20层。 敌方与自身层数要分别看。",
+        "用火环的射程先给敌人叠火。敌方层数与被动留在自己身上的层数要分开。"
+      ],
+      "zh-TW": [
+        "技能疊火。Trick Fire Ring 加4層，Fire Orb 加3層。施放者常駐20層。 敵方與施放者的層數要分開看。",
+        "用火環的射程先替敵人疊火。敵方層數和被動留在自己身上的層數分開看。"
+      ],
+      "ja": [
+        "スキルで火デバフを付けます。Trick Fire Ringは4層、Fire Orbは3層です。使用者自身は20層を常時持ちます。 敵と自分の層は別々に確認します。",
+        "火の輪が届く位置から敵に火デバフを付けます。敵と自分の層は分けます。"
+      ]
+    },
+    "comparison": [
+      "flamerion",
+      "Flamerion lists Phantom Barrage EP recovery; do not count that as a Sparki skill.",
+      "Flamerion 有 Phantom Barrage 回能，不要算给 Sparki。",
+      "Flamerion 有 Phantom Barrage 回能，不要算給 Sparki。",
+      "FlamerionにはPhantom Barrageの回復がありますが、Sparkiの技としては扱いません。"
+    ]
+  },
+  "10008890": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "Stuns for 2.5 seconds on marked targets. Hit an enemy carrying Weakness Mark.",
+        "Keep the enemy in the cone until Sonar Attack’s last hit marks it. For control, follow within the short mark window."
+      ],
+      "zh-CN": [
+        "可使标记目标眩晕2.5秒。 需要命中带弱点标记的敌人。",
+        "让敌人吃到声波末段上标记，再趁短窗口接控制。"
+      ],
+      "zh-TW": [
+        "可使標記目標暈眩2.5秒。 須命中帶弱點標記的敵人。",
+        "讓敵人吃到聲波最後一段上標記，再趁短窗口接控制。"
+      ],
+      "ja": [
+        "印のある対象を2.5秒間スタンさせます。 弱点の印が付いた敵に当てます。",
+        "ソナーの最後まで当てて印を付け、短い時間内に制御技を続けます。"
+      ]
+    },
+    "comparison": [
+      "eklue",
+      "Eklue sets a longer mark by centering a detected weakness; do not reuse that timing for this cone.",
+      "Eklue 通过居中弱点施加较长标记，不能把时长套到声波。",
+      "Eklue 靠弱點置中施加較長標記，不能把時長套給聲波。",
+      "Eklueは弱点を中央に置くと長い印が付きます。ソナーの時間とは別です。"
+    ]
+  },
+  "10008861": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Skill use builds up to four stacks lasting 15 s. Each basic consumes one for 180% extra damage. Build the stacks before the basic attack window.",
+        "Build Sword Dance with skills, then spend stacks on basics. Hold Thorny Defense for a readable hit if you need its timing bonus."
+      ],
+      "zh-CN": [
+        "技能可积至4层，持续15秒。普攻用1层追加180%伤害。 先攒层再进入普攻窗口。",
+        "用技能叠剑舞，再用普攻消耗。需要精准收益时，留 Thorny Defense 等能读清楚的攻击。"
+      ],
+      "zh-TW": [
+        "技能可累積至4層，維持15秒。普攻用1層追加180%傷害。 先攢層再進入普攻時段。",
+        "用技能疊劍舞，再用普攻消耗。需要時機收益時，把 Thorny Defense 留給能看清的攻擊。"
+      ],
+      "ja": [
+        "技で最大4層、15秒間ためます。通常攻撃は1層使って180%の追加ダメージを与えます。 通常攻撃を続ける前に層をためます。",
+        "技でSword Danceをため、通常攻撃で使います。タイミングを狙うなら予測しやすい攻撃にThorny Defenseを合わせます。"
+      ]
+    },
+    "comparison": [
+      "thornblade",
+      "Thornblade uses a related sword stack and offers its own list of follow-ups.",
+      "Thornblade 也有剑舞叠层，追击技能按自己图鉴。",
+      "Thornblade 也有劍舞疊層，後續技依自家圖鑑。",
+      "Thornbladeにも剣の層があります。追撃技は個別に確認します。"
+    ]
+  },
+  "10008914": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "The fragrance damages enemies and heals the team for 5% of the caster’s max HP. The heal doubles when only one target is in range. Count targets in the cast area before expecting the larger heal.",
+        "If the team needs a bigger heal, aim Withering Bloom at one enemy. If you need Dark resistance reduction instead, choose an action that deals damage first."
+      ],
+      "zh-CN": [
+        "香气伤敌，给全队回复施放者生命上限的5%。范围内只有一个目标时治疗翻倍。 先数范围内目标，再估计治疗。",
+        "团队需要更大治疗时，让花香只覆盖一个敌人。需要降暗抗时，先选能打出伤害的动作。"
+      ],
+      "zh-TW": [
+        "香氣傷敵，讓全隊回復施放者生命上限的5%。範圍內只有一個目標時治療翻倍。 先確認範圍內幾個目標，再估計治療。",
+        "團隊需要更多治療時，讓花香只蓋一個敵人。要降暗抗則先用能造成傷害的動作。"
+      ],
+      "ja": [
+        "香りで敵を攻撃し、チームを使用者の最大HPの5%分回復します。範囲内の対象が1体だけなら回復量が倍です。 回復量を判断する前に、範囲の対象を数えます。",
+        "回復を増やすなら香りに入る敵を1体にします。闇耐性を下げたいなら先にダメージを与えます。"
+      ]
+    },
+    "comparison": [
+      "fragrancier",
+      "Fragrancier’s counterpart has the same one-target healing condition.",
+      "Fragrancier 对应技能也看单目标治疗条件。",
+      "Fragrancier 的對應技也看單目標治療條件。",
+      "Fragrancierの回復にも同じ単体条件があります。"
+    ]
+  },
+  "10008829": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "The next basic goes straight to its last hit and raises its Might from 4 to 25. Use a skill, then start a basic within ten seconds.",
+        "Mark the target with Pinecone Bomb before using Heavy Tail Strike for control. Put a basic attack within ten seconds of a skill to use Raging Fire."
+      ],
+      "zh-CN": [
+        "下次普攻直接打末段，威能从4提高到25。 先放技能，随后10秒内打普攻。",
+        "先用松果炸弹上印，再用重击控场。出技能后10秒内接普攻触发 Raging Fire。"
+      ],
+      "zh-TW": [
+        "下次普攻直接打末段，威能從4提高到25。 先用技能，10秒內接普攻。",
+        "先以松果炸彈上印，再用重擊控場。出技能後10秒內接普攻用 Raging Fire。"
+      ],
+      "ja": [
+        "次の通常攻撃が最終段から始まり、Mightが4から25になります。 スキルを使い、10秒以内に通常攻撃を出します。",
+        "松ぼっくりで印を付けてから強い一撃で制御します。技の後10秒以内に通常攻撃を入れます。"
+      ]
+    },
+    "comparison": [
+      "squashel",
+      "Squashel offers an additional marked-target route through Blazing Fist Barrage.",
+      "Squashel 另有 Blazing Fist Barrage 的标记消耗路线。",
+      "Squashel 另有 Blazing Fist Barrage 的標記消耗路線。",
+      "SquashelにはBlazing Fist Barrageで印を使う手もあります。"
+    ]
+  },
+  "10009023": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "Panpanta gains 30% BREAK efficiency for 15 seconds. The effect has a 20-second cooldown. Enter combat with an opposite-sex Susuta family member in the party.",
+        "Check for the opposite-sex family member before battle if you need the opening BREAK boost. Use Water Cannon to place a puddle for a later water interaction."
+      ],
+      "zh-CN": [
+        "Panpanta 的击破效率提高30%，持续15秒，冷却20秒。 进入战斗时，队伍内要有异性的 Susuta 家族成员。",
+        "想要开场击破加成，入战前先确认异性家族成员。用 Water Cannon 留水洼，供后续水域互动。"
+      ],
+      "zh-TW": [
+        "Panpanta 的擊破效率提高30%，維持15秒，冷卻20秒。 進入戰鬥時，隊伍內須有異性的 Susuta 家族成員。",
+        "想要開場擊破加成，進戰前確認異性家族成員。用 Water Cannon 留水窪，供後續水域互動。"
+      ],
+      "ja": [
+        "Panpantaのブレイク効率が15秒間30%上がります。クールダウンは20秒です。 パーティーに性別の異なるSusuta系統の仲間がいる状態で戦闘に入ります。",
+        "開戦時のブレイク強化には性別が異なる同系統の味方を確認します。Water Cannonで後続用の水たまりを作ります。"
+      ]
+    },
+    "comparison": [
+      "panpanta",
+      "Panpanta has additional water actions, so compare the actual slots before choosing it.",
+      "Panpanta 还有其他水系招式，比较实际技能位再选。",
+      "Panpanta 還有其他水系技能，先比實際技能欄。",
+      "Panpantaには別の水技があります。実際の技枠で比べます。"
+    ]
+  },
+  "10008814": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "Panpanta gains 30% BREAK efficiency for 15 seconds. The effect has a 20-second cooldown. Enter combat with an opposite-sex Susuta family member in the party.",
+        "When planning Water Dash knockback, avoid pushing the target away from the puddle you want to use. Check the Appeal cooldown before expecting another entry bonus."
+      ],
+      "zh-CN": [
+        "Panpanta 的击破效率提高30%，持续15秒，冷却20秒。 进入战斗时，队伍内要有异性的 Susuta 家族成员。",
+        "用 Water Dash 击退时，别把目标推离要用的水洼。想再次享受入场加成先看 Appeal 冷却。"
+      ],
+      "zh-TW": [
+        "Panpanta 的擊破效率提高30%，維持15秒，冷卻20秒。 進入戰鬥時，隊伍內須有異性的 Susuta 家族成員。",
+        "用 Water Dash 擊退時，別把敵人推離想用的水窪。想再次拿入場加成先查 Appeal 冷卻。"
+      ],
+      "ja": [
+        "Panpantaのブレイク効率が15秒間30%上がります。クールダウンは20秒です。 パーティーに性別の異なるSusuta系統の仲間がいる状態で戦闘に入ります。",
+        "Water Dashで水たまりから敵を押し出さないようにします。開戦時の効果をもう一度使うなら再発動間隔を確認します。"
+      ]
+    },
+    "comparison": [
+      "susuta",
+      "Susuta has the same family check, while the panel is specific to each form.",
+      "Susuta 家族检查相同，面板是各自的。",
+      "Susuta 家族檢查相同，面板分開看。",
+      "Susutaも同じ編成条件ですが、数値は別のフォルムです。"
+    ]
+  },
+  "10009039": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Water damage rises 20% for ten seconds in the qualifying condition. Use water terrain or absorb water. Check the form because the bonus can differ.",
+        "Take water terrain for the short Tidal Heart window. Use Torrent Slam when the impact can cover the puddles, rather than merely throwing toward water."
+      ],
+      "zh-CN": [
+        "符合条件时水伤提高20%，持续10秒。 站水域或吸收水。不同形态的加成要分别核对。",
+        "用水域获得短时 Tidal Heart，再让 Torrent Slam 的命中区覆盖水洼，光朝水扔不够。"
+      ],
+      "zh-TW": [
+        "符合條件時水傷提高20%，維持10秒。 站在水域或吸收水。不同形態的加成請分別核對。",
+        "在水域開短時 Tidal Heart，Torrent Slam 要讓命中區涵蓋水窪。"
+      ],
+      "ja": [
+        "条件を満たすと水ダメージが10秒間20%上がります。 水地形にいるか水を吸収します。効果はフォルム別に確認します。",
+        "水地形で短いTidal Heartを使い、Torrent Slamの命中範囲に水たまりを入れます。"
+      ]
+    },
+    "comparison": [
+      "sherro",
+      "Sherro has a different 25% Water boost window. Use the exact description for each form.",
+      "Sherro 的加成是不同的25%水属窗口，按各自图鉴。",
+      "Sherro 有不同的25%水屬窗口，依實際形態。",
+      "Sherroの25%強化は別の持続時間です。フォルム別に確認します。"
+    ]
+  },
+  "10009042": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Water damage rises 20% for ten seconds in the qualifying condition. Use water terrain or absorb water. Check the form because the bonus can differ.",
+        "End Hydro Roll where a puddle will be useful, then aim the shell hit over it. The stamina return has a three-second interval."
+      ],
+      "zh-CN": [
+        "符合条件时水伤提高20%，持续10秒。 站水域或吸收水。不同形态的加成要分别核对。",
+        "让 Hydro Roll 结束在适合留水洼的地方，再把龟壳砸过去。体力恢复间隔3秒。"
+      ],
+      "zh-TW": [
+        "符合條件時水傷提高20%，維持10秒。 站在水域或吸收水。不同形態的加成請分別核對。",
+        "讓 Hydro Roll 結束在適合留水窪的位置，再把龜殼砸過去。體力回復間隔3秒。"
+      ],
+      "ja": [
+        "条件を満たすと水ダメージが10秒間20%上がります。 水地形にいるか水を吸収します。効果はフォルム別に確認します。",
+        "水たまりを置きたい位置で回転を終え、そこへ甲羅を投げます。スタミナ回復には3秒の間隔があります。"
+      ]
+    },
+    "comparison": [
+      "shelly",
+      "Shelly shares these two skills; compare its habitat and attributes before planning a slot.",
+      "Shelly 也有这两招，选队前比较各自栖息地和属性。",
+      "Shelly 也有這兩招，選隊前比各自棲息地和屬性。",
+      "Shellyにも両方の技があります。生息地と数値を比較します。"
+    ]
+  },
+  "10008990": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Applies one Fire Debuff stack to nearby targets every two seconds for ten seconds. Enter Pyro Charge after spending 50 EP in total.",
+        "Spend EP to prepare Pyro Charge. In a Fire team, let allies use the accumulated stacks before clearing them with Fiery Punch."
+      ],
+      "zh-CN": [
+        "在10秒内，每2秒对附近目标施加1层火减益。 累计消耗50点 EP 后进入蓄火状态。",
+        "先花 EP 准备蓄火。火队里等队友用完已有火层，再用 Fiery Punch 清空。"
+      ],
+      "zh-TW": [
+        "在10秒內，每2秒對附近目標施加1層火減益。 累計消耗50點 EP 後進入蓄火狀態。",
+        "先花 EP 準備蓄火。火隊裡等隊友用完已有火層，再以 Fiery Punch 清空。"
+      ],
+      "ja": [
+        "10秒間、周囲の対象に2秒ごとに火属性の弱体を1スタック付与します。 EPを合計50消費するとPyro Chargeが発動します。",
+        "EPを使って蓄火を準備し、味方が層を使ってからFiery Punchで消します。"
+      ]
+    },
+    "comparison": [
+      "magmarex",
+      "Magmarex’s Lava Punch also clears all stacks, so avoid planning two full-stack hits together.",
+      "Magmarex 的 Lava Punch 也会全清，难以同时打出两次满层收益。",
+      "Magmarex 的 Lava Punch 也會全清，不能同時計入兩次滿層收益。",
+      "MagmarexのLava Punchも全層を消すので、両方に同じ層を計上しません。"
+    ]
+  },
+  "10008807": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "Each hit lowers Earth resistance by 2% for 20 seconds, stacking up to ten times. Hit with a skill or Ultimate.",
+        "Stack Earth resistance reduction with hits, then place smoke across an enemy aim line when the team needs cover. Move to a clear line before throwing the mud ball."
+      ],
+      "zh-CN": [
+        "每次命中降2%岩抗，持续20秒，至多10层。 用技能或终极技命中。",
+        "先用命中叠岩抗减益。需要遮挡时把烟丢在瞄准线上，自己换到清晰角度再扔泥球。"
+      ],
+      "zh-TW": [
+        "每次命中降2%岩抗，維持20秒，最多10層。 用技能或終極技命中。",
+        "先靠命中疊岩抗減益。要遮擋時把煙放在瞄準線上，自己換到清楚角度再扔泥球。"
+      ],
+      "ja": [
+        "命中ごとに岩耐性が20秒間2%下がります。最大10層です。 スキルか必殺技を当てます。",
+        "命中で岩耐性を落とし、必要なら相手の狙いを煙で遮ります。泥球は見える位置に移ってから投げます。"
+      ]
+    },
+    "comparison": [
+      "bailite",
+      "Bailite shares the resist reduction and smoke; its cannon is a separate option.",
+      "Bailite 降抗和烟幕相同，炮击是另一个选项。",
+      "Bailite 降抗和煙幕相同，砲擊是另一項選擇。",
+      "Bailiteも耐性低下と煙幕を持ち、砲撃は別の選択肢です。"
+    ]
+  },
+  "10009015": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "Coraliz gains four EP per Earth Aniimo on the team. The trigger has a 15-second cooldown. Count Earth teammates when entering battle.",
+        "Count Earth teammates before entry for the EP refund. Put Coral Thicket where the enemy stays, and use Quicksand Trap if a brief stun matters more than repeated stacks."
+      ],
+      "zh-CN": [
+        "阵中每有一个岩属性伊莫，Coraliz 回4点 EP，冷却15秒。 进战时按队伍岩属性数量计。",
+        "入场前数岩属性队友判断回能。珊瑚放在敌人会停留处；短控比叠层重要就用流沙。"
+      ],
+      "zh-TW": [
+        "隊伍每有一個岩屬伊莫，Coraliz 回4點 EP，冷卻15秒。 進戰時按隊伍中的岩屬數量計。",
+        "進戰前數岩屬隊友來看回能。珊瑚放在敵人會停留處；短控較重要就用流沙。"
+      ],
+      "ja": [
+        "編成の岩属性Aniimo1体につきEPが4回復し、クールダウンは15秒です。 戦闘に入るときに岩属性の数を確認します。",
+        "開戦前に岩属性の味方を数えます。敵が留まる位置にサンゴを置き、短い拘束を優先するなら流砂を使います。"
+      ]
+    },
+    "comparison": [
+      "coraliz",
+      "Coraliz offers a separate mark payout for Earth hits.",
+      "Coraliz 另有按岩伤结算的标记。",
+      "Coraliz 另有依岩傷結算的標記。",
+      "Coralizには岩の命中に応じて精算する印もあります。"
+    ]
+  },
+  "10008881": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "One Sweet Blob appears and gives 5.6 Energy on pickup. At most once every eight seconds. A party member applies Ice Debuff, then the blob must be collected.",
+        "Tackle to put five Ice stacks on the target, then collect the Sweet Blobs before spending on the follow-up. If collecting safely is impossible, use current Energy for the plan."
+      ],
+      "zh-CN": [
+        "生成1个甜团，拾取回5.6能量。每8秒最多触发一次。 队友施加冰减益后，要拾取甜团才回能。",
+        "冲撞先叠5层冰，再拾甜团供后续消耗。没法安全拾取就按现有能量规划。"
+      ],
+      "zh-TW": [
+        "生成1個甜團，拾取可回5.6能量。每8秒最多觸發一次。 隊友施加冰減益後，須撿到甜團才回能。",
+        "衝撞先疊5層冰，再撿甜團供後續消耗。不能安全拾取時就按目前能量規劃。"
+      ],
+      "ja": [
+        "甘いしずくを1個落とし、拾うとエナジーが5.6回復します。発動間隔は8秒です。 味方が氷デバフを付けた後、しずくを拾います。",
+        "突進で氷を5層付けてから拾い、次の技のエナジーに使います。拾えないなら手持ちだけで組みます。"
+      ]
+    },
+    "comparison": [
+      "sugarslime",
+      "Sugarslime shares the recovery rule, but check the form’s remaining attacks.",
+      "Sugarslime 回能规则相同，其他技能要分开看。",
+      "Sugarslime 回能規則相同，其他招式要分開看。",
+      "Sugarslimeも同じ回復手段があり、残りの技は別々に確認します。"
+    ]
+  },
+  "10008886": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "The target loses 17% Grass resistance for ten seconds. Damage the target with a skill or Ultimate.",
+        "Apply the bite mark and focus five Grass damage events on the same target. Use Spring Renewal separately when deployed allies need protection."
+      ],
+      "zh-CN": [
+        "目标草抗降低17%，持续10秒。 技能或终极技须造成伤害。",
+        "用咬击上标，草伤集中在同一目标打5次。出场队友要保护时另用 Spring Renewal。"
+      ],
+      "zh-TW": [
+        "目標草抗降低17%，維持10秒。 技能或終極技須造成傷害。",
+        "用咬擊上標，草傷集中在同一目標打5次。上場隊友要保護時另用 Spring Renewal。"
+      ],
+      "ja": [
+        "対象の草耐性を10秒間17%下げます。 スキルか必殺技でダメージを与えます。",
+        "咬撃で印を付け、同じ敵に草ダメージを5回当てます。展開中の味方を守るならSpring Renewalを使います。"
+      ]
+    },
+    "comparison": [
+      "crocobask",
+      "Crocobask has the same marked-target rules and an additional Ultimate option.",
+      "Crocobask 标记规则相同，另有终极技选项。",
+      "Crocobask 標記規則相同，另有終極技選項。",
+      "Crocobaskは同じ印に加えて必殺技も選べます。"
+    ]
+  },
+  "10008889": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "Each pickup restores four Energy. Four pickups start eight seconds of 70% extra BREAK damage, with ten extra Energy per skill and no new Honeydew from hits. Land skill hits and collect the drops with Buffby.",
+        "Do not pick up the fourth Honeydew before a long wait. Check the eight-second window and ten extra Energy per skill before committing."
+      ],
+      "zh-CN": [
+        "每次拾取回4能量。拾取4个后8秒内击破伤害提高70%，每个技能多耗10能量，命中停止掉落。 用技能命中并让 Buffby 自己拾取。",
+        "等很久才开窗口就先别拾第4个蜜露。交技能前确认8秒窗口和每招多耗10能量。"
+      ],
+      "zh-TW": [
+        "每次拾取回4能量。撿到4個後8秒內擊破傷害提高70%，每招多耗10能量，命中暫停掉落。 用技能命中，再讓 Buffby 自己拾取。",
+        "要等很久才開窗口時，先別撿第4個蜜露。出招前確認8秒窗口及每招多耗10能量。"
+      ],
+      "ja": [
+        "拾うたびにエナジーが4回復します。4個で8秒間ブレイクダメージが70%増え、技の消費が10増えて命中での追加生成が止まります。 スキルを当て、Buffby自身が落ちた品を拾います。",
+        "待ち時間が長いなら4個目を拾わず、8秒間と追加消費10を確認します。"
+      ]
+    },
+    "comparison": [
+      "buffby",
+      "Buffby has the same pickup rules and its own guarded stance option.",
+      "Buffby 拾取规则相同，还有自己的架势选择。",
+      "Buffby 拾取規則相同，另有架勢選擇。",
+      "Buffbyは同じ拾得条件を持ち、別の構えも選べます。"
+    ]
+  },
+  "10008953": {
+    "guide": "controls-keyboard-controller-mobile",
+    "notes": {
+      "en": [
+        "Six Strike Points grant six seconds of enhanced skills without charging. First skill hits in that window add two Ice stacks. A skill’s first hit gives one point, or two after charging.",
+        "Charge when extending punch reach matters. Once Knuckle Burst starts, use the enhancement window and plan the third punch’s forward movement."
+      ],
+      "zh-CN": [
+        "6点打击点数开启6秒免蓄力强化，期间技能首击加2层冰减益。 技能首击给1点，蓄力后的首击给2点。",
+        "需要更远拳程时先蓄力。爆发开启后用强化窗口，并预判第三拳向前冲的位置。"
+      ],
+      "zh-TW": [
+        "6點打擊點數可開啟6秒免蓄力強化，期間技能首擊加2層冰減益。 技能首擊給1點，蓄力後首擊給2點。",
+        "需要較遠拳程時先蓄力。爆發開啟後用強化窗口，預判第三拳往前移的位置。"
+      ],
+      "ja": [
+        "打撃ポイント6で6秒間チャージ不要になり、技の初撃で氷デバフを2層付けます。 技の最初の命中で1ポイント、チャージ後は2ポイント得ます。",
+        "パンチを遠くへ届かせたいなら溜めます。強化中はその時間を使い、3段目の前進先を確かめます。"
+      ]
+    },
+    "comparison": [
+      "jabster",
+      "Jabster shares the six-point trigger and lists additional punch variants.",
+      "Jabster 共享6点触发，还有其他拳击变体。",
+      "Jabster 共享6點觸發，另有其他拳擊種類。",
+      "Jabsterも6ポイントで発動し、別のパンチを持ちます。"
+    ]
+  },
+  "10008864": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "Tunneling blocks ranged attacks while continuously spending stamina. Pound skills can still launch the caster. Enter Tunneling for ranged pressure and watch for pound attacks.",
+        "Tunnel before the Earth BREAK hit if the enemy uses ranged attacks. Avoid staying underground through a pound attack, and use the spike line to reach targets ahead."
+      ],
+      "zh-CN": [
+        "钻地持续消耗体力并免疫远程攻击，仍会被重砸技能击飞。 可用钻地应付远程攻击，同时留意重砸。",
+        "敌人以远程为主时，可先钻地再打岩系击破。遇重砸不要一直潜地，前方目标可用直线岩刺处理。"
+      ],
+      "zh-TW": [
+        "鑽地持續消耗體力並免疫遠程攻擊，仍可能被重砸技能擊飛。 可用鑽地應付遠程攻擊，同時留意重砸。",
+        "對手以遠程為主時，可先鑽地再打岩系擊破。遇重砸就別一直潛地，前方目標可用直線岩刺。"
+      ],
+      "ja": [
+        "潜行中はスタミナを使い続け、遠距離攻撃を無効化します。叩きつけでは打ち上げられます。 遠距離攻撃には潜行し、叩きつけには注意します。",
+        "敵が遠距離主体なら潜行してから岩のブレイク技を使います。叩きつけには潜り続けず、前方へは石のトゲを使います。"
+      ]
+    },
+    "comparison": [
+      "pebbling",
+      "Pebbling lists the same qualifying underground trait; compare form statistics.",
+      "Pebbling 列同一钻地条件，可对照各自面板。",
+      "Pebbling 列有同一鑽地條件，面板另比。",
+      "Pebblingにも同じ潜行条件があり、数値は個別に比べます。"
+    ]
+  },
+  "10008831": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "In battle, gain one Bubble Energy every four seconds and three when a skill damages a target. Stored Bubble Energy reaches ten to enhance the next skill.",
+        "Confirm which direction allies will move before spending the enhanced wave. Use shield siphoning when there are shielded targets along the path."
+      ],
+      "zh-CN": [
+        "战斗中每4秒获得1点泡泡能量，技能造成伤害可获得3点。 泡泡能量攒到10点后强化下一招。",
+        "耗掉满能强化前，先看队友移动方向。路径上有带盾目标时再考虑吸盾。"
+      ],
+      "zh-TW": [
+        "戰鬥中每4秒獲得1點泡泡能量，技能造成傷害時獲得3點。 累計10點後強化下一招。",
+        "消耗滿能強化前，先看隊友移動方向。路徑上有帶盾目標時再考慮吸盾。"
+      ],
+      "ja": [
+        "戦闘中は4秒ごとに1、スキルでダメージを与えると3バブルエナジーを得ます。 10たまると次のスキルが強化されます。",
+        "強化を使う前に味方の移動方向を見ます。進路にシールド持ちがいる場合は吸収も候補です。"
+      ]
+    },
+    "comparison": [
+      "glameep",
+      "The basic form has the same listed wave and siphon. Use each form’s source and metrics.",
+      "基础形态也列有这两招，来源与数值分别核对。",
+      "基礎形態也列有這兩招，來源與數值分開核對。",
+      "基本フォルムにも同じ技があります。出典と数値はそれぞれ確認します。"
+    ]
+  },
+  "10008920": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "Can deal 85% extra damage by consuming Ice Debuff. The damage bonus spends ten Ice Debuff stacks.",
+        "Use Ice Strikes to build stacks when follow-up needs Ice. Choose Night Slash if a short silence is the immediate goal. Read the remaining Ice stacks before using Frost Tail Strike."
+      ],
+      "zh-CN": [
+        "消耗冰减益可额外造成85%伤害。 增伤会消耗十层冰减益。",
+        "要为后续叠冰用 Ice Strikes，急需短沉默用 Night Slash。放尾击前先查剩余冰层。"
+      ],
+      "zh-TW": [
+        "消耗冰減益可額外造成85%傷害。 增傷會消耗十層冰減益。",
+        "要為後續疊冰用 Ice Strikes，急需短沉默用 Night Slash。尾擊前先查剩餘冰層。"
+      ],
+      "ja": [
+        "氷デバフを消費するとダメージが85%増えます。 追加効果には氷デバフ10スタックを消費します。",
+        "氷をためるならIce Strikes、短く沈黙させたいならNight Slashを使います。尾の技の前に氷の残りを確認します。"
+      ]
+    },
+    "comparison": [
+      "glynsera",
+      "Compare with basic Glynsera slot by slot; one shared name does not settle the loadout.",
+      "与基础形态逐个技能位核对，同名不代表配置相同。",
+      "和基礎形態逐個技欄核對，同名也要查配置。",
+      "基本フォルムとは技枠ごとに比べます。同名でも構成は個別に確認します。"
+    ]
+  },
+  "10009036": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "Deals 400% extra damage to shields. The extra damage applies when hitting a shield.",
+        "Check the enemy’s shield before selecting Darkwheel Slash. Reserve the full Overload Energy window for the intended cast instead of spending it while repositioning."
+      ],
+      "zh-CN": [
+        "对护盾造成额外400%伤害。 额外伤害须命中护盾。",
+        "选 Darkwheel Slash 前先看敌盾。重站位时留住满超负荷能量，把强化给预定技能。"
+      ],
+      "zh-TW": [
+        "對護盾造成額外400%傷害。 額外傷害須打中護盾。",
+        "選 Darkwheel Slash 前先看敵方護盾。換站位時留住滿超負荷能量，把強化給預定技能。"
+      ],
+      "ja": [
+        "シールドに追加400%のダメージを与えます。 追加分はシールドに当てた場合に適用されます。",
+        "Darkwheel Slashの前に敵のシールドを確認します。移動中は満タンの強化を温存し、使う技を決めます。"
+      ]
+    },
+    "comparison": [
+      "waleetle",
+      "The basic Waleetle page is the appropriate source for its own equipped costs.",
+      "基础 Waleetle 的消耗以它自己的形态页为准。",
+      "基礎 Waleetle 的消耗另看自己的形態頁。",
+      "基本Waleetleの消費は基本フォルムのページで確認します。"
+    ]
+  },
+  "10008897": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "The next basic gains 65% more damage and BREAK. Store up to two boosts. Combat entry can grant a free Ultimate, refreshing every 120 seconds. Use a skill or Ultimate for one boost stack.",
+        "Hold a basic attack for a Turbo Boost stack after casting, and avoid wasting the two-stack capacity. During Jet Flight, check time and hits taken before planning a long sequence."
+      ],
+      "zh-CN": [
+        "下次普攻的伤害和击破提高65%，最多存2层。进入战斗可获得免耗终极技，每120秒刷新。 施放技能或终极技可获得1层。",
+        "出技能后留一发普攻用 Turbo Boost，别让两层上限白白溢出。飞行时看时间和被命中数再计划长连段。"
+      ],
+      "zh-TW": [
+        "下次普攻的傷害和擊破提高65%，最多存2層。進入戰鬥可獲得免耗終極技，每120秒重置。 使用技能或終極技可獲得1層。",
+        "出技能後留一發普攻用 Turbo Boost，別讓兩層上限白白溢出。飛行時看時間和受擊次數再排長連段。"
+      ],
+      "ja": [
+        "次の通常攻撃のダメージとブレイク効果が65%上がります。最大2層です。戦闘に入ると120秒ごとに無料の必殺技を得られます。 スキルか必殺技を使うと1層得ます。",
+        "技の後に通常攻撃を入れ、2層からあふれないようにします。飛行中は時間と被弾数を確認します。"
+      ]
+    },
+    "comparison": [
+      "jeburst",
+      "Compare the exact same named flow on the basic page without inferring a form advantage.",
+      "比较基础页同名机制时，不能据此判断哪形态更强。",
+      "比較基礎頁同名機制時，不能據此判斷哪個形態較強。",
+      "基本フォルムの同名効果も比較できますが、優劣はここからは判断できません。"
+    ]
+  },
+  "10008912": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "The next skill is enhanced and its damage counts as basic-attack damage. Use eight basic attacks in combat before choosing a skill to spend Full Energy on.",
+        "After eight basics, inspect Full Energy before choosing the flame ray or the spirit ricochet. The former adds Might and the latter adds bounces."
+      ],
+      "zh-CN": [
+        "下一招得到强化，伤害计为普攻伤害。 战斗中用8次普攻，再选择消耗满能的技能。",
+        "打8次普攻后查满能，再按需要选火光束或弹射灵体，前者加威能，后者加弹射。"
+      ],
+      "zh-TW": [
+        "下一招受到強化，傷害計為普攻傷害。 戰鬥中用8次普攻，再選擇消耗滿能的技能。",
+        "打8次普攻後查滿能，再按需要選火光束或彈射靈體，前者加威能、後者加彈射。"
+      ],
+      "ja": [
+        "次の技が強化され、ダメージは通常攻撃扱いです。 戦闘中に通常攻撃を8回使ってから、強化する技を選びます。",
+        "通常攻撃8回の後に満タンを確認し、威力を上げたいなら火の光線、跳ね返りが必要ならスピリットを選びます。"
+      ]
+    },
+    "comparison": [
+      "inferlupa",
+      "The basic form shares the trigger, so check the skills available on the selected form.",
+      "基础形态也有此门槛，选招按目标形态。",
+      "基礎形態也有這個門檻，選招按實際形態。",
+      "基本フォルムも同じ条件です。使える技は選択したフォルムで確認します。"
+    ]
+  },
+  "10008855": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "The caster deals 30% extra damage against targets beyond the Fire stack threshold. The target must have more than five Fire Debuff stacks.",
+        "Apply Fire with breath, then check the more-than-five threshold before claw spending. A dive charge exits flight, so plan the follow-up on the ground."
+      ],
+      "zh-CN": [
+        "对符合火层数的目标额外造成30%伤害。 目标火减益须超过5层。",
+        "先喷火叠层，爪击消耗前确认火层是否超过5。俯冲会结束飞行，后续按地面站位安排。"
+      ],
+      "zh-TW": [
+        "對火層數達標的目標額外造成30%傷害。 目標火減益必須超過5層。",
+        "先用吐息疊火，爪擊消耗前確認火層是否超過5。俯衝會結束飛行，後續按地面站位排。"
+      ],
+      "ja": [
+        "火デバフのしきい値を超えた敵へのダメージが30%増えます。 対象に火デバフが5層より多く必要です。",
+        "息で火をため、爪で使う前に5層を超えるか確認します。急降下で飛行が終わるので次は地上で考えます。"
+      ]
+    },
+    "comparison": [
+      "infergon",
+      "Compare the basic Infergon claw values without treating Omega data as this form’s acquisition path.",
+      "对比基础 Infergon 的爪击数值，不把 Omega 资料当成本形态获取。",
+      "比基礎 Infergon 爪擊數值時，不把 Omega 資料當成本形態取得。",
+      "基本Infergonの爪も比較できますが、Omegaの資料はこのフォルムの入手方法ではありません。"
+    ]
+  },
+  "10008867": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "A 20-second mark transfers to a nearby enemy and refreshes, returning 16 Energy to its applier. Once per 15 seconds. The marked enemy must Break or be defeated during the mark.",
+        "Set a mark before the Break or defeat rather than after it. Check another target is nearby, then watch whether Golden Patronage switches the marked target after a team hit."
+      ],
+      "zh-CN": [
+        "标记持续20秒。转移到附近敌人时刷新，并为施加者回16点能量，每15秒最多触发一次。 标记期间，目标须被击破或击败。",
+        "在击破或击败之前上标记，先确认附近有另一敌人。用 Golden Patronage 时看队伍攻击目标会否变更标记。"
+      ],
+      "zh-TW": [
+        "標記維持20秒。轉移到附近敵人時刷新，並替施加者回復16點能量，每15秒最多觸發一次。 標記期間，目標須被擊破或打倒。",
+        "在擊破或打倒之前上標記，確認附近還有敵人。用 Golden Patronage 時看隊伍攻擊目標會不會改變標記。"
+      ],
+      "ja": [
+        "印は20秒間持続し、近くの敵へ移ると時間を更新して付与者にエナジーを16戻します。再発動まで15秒かかります。 印がある敵がブレイクするか倒れることが条件です。",
+        "ブレイクや撃破の前に印を付け、近くに次の敵がいるか見ます。Golden Patronage中は味方の攻撃先と印を確認します。"
+      ]
+    },
+    "comparison": [
+      "pouchwisp",
+      "Use the basic page for its own source and numeric comparisons.",
+      "基础页用来核对基础形态来源和数值。",
+      "基礎頁用來核對基礎形態的來源和數值。",
+      "基本フォルムの数値は基本ページで確認します。"
+    ]
+  },
+  "10008936": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "The domain damages enemies within range for up to 20 seconds, with at least 0.5 seconds between triggers. Switch to a Wind Aniimo and cast a skill while the domain is active.",
+        "Place the domain before switching to a Wind ally who is ready to cast. If the team’s other elements need healing, verify the recipient condition before relying on Queen’s Blessing."
+      ],
+      "zh-CN": [
+        "领域持续20秒，触发时对范围内敌人造成伤害，触发间隔至少0.5秒。 开领域后切到风属性伊莫并施放技能。",
+        "先开领域，再切可出招的风队友。其他属性队友掉血时，先查 Queen’s Blessing 的适用对象。"
+      ],
+      "zh-TW": [
+        "領域維持20秒，觸發時傷害範圍內敵人，間隔至少0.5秒。 開領域後切換風屬性伊莫並使用技能。",
+        "先開領域，再切到能出招的風屬隊友。其他屬性隊友掉血時，先查 Queen’s Blessing 的對象。"
+      ],
+      "ja": [
+        "領域は20秒間続き、発動時に範囲内の敵を攻撃します。間隔は最短0.5秒です。 領域中に風属性のAniimoへ交代してスキルを使います。",
+        "領域を出してから風属性の味方に交代し、技を使います。他属性の回復が必要ならQueen’s Blessingの対象を確かめます。"
+      ]
+    },
+    "comparison": [
+      "royalby",
+      "The basic form’s domain text matches; keep source records distinct.",
+      "基础形态领域原文相同，记录仍分开。",
+      "基礎形態領域原文相同，資料仍分開。",
+      "基本フォルムの領域説明も同じですが、出典は個別です。"
+    ]
+  },
+  "10008830": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "The enhanced next basic deals 45 Might to the locked target and restores 3% of the caster’s missing HP. A critical hit adds one Shadow stack. Reach eight to enhance the next basic.",
+        "Use the second Shadow Avatar hit if you need a quick Shadow refill on critical. Against Alpha targets, do not plan Guilty Hook’s pull as guaranteed."
+      ],
+      "zh-CN": [
+        "强化普攻对锁定目标造成45威能伤害，并回复施放者已损失生命的3%。 暴击增加1层暗影，叠满8层后强化下一次普攻。",
+        "需要暴击后迅速补满暗影时，用 Shadow Avatar 第二段。面对 Alpha 时不要把钩索拉拽算进连段。"
+      ],
+      "zh-TW": [
+        "強化普攻對鎖定目標造成45威能傷害，並回復施放者已損失生命的3%。 暴擊增加1層暗影，疊滿8層後強化下次普攻。",
+        "要暴擊後快速補滿暗影時，用 Shadow Avatar 第二段。對 Alpha 別把鉤索拉扯算進連段。"
+      ],
+      "ja": [
+        "強化通常攻撃はロックした敵にMight 45相当を与え、使用者の減ったHPの3%を回復します。 会心1回でShadowが1層たまり、8層で次の通常攻撃が強化されます。",
+        "会心でShadowを一気にためるならShadow Avatarの2段目を使います。Alphaにはフックの引き寄せを前提にしません。"
+      ]
+    },
+    "comparison": [
+      "ekrim",
+      "Use basic Ekrim’s actual skill slots and acquisition sources for the comparison.",
+      "比较时用基础 Ekrim 的实际技能位及获取来源。",
+      "比較時用基礎 Ekrim 的實際技欄與取得來源。",
+      "基本Ekrimとの比較にはそのフォルムの技枠と入手出典を使います。"
+    ],
+    "acquisition": {
+      "source": "https://www.aniimo.com/newslist/detail/100244",
+      "en": [
+        "Dated Season Achievement route",
+        "The October Part 2 notice names Prismana Ekrim as a Season Achievement form. Check the listed phase and claim state. The notice does not establish a later acquisition route."
+      ],
+      "zh-CN": [
+        "版本限定赛季成就路线",
+        "10月下篇公告将幻彩 Ekrim 列为赛季成就形态。先核对阶段和领取状态；公告没有说明此后获取方式。"
+      ],
+      "zh-TW": [
+        "版本限定賽季成就路線",
+        "10月下篇公告把幻彩 Ekrim 列為賽季成就形態。先核對階段及領取狀態；公告未說明之後的取得方式。"
+      ],
+      "ja": [
+        "告知されたシーズン実績経由",
+        "10月のPart 2告知ではPrismana Ekrimはシーズン実績の対象です。期と受取状況を確認します。告知は終了後の入手手段までは示していません。"
+      ]
+    }
+  },
+  "10008800": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "Heals nearby allies for 5% of Melloblum’s HP. The marked enemy must take three critical hits.",
+        "Mark an enemy before the team's critical-hit window. Use Sparkling Rose for immediate cleanse when allies cannot wait for Healing Rose to bloom."
+      ],
+      "zh-CN": [
+        "按 Melloblum 生命的5%治疗附近队友。 被标记的目标受到三次暴击后触发。",
+        "在队伍暴击窗口前给敌人上标。队友等不了开花就先用 Sparkling Rose 净化。"
+      ],
+      "zh-TW": [
+        "依 Melloblum 生命的5%治療附近隊友。 被標記的目標受到三次暴擊後觸發。",
+        "在隊伍暴擊窗口前替敵人上標。隊友等不到開花時先用 Sparkling Rose 淨化。"
+      ],
+      "ja": [
+        "MelloblumのHPの5%分、周囲の味方を回復します。 印を付けた敵に会心が3回当たると発動します。",
+        "味方が会心を狙う前に敵へ印を付けます。開花を待てなければSparkling Roseで先に浄化します。"
+      ]
+    },
+    "comparison": [
+      "melloblum",
+      "The basic form has the same named skills; verify which numbers and source belong to the active form.",
+      "基础形态有同名技能，确认数值与来源属于正在看的形态。",
+      "基礎形態有同名技能，數值與來源要看目前形態。",
+      "基本フォルムにも同名技があります。数値と出典は選んだフォルムで確認します。"
+    ]
+  },
+  "10009028": {
+    "guide": "team-setup",
+    "notes": {
+      "en": [
+        "Sleep prevents action for five seconds and makes the target take 25% more damage. Damage removes sleep, and Grass targets are immune. Pick a non-Grass target and coordinate the first damaging follow-up.",
+        "Ask the group to hold damage until the intended sleep follow-up, and check that the target is not Grass. Use the wave path for ally EP support instead if sleep is unsuitable."
+      ],
+      "zh-CN": [
+        "睡眠5秒内无法行动且受到的伤害提高25%，受伤解除，对草属性无效。 选非草目标并安排谁先补伤害。",
+        "先和队友约好睡眠后的首击，同时确认目标不是草属性。不适合睡眠时可用光波给路径上的队友回能支持。"
+      ],
+      "zh-TW": [
+        "睡眠5秒內無法行動且受到的傷害提高25%，受傷解除，對草屬性無效。 選非草目標並安排誰先補傷害。",
+        "先和隊友約好睡眠後的首擊，也確認目標不是草屬。不宜睡眠時可用光波幫路徑隊友回能。"
+      ],
+      "ja": [
+        "5秒間眠らせて行動を止め、受けるダメージを25%増やします。ダメージで解除され、草属性には無効です。 草属性以外を選び、最初に誰が攻撃するか決めます。",
+        "睡眠後の初撃を味方と決め、草属性でないことを確認します。睡眠が不向きなら光波で味方の回復速度を支援します。"
+      ]
+    },
+    "comparison": [
+      "dreaple",
+      "Dreaple also loses restraint on damage, but its Nightmare setup uses Drowsiness.",
+      "Dreaple 也会受伤解除控制，但梦魇靠困倦叠层。",
+      "Dreaple 也會因受傷解除控制，但夢魘靠困倦疊層。",
+      "Dreapleも被ダメージで拘束が解けますが、悪夢には眠気をためます。"
+    ]
+  },
+  "10008809": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Clones fire 15-Might beams. Clone hits build Dance Power, and nine points halve the next skill’s EP cost. Faint recovery has a 180-second interval. Use Whirling Blossom Rain or land the final basic hit while clones are present.",
+        "Set both clone sources before asking the team to hold enemies in range. Track nine Dance Power before planning the discounted skill, and check which recast would reset a clone."
+      ],
+      "zh-CN": [
+        "分身发射15威能光束。分身命中叠舞力，9点让下次技能 EP 消耗减半。倒下复苏间隔180秒。 有分身时用 Whirling Blossom Rain，或打中普攻末段。",
+        "先布两种分身，再让队友留住敌人。按9点舞力安排降耗，重放前看会重置哪个分身。"
+      ],
+      "zh-TW": [
+        "分身發射15威能光束。分身命中疊舞力，9點讓下次技能 EP 消耗減半。倒下復甦間隔180秒。 有分身時用 Whirling Blossom Rain，或打中普攻末段。",
+        "先放兩種分身，再請隊友留住敵人。依9點舞力安排降耗，重放前看會重置哪個分身。"
+      ],
+      "ja": [
+        "分身はMight 15の光線を放ち、当てるとDance Powerが増えます。9で次の技のEPが半減し、倒れた際の再開花は180秒間隔です。 分身がいる間にWhirling Blossom Rainを使うか通常攻撃の最終段を当てます。",
+        "分身を2種類出してから敵を範囲に留めます。Dance Powerが9になってから消費軽減を使い、再使用でどの分身が更新されるか確認します。"
+      ]
+    },
+    "comparison": [
+      "irisal",
+      "Irisal uses a separate Dance Power threshold; do not transfer the nine-point rule.",
+      "Irisal 另有自己的舞力门槛，不能套9点规则。",
+      "Irisal 有自己的舞力門檻，不能套用9點規則。",
+      "Irisalのしきい値は別です。9の条件は引き継ぎません。"
+    ]
+  }
+}

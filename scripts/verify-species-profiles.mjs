@@ -10,7 +10,7 @@ const featured=read('src/data/site.json').featuredAniimo;
 const [verifiedAt, destination, selection, archive] = process.argv.slice(2);
 if (!/^\d{4}-\d{2}-\d{2}$/.test(verifiedAt||'')||!destination) throw Error('Provide the review date and output path.');
 const selected=selection?new Set(read(selection)):null;
-const profiles=index.filter(r=>(selected?selected.has(r[1]):featured.includes(r[2]))&&entryForm(r)==='basic-form');
+const profiles=index.filter(r=>selected?selected.has(r[1]):featured.includes(r[2])&&entryForm(r)==='basic-form');
 if(selected&&profiles.length!==selected.size)throw Error('Selection contains an absent or unsupported form.');
 if(archive)fs.mkdirSync(archive,{recursive:true});
 const output={};
@@ -56,7 +56,8 @@ const fetchRecord=async({row,lang,evidence})=>{
   if(archive)fs.writeFileSync(archive+'/'+row[1]+'-'+lang+'.html.gz',gzipSync(html));
   const data=decodeSSR(html);
   const detail=Object.entries(data).find(([key])=>key.startsWith('aniimo-detail-'))?.[1];
-  if(!detail||String(detail.id)!==evidence.sourceRecordId||evidence.status!=='official'||detail.searchKey.entryId!==row[0]||Number(detail.searchKey.countryId)!==row[6]||detail.searchKey.currentMorphology!=='Basic Form')throw Error('Identity mismatch '+evidence.sourceUrl);
+  const morphology={'basic-form':'Basic Form','prismana-form':'Prismana Form'}[entryForm(row)];
+  if(!morphology||!detail||String(detail.id)!==evidence.sourceRecordId||evidence.status!=='official'||detail.searchKey.entryId!==row[0]||Number(detail.searchKey.countryId)!==row[6]||detail.searchKey.currentMorphology!==morphology)throw Error('Identity mismatch '+evidence.sourceUrl);
   const record=extract(detail,lang), name=loc.records[row[1]].localizedNames[lang];
   if(record.name!==name||Object.values(record.stats).some(v=>!Number.isInteger(v)||v<=0))throw Error('Unexpected data '+evidence.sourceUrl+' '+record.name+' '+name);
   output[row[1]]??={};

@@ -1,0 +1,274 @@
+{
+  "release-date-platforms": {
+    "source": "https://www.aniimo.com/newslist/detail/100137",
+    "role": "reefish",
+    "skill": "Coral Thicket",
+    "tool": "launch",
+    "en": [
+      "Find the current client without following the launch timer",
+      "Use the store for your device. PC and console opened in September before mobile. Their original dates explain the archive, while the store tells you whether you can install now.",
+      "Before creating a character on another device, enter your existing server and confirm the linked account. If you just want to inspect a form such as Reefish, use the Wiki-linked profile without opening the game.",
+      "Why might Steam show September 15 instead of September 16?",
+      "The displayed calendar day depends on region. Read it separately from the official September launch instant."
+    ],
+    "zh-CN": [
+      "别按首发倒计时找当前客户端",
+      "先打开设备对应的商店。9月先开 PC 和主机、再开手机，日期用于解释档案；目前能否安装以商店按钮为准。",
+      "换设备前选原区服和绑定账号，再决定是否建角色。只想看 Reefish 的形态资料，可直接打开附有官方来源的角色页。",
+      "为什么 Steam 可能写9月15日？",
+      "地区不同会显示不同日历日期，和官方9月上线时刻分开看。"
+    ],
+    "zh-TW": [
+      "別按首發倒數找目前客戶端",
+      "先打開裝置對應的商店。9月先開 PC 和主機、再開手機；日期用於歷史檔案，目前能否安裝以商店按鈕為準。",
+      "換裝置前選原伺服器及綁定帳號，再決定要不要建角。只想看 Reefish，可以先開附官方出處的形態頁。",
+      "為何 Steam 可能寫9月15日？",
+      "各地區顯示的日曆日期可不同，與官方9月上線時刻分開看。"
+    ],
+    "ja": [
+      "配信カウントダウンではなく現行ストアで入手する",
+      "使う機種のストアを開きます。9月はPC・家庭用機が先で、後からモバイルが配信されました。現在の入手可否はストアで確認します。",
+      "端末を変える前に元のサーバーと連携アカウントを選びます。Reefishなどのフォルムだけを調べるなら、ゲームを開かず出典付き図鑑を使えます。",
+      "Steamで9月15日と出るのはなぜですか。",
+      "地域により日付の表示が異なります。公式の配信時刻とは分けて見ます。"
+    ]
+  },
+  "server-launch-times": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "role": "jaguaraun",
+    "skill": "Thunder Rush Claw",
+    "tool": "server-status",
+    "en": [
+      "Separate a historical launch time from today’s server window",
+      "Identify your region in the client, then open the latest notice for that server. In the November 26 notice the EU, Americas and APAC windows use different offsets. Convert the notice’s offset before setting a local reminder.",
+      "If login fails outside a notice window, check the live status and client build first. Use the event page for any independent deadline instead of adding maintenance time to an event period.",
+      "Does the September timestamp tell me when the server reopens today?",
+      "No. Use the newest explicitly dated regional notice or live status."
+    ],
+    "zh-CN": [
+      "把历史首发时刻和今天的区服窗口分开",
+      "先在游戏里认清区服，再看该服最新公告。11月26日公告的欧、美、亚太使用不同偏移。设置本地提醒前按公告时区换算。",
+      "公告时段外仍进不去时，先查实时状态和客户端版本。活动另有截止时间，以活动页为准。",
+      "9月时间能判断今天几点开服吗？",
+      "不能，查最近的带日期区服公告或实时状态。"
+    ],
+    "zh-TW": [
+      "把歷史首發時刻和今天的區服窗口分開",
+      "先在遊戲裡認清區服，再看該服最新公告。11月26日公告的歐、美、亞太使用不同偏移。設定本地提醒前按公告時區換算。",
+      "公告時段外仍進不去時，先查即時狀態和客戶端版本。活動另有截止時間，以活動頁為準。",
+      "9月時間能判斷今天幾點開服嗎？",
+      "不能，要查最新有日期的分區公告或即時狀態。"
+    ],
+    "ja": [
+      "過去の配信時刻と今日のサーバー予定を分ける",
+      "ゲーム内で地域を確認し、そのサーバーの最新告知を開きます。11月26日の告知は欧州・米州・アジア太平洋で時差が異なります。記載の時差から換算します。",
+      "告知時間外に入れない場合は稼働状況とビルドを確認します。イベントの締切は別途イベント欄を確認します。",
+      "9月の時刻で今日の再開を判断できますか。",
+      "日付と地域のある最新告知や稼働状況を使います。"
+    ]
+  },
+  "pre-registration": {
+    "source": "https://www.aniimo.com/newslist/detail/100342",
+    "role": "jaguaraun",
+    "skill": "Blink Strike",
+    "tool": "events",
+    "en": [
+      "Check the Season 2 registration and mailbox separately",
+      "The November 27 notice describes Season 2 registration, ending December 10 at 14:00 UTC+8. Open that specific notice and sign in with the account you plan to use.",
+      "After the announced December 10 launch, check the in-game mailbox from that account. If the sign-in page has closed, do not substitute a historical launch or beta form. Use the latest event notice to see which claims remain.",
+      "Is registration the same as getting an Aniimo?",
+      "The announcement promises mailbox rewards after launch. Confirm their contents in the event rather than inferring a form unlock."
+    ],
+    "zh-CN": [
+      "分开查第二赛季登记与游戏邮件",
+      "11月27日公告的第二赛季登记截至12月10日14:00（UTC+8）。打开该公告，用准备游玩的账号登录。",
+      "公布的12月10日上线后，用同一账号查游戏邮箱。登记页关闭后不要拿历史首发或测试表单代替，查最新活动是否还有可领取项目。",
+      "登记就能拿到角色吗？",
+      "公告说明上线后发邮箱奖励，具体内容以活动为准。"
+    ],
+    "zh-TW": [
+      "分開查第二賽季登記與遊戲信箱",
+      "11月27日公告的第二賽季登記於12月10日14:00（UTC+8）截止。打開對應公告，用要遊玩的帳號登入。",
+      "公布的12月10日上線後，登入同一帳號查看遊戲信箱。若登記已關閉，先查最新活動可領內容，別用舊的首發或測試表單。",
+      "登記就會取得角色嗎？",
+      "公告寫上線後發信箱獎勵，內容以活動為準。"
+    ],
+    "ja": [
+      "シーズン2の登録とゲーム内メールを別々に確認する",
+      "11月27日の告知では、シーズン2の事前登録は12月10日14:00（UTC+8）までです。その告知を開き、使うアカウントでログインします。",
+      "告知上の12月10日開始後に同じアカウントでゲーム内メールを確認します。締切後は過去の配信・テスト用フォームではなく最新イベントを確認します。",
+      "登録すればAniimoを入手できますか。",
+      "告知は開始後のメール報酬を案内しています。具体的な内容はイベントで確認します。"
+    ]
+  },
+  "preorder-bundles": {
+    "source": "https://www.playstation.com/en-us/games/aniimo/",
+    "role": "pouchwisp-prismana",
+    "skill": "Coin Boost",
+    "tool": "launch",
+    "en": [
+      "Distinguish the free client from a dated preorder pack",
+      "Open the regional PlayStation storefront and locate the base game first. If an optional pack is present, read the current product title, eligibility and contents before any purchase.",
+      "Use the September pack table only to check a past purchase. If an old pack is missing, confirm the purchasing account and platform’s purchase history before asking support.",
+      "Does the old pack price still apply?",
+      "It was tied to the original window. Rely on the currently displayed offer, or use the free base game."
+    ],
+    "zh-CN": [
+      "分清免费本体与历史预购礼包",
+      "打开本地区 PlayStation 商店，先找本体。出现可选礼包时，支付前核对当前商品名称、适用资格和内容。",
+      "只有查过去购买时才用9月礼包表。旧礼包找不到时先比购买账号与平台交易记录，再联系支持。",
+      "旧价格仍有效吗？",
+      "它对应原发售窗口。按当前商店显示判断，或先玩免费本体。"
+    ],
+    "zh-TW": [
+      "分清免費本體與歷史預購禮包",
+      "打開本區 PlayStation 商店，先找本體。出現可選禮包時，付款前核對目前商品名、資格與內容。",
+      "查過去的購買才用9月禮包表。若找不到舊禮包，先對照購買帳號與交易紀錄，再聯繫支援。",
+      "舊價格還適用嗎？",
+      "它只對應當時的窗口。按目前商店顯示判斷，也可先玩免費本體。"
+    ],
+    "ja": [
+      "無料の本編と過去の予約パックを見分ける",
+      "地域のPlayStation Storeで最初に本編を探します。追加パックがあるなら、購入前に現在の商品名、対象条件、内容を確認します。",
+      "9月の一覧は過去に買ったものの照合に使います。見つからなければ購入アカウントと履歴を確認してからサポートへ連絡します。",
+      "過去の価格は今も有効ですか。",
+      "当時の期間に対応します。現在の表示を確認するか、無料の本編から始めます。"
+    ]
+  },
+  "steam-deck": {
+    "source": "https://store.steampowered.com/app/4126040/Aniimo/",
+    "role": "hoptail",
+    "skill": "Hop Dash",
+    "tool": "launch",
+    "en": [
+      "Use the current rating before trying a repeatable sequence",
+      "Open the game’s compatibility details in your own Steam client and record the current rating and reasons. If the panel is absent, the old Playable record is a dated observation.",
+      "When testing, change one setting at a time. Check menus, movement and a familiar hold-and-release skill separately. If crashes prevent a repeatable test, preserve logs and use a supported platform instead.",
+      "Does the PC minimum spec decide Deck performance?",
+      "It does not provide handheld performance or input coverage. Use the device’s own rating and recorded test."
+    ],
+    "zh-CN": [
+      "先查当前评级，再试可重复的操作",
+      "在自己的 Steam 客户端打开兼容性详情，记下当前评级和理由。面板未显示时，把旧 Playable 当作日期限定记录。",
+      "测试时一次只改一个设置。分别试菜单、移动以及熟悉的长按松开技能。频繁崩溃而无法复测时先保留日志，改用已支持平台。",
+      "最低 PC 配置能代表 Deck 表现吗？",
+      "它不提供掌机性能与输入覆盖，应查对应设备评级和实测。"
+    ],
+    "zh-TW": [
+      "先查目前評級，再試可重複的操作",
+      "在自己的 Steam 客戶端打開相容性詳情，記下目前評級與理由。若未顯示面板，就把舊 Playable 當成日期限定紀錄。",
+      "測試時一次只改一項設定。分別試選單、移動和熟悉的長按放開招式。頻繁當機無法重測時留日志，改用已支援的平台。",
+      "最低 PC 規格能代表 Deck 表現嗎？",
+      "它不提供掌機效能或輸入覆蓋，請查裝置評級及實測。"
+    ],
+    "ja": [
+      "再現できる操作を試す前に現行の評価を確認する",
+      "Steamクライアントで互換性詳細を開き、現在の評価と理由を控えます。表示がなければ過去のPlayableは当時の記録として扱います。",
+      "設定は一つずつ変え、メニュー、移動、長押しして離す技を別に試します。クラッシュが続くなら記録を残し、対応機種を使います。",
+      "PCの最低要件でDeckの性能が分かりますか。",
+      "携帯機での性能や入力は、機器別の評価や実測で確認します。"
+    ]
+  },
+  "languages-voice-acting": {
+    "source": "https://store.steampowered.com/app/4126040/Aniimo/",
+    "role": "iris",
+    "skill": "Disco Aniimo",
+    "tool": "launch",
+    "en": [
+      "Check interface, subtitles and full audio separately",
+      "Read the three columns on the platform store page. Confirm the interface text you can use for menus, then look at the subtitles and full audio columns independently.",
+      "In the client, check a known voiced scene after selecting a language. If a different scene stays silent, compare the scene type and version before treating it as a missing language. Names in the form database also depend on the official locale.",
+      "Can I infer voice availability from a translated skill name?",
+      "A localized name helps search. Voice availability comes from the platform and the scene."
+    ],
+    "zh-CN": [
+      "把界面、字幕和完整语音分开核对",
+      "先看平台商店的三列，确认菜单语言，再分别看字幕和完整语音两列。",
+      "选择语言后，进客户端找一段已知有配音的场景。另一段无声时先比较场景类型和版本，再判断语言支持。角色技能名称也以对应官方语言为准。",
+      "技能名有翻译就有配音吗？",
+      "译名用于查询；语音可用性看平台与场景。"
+    ],
+    "zh-TW": [
+      "把介面、字幕和完整語音分開核對",
+      "先看平台商店的三欄，確認選單語言，再分開看字幕及完整語音。",
+      "選好語言後到遊戲找一段已知有配音的場景。另一段無聲時先比較場景類型與版本。角色技能名以對應官方語言為準。",
+      "技能名有翻譯就有配音嗎？",
+      "譯名用來查詢；語音可用性要看平台和場景。"
+    ],
+    "ja": [
+      "インターフェイス、字幕、フル音声を別々に確認する",
+      "ストアの3列を読み、メニューで使いたい言語を確認してから字幕とフル音声を別々に見ます。",
+      "言語を選び、音声付きと分かっている場面を再生します。別の場面で音声がなければ、場面の種類とビルドを比較します。技名は公式の言語版で確認します。",
+      "翻訳された技名があれば音声もありますか。",
+      "技名は検索用で、音声は機種と場面で確認します。"
+    ]
+  },
+  "confirmed-aniimo": {
+    "source": "https://wiki.aniimo.com/",
+    "role": "glameep-prismana",
+    "skill": "Baa Bubble Wave",
+    "tool": "team-builder",
+    "en": [
+      "Check a form before adding it to your plan",
+      "Select the form label and region in the catalogue. For same-name entries, open the exact profile, for example Prismana Glameep, before comparing its skills with its basic form.",
+      "Use the linked skill for group, cost and power. Save the intended form in Team Builder after matching its label. If acquisition is unknown, keep the source link and verify in the client rather than assuming a habitat is a catch point.",
+      "Does one index number identify a single form?",
+      "No. Compare the official source and form label as well as the number."
+    ],
+    "zh-CN": [
+      "放入队伍前先核对形态",
+      "在图鉴先选形态标签与区域。同名条目先开准确详情，如 Prismana Glameep，再和基础形态比技能。",
+      "进入技能卡核对分组、消耗及威力。对好形态再保存配队。获取未知时保留来源去游戏核对，别把栖息地当捕捉点。",
+      "一个编号能确定一个形态吗？",
+      "不能，要同时核对官方条目和形态标签。"
+    ],
+    "zh-TW": [
+      "放入隊伍前先核對形態",
+      "在圖鑑先選形態標籤與區域。同名條目先開確切詳情，如 Prismana Glameep，再與基礎形態比技能。",
+      "在技能卡核對分組、消耗及威力。對好形態才儲存配隊。取得方法未知時保留出處到遊戲核對，別把棲息地當捕捉點。",
+      "一個編號能確定一個形態嗎？",
+      "不能，要連同官方條目及形態標籤核對。"
+    ],
+    "ja": [
+      "編成に入れる前にフォルムを確かめる",
+      "図鑑でフォルムと地域を選びます。同名ならPrismana Glameepなどの正しいページを開いてから基本フォルムの技と比べます。",
+      "スキルカードで分類と消費、威力を確認し、フォルムが合ってから編成に保存します。入手が未確認なら、出典からゲーム内の表示を調べます。",
+      "番号だけでフォルムを特定できますか。",
+      "公式の項目とフォルム名も照合します。"
+    ]
+  },
+  "editorial-policy": {
+    "source": "https://wiki.aniimo.com/",
+    "role": "infergon-prismana",
+    "skill": "Flaming Claws",
+    "tool": "skills",
+    "en": [
+      "Verify the original and the example independently",
+      "Start from the exact form and named skill. Expand its official text, check that the formula and trigger are supported, and compare only metrics with the same meaning. A zero is a published value. An unknown is a missing one.",
+      "Read the player example separately. If the source describes a habitat or a past event, use that evidence only for the stated scope. For a correction, record the exact form, skill, source and conflicting version.",
+      "Is a plausible sequence a tested result?",
+      "No. It remains an editorial example until a client replay documents the build, setup and outcome."
+    ],
+    "zh-CN": [
+      "分别核对原文和使用案例",
+      "从准确形态和技能名出发，展开官方原文，检查数值和触发是否有依据。只比较含义相同的字段。零是已公布的值，未知是缺数据。",
+      "另看玩家使用案例。栖息地或旧活动只用于佐证原范围。反馈勘误时带上形态、技能、来源及有冲突的版本。",
+      "看起来合理的连段算实测吗？",
+      "不算。需要客户端复现记录版本、条件及结果。"
+    ],
+    "zh-TW": [
+      "分開核對原文與使用案例",
+      "從確切形態與技能名出發，展開官方原文，看看數值及觸發是否有依據。只比較定義相同的欄位。零是公佈的值，未知是缺資料。",
+      "玩家使用案例另外看。棲息地和舊活動只證明原範圍。回報勘誤時列出形態、技能、出處及有矛盾的版本。",
+      "看似合理的連段算實測嗎？",
+      "不算。需要客戶端紀錄版本、條件及結果。"
+    ],
+    "ja": [
+      "原文と使い方の例を別々に確かめる",
+      "正しいフォルムと技を開きます。公式原文で発動と数値を確認し、同じ意味の項目だけを比較します。ゼロは記載値で、未確認は値が得られていないことです。",
+      "実用例は別に読みます。生息地や過去のイベントの記載から、範囲外のことは判断しません。訂正にはフォルム、技、出典、食い違うビルドを添えます。",
+      "もっともらしい連携は実測ですか。",
+      "ビルド、条件、結果をゲーム内で記録するまでは編集上の例です。"
+    ]
+  }
+}

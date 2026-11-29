@@ -1,7 +1,10 @@
 const library=document.querySelector('[data-skills]');
 const find=selector=>library.querySelector(selector);
-const {rows:entries,formDetails,text}=JSON.parse(find('[data-skill-config]').textContent);
-const rows=entries.map(row=>({...row,...formDetails[row.form]}));
+const {packedRows,rowFields,strings,formDetails,text}=JSON.parse(find('[data-skill-config]').textContent);
+const rows=packedRows.map(values=>{
+  const row=Object.fromEntries(rowFields.map((key,i)=>[key,Array.isArray(values[i])?strings[values[i][0]]:values[i]]));
+  return {...row,...formDetails[row.form]};
+});
 const esc=value=>String(value??text.unknown).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalize=value=>value.normalize('NFKC').toLocaleLowerCase().trim();
 const controls=Object.fromEntries([...library.querySelectorAll('[data-skill-filter]')].map(node=>[node.dataset.skillFilter,node]));
