@@ -66,3 +66,16 @@
   scroll-margin-top: 6rem;
 }
 .november-update a { overflow-wrap: anywhere; }
+.profile-data { margin-block: 2rem; }
+.profile-stats, .profile-skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 0.75rem;
+}
+.profile-stats > div, .profile-skill-groups > div {
+  border: 1px solid var(--line, #384052);
+  border-radius: 0.65rem;
+  padding: 0.75rem 1rem;
+  overflow-wrap: anywhere;
+}
+.profile-stats dd { margin: 0.25rem 0 0; font-size: 1.35rem; font-weight: 700; }

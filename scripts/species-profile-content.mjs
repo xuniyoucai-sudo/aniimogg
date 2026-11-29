@@ -1,0 +1,60 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+
+const evidence = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-profile-evidence.json', import.meta.url)));
+const localizations = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-localizations.json', import.meta.url)));
+const statKeys = ['hp', 'physicalAttack', 'magicAttack', 'physicalDefense', 'magicDefense', 'haste'];
+
+const copy = {
+  en: {
+    stats: 'Official Wiki attributes', skillList: 'Listed abilities and skills', habitats: 'Habitats listed in the Wiki',
+    evolution: 'Evolution family', source: 'Source and scope', reviewed: 'Wiki checked',
+    scope: 'The panel values and skill names apply to this specific Wiki record. Use the linked Wiki entry for skill effects and the in-game guide for availability and unlock conditions.',
+    labels: ['HP', 'Physical attack', 'Magic attack', 'Physical defense', 'Magic defense', 'Haste'],
+  },
+  'zh-CN': {
+    stats: '官方图鉴面板数值', skillList: '能力、特性与技能', habitats: '图鉴列出的出现地区',
+    evolution: '进化路线', source: '资料来源与适用范围', reviewed: '官方图鉴核查日期',
+    scope: '面板数值和技能名对应当前条目的具体形态。技能效果可查官方图鉴，实际出现情况和解锁条件请以游戏内指引为准。',
+    labels: ['生命', '物理攻击', '魔法攻击', '物理防御', '魔法防御', '急速'],
+  },
+  'zh-TW': {
+    stats: '官方圖鑑面板數值', skillList: '能力、特性與技能', habitats: '圖鑑列出的出現地區',
+    evolution: '進化路線', source: '資料來源與適用範圍', reviewed: '官方圖鑑查核日期',
+    scope: '面板數值與技能名稱對應此條目的形態。技能效果可查閱官方圖鑑，實際出現情況和解鎖條件請以遊戲內指引為準。',
+    labels: ['生命', '物理攻擊', '魔法攻擊', '物理防禦', '魔法防禦', '急速'],
+  },
+  ja: {
+    stats: '公式図鑑のステータス', skillList: '能力・特性・スキル', habitats: '図鑑に掲載されている出現エリア',
+    evolution: '進化ルート', source: '出典と対象フォルム', reviewed: '公式図鑑の確認日',
+    scope: 'ステータスとスキル名は、リンク先の図鑑項目に掲載されたフォルムの情報です。スキルの効果は公式図鑑で、実際の出現状況と解放条件はゲーム内の案内で確認できます。',
+    labels: ['HP', '物理攻撃', '魔法攻撃', '物理防御', '魔法防御', 'ヘイスト'],
+  },
+};
+
+export function speciesProfileContent(wikiId, lang, escape) {
+  const record = evidence.profiles[wikiId]?.[lang];
+  const identity = localizations.records[wikiId]?.localizationEvidence[lang];
+  assert.ok(record && identity?.status === 'official', `Missing Wiki profile ${wikiId} in ${lang}`);
+  assert.equal(record.source, identity.sourceUrl);
+  assert.equal(record.sourceRecordId, identity.sourceRecordId);
+  assert.equal(record.name, localizations.records[wikiId].localizedNames[lang]);
+  assert.match(record.sha256, /^[a-f0-9]{64}$/);
+  assert.ok(statKeys.every(key => Number.isInteger(record.stats[key]) && record.stats[key] > 0));
+
+  const q = copy[lang];
+  const list = (items, render) => `<ul>${items.map(item => `<li>${render(item)}</li>`).join('')}</ul>`;
+  const node = branch => escape(branch.name) + (branch.children.length ? list(branch.children, node) : '');
+  const section = (title, content) => `<section class="profile-data"><h2>${escape(title)}</h2>${content}</section>`;
+  const stats = section(q.stats, `<dl class="profile-stats">${statKeys.map((key, index) => `<div><dt>${escape(q.labels[index])}</dt><dd>${record.stats[key]}</dd></div>`).join('')}</dl>`);
+  const skills = section(q.skillList, `<div class="profile-skill-groups">${record.groups.map(group => `<div><h3>${escape(group.heading)}</h3>${list(group.skills, escape)}</div>`).join('')}</div>`);
+  const habitats = record.habitats.length ? section(q.habitats, list(record.habitats, escape)) : '';
+  const evolution = record.evolution ? section(q.evolution, list([record.evolution], node)) : '';
+  return {
+    name: record.name, source: record.source,
+    reviewed: q.reviewed + ' · ' + evidence.verifiedAt,
+    heading: q.source,
+    scope: q.scope,
+    body: stats + skills + habitats + evolution,
+  };
+}

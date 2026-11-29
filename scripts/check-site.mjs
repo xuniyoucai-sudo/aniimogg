@@ -2,7 +2,8 @@ import fs from 'node:fs';import path from 'node:path';
 import './check-guide-expansion.mjs';
 import {entryKey,entryUrl,normalizeOfficial} from './aniimo-records.mjs';
 const localizations=JSON.parse(fs.readFileSync('src/data/aniimo-localizations.json','utf8'));
-const localizedEntryUrl=(row,prefix)=>localizations.records[row[1]].localizationEvidence[({'':'en','zh-cn/':'zh-CN','zh-tw/':'zh-TW','ja/':'ja'})[prefix]].sourceUrl;
+const localeByPrefix={'':'en','zh-cn/':'zh-CN','zh-tw/':'zh-TW','ja/':'ja'};
+const localizedEntryUrl=(row,prefix)=>localizations.records[row[1]].localizationEvidence[localeByPrefix[prefix]].sourceUrl;
 import {auditCsp} from './security-header-audit.mjs';
 const maintenance=JSON.parse(fs.readFileSync(path.join(process.cwd(),'src/data/maintenance.json'),'utf8'));
 if(maintenance.windows.length!==3)throw new Error('Maintenance must preserve three regional windows');
@@ -95,7 +96,9 @@ for(const prefix of ['', 'zh-cn/', 'zh-tw/', 'ja/']){
   for(const item of aniimoIndex)if(!catalogue.includes(`href="${localizedEntryUrl(item,prefix)}"`))errors.push(`${prefix}compendium: missing public number/form route ${item[0]}`);
   for(const token of ['"dateModified":"2026-11-14"','Witchin','Little Fire Spirit','data-aniimo-save="021"','data-aniimo-save="11001"','<td>021</td><td>Hexxin</td><td>Witchin</td>','<td>11001</td><td>Sparkelf</td><td>Little Fire Spirit</td>'])if(!catalogue.includes(token))errors.push(`${prefix}compendium: missing migration protection ${token}`);
   const profile=fs.readFileSync(path.join(root,prefix,'aniimo/witchin/index.html'),'utf8');
-  for(const token of ['<h1>Hexxin — Aniimo No.021</h1>','https://wiki.aniimo.com/item/021/basic-form',`rel="canonical" href="https://aniimogg.com/${prefix}aniimo/witchin/"`])if(!profile.includes(token))errors.push(`${prefix}Hexxin: missing stable-profile migration ${token}`);
+  const hexxin=aniimoIndex.find(row=>entryKey(row)==='021');
+  const localName=localizations.records[hexxin[1]].localizedNames[localeByPrefix[prefix]];
+  for(const token of [`<h1>${localName} — Aniimo No.021</h1>`,localizedEntryUrl(hexxin,prefix),'class="profile-stats"',`rel="canonical" href="https://aniimogg.com/${prefix}aniimo/witchin/"`])if(!profile.includes(token))errors.push(`${prefix}Hexxin: missing stable-profile migration ${token}`);
 }
 for(const file of html){const content=fs.readFileSync(file,'utf8');if(/https:\/\/wiki\.aniimo\.com\/item\/\d{8}(?:["/])/g.test(content))errors.push(`${file}: backend ID used as a public Wiki URL`)}
 if(aniimoIndex.length!==130||aniimoIndex.filter(x=>x[7].endsWith('/basic-form')).length!==86)errors.push('Part 2 import: expected 130 form records and 86 legacy bookmark keys');
