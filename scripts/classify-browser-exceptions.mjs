@@ -35,6 +35,12 @@ export function classifyMatrix(strict,events){
 }
 
 export function classifyControls(runs){
+  const runKey=run=>JSON.stringify([run.engine,run.round]);
+  const cleanPassThrough=new Set(runs.filter(run=>{
+    if(run.arm!=='provider-continue'||!run.native||run.events.some(row=>row.event==='pageerror'))return false;
+    const continued=run.events.find(row=>row.event==='diagnostic-intervention'&&row.action==='continue'&&isSodar(row));
+    return continued&&run.events.some(row=>row.event==='finished'&&row.requestID===continued.requestID&&isSodar(row));
+  }).map(runKey));
   return runs.flatMap(run=>run.events.filter(row=>row.event==='pageerror').map(error=>{
     const prior=run.events.slice(0,run.events.indexOf(error));
     const intervention=prior.findLast(row=>row.event==='diagnostic-intervention');
@@ -42,7 +48,7 @@ export function classifyControls(runs){
     const request=prior.find(row=>cancellation&&row.event==='request'&&isSodar(row)&&row.requestID===cancellation.requestID);
     const singleIntervention=prior.filter(row=>row.event==='diagnostic-intervention').length===1;
     const navigated=prior.some(row=>row.event==='reload');
-    const directlyTested=run.arm==='provider-abort'&&run.native&&singleIntervention&&!navigated
+    const directlyTested=run.arm==='provider-abort'&&run.native&&cleanPassThrough.has(runKey(run))&&singleIntervention&&!navigated
       &&request&&intervention?.action==='abort'&&intervention.requestID===cancellation.requestID
       &&request.time<=intervention.time&&intervention.time<=cancellation.time&&error.time-cancellation.time<=50
       &&(/abort|Blocked by Web Inspector/i.test(cancellation.reason))

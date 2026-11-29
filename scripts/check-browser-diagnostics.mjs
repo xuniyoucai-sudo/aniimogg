@@ -31,6 +31,8 @@ assert.deepEqual(categories([{...error,stack:'at onerror (https://provider.examp
 const intervention={...start,event:'diagnostic-intervention',action:'abort',time:20};
 const aborted={...failed,event:'failed',reason:'Blocked by Web Inspector'};
 const controls=[{engine:'webkit',arm:'provider-abort',native:true,events:[start,intervention,aborted,error]}];
-assert.equal(classifyControls(controls)[0].category,'CAUSE_CONFIRMED');
-assert.equal(classifyControls([{...controls[0],events:[start,{...intervention,requestID:7},aborted,error]}])[0].category,'UNATTRIBUTED');
+const passThrough={engine:'webkit',arm:'provider-continue',native:true,events:[{...intervention,action:'continue'},{...start,event:'finished'}]};
+assert.equal(classifyControls(controls)[0].category,'UNATTRIBUTED');
+assert.equal(classifyControls([...controls,passThrough])[0].category,'CAUSE_CONFIRMED');
+assert.equal(classifyControls([{...controls[0],events:[start,{...intervention,requestID:7},aborted,error]},passThrough])[0].category,'UNATTRIBUTED');
 console.log('PASS isolated cancellation classification: strict errors remain separate, request identities are required, and a cancellation is not reused.');
