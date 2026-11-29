@@ -1,0 +1,109 @@
+# P2-B20 99 条四语技能效果
+
+依据 B19 已归档的官方原文与哈希，手写 99 条四语说明和使用建议，绑定 99 个独立形态槽位。未重新下载相同官方记录。覆盖 **518/850（60.94%）**，高于 499 目标，仍有 **332** 条未作独立解释。99 条的官方名、分组、消耗和威力与归档一致。作用目标、条件、限制和时长按官方正文表达，未载明的数值不补写，编辑建议与原文分开。原有 250 个消耗零和 61 个威力零保留；202 条两项仍未知。
+
+技能 HTML 按形态和整数槽位重组原公开 ID，850 个已有深链保持原样。四语渲染逐项对照归档以及绑定原文和 SHA-256。日文 HTML 239,576 字节，低于原 250,000 字节上限。初版直接扩写产生 14,705 字节超标，修正后预算未改。完整原文和四语核对记录保留在私有 p2-b20 的 skill-effects.json。
+
+| 技能直达 | 形态记录 | 官方分类 | 英文原文 SHA-256 |
+|---|---|---|---|
+| [Tornado Wind Orb](/skills/?skill=ag-895ab66d2dc6c1cb%3A2) | [10008852](/aniimo/chirpi/) | Combat Skills | 22c6fb495159f3c5ffccb811490b5c967a9c69b97a000783c525c6b8dc98a688 |
+| [March](/skills/?skill=ag-895ab66d2dc6c1cb%3A3) | [10008852](/aniimo/chirpi/) | Combat Skills | e99b2bae2beb2164e51d7234151d68bf0499c457a66cbb619100ac7136ee9bca |
+| [Water Tornado](/skills/?skill=ag-895ab66d2dc6c1cb%3A4) | [10008852](/aniimo/chirpi/) | Combat Skills | 9fc63153627fceae93f17c796ca773c5b990d157c054bd0351405deaa4a0792f |
+| [Tornado](/skills/?skill=ag-895ab66d2dc6c1cb%3A5) | [10008852](/aniimo/chirpi/) | Combat Skills | 3e6d5984af6683cf55e737189fbb9a46341746baf0f21b1e3f4dafcc06c0c2ec |
+| [Falling Star](/skills/?skill=ag-89b737221d880c2a%3A7) | [10008824](/aniimo/scorchhowl/) | Innate Skills | f9e54a2904ea2b0089c70c2fd840013d8bdbd88880de2498d9dc98cdeaf112c8 |
+| [Take Off](/skills/?skill=ag-09f73ff43b898ce4%3A0) | [10009008](/aniimo/tromber/) | Mobility | c501e29c3a8e0a4c5ce15d846ee3243d169ebfcd203aa5140831d727749976ab |
+| [Spiral Blade](/skills/?skill=ag-09f73ff43b898ce4%3A4) | [10009008](/aniimo/tromber/) | Combat Skills | f58b2eb237f9102d46ad8d54fbb148580a6fce2d7a04f0cc53dc6f24b1c0d763 |
+| [Waltz](/skills/?skill=ag-09f73ff43b898ce4%3A6) | [10009008](/aniimo/tromber/) | Combat Skills | f368d2efaf7ff139586cc8c3edb4e71ebee04d7008a18013a1c5ec5743557369 |
+| [Zephyr’s Breath](/skills/?skill=ag-09f73ff43b898ce4%3A7) | [10009008](/aniimo/tromber/) | Innate Skills | b453fa18310d99491c29d8e2b8fe1017ca1e25225ee74c70c81408d808012b25 |
+| [Blazing Wolf Assault](/skills/?skill=ag-715f4ad9fe468e54%3A2) | [10008928](/aniimo/inferlupa/) | Combat Skills | 1e47214b1207d7975bdcd94fb9e05a61dd347ea5f704d9a000ac9789b279791a |
+| [Hunting Pack](/skills/?skill=ag-715f4ad9fe468e54%3A3) | [10008928](/aniimo/inferlupa/) | Combat Skills | f43993ade147b1889d8d9d2ecd6fc1cd8b3a55c919435d95afc433a4b855042e |
+| [Crossfire](/skills/?skill=ag-715f4ad9fe468e54%3A4) | [10008928](/aniimo/inferlupa/) | Combat Skills | 476701b2ed3c8699db0e9a0ede8eb7ee88a1178e63d338115dca7ac4209cfcbb |
+| [Unbroken Flameruff Spirit](/skills/?skill=ag-715f4ad9fe468e54%3A5) | [10008928](/aniimo/inferlupa/) | Combat Skills | 3a7ac00d8731dee8e181e61f07686892470ff6991c0a334e354fa7afd9ad5888 |
+| [Wolfpack Onslaught](/skills/?skill=ag-715f4ad9fe468e54%3A7) | [10008928](/aniimo/inferlupa/) | Innate Skills | 83b522f14ae7ed0c21992b94edbe5ca65a0885d64e0449045a7dee515cc09248 |
+| [Shooting Star Glide](/skills/?skill=ag-9e43feceec7349bd%3A3) | [10008819](/aniimo/stellarys/) | Combat Skills | e7d16d3b005f5aeceb9491ec310a95637a340612f81d58eceed56e0812b9f47f |
+| [Shooting Stars](/skills/?skill=ag-9e43feceec7349bd%3A4) | [10008819](/aniimo/stellarys/) | Combat Skills | 1c280643791864e03cdcfffe68290c1d9cd4a449692436884d37a3e703fb6c63 |
+| [Aquatic Glide](/skills/?skill=ag-9e43feceec7349bd%3A5) | [10008819](/aniimo/stellarys/) | Combat Skills | e5aedb5449d03f454bd55eb7ab96049df9d1d1a4795f0633b4ea27c84681a54d |
+| [Resting Whirlwind](/skills/?skill=ag-47ee6a2ba21035c5%3A2) | [10008943](/aniimo/tubster/) | Combat Skills | c5a784834ebc749e1c0ca53f3842b72ca23556738b0e114aba3f3e77ad7b1026 |
+| [Gale Guard](/skills/?skill=ag-47ee6a2ba21035c5%3A5) | [10008943](/aniimo/tubster/) | Combat Skills | 66ef320ab0f724caf9e09d7c34006e243fd62d4302d6d13c0c684d7bd9e8c87d |
+| [Truce](/skills/?skill=ag-47ee6a2ba21035c5%3A6) | [10008943](/aniimo/tubster/) | Innate Skills | 548ece599b75a5adf6e9f0ef290b44c492313c135e9fec9c57f7795c27445022 |
+| [Scream Splitter](/skills/?skill=ag-97ac7fab88b663f6%3A5) | [10008845](/aniimo/cornet/) | Combat Skills | bb2321d2f91d72addbbfec805b2b837c3a32b964fbe8d291238c5ccd5e53259e |
+| [Avian Harmony Ensemble](/skills/?skill=ag-97ac7fab88b663f6%3A9) | [10008845](/aniimo/cornet/) | Innate Skills | 9b80ebdab80e85f055c94e4415a5f86191eb55c4eacf7a6437c6a97ff38aefca |
+| [Focused Beam](/skills/?skill=ag-d535f7e986c73ca7%3A2) | [10008976](/aniimo/irisal/) | Combat Skills | 2495c80920fafafdd9a04be58a990779717212cd7195d82d001a8b773e44d1b7 |
+| [Nimbi Attack](/skills/?skill=ag-5b6f16e6b7ba7a56%3A1) | [10008839](/aniimo/dreaple/) | Combat Skills | 1d7638207b4bba3b5cf185121c7d9cc8e5fdb02c415b59fef77ec50aea50a4f4 |
+| [Hypnotic Cloud Shot](/skills/?skill=ag-5b6f16e6b7ba7a56%3A3) | [10008839](/aniimo/dreaple/) | Combat Skills | a26746f6370ec0dc2c8456cfba3ecb4644785c9e83e65ea9be6cc9dd8398fb7f |
+| [Collectible Drop](/skills/?skill=ag-fc3a3d52c8d80fc1%3A7) | [10008795](/aniimo/turbo/) | Innate Skills | a9f036734a1472dcc41cb3d5776b0cbe354b1115bb54f527bae6641246fed3d8 |
+| [Euphoric Sonic Blast](/skills/?skill=ag-20c9ebbf2cd4515b%3A3) | [10008983](/aniimo/hummin/) | Combat Skills | 0e1d997b25c2ec9126f326257017fa30df1feaedeb9891669bd5ee044276f75f |
+| [Annihilation Bomb](/skills/?skill=ag-8b179c7617eb9d1f%3A8) | [10008921](/aniimo/witchin/) | Innate Skills | baee7eda2c0cc0841f33573a69507ea6126350ff36277e46284b36e2e4db38d4 |
+| [Draw Nourishment](/skills/?skill=ag-ddf4156fa00d7c82%3A1) | [10008972](/aniimo/tuckin/) | Combat Skills | c377fa07f6546fe6b33554f7e727a5a44b6c0686577191aae003e11503e6c727 |
+| [Noisy Strikes](/skills/?skill=ag-ddf4156fa00d7c82%3A3) | [10008972](/aniimo/tuckin/) | Combat Skills | 0aa2849c515a8fd5d9ba86c139ef809c5a55a728266f3fc2e1446830c4726398 |
+| [The Luminus Gust](/skills/?skill=ag-7808aca6b3132c43%3A2) | [10009007](/aniimo/budclaw/) | Combat Skills | a97bfb283d930a328439edc25cba3507cecdfbdd02117d49f262006f8772d4c0 |
+| [Charged Blow](/skills/?skill=ag-f3d8296efa14886f%3A3) | [10008997](/aniimo/shrubclaw/) | Combat Skills | 5ec905f4e28e85db6786052985c33a5fd9b1a135e43306e41cab6c5c2acbc295 |
+| [Icy Gravel Dance](/skills/?skill=ag-7195a68fb3bc86ca%3A3) | [10009016](/aniimo/geoclaw/) | Combat Skills | 065e3241330b7433756652fe451467ce59b1d9f847368be2491694580072ebe8 |
+| [Flutter Heal](/skills/?skill=ag-beaf0d27c22731dd%3A1) | [10008883](/aniimo/flutternym/) | Aniimo Traits | 195b91303ec2fd595ed2d89c3c0f0a21e3a497672581762af0c9afb9b4074010 |
+| [Phantom Dance](/skills/?skill=ag-beaf0d27c22731dd%3A4) | [10008883](/aniimo/flutternym/) | Combat Skills | c03886d6ba7a86051789c7c74d2c1e84d4415a5d7f7a47e7f23e3a9f2822cb1d |
+| [Wind of Rejuvenation](/skills/?skill=ag-beaf0d27c22731dd%3A5) | [10008883](/aniimo/flutternym/) | Combat Skills | a6a70f143cd473592bf4cd8cac597565da5e0948a59da78a9bb6f259bd8a3c1c |
+| [Wind of Regeneration](/skills/?skill=ag-beaf0d27c22731dd%3A6) | [10008883](/aniimo/flutternym/) | Combat Skills | 5f836bfd8a18479904ca85724cd3ca0d77b8d463b171f1b1bcdc040c62af083c |
+| [Phantom Flame Cannon](/skills/?skill=ag-b21fe688d499a22e%3A4) | [10009000](/aniimo/flamerion/) | Innate Skills | 48a746835490f931959c0596d9f7264d44f3d7b9f6c6bc71cbc7b5e6638429ae |
+| [Phantomfly](/skills/?skill=ag-9a957e93192701e8%3A6) | [10008932](/aniimo/gracewing/) | Combat Skills | cae849364ef72b0c7f133277f3a936a1710090a5f40dbfbe2f9dbcff6632e44d |
+| [Judgment Storm](/skills/?skill=ag-a923a4bc4a2ef1f5%3A0) | [10008890](/aniimo/eko/) | Aniimo Traits | d4966726450cf3f882b4eab674ea2144d522e59f593ce0103429dc873ef42d6b |
+| [Target Weakness](/skills/?skill=ag-2c7436fd550d917a%3A5) | [10008794](/aniimo/eklue/) | Innate Skills | 711500871abe1af47dfa0d478f94570a670e9c7b3cbbce7823c8084af4c8c9bc |
+| [Thorny Defense](/skills/?skill=ag-b0e10d7cbc8ed536%3A1) | [10008861](/aniimo/budsquire/) | Combat Skills | 06ad538dbcd16e59579a46818c144591fd14fc86414e5b9c5c560169056c44cc |
+| [Thorny Impact](/skills/?skill=ag-b0e10d7cbc8ed536%3A2) | [10008861](/aniimo/budsquire/) | Combat Skills | d99f1f14baa79ec9269bf3ba9a42df11d1899878fc01508f299d817ee37d90e9 |
+| [Aqua Defense](/skills/?skill=ag-2a047c8d9713413c%3A2) | [10008962](/aniimo/thornblade/) | Combat Skills | f7733d1579cb5b6228498c5938cb7c37e9739681d8ffe407551e55854d9a200f |
+| [Lightning Impact](/skills/?skill=ag-2a047c8d9713413c%3A4) | [10008962](/aniimo/thornblade/) | Combat Skills | d99f1f14baa79ec9269bf3ba9a42df11d1899878fc01508f299d817ee37d90e9 |
+| [Thorny Rain](/skills/?skill=ag-2a047c8d9713413c%3A5) | [10008962](/aniimo/thornblade/) | Combat Skills | d89ab3b8d9683e627d38358444f5ce12a5007ab935b11d70cc343ab531a0d362 |
+| [Wild Show](/skills/?skill=ag-e563fd57230ce760%3A1) | [10008954](/aniimo/pomawk/) | Combat Skills | 0601b052c9b2ceb0b7b484f1b9eeb44bc000ee12bc1381d1a37c507aa3fd13fd |
+| [Dangerous Fragrance](/skills/?skill=ag-9e1b4441f7cddb70%3A0) | [10008914](/aniimo/dewy/) | Aniimo Traits | 4497573849d894953412f63271c5636f9810ba1a17ac94a115bfbbc0857391f1 |
+| [Blossoming Moment](/skills/?skill=ag-9e1b4441f7cddb70%3A1) | [10008914](/aniimo/dewy/) | Combat Skills | d5d64edf951218c7c89ada776c086752ad38a14591534d76c8584962a7d29fc0 |
+| [Forest Whirl](/skills/?skill=ag-ad6232569c52545a%3A3) | [10008974](/aniimo/wisptis/) | Combat Skills | 7874cc8ba8c16ae295de5aa45fb6532deab541dcade531280edd83f0b7a0f97c |
+| [Secret Fragrance Mark](/skills/?skill=ag-ebff4aeac9085c07%3A4) | [10008987](/aniimo/fragrancier/) | Combat Skills | b5180184bda57ff7b246c4ded82f84d0002909dce1648621c77ffdd8266b41b0 |
+| [Fragrance Bomb](/skills/?skill=ag-ebff4aeac9085c07%3A5) | [10008987](/aniimo/fragrancier/) | Innate Skills | a4a08b347e93aabd5c845859777f51eb5f89d5c14ededea1ad3ce5468bf2ee2f |
+| [Fire Dash](/skills/?skill=ag-d55f1694b7d3942c%3A3) | [10008797](/aniimo/ignitis/) | Combat Skills | f426bff7c4bae57c8c71f7005c45af8db876072c952dbe2b8df171375907a492 |
+| [Biting Wind](/skills/?skill=ag-7fb8b3cdc6b0e735%3A1) | [10008821](/aniimo/bonesky/) | Aniimo Traits | 93568cbb8fb1016e8697eba381967df36fc64b4f0fcc871a56ffdaa5076604e2 |
+| [Prismana Slash](/skills/?skill=ag-8aa72ee90351d2e1%3A4) | [10008922](/aniimo/glynsera/) | Combat Skills | 5e465cc02602cf01aeed5fff4c559d6f2ea4f4040f89f4e5fe32bfca929cd27a |
+| [Lightning Cross](/skills/?skill=ag-f1fe77aef71a1615%3A2) | [10008846](/aniimo/blazen/) | Combat Skills | ba2302cad897638a1ddb2dd1be211031eb9162954a019a52f74fefb11b50634e |
+| [Dark Claw](/skills/?skill=ag-f1fe77aef71a1615%3A4) | [10008846](/aniimo/blazen/) | Combat Skills | 745235375a794ad6f5f6dbaa448d1cf8202d0bbd8554c7151f601899c0df7cc5 |
+| [Lightning Claw](/skills/?skill=ag-f1fe77aef71a1615%3A5) | [10008846](/aniimo/blazen/) | Combat Skills | c8c82b172aa9d76c757a0f7227f66f868a48ff7c441157e0a2ec2c431a605153 |
+| [Lightning Flash](/skills/?skill=ag-f1fe77aef71a1615%3A7) | [10008846](/aniimo/blazen/) | Innate Skills | d4a638f53d759ff7e608af68f5cd048c76a5dd4e286204ce854029b4236c192a |
+| [Pinecone Bomb](/skills/?skill=ag-3f455020c46e99fe%3A2) | [10008829](/aniimo/squarrel/) | Combat Skills | 8124e365d12117e110e6b6de371527d298db54461a923da2da4c8076a794fe10 |
+| [Wrath of the Sea](/skills/?skill=ag-55c98afd1c1fcfdd%3A6) | [10008862](/aniimo/piopiota/) | Innate Skills | ebb9664a9d6fe5e955a29f8c504019d34486a47c7676da53911a1e5296a5d03a |
+| [Hydro Roll](/skills/?skill=ag-53f7512be8b22f5b%3A2) | [10009039](/aniimo/shelly/) | Combat Skills | 7bfb701f138f2669bbaeaf79aee2e3d875ceb309c90407abf61be0657c97ba2a |
+| [Overloaded Engine](/skills/?skill=ag-029b2ebf8f4d0dbc%3A1) | [10008879](/aniimo/waleetle/) | Aniimo Traits | d58eba005d6f438fe4c6d759c328345e59e75c775e5550b69b3747649eb92033 |
+| [Sandstorm Spin](/skills/?skill=ag-029b2ebf8f4d0dbc%3A6) | [10008879](/aniimo/waleetle/) | Combat Skills | cf43f03118b4682b7b52c476c96bad862d61c9584714ca55a013a4de98b46754 |
+| [Boulder Blast](/skills/?skill=ag-af42cda376988338%3A5) | [10009038](/aniimo/bouldus/) | Innate Skills | 958a267aeb8c0c39c33f784660dd142a56b1364d1346aabb86578f44ae274fce |
+| [Radiant Dart](/skills/?skill=ag-55a411b484befff4%3A5) | [10008896](/aniimo/fenmane/) | Combat Skills | 43e9be7f63e00dd904cb4673f2f079df4c4031fa0fb47ead76021e1fa7b2dbf6 |
+| [Thunderfeather Volley](/skills/?skill=ag-55a411b484befff4%3A7) | [10008896](/aniimo/fenmane/) | Innate Skills | c59455da35b13947aedde711363ad800ce72609f852d6a4d8f28bf0f0598eb77 |
+| [Guardbreak Smash](/skills/?skill=ag-58d45bff430fa766%3A4) | [10009010](/aniimo/helmut/) | Combat Skills | 3f215c2823150e22d452dc53632ed99ae43af64ed989df3521f7a98531384e2f |
+| [Hookshot](/skills/?skill=ag-49f9e625a469e75d%3A0) | [10009004](/aniimo/pawney/) | Mobility | 5d17e16193db0cb443dde9812de47efb78f3f45946b6d1eb902d82ed48f73622 |
+| [Elastic Sword](/skills/?skill=ag-49f9e625a469e75d%3A3) | [10009004](/aniimo/pawney/) | Combat Skills | 36804a7d80a1b45553bbb4c0364126633d7412d99271a98e92a16a4a64c15ded |
+| [Ballistic Guard](/skills/?skill=ag-faa267465844d893%3A4) | [10008988](/aniimo/rookey/) | Combat Skills | 3666372692776e1b28584b2008f7a3ffc1414158372b2161d3ada0ad4e87e5ba |
+| [Fiery Charge](/skills/?skill=ag-26101edc165bce3a%3A2) | [10008868](/aniimo/infergon/) | Combat Skills | 72cefdf8e0444de5a3730c3bdea6f6cf1751553d36c9b435c8833e4001680830 |
+| [Gale Charge](/skills/?skill=ag-26101edc165bce3a%3A4) | [10008868](/aniimo/infergon/) | Combat Skills | c620af76a4f65dd23f6eb9ab76b452a9a7768d9ac6b927eb14698ed384a70354 |
+| [Hot Breath](/skills/?skill=ag-26101edc165bce3a%3A6) | [10008868](/aniimo/infergon/) | Innate Skills | 05ff392b5e4e21b43d32f0725dae2e417fef571c082f269ed79331227e874a5d |
+| [Fanatic Clawing](/skills/?skill=ag-cbe2fbb01c5b2db0%3A2) | [10008823](/aniimo/cubbo/) | Combat Skills | 1d600380ed686ea5baab4f017ead2176049074338c82819af980717d1cb370b8 |
+| [Critical Hit](/skills/?skill=ag-b2152ec1f9c6ee2d%3A5) | [10009045](/aniimo/grizbo/) | Combat Skills | 5fdce066ef63532a0cc9fe19d78fa10442e879aac7ee02536ad20998f01d1f65 |
+| [Rock Smash](/skills/?skill=ag-b2152ec1f9c6ee2d%3A6) | [10009045](/aniimo/grizbo/) | Innate Skills | 74a43fad93f3671b0eb10db9dbc5703b295d7784e43bff53c892a766f840838d |
+| [Swift Retreat](/skills/?skill=ag-09f886ee1fb3d6c7%3A2) | [10009025](/aniimo/bulbly/) | Combat Skills | 1975afd091c2ce89433e5559f061e915178726c38b31d0cf37593bcb6709b524 |
+| [Water Rush](/skills/?skill=ag-adde11cf9bed0114%3A4) | [10008982](/aniimo/luminelle/) | Combat Skills | eead1dff64be10874ac687e5661972eee8fe608ec3cbdad673a2d6004f64e692 |
+| [Lightning Surge](/skills/?skill=ag-adde11cf9bed0114%3A6) | [10008982](/aniimo/luminelle/) | Combat Skills | 6834429b96f695dc7d47b66bfdc9b0e9352c23d3e92ba8cdc9945dc444c7ee09 |
+| [Bubble Blast](/skills/?skill=ag-3815f8606aab6320%3A3) | [10008838](/aniimo/fahloo/) | Combat Skills | 93309648ecea083eb4b485cdaff5b375a7955f32ddba0644e97e2851348eb1a0 |
+| [Electric Dance Frenzy](/skills/?skill=ag-f69d136a2452a90d%3A5) | [10009014](/aniimo/besauce/) | Innate Skills | e70dd3fe59e339337118c8b55f56bbef6b4bb93613a7bde96f34fff41a71879c |
+| [Showhand](/skills/?skill=ag-5dc70a2de26032b4%3A2) | [10008867](/aniimo/pouchwisp-prismana/) | Combat Skills | 4e9f7702a3591cebfff7887b3a4d6d715af0ccf1ad10e7647f8e8effabbf6374 |
+| [Gold-Siphon Nali](/skills/?skill=ag-5dc70a2de26032b4%3A3) | [10008867](/aniimo/pouchwisp-prismana/) | Combat Skills | 86da587f54e7ce933bd03486b163ee1cd54cb7f4e71d6c3f832faa6fe27531c5 |
+| [Baa-Baa Leaf Shot](/skills/?skill=ag-bbf2e91b026072e8%3A2) | [10008831](/aniimo/glameep-prismana/) | Combat Skills | 0eb228729fe265fc906b9f80f0e9dc39d97537d20191c79b7d2885015bf923f0 |
+| [Baa-Baa Wind Bomb](/skills/?skill=ag-bbf2e91b026072e8%3A6) | [10008831](/aniimo/glameep-prismana/) | Combat Skills | e02e0f58810b37334b38392c1b3540aeadb6c9fa82b77ea8ac5e58690a9aa159 |
+| [Leafwave Bubble](/skills/?skill=ag-bbf2e91b026072e8%3A7) | [10008831](/aniimo/glameep-prismana/) | Innate Skills | 4994aa2535611e3e2fbee53f59f18c48b584b238b9adba76c6374b9afea2b62a |
+| [Puff Lightshot](/skills/?skill=ag-6a07ad8e2830f593%3A4) | [10008936](/aniimo/royalby-prismana/) | Combat Skills | f4adf473936c6d04c4e8477eeff0cbf426d32a511185a032bda0d190ff22925d |
+| [Darkwing Spin](/skills/?skill=ag-715000c132310b33%3A3) | [10008897](/aniimo/jeburst-prismana/) | Combat Skills | 779df313d4d3806cdf4ad0d4f6847bfa4179a0d93aaecb5b3116ccd23635cf36 |
+| [Honor Among Thieves](/skills/?skill=ag-640a178404817a8b%3A5) | [10008830](/aniimo/ekrim-prismana/) | Innate Skills | f712d519777cd49ff28df71d1d9ee53fddc8cb8d54351fedc9204093987c9510 |
+| [Irisalis Shadow](/skills/?skill=ag-659f03cf54aa8301%3A2) | [10008809](/aniimo/irisalis-prismana/) | Combat Skills | 22e7f3c77c2ec430c214b4ca0bdb84cea8f250c6ec10b9dd380dba5f73eab8d5 |
+| [Spring Thrust](/skills/?skill=ag-21b6b3c01ba6c263%3A3) | [10008891](/aniimo/hoptail/) | Combat Skills | 39ef38258d7a70e11ccaefd81a7e7c0803a7eb681b85df2bbe0226475104a197 |
+| [Gale Bind](/skills/?skill=ag-ad19bf83f75db68e%3A3) | [10009049](/aniimo/hypnyto/) | Combat Skills | 9ddc841081495fc64b5ad59a0ef3bba3bf883502379aaf071b441f02c049dcf9 |
+| [Bewinged Kaleido-Eye](/skills/?skill=ag-ad19bf83f75db68e%3A6) | [10009049](/aniimo/hypnyto/) | Innate Skills | 8176917c389ff9ca3eaab592d03c7b9685da31f92b3a8f025099e8b1e1368344 |
+| [Thunder Sweep](/skills/?skill=ag-fc3d8d8fc6b4d509%3A2) | [10008895](/aniimo/dazmand/) | Combat Skills | baf4ca0154507cdc4e678618983fcc3359d73d14f3a266d1d90f6c2862de2ad7 |
+| [Lightning Storm](/skills/?skill=ag-fc3d8d8fc6b4d509%3A5) | [10008895](/aniimo/dazmand/) | Innate Skills | b675dfc8f725662e49521c9317b33dafed3acd9f0e6998ff6eff6f8edb7df21e |
+| [Thunder Rush Call](/skills/?skill=ag-0afba9734d9e50f6%3A5) | [10008966](/aniimo/jaguaraun/) | Innate Skills | 08a70c4f275fc40832e81284891b7c3ec117f3643bfc63d0e76da3b7a87c6ad2 |
+| [Energy Orb](/skills/?skill=ag-5c35ab7d4552a78b%3A2) | [10009028](/aniimo/somniwing-prismana/) | Combat Skills | 8daa06b56d4901c5f9ae882dce5fa55b4a29baa6780d1ec0b0e9be10bf66725c |
+| [Quicksand Trap](/skills/?skill=ag-7d4f042eddf3b66b%3A2) | [10009015](/aniimo/reefish/) | Combat Skills | 9c96ee70162213ff262470953c4c9b0276ecd6f6afe19259f06e0308c996cc68 |
+
+[官方 Wiki](https://wiki.aniimo.com/)
