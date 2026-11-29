@@ -38,5 +38,25 @@
     "zh-CN": ["先选移动结束的位置", "Shelly 的 Hydro Roll 会在停止处留下水洼。滚动持续耗体力，体力回复最多每3秒一次。先选适合下一动作的终点，不要把每次接触都算作回体力。"],
     "zh-TW": ["先選移動結束的位置", "Shelly 的 Hydro Roll 會在停止處留下水窪。滾動持續耗體力，體力回復最多每3秒一次。先選適合下一個動作的終點，不要把每次接觸都算作回體力。"],
     "ja": ["移動を終える場所を先に選ぶ", "ShellyのHydro Rollは止まった場所に水たまりを残します。スタミナを消費し、回復は3秒に1回までです。接触のたびに回復を期待するより、次の行動に合う停止地点を選びます。"]
+  },
+  "team-setup": {
+    "role": "gracewing",
+    "skill": "Wind of Regeneration",
+    "en": [
+      "Shield or heal for the next hit",
+      "Gracewing’s Wind of Regeneration gives allies in the chosen area a shield based on its maximum HP for 20 seconds. Choose it before a predictable group hit. For damage spread over time, compare Wind of Rejuvenation’s eight-second heal and its Wind ally bonus."
+    ],
+    "zh-CN": [
+      "按下一击选择护盾或治疗",
+      "Gracewing 的 Wind of Regeneration 为选定区域内的队友提供以自身最大生命计算的护盾，持续20秒。遇到可预判的全队伤害时可提前施放。应对持续掉血时，可对照 Wind of Rejuvenation 的8秒回复及风属性队友加成。"
+    ],
+    "zh-TW": [
+      "依下一擊選擇護盾或治療",
+      "Gracewing 的 Wind of Regeneration 為選定區域內的隊友提供以自身最大生命計算的護盾，持續20秒。遇到可預判的全隊傷害時可提早施放。應對持續掉血時，可對照 Wind of Rejuvenation 的8秒回復及風屬性隊友加成。"
+    ],
+    "ja": [
+      "次の攻撃に合わせて盾か回復を選ぶ",
+      "GracewingのWind of Regenerationは指定範囲内の味方に、自身の最大HPに応じた20秒のシールドを付与します。全体攻撃が予測できる場面で先に使います。継続的にHPを削られる場合は、8秒かけて回復するWind of Rejuvenationと風属性の味方への追加回復を比較します。"
+    ]
   }
 }

@@ -470,6 +470,16 @@
       "note": "10008825:Wind Bomb Therapy",
       "sha256": "d4f411a710fbf874f528bb578b0e975519f3705989061cbf4062842b4f4b9f5d",
       "original": "Fires a wind bomb from its tail that bounces between the target and itself. When the bomb hits the target, it deals damage; when it bounces back to the caster, it heals the entire team for 5% of the caster’s Max HP. The bomb can bounce up to 5 times."
+    },
+    "Wind Blade Strikes": {
+      "note": "10008825:Wind Blade Strikes",
+      "sha256": "cca6a94777a5bec58c4e1bcf2d3dff485b73e71f97a0446f3fe9bbbdf3531971",
+      "original": "Unleashes wind blades to deal damage to the target. After charging, can fire four additional wind blades. Each hit reduces the target’s Energy recovery rate by 4.8%, stacking up to 5 times and lasting for 10s."
+    },
+    "Scatterbrained": {
+      "note": "10008825:Scatterbrained",
+      "sha256": "f9d2555808fcf74be79d1ea76ed0dc6706f28a8018b59b9f1c3f5ae6aefb8f38",
+      "original": "Deals AoE damage and applies a 3-second [Confused] effect to hit targets. Restores 22.4 Energy when a target is hit."
     }
   },
   "10008829": {
@@ -661,6 +671,11 @@
       "note": "10008842:Sugary Gravity",
       "sha256": "b598c82ecb534bf3db3ecbf0b4d0a8ea31831f78c3a5318881452bc74b034b5a",
       "original": "Fires a sugar cone to create a slowing zone of Sweet Blob, reducing Movement Speed by 50% for targets within range and blocking jumping for 2s. When the effect ends, pulls targets to the center and deals AoE damage."
+    },
+    "Sugary Downpour": {
+      "note": "10008842:Sugary Downpour",
+      "sha256": "17ecc0d0c583e5115af94b640ffe1927b56921ccf2cb58c37ac6a1f30f44d8d6",
+      "original": "Overflows with sweetness and tumbles down, dealing AoE damage, leaving behind a slowing field, reducing movement speed of targets within range by 50%, and scattering 4  [Sweet Blob] around itself."
     }
   },
   "10008844": {
@@ -938,6 +953,16 @@
       "note": "10008882:ATK",
       "sha256": "9661107e4f5a01aa00def4d4c2ea5eb09a4dace681d929157aed874cbeb9a0a6",
       "original": "Wields the power of water to attack targets from a distance."
+    },
+    "Bubble Barrage": {
+      "note": "10008859:Bubble Barrage",
+      "sha256": "2448d7dda86cb5548161eba36c1b51b198526790ee7b740f8c4b0a54043e378d",
+      "original": "Continuously runs the [Gacha] and spits bubbles at the target for 5s. The user can move while casting, but Movement Speed is reduced. Damage dealt counts as Basic Attack Damage."
+    },
+    "Rigged Draw": {
+      "note": "10008859:Rigged Draw",
+      "sha256": "e413adb0833a92448592cef17f2854a7a4853e38de3454b89b9582394f3a4506",
+      "original": "Consumes the bubbles of the least common color. The next basic attack is guaranteed to fire a bubble of the most common color, with 1.5x the damage area, and deals 125% additional damage."
     }
   },
   "10008860": {
@@ -1028,6 +1053,11 @@
       "note": "10008866:High-Roller Toss",
       "sha256": "ea47b18d4cd62263c6f6576970c48792500c26b85b6a6d9bb73e5601b5dcb861",
       "original": "Throws a giant Pennywisp that explodes on hit, dealing AoE damage and applying [Charm] to nearby targets for 3s."
+    },
+    "Golden Patronage": {
+      "note": "10008866:Golden Patronage",
+      "sha256": "43f3a9891105325157ad9b072b0b246d1b444572218339526e0e12780e9265aa",
+      "original": "Throws out a Pennywisp to assist team members for 10s. During this time, applies [Pennywisp Mark] to the last target attacked by the team, and makes [Pennywisp Mark] restore an additional 3.2 Energy to the caster every second."
     }
   },
   "10008867": {
@@ -1808,6 +1838,21 @@
       "note": "10008932:Phantomfly",
       "sha256": "cae849364ef72b0c7f133277f3a936a1710090a5f40dbfbe2f9dbcff6632e44d",
       "original": "Creates a Phantomfly at the location, restoring 20 EP to all teammates that touch it after a 3s delay. There can be up to 2 Phantomflies at the same time."
+    },
+    "Phantom Dance": {
+      "note": "10008932:Phantom Dance",
+      "sha256": "c03886d6ba7a86051789c7c74d2c1e84d4415a5d7f7a47e7f23e3a9f2822cb1d",
+      "original": "Removes debuffs from the caster. When off-field, Gracewing automatically appears to remove debuffs from the active teammate."
+    },
+    "Wind of Rejuvenation": {
+      "note": "10008932:Wind of Rejuvenation",
+      "sha256": "a6a70f143cd473592bf4cd8cac597565da5e0948a59da78a9bb6f259bd8a3c1c",
+      "original": "Creates a warm wind area beneath the feet, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Wind-type Aniimo receive an additional 3% healing."
+    },
+    "Wind of Regeneration": {
+      "note": "10008932:Wind of Regeneration",
+      "sha256": "5f836bfd8a18479904ca85724cd3ca0d77b8d463b171f1b1bcdc040c62af083c",
+      "original": "Grants allies within the target area a shield equal to 12% of the caster’s Max HP for 20s."
     }
   },
   "10008933": {
@@ -2177,6 +2222,21 @@
       "note": "10008973:High-Speed Cut",
       "sha256": "ccc19af7a0b883984ddf2eebb750d8b519cda7113ddbf8afdb812a614e148fba",
       "original": "Spins rapidly, slashing all nearby targets. Reduces the distance required to enter [Frenzied Assault] by 50% for 15s."
+    },
+    "Wavebreaker Shark Rush": {
+      "note": "10008973:Wavebreaker Shark Rush",
+      "sha256": "2fc56582e0359e9211e5c4cd8085f7748d56a7a244c96b7931e64d376cc97152",
+      "original": "Leaps and splashes toward the target. When entering or refreshing [Frenzied Assault], this skill becomes a dash that pierces through the target, dealing bonus damage equal to 40% Might. If the target has at least 5 stacks of [Water Debuff], consumes 5 stacks and additionally adds 5 m to the distance moved."
+    },
+    "Serrated Bite": {
+      "note": "10008973:Serrated Bite",
+      "sha256": "351168852b86233e25a888f8c4f1a52f6dc1144cb5925d66efba0f74c5f29536",
+      "original": "Unleashes a powerful ripping attack. For 10s, each time a hit target moves 5 m, they take additional damage equal to 12.5 Might."
+    },
+    "Bone-Splitting Bite": {
+      "note": "10008973:Bone-Splitting Bite",
+      "sha256": "992bfb975cb94fa1318282ffadef73db66820086eb4f31853f31c41b490ebf6c",
+      "original": "Unleashes a powerful ripping attack. For 10s, each time a hit target launches a basic attack or casts a skill, they take additional damage equal to 12.5 Might."
     }
   },
   "10008974": {

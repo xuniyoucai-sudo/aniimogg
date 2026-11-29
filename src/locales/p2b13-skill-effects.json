@@ -7049,5 +7049,233 @@
       "前方に流砂を作り、敵にダメージと3秒のスタンを与えます。",
       "止めたい敵の進路に置き、短い間に追撃します。"
     ]
+  },
+  "10008932:Phantom Dance": {
+    "group": "cleanse",
+    "en": [
+      "Phantom Dance removes debuffs from Gracewing. From the reserve slot, Gracewing appears automatically to cleanse the active ally.",
+      "Choose the active slot based on who needs cleansing. The source gives no cooldown."
+    ],
+    "zh-CN": [
+      "幻舞可清除 Gracewing 的减益。它在后备时会自动现身，净化当前出战队友。",
+      "按需要净化的对象决定是否让它上场。官方未给冷却。"
+    ],
+    "zh-TW": [
+      "幻舞可清除 Gracewing 的減益。牠在後備時會自動現身，淨化目前出戰隊友。",
+      "依需要淨化的對象決定是否讓牠上場。官方未列冷卻。"
+    ],
+    "ja": [
+      "Gracewing自身の弱体を解除します。控えにいる場合は自動で現れ、操作中の味方の弱体を解除します。",
+      "解除したい対象に合わせて配置を選びます。再使用までの時間は未確認です。"
+    ]
+  },
+  "10008932:Wind of Rejuvenation": {
+    "group": "healing",
+    "en": [
+      "The team recovers 9% of Gracewing’s max HP over eight seconds. Wind Aniimo receive an additional 3%.",
+      "Use this for sustained team recovery. The amount is based on the caster’s HP."
+    ],
+    "zh-CN": [
+      "8秒内全队回复相当于 Gracewing 最大生命9%的生命，风属性伊莫额外回复3%。",
+      "适合需要持续回复的队伍。回复按施放者生命计算。"
+    ],
+    "zh-TW": [
+      "8秒內全隊回復相當於 Gracewing 最大生命9%的生命，風屬性伊莫額外回復3%。",
+      "適合需要持續回復的隊伍。回復量按施放者的生命計算。"
+    ],
+    "ja": [
+      "8秒かけて、自身の最大HPの9%分をチーム全体に回復します。風属性のAniimoはさらに3%分を受けます。",
+      "継続回復が必要な場面に使います。回復量の基準は使用者のHPです。"
+    ]
+  },
+  "10008932:Wind of Regeneration": {
+    "group": "shield",
+    "en": [
+      "Allies in the chosen area gain a shield worth 12% of Gracewing’s max HP for 20 seconds.",
+      "Cover allies before the hit arrives. Compare this protection with the gradual recovery of Wind of Rejuvenation."
+    ],
+    "zh-CN": [
+      "选定区域内的队友获得相当于 Gracewing 最大生命12%的护盾，持续20秒。",
+      "在攻击到来前覆盖队友；持续失血时再考虑逐步回复的 Wind of Rejuvenation。"
+    ],
+    "zh-TW": [
+      "選定區域內的隊友獲得相當於 Gracewing 最大生命12%的護盾，持續20秒。",
+      "在攻擊到來前覆蓋隊友；持續掉血時再考慮逐步回復的 Wind of Rejuvenation。"
+    ],
+    "ja": [
+      "指定範囲内の味方にGracewingの最大HPの12%分のシールドを20秒間付与します。",
+      "一撃に備えるなら事前に盾を張り、継続回復が必要ならWind of Rejuvenationを検討します。"
+    ]
+  },
+  "10008825:Wind Blade Strikes": {
+    "group": "debuff",
+    "en": [
+      "Charging adds four Wind blades. Each hit lowers the target’s Energy recovery rate by 4.8% for 10 seconds, up to five stacks.",
+      "Charge where the extra blades can connect. Count actual hits before expecting all five stacks."
+    ],
+    "zh-CN": [
+      "蓄力可追加4道风刃。每次命中使目标回能速度降低4.8%，持续10秒，最多5层。",
+      "在追加风刃能命中时蓄力，按实际命中次数判断层数。"
+    ],
+    "zh-TW": [
+      "蓄力可追加4道風刃。每次命中使目標回能速度降低4.8%，持續10秒，最多5層。",
+      "在追加風刃能命中時蓄力，按實際命中次數判斷層數。"
+    ],
+    "ja": [
+      "溜めると風の刃が4枚追加されます。命中ごとに対象のエナジー回復速度が10秒間4.8%下がり、最大5層です。",
+      "追加の刃が当たる場面で溜め、層数は実際の命中を確認します。"
+    ]
+  },
+  "10008825:Scatterbrained": {
+    "group": "control",
+    "en": [
+      "The area attack confuses targets hit for three seconds and restores 22.4 Energy when a target is hit.",
+      "Use it for a short control window and refill. The source gives no per-target multiplier for the Energy return."
+    ],
+    "zh-CN": [
+      "范围攻击使命中的目标混乱3秒，命中目标时回复22.4点能量。",
+      "可兼顾短时控制与回能，官方未说明回复是否随目标数量增加。"
+    ],
+    "zh-TW": [
+      "範圍攻擊使命中的目標混亂3秒，命中目標時回復22.4點能量。",
+      "可兼顧短暫控制與回能，官方未說明回復是否隨目標數量增加。"
+    ],
+    "ja": [
+      "範囲攻撃が当たった相手を3秒間混乱させ、命中するとエナジーを22.4回復します。",
+      "短い制御と回復を兼ねられます。対象数に応じて回復量が増えるかは未確認です。"
+    ]
+  },
+  "10008866:Golden Patronage": {
+    "group": "recovery",
+    "en": [
+      "For 10 seconds, Pennywisp marks the last target the team attacked. The mark returns an additional 3.2 Energy per second to the caster.",
+      "Agree which target to attack next if you want the mark to stay on a particular enemy."
+    ],
+    "zh-CN": [
+      "Pennywisp 支援10秒，标记队伍最后攻击的目标。标记每秒额外给施放者回复3.2点能量。",
+      "想把标记留在特定敌人身上，先和队友确认下一次攻击的目标。"
+    ],
+    "zh-TW": [
+      "Pennywisp 支援10秒，標記隊伍最後攻擊的目標。標記每秒額外替施放者回復3.2點能量。",
+      "想把標記留在特定敵人身上，先和隊友確認下一次攻擊的目標。"
+    ],
+    "ja": [
+      "Pennywispは10秒間、味方が最後に攻撃した敵に印を付けます。印により使用者は毎秒3.2のエナジーを追加で回復します。",
+      "特定の敵に印を残したいときは、次に攻撃する対象を味方と合わせます。"
+    ]
+  },
+  "10008859:Bubble Barrage": {
+    "group": "damage",
+    "en": [
+      "The caster spits bubbles for five seconds. It can move at reduced speed, and the hits count as basic-attack damage.",
+      "Use it while there is room to move slowly, and compare buffs that explicitly apply to basic attacks."
+    ],
+    "zh-CN": [
+      "持续吐泡5秒，可移动但移速降低，伤害按普攻计算。",
+      "留出能慢速移动的空间，并优先核对明确作用于普攻的增益。"
+    ],
+    "zh-TW": [
+      "持續吐泡5秒，可移動但移速降低，傷害按普攻計算。",
+      "留出能慢速移動的空間，優先查核明確作用於普攻的增益。"
+    ],
+    "ja": [
+      "5秒間泡を吐き、低速で移動できます。与えるダメージは通常攻撃扱いです。",
+      "低速でも動ける場所で使い、通常攻撃が対象の強化と組み合わせます。"
+    ]
+  },
+  "10008859:Rigged Draw": {
+    "group": "damage",
+    "en": [
+      "It spends the least common bubble color. The next basic attack is guaranteed to use the most common color, with 1.5 times the area and 125% extra damage.",
+      "Inspect the color counts first. The source does not explain how tied colors are resolved."
+    ],
+    "zh-CN": [
+      "消耗数量最少的颜色，下一次普攻必定发射数量最多的颜色，范围为1.5倍，额外伤害125%。",
+      "先看各色数量。数量相等时的判定方式待核。"
+    ],
+    "zh-TW": [
+      "消耗數量最少的顏色，下一次普攻必定發射數量最多的顏色，範圍為1.5倍，額外傷害125%。",
+      "先看各色數量。數量相等時如何判定仍待查證。"
+    ],
+    "ja": [
+      "最も少ない色を消費し、次の通常攻撃では最も多い色が確定します。範囲は1.5倍で、ダメージが125%追加されます。",
+      "使う前に色ごとの数を確認します。同数の場合の処理は未確認です。"
+    ]
+  },
+  "10008842:Sugary Downpour": {
+    "group": "control",
+    "en": [
+      "The drop damages an area, creates a field that slows targets by 50%, and scatters four Sweet Blobs.",
+      "Choose a landing point that puts the slow in the enemy’s path and leaves the pickups within reach."
+    ],
+    "zh-CN": [
+      "下落造成范围伤害，留下使目标减速50%的区域，并在周围散出4个甜团。",
+      "选能卡住敌人路线又便于拾取甜团的落点。"
+    ],
+    "zh-TW": [
+      "下落造成範圍傷害，留下使目標減速50%的區域，並在周圍散出4個甜團。",
+      "選能卡住敵人路線又方便撿甜團的落點。"
+    ],
+    "ja": [
+      "落下で範囲攻撃し、敵の移動速度を50%下げる領域とSweet Blobを4つ残します。",
+      "敵の進路を遅くでき、落としたアイテムにも届く着地点を選びます。"
+    ]
+  },
+  "10008973:Wavebreaker Shark Rush": {
+    "group": "mobility",
+    "en": [
+      "Entering or refreshing Frenzied Assault changes the leap into a piercing dash with 40% Might bonus damage. It spends five Water stacks when available to travel five meters farther.",
+      "Check both the state and the target’s stacks; the extra distance can move you beyond the intended follow-up position."
+    ],
+    "zh-CN": [
+      "进入或刷新狂袭时，跳扑变为贯穿冲刺，追加40%威能伤害。目标至少有5层水减益时消耗5层并多移5米。",
+      "同时确认状态和目标层数；额外距离可能越过下一招的站位。"
+    ],
+    "zh-TW": [
+      "進入或刷新狂襲時，跳撲變為貫穿衝刺，追加40%威能傷害。目標至少有5層水減益時消耗5層並多移5公尺。",
+      "同時確認狀態和目標層數，額外距離可能越過下一招的站位。"
+    ],
+    "ja": [
+      "Frenzied Assaultに入るか更新すると貫通ダッシュに変わり、Mightの40%分を追加します。水デバフが5層以上なら5層を消費してさらに5メートル進みます。",
+      "状態と層数を確認し、進みすぎて追撃しづらくならないようにします。"
+    ]
+  },
+  "10008973:Serrated Bite": {
+    "group": "damage",
+    "en": [
+      "For 10 seconds, the bitten target takes 12.5 Might extra damage each time it moves five meters.",
+      "Use against a target that repositions. For a target that attacks in place, compare Bone-Splitting Bite’s action trigger."
+    ],
+    "zh-CN": [
+      "命中后10秒内，目标每移动5米便受到12.5威能的额外伤害。",
+      "适合经常移动的目标。若目标原地攻击，则对比碎骨咬的动作触发。"
+    ],
+    "zh-TW": [
+      "命中後10秒內，目標每移動5公尺便受到12.5威能的額外傷害。",
+      "適合常移動的目標。若目標原地攻擊，則對照碎骨咬的動作觸發。"
+    ],
+    "ja": [
+      "噛みつきが当たった相手は10秒間、5メートル移動するたびにMight 12.5相当の追加ダメージを受けます。",
+      "動き回る敵に使います。その場で攻撃する敵にはBone-Splitting Biteの条件も比べます。"
+    ]
+  },
+  "10008973:Bone-Splitting Bite": {
+    "group": "damage",
+    "en": [
+      "For 10 seconds, the bitten target takes 12.5 Might extra damage each time it uses a basic attack or skill.",
+      "Compare with Serrated Bite when movement rather than attacks is more frequent."
+    ],
+    "zh-CN": [
+      "命中后10秒内，目标每次普攻或施放技能都会受到12.5威能的额外伤害。",
+      "敌人更常移动而非攻击时，可对比锯齿咬的位移触发。"
+    ],
+    "zh-TW": [
+      "命中後10秒內，目標每次普攻或施放技能都會受到12.5威能的額外傷害。",
+      "敵人更常移動而非攻擊時，可對照鋸齒咬的位移觸發。"
+    ],
+    "ja": [
+      "噛みつきが当たった相手は10秒間、通常攻撃やスキルのたびにMight 12.5相当の追加ダメージを受けます。",
+      "攻撃より移動が多い敵にはSerrated Biteの条件も比べます。"
+    ]
   }
 }
