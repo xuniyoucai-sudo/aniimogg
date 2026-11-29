@@ -310,6 +310,11 @@
       "note": "10008815:Lava Breath",
       "sha256": "16a6a2d402dc4f8fcb4c2b21dbb76e4f69330ec221fe51f406d0a044c47fc2ed",
       "original": "Sprays flames at the target in front, dealing damage over time and applying [Fire Debuff] to the target hit."
+    },
+    "Fast and Furious": {
+      "note": "10008815:Fast and Furious",
+      "sha256": "98f0106c3f5609cbcb3a533047b34c8d07646ff5d70607d54b615c19e514cd77",
+      "original": "Enters Fast and Furious state, increasing movement speed while allowing you to knock away certain obstacles, consuming stamina."
     }
   },
   "10008819": {
@@ -383,6 +388,11 @@
       "note": "10008824:Lightning Kick",
       "sha256": "dd1ce8637a559477e2cb94fbf10eb8f14b70d62b87ef8afce223a8cb41f9121e",
       "original": "Jumps up to dodge an attack, allowing lightning to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts Paralysis on hit targets for 5s."
+    },
+    "Scorching Flames": {
+      "note": "10008824:Scorching Flames",
+      "sha256": "18653072670d747ecf86c0d3c70f16b699538f9e8c79fe8fb5626822ceb8f303",
+      "original": "Increases damage dealt to elementally countered targets by 25%."
     }
   },
   "10008825": {
@@ -736,6 +746,26 @@
       "note": "10008857:Lightning Blade Storm",
       "sha256": "a50c642904acb494d5ac14032ccc376e1fd4226f109d1f3d2b7fb44a8cf72a1e",
       "original": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage."
+    },
+    "Electro Stash": {
+      "note": "10008857:Electro Stash",
+      "sha256": "46f8ab7a149543e9c0596efb1de401b9b2dabca86d589c8653a36f52975ce988",
+      "original": "Restores 4 EP when a skill lands a critical hit."
+    },
+    "Enhanced Lightning Blade": {
+      "note": "10008857:Enhanced Lightning Blade",
+      "sha256": "737117872e409aabefdd52eb87b038e3243c735a938c7fdac4cd45669ff2a027",
+      "original": "Enhances the blade, increasing skill Crit Rate by 35% for 20s."
+    },
+    "Enhanced Light Blade": {
+      "note": "10008857:Enhanced Light Blade",
+      "sha256": "0ee92af996928cf34941d57ae1de02c5f7b3354b4fb99659d1e3486792299235",
+      "original": "Grants the blade Light Elemental Boost, increasing skill Crit Rate by 35% for 20s."
+    },
+    "Thunder Lance": {
+      "note": "10008857:Thunder Lance",
+      "sha256": "5441aecc65e58ae3e8c175363e0daef379e4d2e76a0180c9cb67dd7429e723f1",
+      "original": "Deals multiple hits to targets in a straight line. Targets hit will be [paralyzed] for 3s."
     }
   },
   "10008859": {
@@ -1072,6 +1102,11 @@
       "note": "10008887:Selene’s Judgment",
       "sha256": "ebb3358eab0f2e39ee5e830b01e03bc066013a219e1c7bff7ada7df806bc624b",
       "original": "Unleashes Selene’s Judgment on nearby targets, dealing massive damage, evolves into Fennelun, and increases its Damage Amp by 15% until combat ends. Also gains 4 stacks of Silvermoon Mark."
+    },
+    "Lunar Eclipse": {
+      "note": "10008887:Lunar Eclipse",
+      "sha256": "d3e2ed31788f3f4a431a5a6bf124d94d324ff7ae6ff2f602de2ccce885a37725",
+      "original": "Pours the power of moonlight onto the target, dealing massive additional BREAK damage based on the Aniimo’s level."
     }
   },
   "10008889": {
@@ -1470,6 +1505,11 @@
       "note": "10008933:Pebble Kick",
       "sha256": "04cc1b4ec77df87dd5b114d0e4db34faaba49bb689b77d0c0e77e3c0ed92e182",
       "original": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s."
+    },
+    "Scorching Flames": {
+      "note": "10008824:Scorching Flames",
+      "sha256": "18653072670d747ecf86c0d3c70f16b699538f9e8c79fe8fb5626822ceb8f303",
+      "original": "Increases damage dealt to elementally countered targets by 25%."
     }
   },
   "10008935": {
@@ -1917,6 +1957,11 @@
       "note": "10008996:Water Cannonade",
       "sha256": "fe0f922af8009757c62ac7eabdf588d212dde20f0fa70e1ae04fd46a7d1edd58",
       "original": "Jumps up and hurls a huge water ball at the target, dealing AoE damage, creating a water puddle, and applying 5 stacks of Water Debuff to targets hit."
+    },
+    "Water Cannon": {
+      "note": "10008996:Water Cannon",
+      "sha256": "21ccec4a9377854b61293565c2e11da7f76baa5de3524adc1511316a9a5b6c09",
+      "original": "Jumps up and hurls a huge water ball at the target, dealing AoE damage and creating a puddle."
     }
   },
   "10008997": {
@@ -2183,6 +2228,11 @@
       "note": "10009034:Cloud Orb",
       "sha256": "361e49514f556e82c100c96c9418eccbae36c6375040004bee83dccbf58ffa60",
       "original": "Throws a missile condensed from clouds at the target. If the user is [Shrouded in Mist], the missile creates a larger explosion on hit, dealing damage equal to 180% Might."
+    },
+    "Puff Up": {
+      "note": "10009034:Puff Up",
+      "sha256": "1a32a65d5626c9336678f058bff63e7b8de6f016aa56fdff0cb1f1b970197a73",
+      "original": "Puffs up, allowing it to jump higher and perform one dash while airborne."
     }
   },
   "10009036": {

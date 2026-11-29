@@ -4902,5 +4902,176 @@
       "追尾する花びらはこの技の会心率が35%上がります。",
       "技そのものの会心補正とHealing Roseの開花条件を分けます。"
     ]
+  },
+  "10008824:Scorching Flames": {
+    "group": "damage",
+    "en": [
+      "Deals 25% more damage against a target the form element counters.",
+      "Check the elemental matchup before using the trait to plan an attack."
+    ],
+    "zh-CN": [
+      "对被自身属性克制的目标多造成25%伤害。",
+      "按这个特性安排输出前，先确认属性克制。"
+    ],
+    "zh-TW": [
+      "對受自身屬性克制的目標多造成25%傷害。",
+      "按這項特性安排輸出前，先確認屬性相剋。"
+    ],
+    "ja": [
+      "有利な属性で攻撃できる相手へのダメージが25%上がります。",
+      "この特性を狙うなら先に属性相性を確認します。"
+    ]
+  },
+  "10009034:Puff Up": {
+    "group": "mobility",
+    "en": [
+      "Raises jump height and allows one dash while airborne.",
+      "Save the air dash for the gap or landing adjustment that needs it."
+    ],
+    "zh-CN": [
+      "提高跳跃高度，腾空时可以冲刺一次。",
+      "把空中冲刺留给要跨越的空隙，或用来调整落点。"
+    ],
+    "zh-TW": [
+      "提高跳躍高度，滯空時可衝刺一次。",
+      "把空中衝刺留給要跨越的空隙，或用來調整落點。"
+    ],
+    "ja": [
+      "ジャンプが高くなり、空中で一度だけダッシュできます。",
+      "ダッシュは足場の間を渡るときや着地の調整に残します。"
+    ]
+  },
+  "10008996:Water Cannon": {
+    "group": "damage",
+    "en": [
+      "The water ball damages an area and leaves a puddle.",
+      "Aim where you need the puddle if you plan to follow with a puddle interaction."
+    ],
+    "zh-CN": [
+      "水球造成范围伤害并留下水洼。",
+      "若后续技能要用水洼，先选好希望留下水洼的位置。"
+    ],
+    "zh-TW": [
+      "水球造成範圍傷害並留下水窪。",
+      "若下一招要利用水窪，先選好希望留下水窪的位置。"
+    ],
+    "ja": [
+      "水の球が範囲ダメージを与え、水たまりを残します。",
+      "後続の技で水たまりを使うなら、作りたい位置を狙います。"
+    ]
+  },
+  "10008815:Fast and Furious": {
+    "group": "mobility",
+    "en": [
+      "The state increases movement speed and can clear certain obstacles while consuming stamina.",
+      "Check stamina before a long run, and only count on clearing obstacles you have confirmed."
+    ],
+    "zh-CN": [
+      "进入状态后提高移速，消耗体力，并可撞开部分障碍。",
+      "长距离移动前先确认体力，路线只依赖已确认能撞开的障碍。"
+    ],
+    "zh-TW": [
+      "進入狀態後提高移速、消耗體力，並可撞開部分障礙。",
+      "長距離移動前先確認體力，路線只依賴已確認能撞開的障礙。"
+    ],
+    "ja": [
+      "スタミナを消費して移動速度が上がり、一部の障害物をはじき飛ばせます。",
+      "長い区間に入る前に残量を確認し、壊せると確かめた障害物を通るルートに使います。"
+    ]
+  },
+  "10008857:Electro Stash": {
+    "group": "recovery",
+    "en": [
+      "Restores 4 EP when a skill scores a critical hit.",
+      "Treat the refund as conditional when budgeting EP for the next move."
+    ],
+    "zh-CN": [
+      "技能暴击时恢复4 EP。",
+      "计算下一招的能量时，把这笔回复视为有条件收入。"
+    ],
+    "zh-TW": [
+      "技能暴擊時恢復4 EP。",
+      "計算下一招的能量時，把這筆回復視為有條件。"
+    ],
+    "ja": [
+      "スキルが会心になるとEPを4回復します。",
+      "次の技のEPは、会心が出なかった場合も考えて残します。"
+    ]
+  },
+  "10008857:Enhanced Lightning Blade": {
+    "group": "buff",
+    "en": [
+      "Raises skill critical rate by 35% for 20 seconds.",
+      "Activate it before the attacks whose skill critical rate you want to raise."
+    ],
+    "zh-CN": [
+      "技能暴击率提高35%，持续20秒。",
+      "先强化刀刃，再施放希望提高暴击率的技能。"
+    ],
+    "zh-TW": [
+      "技能暴擊率提高35%，持續20秒。",
+      "先強化刀刃，再施放希望提高暴擊率的技能。"
+    ],
+    "ja": [
+      "スキルの会心率が20秒間35%上がります。",
+      "会心を狙う技を使う前に刃を強化します。"
+    ]
+  },
+  "10008857:Enhanced Light Blade": {
+    "group": "buff",
+    "en": [
+      "Grants the blade Light Elemental Boost and raises skill critical rate by 35% for 20 seconds.",
+      "Choose this branch if the Light boost matters to your follow-up."
+    ],
+    "zh-CN": [
+      "为刀刃赋予光元素增益，并使技能暴击率提高35%，持续20秒。",
+      "后续招式需要光增益时选择这一强化。"
+    ],
+    "zh-TW": [
+      "為刀刃賦予光元素增益，並使技能暴擊率提高35%，持續20秒。",
+      "後續招式需要光增益時選擇這項強化。"
+    ],
+    "ja": [
+      "刃に光属性強化を付け、スキルの会心率を20秒間35%上げます。",
+      "後続の技で光属性強化を活かしたいときに選びます。"
+    ]
+  },
+  "10008857:Thunder Lance": {
+    "group": "control",
+    "en": [
+      "Strikes multiple times along a line and paralyzes targets hit for three seconds.",
+      "Line up the targets before casting to make use of its path."
+    ],
+    "zh-CN": [
+      "沿直线进行多段攻击，命中的目标麻痹3秒。",
+      "施放前先调整站位，让目标落在攻击路径上。"
+    ],
+    "zh-TW": [
+      "沿直線進行多段攻擊，命中的目標麻痺3秒。",
+      "施放前先調整站位，讓目標落在攻擊路徑上。"
+    ],
+    "ja": [
+      "直線上に複数回攻撃し、命中した相手を3秒間麻痺させます。",
+      "撃つ前に位置を調整し、敵が射線に入るようにします。"
+    ]
+  },
+  "10008887:Lunar Eclipse": {
+    "group": "break",
+    "en": [
+      "Adds a large amount of BREAK damage based on the caster’s level.",
+      "Use it when the group needs BREAK progress. The Wiki does not give the level formula."
+    ],
+    "zh-CN": [
+      "追加大量击破伤害，追加量取决于施放者等级。",
+      "队伍需要推进击破时使用。官方未公布等级计算公式。"
+    ],
+    "zh-TW": [
+      "追加大量擊破傷害，追加量取決於自身等級。",
+      "隊伍需要推進擊破時使用。官方未公布等級計算公式。"
+    ],
+    "ja": [
+      "使用者のレベルに応じて大きな追加ブレイクダメージを与えます。",
+      "ブレイクを進めたい場面で使います。レベルに応じた計算式は未確認です。"
+    ]
   }
 }
