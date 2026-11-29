@@ -84,13 +84,13 @@
       "mime": "text/css"
     },
     "skillLibrary": {
-      "file": "/assets/skill-library.f567a831727b65a0.js",
-      "sha256": "f567a831727b65a0ea28bae637092b8f991bbfb73c9c18bc39271a76008315ff",
+      "file": "/assets/skill-library.7cf926c8114f55d6.js",
+      "sha256": "7cf926c8114f55d6638d2694df792b6cf0f5305a0545c9081fcd88012ed059e3",
       "mime": "text/javascript"
     },
     "skillLibraryStyle": {
-      "file": "/assets/skill-library.3aa6b2115d9c43be.css",
-      "sha256": "3aa6b2115d9c43bea2c2d7589af8595c80c9155b4b8b27bbdb56507f846e5ef5",
+      "file": "/assets/skill-library.6e012951c4dbbe6c.css",
+      "sha256": "6e012951c4dbbe6c96525b906e62635a120d06268533697356b09e64aab62ac5",
       "mime": "text/css"
     },
     "teamData": {

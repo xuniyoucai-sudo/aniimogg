@@ -38,3 +38,5 @@
   .skill-filters label:first-child { grid-column: 1 / -1; }
   .skill-library select { min-width: 0; }
 }
+.skill-library summary { cursor: pointer; font-weight: 650; }
+.skill-library details { margin-block: .6rem; }

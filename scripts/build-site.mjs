@@ -1,5 +1,5 @@
 import {p2b13Editorial} from './p2b13-editorial.mjs';
-import {p2b13SkillPage,p2b13SkillCopy,p2b13FormEffect} from './p2b13-skills.mjs';
+import {p2b13SkillPage,p2b13SkillCopy,p2b13FormEffects} from './p2b13-skills.mjs';
 import {p2b12Editorial} from './p2b12-editorial.mjs';
 import {p2b11Editorial} from './p2b11-editorial.mjs';
 import {p2b10Editorial} from './p2b10-editorial.mjs';
@@ -84,8 +84,8 @@ const p2b13ProfileLink=(l,id,urlPath,escape,snapshot)=>{
   const entity=snapshot.entities.find(row=>row.sourceRecordId===id);
   const link=urlPath(l,'skills')+'?form='+encodeURIComponent(entity.entityId);
   const copy=p2b13SkillCopy(l.lang);
-  const effect=p2b13FormEffect(id,l.lang);
-  return `<section class="profile-data"><h2>${escape(copy.title)}</h2>${effect?`<h3>${escape(effect[0])}</h3><p>${escape(effect[1])}</p><p>${escape(effect[2])}</p>`:''}<p><a href="${link}">${escape(copy.title)}</a></p></section>`;
+  const effects=p2b13FormEffects(id,l.lang);
+  return `<section class="profile-data"><h2>${escape(copy.title)}</h2>${effects.map(([skill,effect,trigger])=>`<h3>${escape(skill)}</h3><p>${escape(effect)}</p><p>${escape(trigger)}</p>`).join('')}<p><a href="${link}">${escape(copy.title)}</a></p></section>`;
 };
 const speciesCopy={
   en:{index:'Aniimo compendium',summary:(name,number,stage,role,elements)=>`${name} is official Aniimo index No.${number}, classified as ${elements} with the ${role} role and stage ${stage}.`,fields:'Official index fields',number:'Number',elements:'Elements',role:'Role',stage:'Stage',official:'Open the full official Wiki entry',related:'Related Aniimo with a shared element',all:'Browse the complete current compendium'},

@@ -398,5 +398,245 @@
       "対象の周囲に岩塊を4つ作ります。",
       "短く溜めて命中させます。岩塊はWaleetleとの連携に使えます。"
     ]
+  },
+  "10008795:Shrouded in Mist": {
+    "skill": "Shrouded in Mist",
+    "group": "buff",
+    "en": [
+      "At four stacks, the next skill consumes Shrouded in Mist to enhance its effect.",
+      "Gain one stack after five seconds off-field or by casting a basic attack."
+    ],
+    "zh-CN": [
+      "叠满4层进入迷雾状态，下次施放技能会消耗状态并强化该技能。",
+      "离场5秒或施放一次普攻可获得1层。"
+    ],
+    "zh-TW": [
+      "疊滿4層進入迷霧狀態，下次施放技能會消耗狀態並強化該技能。",
+      "離場5秒或施放一次普攻可獲得1層。"
+    ],
+    "ja": [
+      "4スタックでShrouded in Mist状態になり、次のスキルが状態を消費して強化されます。",
+      "控えに回って5秒経過するか、通常攻撃を使うと1スタック獲得します。"
+    ]
+  },
+  "10008795:Thunder Bolt": {
+    "skill": "Thunder Bolt",
+    "group": "control",
+    "en": [
+      "Throws thundercloud projectiles. The enhanced hit explodes for 120% Might and paralyzes targets for 5 seconds.",
+      "The user must be Shrouded in Mist for the on-hit explosion and paralysis."
+    ],
+    "zh-CN": [
+      "投出雷云弹。强化命中会爆炸，造成相当于120%威能的伤害，并麻痹目标5秒。",
+      "命中时触发的爆炸和麻痹需要施放者处于迷雾状态。"
+    ],
+    "zh-TW": [
+      "投出雷雲彈。強化命中會爆炸，造成相當於120%威能的傷害，並麻痺目標5秒。",
+      "命中時觸發的爆炸和麻痺需要施放者處於迷霧狀態。"
+    ],
+    "ja": [
+      "雷雲の弾を投げます。強化時は命中すると爆発し、Mightの120%分のダメージと5秒間の麻痺を与えます。",
+      "命中時の爆発と麻痺にはShrouded in Mist状態が必要です。"
+    ]
+  },
+  "10008795:Nimbi Burst": {
+    "skill": "Nimbi Burst",
+    "group": "buff",
+    "en": [
+      "The blast deals area damage and gives the team 15% more damage and BREAK efficiency for 20 seconds.",
+      "Shrouded in Mist raises the bonus to 30% and extends it to nearby allies."
+    ],
+    "zh-CN": [
+      "爆炸造成范围伤害，使全队伤害和击破效率提高15%，持续20秒。",
+      "迷雾状态下加成提高至30%，并覆盖附近友方。"
+    ],
+    "zh-TW": [
+      "爆炸造成範圍傷害，使全隊傷害和擊破效率提高15%，持續20秒。",
+      "迷霧狀態下加成提高至30%，並涵蓋附近友方。"
+    ],
+    "ja": [
+      "爆発で範囲ダメージを与え、チームのダメージとブレイク効率を20秒間15%高めます。",
+      "Shrouded in Mist中は30%に上がり、周囲の味方にも効果が及びます。"
+    ]
+  },
+  "10008815:Pyro Charge": {
+    "skill": "Pyro Charge",
+    "group": "debuff",
+    "en": [
+      "Applies one Fire Debuff stack to nearby targets every two seconds for ten seconds.",
+      "Enter Pyro Charge after spending 50 EP in total."
+    ],
+    "zh-CN": [
+      "在10秒内，每2秒对附近目标施加1层火减益。",
+      "累计消耗50点 EP 后进入蓄火状态。"
+    ],
+    "zh-TW": [
+      "在10秒內，每2秒對附近目標施加1層火減益。",
+      "累計消耗50點 EP 後進入蓄火狀態。"
+    ],
+    "ja": [
+      "10秒間、周囲の対象に2秒ごとに火属性の弱体を1スタック付与します。",
+      "EPを合計50消費するとPyro Chargeが発動します。"
+    ]
+  },
+  "10008815:Lava Punch": {
+    "skill": "Lava Punch",
+    "group": "damage",
+    "en": [
+      "Rushes through targets, removes their Fire Debuff stacks and deals extra damage equal to 5% Might per stack removed.",
+      "The additional damage requires Fire Debuff on the target hit."
+    ],
+    "zh-CN": [
+      "冲拳贯穿目标并清除其火减益，每清除1层额外造成相当于5%威能的伤害。",
+      "额外伤害需要命中的目标带有火减益。"
+    ],
+    "zh-TW": [
+      "衝拳貫穿目標並清除其火減益，每清除1層額外造成相當於5%威能的傷害。",
+      "額外傷害需要命中的目標帶有火減益。"
+    ],
+    "ja": [
+      "突進パンチで対象を貫き、火属性の弱体を解除します。解除した1スタックにつきMightの5%分の追加ダメージを与えます。",
+      "追加ダメージには、命中した対象に火属性の弱体が付いている必要があります。"
+    ]
+  },
+  "10008801:Holy Roar": {
+    "skill": "Holy Roar",
+    "group": "buff",
+    "en": [
+      "A hit grants 6% Light Damage Amp per stack for 20 seconds, up to three stacks.",
+      "Solar Halo grants all three stacks on a hit."
+    ],
+    "zh-CN": [
+      "命中后获得持续20秒的光伤加成，每层6%，最多3层。",
+      "日耀状态下命中，直接获得3层。"
+    ],
+    "zh-TW": [
+      "命中後獲得持續20秒的光傷加成，每層6%，最多3層。",
+      "日耀狀態下命中，直接獲得3層。"
+    ],
+    "ja": [
+      "命中すると光属性ダメージ増幅が20秒間、1スタックにつき6%上昇します。最大3スタックです。",
+      "Solar Halo中は命中時に3スタック獲得します。"
+    ]
+  },
+  "10008801:Holy Storm": {
+    "skill": "Holy Storm",
+    "group": "break",
+    "en": [
+      "Pulls targets toward the center and deals BREAK damage based on the user’s level.",
+      "With Solar Halo, the final hit additionally stuns for one second."
+    ],
+    "zh-CN": [
+      "将目标拉向中心，并按施放者等级造成击破伤害。",
+      "日耀状态下，最后一击还会使目标眩晕1秒。"
+    ],
+    "zh-TW": [
+      "將目標拉向中心，並依施放者等級造成擊破傷害。",
+      "日耀狀態下，最後一擊還會使目標暈眩1秒。"
+    ],
+    "ja": [
+      "対象を中心に引き寄せ、使用者のレベルに応じたブレイクダメージを与えます。",
+      "Solar Halo中は最後の一撃で1秒間スタンさせます。"
+    ]
+  },
+  "10008802:Phantom Opening": {
+    "skill": "Phantom Opening",
+    "group": "recovery",
+    "en": [
+      "Each Rose Mark stack reduces Melloblum’s EP cost by 3, up to ten stacks.",
+      "Gain one stack whenever a party member deals basic attack damage."
+    ],
+    "zh-CN": [
+      "每层玫瑰标记使 Melloblum 的 EP 消耗降低3点，最多10层。",
+      "队伍成员造成普攻伤害时获得1层。"
+    ],
+    "zh-TW": [
+      "每層玫瑰標記使 Melloblum 的 EP 消耗降低3點，最多10層。",
+      "隊伍成員造成普攻傷害時獲得1層。"
+    ],
+    "ja": [
+      "Rose Markは最大10スタックで、1スタックにつきMelloblumのEP消費を3減らします。",
+      "チームのメンバーが通常攻撃でダメージを与えると1スタック獲得します。"
+    ]
+  },
+  "10008802:Sparkling Rose": {
+    "skill": "Sparkling Rose",
+    "group": "cleanse",
+    "en": [
+      "Clears negative effects from the team and sends a tracking Light rose to attack the target. This skill has 15% extra Crit Rate.",
+      "The cleanse occurs when the skill is cast."
+    ],
+    "zh-CN": [
+      "清除全队负面效果，并放出追踪目标的光属性玫瑰。该技能额外获得15%暴击率。",
+      "施放技能时净化。"
+    ],
+    "zh-TW": [
+      "清除全隊的負面效果，並放出追蹤目標的光屬性玫瑰。此技能額外獲得15%暴擊率。",
+      "施放技能時淨化。"
+    ],
+    "ja": [
+      "チーム全体の弱体効果を解除し、光属性のバラで対象を追尾攻撃します。このスキルの会心率は15%上昇します。",
+      "スキル使用時に弱体効果を解除します。"
+    ]
+  },
+  "10008802:Rose Garden": {
+    "skill": "Rose Garden",
+    "group": "buff",
+    "en": [
+      "Creates a circle that increases Grass Crit Damage by 70% for 30 seconds.",
+      "Allies must be within the circle to receive the bonus."
+    ],
+    "zh-CN": [
+      "生成法阵，使草属性暴击伤害提高70%，持续30秒。",
+      "友方需处于法阵范围内才有加成。"
+    ],
+    "zh-TW": [
+      "生成法陣，使草屬性暴擊傷害提高70%，持續30秒。",
+      "友方須在法陣範圍內才有加成。"
+    ],
+    "ja": [
+      "魔法陣を作り、草属性の会心ダメージを30秒間70%高めます。",
+      "効果を受けるには味方が魔法陣の範囲内にいる必要があります。"
+    ]
+  },
+  "10008803:Thunderbond": {
+    "skill": "Thunderbond",
+    "group": "buff",
+    "en": [
+      "Thunderwing Stance lasts ten seconds.",
+      "Gain one stack per attack hit. At 30 stacks, the next skill or Ultimate activates the stance."
+    ],
+    "zh-CN": [
+      "雷翼姿态持续10秒。",
+      "攻击每次命中获得1层，叠满30层后，下次施放技能或终极技时进入雷翼姿态。"
+    ],
+    "zh-TW": [
+      "雷翼姿態持續10秒。",
+      "攻擊每次命中獲得1層，疊滿30層後，下次施放技能或終極技時進入雷翼姿態。"
+    ],
+    "ja": [
+      "Thunderwing Stanceは10秒間続きます。",
+      "攻撃が当たるたびに1スタック獲得し、30スタックで次にスキルか必殺技を使うと発動します。"
+    ]
+  },
+  "10008819:Shadow Magic": {
+    "skill": "Shadow Magic",
+    "group": "mobility",
+    "en": [
+      "Breaks control and retreats, leaving a 20-second clone. The clone cannot be attacked and mirrors basic attacks and skills at 20% damage.",
+      "Recast to swap places. The clone disappears if it is more than 20 m away."
+    ],
+    "zh-CN": [
+      "解除控制并后撤，留下持续20秒的分身。分身无法被攻击，会模仿普攻和技能，造成原伤害的20%。",
+      "再次施放可交换位置。分身距离本体超过20米时消失。"
+    ],
+    "zh-TW": [
+      "解除控制並後撤，留下持續20秒的分身。分身無法被攻擊，會模仿普攻和技能，造成原傷害的20%。",
+      "再次施放可交換位置。分身距離本體超過20公尺時消失。"
+    ],
+    "ja": [
+      "行動制限を解除して後退し、20秒間分身を残します。分身は攻撃を受けず、通常攻撃とスキルをまねて元の20%のダメージを与えます。",
+      "再使用で位置を交換します。使用者から20 mを超えて離れると分身は消えます。"
+    ]
   }
 }

@@ -5,16 +5,24 @@ const costs=read('aniimo-profile-training').records;
 const bindings=read('p2b13-effect-bindings');
 const effects=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b13-skill-effects.json',import.meta.url)));
 const copy={
- en:['Skill reference','Search named skills and compare the listed cost and power. Elements refer to the form.','Search skill or form','Form','Form element','Verified effect','All','Name','Official group','Cost','Power','Trigger','Compare','Remove','Clear comparison','Select up to three skills from the same official group.','No results','Show more','Results','Unknown','Skill details','Healing','Recovery','Control','Shield','Damage','Debuff','BREAK'],
- 'zh-CN':['技能资料库','搜索技能，比较官方消耗与威力。属性指角色形态属性。','搜索技能或形态','形态','形态属性','已核实效果','全部','技能','官方分类','消耗','威力','触发条件','比较','移除','清空比较','请选择最多三个同一官方分类的技能。','没有结果','查看更多','结果','未知','技能详情','治疗','回复','控制','护盾','伤害','减益','击破'],
- 'zh-TW':['技能資料庫','搜尋技能，比較官方消耗與威力。屬性指角色形態屬性。','搜尋技能或形態','形態','形態屬性','已核實效果','全部','技能','官方分類','消耗','威力','觸發條件','比較','移除','清空比較','請選擇最多三個同一官方分類的技能。','沒有結果','顯示更多','結果','未知','技能詳情','治療','回復','控制','護盾','傷害','減益','擊破'],
- ja:['スキル資料','スキルを検索し、公式の消費と威力を比較できます。属性はフォルムの属性です。','スキル・フォルム名で検索','フォルム','フォルムの属性','確認済みの効果','すべて','スキル','公式分類','消費','威力','発動条件','比較','解除','比較をクリア','同じ公式分類のスキルを3つまで選べます。','該当なし','さらに表示','結果','未確認','スキル詳細','回復','エナジー回復','行動制限','シールド','ダメージ','弱体','ブレイク'],
+ en:['Skill reference','Search named skills and compare the listed cost and power. Elements refer to the form.','Search skill or form','Form','Form element','Verified effect','All','Name','Official group','Cost','Power','Trigger','Compare','Remove','Clear comparison','Select up to three skills from the same official group.','No results','Show more','Results','Unknown','Skill details','Healing','Recovery','Control','Shield','Damage','Debuff','BREAK','Buff','Cleanse','Mobility'],
+ 'zh-CN':['技能资料库','搜索技能，比较官方消耗与威力。属性指角色形态属性。','搜索技能或形态','形态','形态属性','已核实效果','全部','技能','官方分类','消耗','威力','触发条件','比较','移除','清空比较','请选择最多三个同一官方分类的技能。','没有结果','查看更多','结果','未知','技能详情','治疗','回复','控制','护盾','伤害','减益','击破','增益','净化','位移'],
+ 'zh-TW':['技能資料庫','搜尋技能，比較官方消耗與威力。屬性指角色形態屬性。','搜尋技能或形態','形態','形態屬性','已核實效果','全部','技能','官方分類','消耗','威力','觸發條件','比較','移除','清空比較','請選擇最多三個同一官方分類的技能。','沒有結果','顯示更多','結果','未知','技能詳情','治療','回復','控制','護盾','傷害','減益','擊破','增益','淨化','位移'],
+ ja:['スキル資料','スキルを検索し、公式の消費と威力を比較できます。属性はフォルムの属性です。','スキル・フォルム名で検索','フォルム','フォルムの属性','確認済みの効果','すべて','スキル','公式分類','消費','威力','発動条件','比較','解除','比較をクリア','同じ公式分類のスキルを3つまで選べます。','該当なし','さらに表示','結果','未確認','スキル詳細','回復','エナジー回復','行動制限','シールド','ダメージ','弱体','ブレイク','強化','弱体解除','移動'],
 };
 const names=['title','lead','search','form','element','effect','all','name','group','cost','power','trigger','compare','remove','clear','guard','empty','more','count','unknown','detail'];
-const classes=['healing','recovery','control','shield','damage','debuff','break'];
+const classes=['healing','recovery','control','shield','damage','debuff','break','buff','cleanse','mobility'];
+const metricCopy={
+ en:['Cost filter','Power filter','Zero','Above zero','Official description'],
+ 'zh-CN':['筛选消耗','筛选威力','为零','大于零','官方资料说明'],
+ 'zh-TW':['篩選消耗','篩選威力','為零','大於零','官方資料說明'],
+ ja:['消費で絞り込む','威力で絞り込む','0','0より大きい','公式資料に基づく説明'],
+};
 export function p2b13SkillCopy(lang){return {title:copy[lang][0],lead:copy[lang][1]}}
 export function p2b13SkillPage(l,forms,profileRoutes,assets,urlPath,e){
   const words=copy[l.lang],text=Object.fromEntries(names.map((name,i)=>[name,words[i]]));
+  const [costFilter,powerFilter,zero,positive,official]=metricCopy[l.lang];
+  Object.assign(text,{costFilter,powerFilter,official});
   const kinds=Object.fromEntries(classes.map((id,i)=>[id,words[names.length+i]]));
   const rows=forms.filter(form=>profileRoutes[form.entityId]).flatMap(form=>{
     const profile=profiles[form.sourceRecordId];
@@ -36,12 +44,17 @@ export function p2b13SkillPage(l,forms,profileRoutes,assets,urlPath,e){
   const elements=l.aniimoIndex.elementLabels;
   const options=entries=>`<option value="">${e(text.all)}</option>${entries.map(([id,label])=>`<option value="${e(id)}">${e(label)}</option>`).join('')}`;
   const filters=[['form',Array.from(new Map(rows.map(row=>[row.form,row.formName])))],['element',Object.entries(elements)],['effect',[...Object.entries(kinds),['unknown',text.unknown]]]];
+  const metrics=[['zero',zero],['positive',positive],['unknown',text.unknown]];
+  filters.push(['costFilter',metrics],['powerFilter',metrics]);
   return `<section class="listing-shell skill-library" data-skills><h1>${e(text.title)}</h1><p class="lead">${e(text.lead)}</p><div class="skill-filters"><label>${e(text.search)}<input type="search" data-skill-search></label>${filters.map(([key,values])=>`<label>${e(text[key])}<select data-skill-filter="${key}">${options(values)}</select></label>`).join('')}</div><p role="status" data-skill-status></p><section data-skill-comparison hidden><h2>${e(text.compare)}</h2><p>${e(text.guard)}</p><button type="button" data-skill-clear>${e(text.clear)}</button><div data-skill-compared></div></section><div data-skill-results></div><button type="button" data-skill-more hidden>${e(text.more)}</button><script type="application/json" data-skill-config>${JSON.stringify({rows,text,kinds,elements}).replace(/</g,'\\u003c')}</script><script src="${assets.skillLibrary.file}" defer></script></section>`;
 }
-export function p2b13FormEffect(id,lang){
-  const note=effects[id]||effects[Object.values(bindings[id]||{})[0]?.note];
-  if(!note)return null;
-  const p=profiles[id],index=p.en.groups.flatMap(g=>g.skills).indexOf(note.skill);
-  if(index<0)throw Error('Unknown reviewed skill '+id+' '+note.skill);
-  return [p[lang].groups.flatMap(g=>g.skills)[index],...note[lang]];
+export function p2b13FormEffects(id,lang){
+  const p=profiles[id];
+  const english=p.en.groups.flatMap(g=>g.skills);
+  const localized=p[lang].groups.flatMap(g=>g.skills);
+  return Object.entries(bindings[id]||{}).map(([skill,{note}])=>{
+    const index=english.indexOf(skill);
+    if(index<0)throw Error('Unknown reviewed skill '+id+' '+skill);
+    return [localized[index],...effects[note][lang]];
+  });
 }

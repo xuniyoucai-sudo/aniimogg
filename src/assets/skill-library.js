@@ -16,23 +16,32 @@ const byId=new Map(rows.map(row=>[row.id,row]));
 const selected=new Set();
 const pageSize=24;
 let limit=pageSize;
+function matchesMetric(value, filter){
+  if(!filter)return true;
+  if(filter==='unknown')return value==null;
+  if(filter==='zero')return value===0;
+  return value>0;
+}
 const matches=row=>{
   const q=normalize(search.value);
   return (!q||normalize([row.name,row.english,row.formName,row.officialName].join(' ')).includes(q))
     && (!controls.form.value||row.form===controls.form.value)
     && (!controls.element.value||row.elements.includes(controls.element.value))
-    && (!controls.effect.value||(row.kind||'unknown')===controls.effect.value);
+    && (!controls.effect.value||(row.kind||'unknown')===controls.effect.value)
+    && matchesMetric(row.cost,controls.costFilter.value)
+    && matchesMetric(row.power,controls.powerFilter.value);
 };
 const comparisonButton=row=>`<button type="button" data-skill-id="${esc(row.id)}" aria-pressed="${selected.has(row.id)}">${esc(selected.has(row.id)?text.remove:text.compare)}<span class="sr-only"> ${esc(row.name)} · ${esc(row.formName)}</span></button>`;
 const stats=row=>`<dl class="skill-metrics"><div><dt>${esc(text.cost)}</dt><dd>${esc(row.cost)}</dd></div><div><dt>${esc(text.power)}</dt><dd>${esc(row.power)}</dd></div></dl>`;
-const card=row=>`<article><h2>${esc(row.name)}</h2><p><a href="${esc(row.profile)}">${esc(row.formName)}</a> · ${esc(row.groupName)}</p>${stats(row)}<p><strong>${esc(text.effect)}</strong> ${esc(row.effect??text.unknown)}</p><p><strong>${esc(text.trigger)}</strong> ${esc(row.trigger??text.unknown)}</p><p><a href="${esc(row.source)}">Wiki</a></p>${comparisonButton(row)}</article>`;
+const explanation=row=>`<p><strong>${esc(text.effect)}</strong> ${esc(row.effect)}</p><p><strong>${esc(text.trigger)}</strong> ${esc(row.trigger)}</p>`;
+const card=row=>`<article><h2>${esc(row.name)}</h2><p><a href="${esc(row.profile)}">${esc(row.formName)}</a> · ${esc(row.groupName)}</p>${stats(row)}<details open><summary>${esc(row.effect?text.official:text.detail)}</summary>${explanation(row)}<p><a href="${esc(row.source)}">Wiki</a></p></details>${comparisonButton(row)}</article>`;
 function render(message=''){
   const filtered=rows.filter(matches).sort((a,b)=>Number(Boolean(b.effect))-Number(Boolean(a.effect)));
   results.innerHTML=filtered.length?filtered.slice(0,limit).map(card).join(''):`<p>${esc(text.empty)}</p>`;
   status.textContent=message||text.count+': '+filtered.length;
   more.hidden=filtered.length<=limit;
   comparison.hidden=selected.size===0;
-  compared.innerHTML=[...selected].map(id=>{const row=byId.get(id);return `<article><h3>${esc(row.name)} · ${esc(row.formName)}</h3><p>${esc(row.groupName)}</p>${stats(row)}${comparisonButton(row)}</article>`;}).join('');
+  compared.innerHTML=[...selected].map(id=>{const row=byId.get(id);return `<article><h3>${esc(row.name)} · ${esc(row.formName)}</h3><p>${esc(row.groupName)}</p>${stats(row)}${explanation(row)}${comparisonButton(row)}</article>`;}).join('');
 }
 function resetPage(){limit=pageSize;render();}
 search.addEventListener('input',resetPage);

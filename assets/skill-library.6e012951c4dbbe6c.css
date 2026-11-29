@@ -1,0 +1,42 @@
+.skill-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .8rem;
+}
+.skill-library label { display: grid; gap: .35rem; font-weight: 650; }
+.skill-library input, .skill-library select, .skill-library button {
+  border: 1px solid #9aaba9;
+  border-radius: .45rem;
+  background: white;
+  color: #14333d;
+  min-height: 44px;
+  padding: .45rem .65rem;
+  max-width: 100%;
+}
+.skill-library button[aria-pressed="true"] { background: #c2efe6; }
+[data-skill-results], [data-skill-compared] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .85rem;
+  margin-block: 1rem;
+}
+.skill-library article {
+  border: 1px solid #bdcdca;
+  background: #fff;
+  border-radius: .7rem;
+  padding: .9rem;
+  overflow-wrap: anywhere;
+}
+.skill-library article h2, .skill-library article h3 { margin: 0; font-size: 1.15rem; }
+.skill-library article p { margin-block: .55rem; }
+.skill-library article a { text-decoration: underline; text-underline-offset: .15em; }
+.skill-metrics { display: flex; gap: 1rem; }
+.skill-metrics dd { margin: 0; font-weight: 750; }
+[data-skill-comparison] { border-block: 1px solid #bdcdca; padding-block: 1rem; }
+@media (max-width: 650px) {
+  .skill-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skill-filters label:first-child { grid-column: 1 / -1; }
+  .skill-library select { min-width: 0; }
+}
+.skill-library summary { cursor: pointer; font-weight: 650; }
+.skill-library details { margin-block: .6rem; }

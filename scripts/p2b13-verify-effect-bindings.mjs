@@ -25,7 +25,7 @@ for(const [id,p]of Object.entries(profiles)){
 }
 const bindings={};
 for(const [id,note]of Object.entries(notes)){
-  const digest=descriptions[id][note.skill];
+  const digest=descriptions[id.split(':')[0]][note.skill];
   assert.match(digest,/^[a-f0-9]{64}$/,id+' '+note.skill);
   for(const [target,fields]of Object.entries(descriptions)){
     if(fields[note.skill]!==digest)continue;

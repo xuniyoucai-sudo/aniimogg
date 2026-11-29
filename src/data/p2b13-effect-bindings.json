@@ -9,30 +9,80 @@
     "Cloud Shield": {
       "note": "10009034",
       "sha256": "ece2c825a235e25b40c73b3d98511a5295feed0b02d7d27f10d8f93c422369a6"
+    },
+    "Shrouded in Mist": {
+      "note": "10008795:Shrouded in Mist",
+      "sha256": "92ae79ec61f10f53c75f7c6b486bf510fd16bda7d1ba6e6f819fc688ef52b38d"
+    },
+    "Thunder Bolt": {
+      "note": "10008795:Thunder Bolt",
+      "sha256": "e82105b6d2c1c64445b44a0c7536de7d8c7a2d05211aadd6798d7c9a895048f4"
+    },
+    "Nimbi Burst": {
+      "note": "10008795:Nimbi Burst",
+      "sha256": "93622fa37f1f3f98d542bbc1b9a50da6d9916ece7a650bb9d5ab67fdf4f7a0a7"
     }
   },
   "10008801": {
     "Sun-Kissed": {
       "note": "10008801",
       "sha256": "b663c1600d1868b9ca31a3741ab24d6fe71eb714c6dd5d6306c1b592b61bd077"
+    },
+    "Holy Roar": {
+      "note": "10008801:Holy Roar",
+      "sha256": "3b2a08a3bf3aff2348904d58f502e877c02e9d083f026224f71332aece012322"
+    },
+    "Holy Storm": {
+      "note": "10008801:Holy Storm",
+      "sha256": "ca13d4b076189c103d00267daf3483e2babca4ace4735ac257ed64ac2ea61b34"
     }
   },
   "10008802": {
     "Healing Rose": {
       "note": "10008802",
       "sha256": "711568b6b09d8637f1f50233b7c606384b46ae3eac12cad601bf88d6ea27f4f0"
+    },
+    "Phantom Opening": {
+      "note": "10008802:Phantom Opening",
+      "sha256": "333be9c5428ae77a6de4e21ca368a183dfb2e916df61a6803e4617b54eb34826"
+    },
+    "Sparkling Rose": {
+      "note": "10008802:Sparkling Rose",
+      "sha256": "a967985341a922cbbfa05dee9a86a0e25bbca1f6963aefdaad872e957edcdb2f"
+    },
+    "Rose Garden": {
+      "note": "10008802:Rose Garden",
+      "sha256": "e3d850857dba7b6e4e6af6418980f082ea687c5f3d19ca3868c86713e10ee683"
     }
   },
   "10008803": {
     "Thunder Field": {
       "note": "10008803",
       "sha256": "5bdb51badbb43dd97063a2a41536e5def6942fe06f7034ae3e48df2e3007d3c2"
+    },
+    "Thunderbond": {
+      "note": "10008803:Thunderbond",
+      "sha256": "22326b92ba66377d0eb4205c516a5ffc5e499519495a47c04df3fcdeeea6f895"
     }
   },
   "10008815": {
     "Magma Surge": {
       "note": "10008815",
       "sha256": "296e943bea736cd5c72232f16e39cb180a6a5821db9ae010ac0dedcf9cd96d4e"
+    },
+    "Pyro Charge": {
+      "note": "10008815:Pyro Charge",
+      "sha256": "261f1ebb7d659114651ad9d0937622dbe50c4c129014f6502c42bc776f12a270"
+    },
+    "Lava Punch": {
+      "note": "10008815:Lava Punch",
+      "sha256": "00fb39bbdb16a6b1ad0e3d32cff66bdc3e6ff0ac64683d0a843ba4fb5fa96e3e"
+    }
+  },
+  "10008819": {
+    "Shadow Magic": {
+      "note": "10008819:Shadow Magic",
+      "sha256": "c946cb99a5029ef68c94ff22e31a017e71875920502f0e3c1ab5fdefd05dbf1a"
     }
   },
   "10008824": {
@@ -85,6 +135,10 @@
     "Thunder Field": {
       "note": "10008803",
       "sha256": "5bdb51badbb43dd97063a2a41536e5def6942fe06f7034ae3e48df2e3007d3c2"
+    },
+    "Thunderbond": {
+      "note": "10008803:Thunderbond",
+      "sha256": "22326b92ba66377d0eb4205c516a5ffc5e499519495a47c04df3fcdeeea6f895"
     }
   },
   "10008921": {
@@ -139,6 +193,14 @@
     "Cloud Shield": {
       "note": "10009034",
       "sha256": "ece2c825a235e25b40c73b3d98511a5295feed0b02d7d27f10d8f93c422369a6"
+    },
+    "Shrouded in Mist": {
+      "note": "10008795:Shrouded in Mist",
+      "sha256": "92ae79ec61f10f53c75f7c6b486bf510fd16bda7d1ba6e6f819fc688ef52b38d"
+    },
+    "Thunder Bolt": {
+      "note": "10008795:Thunder Bolt",
+      "sha256": "e82105b6d2c1c64445b44a0c7536de7d8c7a2d05211aadd6798d7c9a895048f4"
     }
   },
   "10009038": {
