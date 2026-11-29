@@ -1,8 +1,14 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 
 const pages=['','zh-cn/','zh-tw/','ja/'].map(prefix=>[prefix,fs.readFileSync(prefix+'skills/index.html','utf8')]);
 const cases=JSON.parse(fs.readFileSync('src/locales/p2b13-guide-cases.json'));
+const batch4=JSON.parse(fs.readFileSync('src/data/aniimo-batch4-evidence.json')).profiles;
+const workflows=JSON.parse(fs.readFileSync('src/locales/p2b15-guide-workflows.json'));
+const bindings=JSON.parse(fs.readFileSync('src/data/p2b13-effect-bindings.json'));
+const originalHashes=new Map(Object.values(bindings).flatMap(skills=>Object.values(skills)
+  .filter(entry=>entry.original).map(entry=>[entry.original,entry.sha256])));
 const sitemap=fs.readFileSync('sitemap.xml','utf8');
 const comparable=rows=>rows.map(({id,form,elements,group,cost,power,kind})=>({id,form,elements,group,cost,power,kind}));
 let baseline;
@@ -10,7 +16,18 @@ for(const [prefix,html]of pages){
   const {rows}=JSON.parse(html.match(/<script type="application\/json" data-skill-config>(.*?)<\/script>/s)[1]);
   baseline??=comparable(rows);
   assert.deepEqual(comparable(rows),baseline,prefix+' skill identities and metrics');
-  assert.ok(rows.length>=317);
+  assert.ok(rows.length>=432);
+  assert.ok(rows.filter(row=>row.effect&&row.trigger).length>=110);
+  assert.ok(rows.filter(row=>row.original).length>=70);
+  for(const profile of Object.values(batch4)){
+    const selected=rows.filter(row=>row.source===profile[prefix==='zh-cn/'?'zh-CN':prefix==='zh-tw/'?'zh-TW':prefix==='ja/'?'ja':'en'].source);
+    assert.equal(selected.length,profile.en.skills.length,profile.en.name+' exact form skills');
+    assert.equal(new Set(selected.map(row=>row.form)).size,1);
+    const profileHtml=fs.readFileSync('.'+selected[0].profile+'index.html','utf8');
+    assert.match(profileHtml,/<meta name="robots" content="noindex,follow">/);
+    assert.ok(!sitemap.includes('<loc>https://aniimogg.com'+selected[0].profile+'</loc>'));
+    assert.ok(profileHtml.includes('skills/?form='+selected[0].form));
+  }
   assert.equal(new Set(rows.map(row=>row.id)).size,rows.length,'one stable option per record');
   assert.ok(rows.some(row=>row.cost===0));
   assert.ok(rows.some(row=>row.cost===null));
@@ -21,6 +38,17 @@ for(const [prefix,html]of pages){
     assert.ok(row.profile.startsWith('/'+prefix+'aniimo/'));
     assert.ok(fs.existsSync('.'+row.profile+'index.html'),row.profile);
     assert.ok(row.source.startsWith('https://'),row.id);
+    if(row.original)assert.equal(createHash('sha256').update(row.original).digest('hex'),originalHashes.get(row.original),row.id);
+  }
+  for(const [slug,data]of Object.entries(workflows)){
+    const article=fs.readFileSync(prefix+'guides/'+slug+'/index.html','utf8');
+    const additions=article.match(/<section[^>]*id="p2b15-workflow".*?<\/section>/s)?.[0];
+    assert.ok(additions?.includes(data.source),slug+' workflow source');
+    assert.equal(additions.match(/<li>/g).length,3,slug+' workflow steps');
+    for(const route of data.links){
+      assert.ok(additions.includes('href="/'+prefix+route+'/'),slug+' link to '+route);
+      assert.ok(fs.existsSync(prefix+route+'/index.html'),route);
+    }
   }
   for(const [slug,data]of Object.entries(cases)){
     const article=fs.readFileSync(prefix+'guides/'+slug+'/index.html','utf8');
