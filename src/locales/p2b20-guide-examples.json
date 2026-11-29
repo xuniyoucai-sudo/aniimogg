@@ -1,0 +1,42 @@
+{
+  "catching-twine": {
+    "role": "pawney",
+    "skill": "Hookshot",
+    "en": ["Using Twine to change position", "Pawney’s Hookshot pulls the active form toward a wall or enemy on contact. Hold to aim, check the anchor, then release. This is a traversal example. Catching still depends on the actual encounter and Aniipod workflow."],
+    "zh-CN": ["用 Twine 改变站位", "Pawney 的 Hookshot 命中墙壁或敌人时会把当前形态拉过去。先长按瞄准，确认锚点再松手。这是移动示例，捕捉仍按实际遭遇和捕捉道具流程处理。"],
+    "zh-TW": ["用 Twine 改變站位", "Pawney 的 Hookshot 命中牆壁或敵人時，會把目前形態拉過去。先長按瞄準，確認錨點再放開。這是移動範例，捕捉仍按實際遭遇和捕捉道具流程處理。"],
+    "ja": ["Twineで立ち位置を変える", "PawneyのHookshotは壁や敵に当たると使用者を引き寄せます。長押しで狙い、引き寄せ先を確認してから離します。これは移動の例です。捕獲は実際の遭遇条件と捕獲アイテムの手順に従います。"]
+  },
+  "evolution-forms": {
+    "role": "shrubclaw",
+    "skill": "Charged Blow",
+    "en": ["Compare the move before choosing a form", "Open Shrubclaw’s skill and check how Charged Blow can be released after a full charge or a second input. Use that movement and timing requirement to compare the forms you have available. Check evolution costs and eligibility separately in the client."],
+    "zh-CN": ["选形态前先比较招式", "打开 Shrubclaw 的技能，查看 Charged Blow 如何在蓄满或再次输入时释放。按这一移动和时机需求比较可用形态。进化费用和资格另在客户端确认。"],
+    "zh-TW": ["選形態前先比較招式", "打開 Shrubclaw 的技能，查看 Charged Blow 如何在蓄滿或再次輸入時釋放。依移動和時機需求比較可用形態。進化費用與資格另外在客戶端確認。"],
+    "ja": ["選ぶ前に技の使い方を比べる", "ShrubclawのCharged Blowでは、溜め切るか再入力すると攻撃します。移動と発動のタイミングから手持ちのフォルムを比べ、進化に必要な条件とコストはゲーム内で確認します。"]
+  },
+  "prismana-rare-forms": {
+    "role": "jeburst-prismana",
+    "skill": "Darkwing Spin",
+    "en": ["Check the Prismana entry before planning a move", "Open the form labeled Prismana and follow the exact skill link. Darkwing Spin cuts nearby targets’ incoming healing by 70% for 15 seconds. That effect can inform a build, while the form’s availability and any acquisition conditions need their own evidence."],
+    "zh-CN": ["规划招式前先核对幻彩形态", "打开带 Prismana 标签的形态并沿链接查看技能。Darkwing Spin 使附近目标受到的治疗降低70%，持续15秒。此效果可用于配队，但获取条件仍需单独核实。"],
+    "zh-TW": ["規劃招式前先核對幻彩形態", "打開帶 Prismana 標籤的形態並沿連結查看技能。Darkwing Spin 使附近目標受到的治療降低70%，持續15秒。此效果可用於配隊，取得條件仍須另外確認。"],
+    "ja": ["技を選ぶ前にプリズマナの項目を確かめる", "プリズマナと表示されたフォルムから対象の技を開きます。Darkwing Spinは周囲の敵が受ける回復を15秒間70%下げます。編成にはこの効果を使い、入手可否や条件は別の出典で確認します。"]
+  },
+  "regions-world": {
+    "role": "tromber",
+    "skill": "Take Off",
+    "en": ["Choose when to leave the ground", "Tromber can enter flight to evade attacks from ground enemies, but takes more damage in the air. On an exploration route, check for enemies that can still reach the caster and choose a landing point before flying. This does not establish access to any area."],
+    "zh-CN": ["判断何时离开地面", "Tromber 起飞可规避地面敌人的攻击，但在空中受到的伤害增加。探索时先观察哪些敌人仍能打到自己，再选好着陆点。飞行本身不代表已解锁任何区域。"],
+    "zh-TW": ["判斷何時離開地面", "Tromber 起飛可避開地面敵人的攻擊，但在空中受到的傷害增加。探索時先看哪些敵人仍能打到自己，再選好落地點。飛行本身不代表已解鎖任何區域。"],
+    "ja": ["地面を離れるタイミングを選ぶ", "Tromberの飛行で地上の敵の攻撃をかわせますが、空中では被ダメージが増えます。探索中は空中まで届く敵の攻撃と着地点を先に確認します。地域の解放条件は別に確認してください。"]
+  },
+  "beginner-mistakes": {
+    "role": "shelly",
+    "skill": "Hydro Roll",
+    "en": ["Select the place where movement ends", "Shelly leaves a puddle where Hydro Roll stops. The roll spends stamina and limits stamina recovery to once every three seconds. Choose a stop point for the next action instead of relying on every contact for a refill."],
+    "zh-CN": ["先选移动结束的位置", "Shelly 的 Hydro Roll 会在停止处留下水洼。滚动持续耗体力，体力回复最多每3秒一次。先选适合下一动作的终点，不要把每次接触都算作回体力。"],
+    "zh-TW": ["先選移動結束的位置", "Shelly 的 Hydro Roll 會在停止處留下水窪。滾動持續耗體力，體力回復最多每3秒一次。先選適合下一個動作的終點，不要把每次接觸都算作回體力。"],
+    "ja": ["移動を終える場所を先に選ぶ", "ShellyのHydro Rollは止まった場所に水たまりを残します。スタミナを消費し、回復は3秒に1回までです。接触のたびに回復を期待するより、次の行動に合う停止地点を選びます。"]
+  }
+}

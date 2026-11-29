@@ -4,6 +4,7 @@ import {p2b13SkillCopy} from './p2b13-skills.mjs';
 const workflows=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b15-guide-workflows.json',import.meta.url)));
 const furtherWorkflows=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b16-guide-workflows.json',import.meta.url)));
 const b18Workflows=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b18-guide-workflows.json',import.meta.url)));
+const b20Examples=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b20-guide-examples.json',import.meta.url)));
 const b17Workflows=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b17-guide-workflows.json',import.meta.url)));
 const compass={
   en:['Plan a confirmed island habitat','Open the area for its level and source, then open the named form to check its Wiki habitats. Use the in-game distribution before leaving.','For the Home stop, check usable inventory and purchase limits against the server cutoff before redeeming.'],
@@ -32,6 +33,11 @@ export function p2b15Editorial(l,e,urlPath,exactSkill){
     if(section==='aniimo')return slug[0].toUpperCase()+slug.slice(1);
     return l.nav[section]||({'team-builder':'Team Builder',events:'Events'})[section]||section;
   };
+  const reference=(entry,localize=true)=>{
+    const [skillId,skillName,formName,formType]=exactSkill(entry.role,entry.skill,l.lang);
+    const roleTitle=formName+(formType==='prismana-form'?' · '+l.aniimoIndex.formLabels[formType]:'');
+    return link('aniimo/'+entry.role,localize?roleTitle:title('aniimo/'+entry.role))+' · '+link('skills',skillName,'?skill='+encodeURIComponent(skillId));
+  };
   const [heading,routeNote,home]=compass[l.lang];
   return {
     atlas:`<section class="region-overview"><h2>${e(heading)}</h2><p>${e(routeNote)}</p><dl>${targets.map(([id,name,forms])=>`<div><dt>${link('map',name,'#'+id)}</dt><dd>${forms.map(([slug,name])=>link('aniimo/'+slug,name)).join(' · ')}</dd></div>`).join('')}</dl><p>${e(home)} ${link('guides/regions-world',title('guides/regions-world'))}</p><p>${e(tideblossom[l.lang])}</p><p>${[['bulbly','Bulbly'],['veilfloat','Veilfloat'],['fahloo','Fahloo']].map(([slug,name])=>link('aniimo/'+slug,name)).join(' · ')} · <a href="https://www.aniimo.com/newslist/detail/100312">${e(l.common.officialSource)}</a></p></section>`,
@@ -39,14 +45,19 @@ export function p2b15Editorial(l,e,urlPath,exactSkill){
       const added=b18Workflows[id]??b17Workflows[id];
       if(added){
         const [heading,first,second,question,answer]=added[l.lang];
-        const [skillId,skillName,formName,formType]=exactSkill(added.role,added.skill,l.lang);
-        const roleTitle=formName+(formType==='prismana-form'?' · '+l.aniimoIndex.formLabels[formType]:'');
-        return `<section class="november-update" id="${b18Workflows[id]?'p2b18-workflow':'p2b17-workflow'}"><h2>${e(heading)}</h2><ol><li>${e(first)}</li><li>${e(second)}</li></ol><details><summary>${e(question)}</summary><p>${e(answer)}</p></details><p><a href="${e(added.source)}">${e(l.common.officialSource)}</a> · ${link('aniimo/'+added.role,b18Workflows[id]?roleTitle:title('aniimo/'+added.role))} · ${link('skills',skillName,'?skill='+encodeURIComponent(skillId))} · ${link(added.tool,title(added.tool))}</p></section>`;
+        const related=added.role?' · '+reference(added,Boolean(b18Workflows[id])):'';
+        return `<section class="november-update" id="${b18Workflows[id]?'p2b18-workflow':'p2b17-workflow'}"><h2>${e(heading)}</h2><ol><li>${e(first)}</li><li>${e(second)}</li></ol><details><summary>${e(question)}</summary><p>${e(answer)}</p></details><p><a href="${e(added.source)}">${e(l.common.officialSource)}</a>${related} · ${link(added.tool,title(added.tool))}</p></section>`;
       }
       const row=furtherWorkflows[id]??workflows[id];
-      if(!row)return '';
+      const example=b20Examples[id];
+      let caseStudy='';
+      if(example){
+        const [title,body]=example[l.lang];
+        caseStudy=`<section class="november-update" id="p2b20-guide-example"><h2>${e(title)}</h2><p>${e(body)}</p><p>${reference(example)}</p></section>`;
+      }
+      if(!row)return caseStudy;
       const [heading,...steps]=row[l.lang];
-      return `<section class="november-update" id="${furtherWorkflows[id]?'p2b16-workflow':'p2b15-workflow'}"><h2>${e(heading)}</h2><ol>${steps.map(step=>`<li>${e(step)}</li>`).join('')}</ol><p><a href="${e(row.source)}">${e(l.common.officialSource)}</a> · ${row.links.map(route=>link(route,title(route))).join(' · ')}</p></section>`;
+      return caseStudy+`<section class="november-update" id="${furtherWorkflows[id]?'p2b16-workflow':'p2b15-workflow'}"><h2>${e(heading)}</h2><ol>${steps.map(step=>`<li>${e(step)}</li>`).join('')}</ol><p><a href="${e(row.source)}">${e(l.common.officialSource)}</a> · ${row.links.map(route=>link(route,title(route))).join(' · ')}</p></section>`;
     },
   };
 }

@@ -5168,5 +5168,1886 @@
       "高速で移動する間、スタミナが減り続けます。",
       "移動を短く区切り、上り坂や足場の悪い区間に入る前に残量を確認します。"
     ]
+  },
+  "10008852:Tornado Wind Orb": {
+    "group": "damage",
+    "en": [
+      "The wind orb explodes on contact and sends a tornado forward.",
+      "Align the impact and the path beyond it if you want both parts to reach enemies."
+    ],
+    "zh-CN": [
+      "风球命中时爆炸，并向前推出龙卷风。",
+      "想让两段都覆盖敌人时，同时确认撞击点及其前方路径。"
+    ],
+    "zh-TW": [
+      "風球命中時爆炸，並向前推出龍捲風。",
+      "想讓兩段都打到敵人時，同時確認撞擊點與其前方路徑。"
+    ],
+    "ja": [
+      "風の球は着弾で爆発し、前進する竜巻を発生させます。",
+      "両方を当てたいときは、着弾点とその先の進路を見ます。"
+    ]
+  },
+  "10008852:March": {
+    "group": "healing",
+    "en": [
+      "March restores 0.8% max HP per second for 20 seconds. Having three movement buffs boosts their effects by 30%.",
+      "Check how many movement buffs are active before relying on the stronger recovery."
+    ],
+    "zh-CN": [
+      "进行曲每秒回复0.8%最大生命，持续20秒。三种乐章增益同时生效时，效果提高30%。",
+      "依赖强化回复前，先看身上有几种乐章增益。"
+    ],
+    "zh-TW": [
+      "進行曲每秒回復0.8%最大生命，持續20秒。三種樂章增益同時生效時，效果提高30%。",
+      "要靠強化回復前，先看身上有幾種樂章增益。"
+    ],
+    "ja": [
+      "マーチは20秒間、毎秒最大HPの0.8%を回復します。楽章バフが3種類そろうと効果が30%上がります。",
+      "強化後の回復を当てにする前に、有効な楽章の数を確認します。"
+    ]
+  },
+  "10008852:Water Tornado": {
+    "group": "control",
+    "en": [
+      "The water vortex pulls enemies inward. Each damaging hit removes 4 Energy from its target.",
+      "Place it where the pull can keep enemies inside the vortex."
+    ],
+    "zh-CN": [
+      "水涡把敌人拉向中心，每次命中扣除该目标4点能量。",
+      "把水涡放在敌人受拉后仍会留在范围内的位置。"
+    ],
+    "zh-TW": [
+      "水渦把敵人拉向中心，每次命中扣除該目標4點能量。",
+      "把水渦放在敵人被拉動後仍會留在範圍內的位置。"
+    ],
+    "ja": [
+      "水の渦が敵を中心へ引き寄せ、命中するたびに対象のエナジーを4減らします。",
+      "引き寄せた敵が渦の中に残りやすい位置に置きます。"
+    ]
+  },
+  "10008852:Tornado": {
+    "group": "control",
+    "en": [
+      "The air vortex damages enemies at the selected spot and pulls them toward its center.",
+      "Place the center where your team can follow up on grouped targets."
+    ],
+    "zh-CN": [
+      "气流漩涡在选定地点伤敌，并将其拉向中心。",
+      "把中心放在队友便于接招的位置。"
+    ],
+    "zh-TW": [
+      "氣流漩渦在選定位置傷敵，並將其拉向中心。",
+      "把中心放在隊友方便接招的位置。"
+    ],
+    "ja": [
+      "指定地点の風の渦が敵を攻撃し、中心へ引き寄せます。",
+      "味方が集まった敵を攻撃しやすい場所を中心にします。"
+    ]
+  },
+  "10008824:Falling Star": {
+    "group": "damage",
+    "en": [
+      "The caster leaps and slams down with a flaming fist, damaging a wide area.",
+      "Aim at the group’s likely position on landing."
+    ],
+    "zh-CN": [
+      "角色跳起后用火拳砸地，造成大范围伤害。",
+      "瞄准落地时敌群可能所在的位置。"
+    ],
+    "zh-TW": [
+      "角色跳起後用火拳砸地，造成大範圍傷害。",
+      "瞄準落地時敵群可能所在的位置。"
+    ],
+    "ja": [
+      "跳び上がり、炎をまとった拳で広範囲を攻撃します。",
+      "着地する頃に敵が集まりそうな位置を狙います。"
+    ]
+  },
+  "10009008:Take Off": {
+    "group": "mobility",
+    "en": [
+      "Take Off enters flight to evade ground enemies’ attacks, while increasing damage taken in the air.",
+      "Use flight to leave ground pressure and check which enemies can still reach you."
+    ],
+    "zh-CN": [
+      "起飞进入飞行状态以规避地面敌人的攻击，但滞空时受到的伤害增加。",
+      "用它脱离地面压力，并确认哪些敌人仍能打到自己。"
+    ],
+    "zh-TW": [
+      "起飛進入飛行狀態以避開地面敵人的攻擊，但滯空時受到的傷害增加。",
+      "用它避開地面壓力，並確認哪些敵人仍能打到自己。"
+    ],
+    "ja": [
+      "飛行に移行して地上の敵の攻撃をかわしますが、空中では受けるダメージが増えます。",
+      "地上の攻撃を避ける際も、空中まで届く攻撃を確認します。"
+    ]
+  },
+  "10009008:Spiral Blade": {
+    "group": "debuff",
+    "en": [
+      "A second blast follows the Wind Bomb hit after 1 second. It deals 30% of the original Might and lowers Wind Resistance by 3% per stack, up to five stacks for 20 seconds.",
+      "Let the follow-up blast land before planning around its resistance reduction."
+    ],
+    "zh-CN": [
+      "风弹命中1秒后出现二次爆炸，威能为首段的30%，使风抗每层降低3%，最多5层，持续20秒。",
+      "等二次爆炸命中后，再按减抗安排后续输出。"
+    ],
+    "zh-TW": [
+      "風彈命中1秒後出現第二次爆炸，威能為首段的30%，使風抗每層降低3%，最多5層，持續20秒。",
+      "等第二次爆炸命中後，再按減抗安排後續輸出。"
+    ],
+    "ja": [
+      "風弾の命中1秒後に再爆発し、初撃のMightの30%分のダメージを与え、風耐性を1層につき3%下げます。最大5層で20秒続きます。",
+      "耐性低下を使う追撃は再爆発が当たってからにします。"
+    ]
+  },
+  "10009008:Waltz": {
+    "group": "buff",
+    "en": [
+      "Waltz raises critical damage by 27% for 20 seconds. With three movement buffs active, their effects increase by 30%.",
+      "Time Waltz for a period when you expect to land critical hits."
+    ],
+    "zh-CN": [
+      "圆舞曲使暴击伤害提高27%，持续20秒。三种乐章增益同时生效时，效果提高30%。",
+      "把圆舞曲留给有机会打出暴击的时段。"
+    ],
+    "zh-TW": [
+      "圓舞曲使暴擊傷害提高27%，持續20秒。三種樂章增益同時生效時，效果提高30%。",
+      "把圓舞曲留給有機會打出暴擊的時段。"
+    ],
+    "ja": [
+      "ワルツは20秒間、会心ダメージを27%上げます。楽章バフが3種類あると効果が30%上がります。",
+      "会心を狙う攻撃の前に合わせます。"
+    ]
+  },
+  "10009008:Zephyr’s Breath": {
+    "group": "buff",
+    "en": [
+      "It deals Wind damage over a wide area and raises party members’ Wind damage by 25% for 30 seconds.",
+      "Cast ahead of the group’s Wind follow-up if the team can use the full window."
+    ],
+    "zh-CN": [
+      "大范围造成风伤，并使全队风伤提高25%，持续30秒。",
+      "队友准备接风技能时先放，留出完整的输出窗口。"
+    ],
+    "zh-TW": [
+      "大範圍造成風傷，並使全隊風傷提高25%，持續30秒。",
+      "隊友準備接風技能時先放，留出完整的輸出時間。"
+    ],
+    "ja": [
+      "広範囲に風ダメージを与え、味方全員の風ダメージを30秒間25%上げます。",
+      "味方が風属性で追撃できるタイミングの直前に使います。"
+    ]
+  },
+  "10008928:Blazing Wolf Assault": {
+    "group": "damage",
+    "en": [
+      "Two clones attack the chosen area. Full Energy adds a third clone with 10 seconds of Super Armor.",
+      "Check Full Energy and where the targets will stand before committing the extra clone."
+    ],
+    "zh-CN": [
+      "两只分身攻击指定地点。满能量额外召唤一只分身，该分身获得10秒霸体。",
+      "想利用额外分身时，先看满能量状态及敌人位置。"
+    ],
+    "zh-TW": [
+      "兩隻分身攻擊指定地點。滿能量額外召喚一隻分身，該分身獲得10秒霸體。",
+      "想用額外分身時，先看滿能量狀態和敵人位置。"
+    ],
+    "ja": [
+      "分身2体が指定地点を攻撃します。フルエナジー中は分身が1体増え、その分身に10秒間スーパーアーマーが付きます。",
+      "追加分身を使うなら、状態と敵の位置を確認してから発動します。"
+    ]
+  },
+  "10008928:Hunting Pack": {
+    "group": "damage",
+    "en": [
+      "Two clones attack the selected area, with a third added during Full Energy.",
+      "Pick a point the enemies are likely to stay near while the clones attack."
+    ],
+    "zh-CN": [
+      "两只分身攻击指定地点，满能量时增加一只。",
+      "把目标点设在分身出手时敌人会停留的位置。"
+    ],
+    "zh-TW": [
+      "兩隻分身攻擊指定地點，滿能量時增加一隻。",
+      "把目標點設在分身出手時敵人會停留的位置。"
+    ],
+    "ja": [
+      "分身2体が指定地点を攻撃し、フルエナジー中は1体増えます。",
+      "分身が攻撃する間、敵が留まりやすい場所を選びます。"
+    ]
+  },
+  "10008928:Crossfire": {
+    "group": "damage",
+    "en": [
+      "A piercing flame ray hits up to nine times. Full Energy raises its Might by 45%.",
+      "Align enemies along the ray and use Full Energy if the aim can be held."
+    ],
+    "zh-CN": [
+      "贯穿火束最多命中9次。满能量时该技能威能提高45%。",
+      "让敌人处在射线上，瞄得稳时再用满能量的强化。"
+    ],
+    "zh-TW": [
+      "貫穿火束最多命中9次。滿能量時這招的威能提高45%。",
+      "讓敵人處在射線上，瞄得穩時再用滿能量的強化。"
+    ],
+    "ja": [
+      "貫通する炎の光線は最大9回当たります。フルエナジー中はMightが45%上がります。",
+      "敵を射線に入れ、狙いを維持できる場面で強化を使います。"
+    ]
+  },
+  "10008928:Unbroken Flameruff Spirit": {
+    "group": "break",
+    "en": [
+      "Ricochets apply up to three 10% BREAK efficiency stacks against hit targets for 20 seconds. The bounce count is five, or seven at Full Energy.",
+      "Choose a cluster of targets to use the extra bounces."
+    ],
+    "zh-CN": [
+      "弹射使对命中目标的击破效率每层提高10%，最多3层，持续20秒。通常弹射5次，满能量时7次。",
+      "需要利用额外弹射时，选择聚在一起的敌人。"
+    ],
+    "zh-TW": [
+      "彈射使對命中目標的擊破效率每層增加10%，最多3層，持續20秒。一般彈射5次，滿能量時7次。",
+      "需要額外彈射時，挑聚在一起的敵人。"
+    ],
+    "ja": [
+      "跳弾で命中した敵へのブレイク効率が1層につき10%上がり、最大3層で20秒続きます。跳弾は通常5回、フルエナジー中は7回です。",
+      "追加の跳弾を活かすなら敵が集まったところを狙います。"
+    ]
+  },
+  "10008928:Wolfpack Onslaught": {
+    "group": "damage",
+    "en": [
+      "The summoned clone tackles forward and explodes on contact with a target.",
+      "Put an enemy directly in the clone’s forward route."
+    ],
+    "zh-CN": [
+      "召唤的灵体分身向前冲撞，碰到目标时爆炸。",
+      "让敌人正好处在分身前冲的路线上。"
+    ],
+    "zh-TW": [
+      "召喚的靈體分身向前衝撞，碰到目標時爆炸。",
+      "讓敵人正好處在分身前衝的路線上。"
+    ],
+    "ja": [
+      "召喚した分身が前に突進し、敵に当たると爆発します。",
+      "分身が進む直線上に敵が来るように位置を合わせます。"
+    ]
+  },
+  "10008819:Shooting Star Glide": {
+    "group": "recovery",
+    "en": [
+      "Three hits on the same target raise Energy recovery speed by 10% for 10 seconds. Maintaining the glide for four seconds permits moving attacks for 15 seconds.",
+      "Keep the stars on one enemy to trigger recovery, then use the moving attack window to reposition."
+    ],
+    "zh-CN": [
+      "落星对同一目标命中3次后，回能速度提高10%，持续10秒。维持滑翔4秒后可边移动边攻击15秒。",
+      "想回能就集中命中同一敌人，再利用移动攻击时段调整位置。"
+    ],
+    "zh-TW": [
+      "落星命中同一目標3次後，回能速度提高10%，持續10秒。維持滑翔4秒後可邊移動邊攻擊15秒。",
+      "想回能就集中命中同一敵人，再利用移動攻擊時段調整位置。"
+    ],
+    "ja": [
+      "同じ敵に星を3回当てるとエナジー回復速度が10秒間10%上がります。滑空を4秒維持すると、15秒間移動しながら攻撃できます。",
+      "回復を狙う間は星を一体に集め、その後の移動攻撃で位置を調整します。"
+    ]
+  },
+  "10008819:Shooting Stars": {
+    "group": "buff",
+    "en": [
+      "Three homing stars are launched. Each star hit adds 1% Damage Boost to the user, up to 15 stacks.",
+      "Use the stars on targets they can reach if you are building the boost."
+    ],
+    "zh-CN": [
+      "发出3颗追踪星星，每颗命中便使自身增伤增加1%，最多15层。",
+      "想叠增伤时，选星星能够追上的目标。"
+    ],
+    "zh-TW": [
+      "發出3顆追蹤星星，每顆命中便使自身增傷增加1%，最多15層。",
+      "想疊增傷時，選星星能追上的目標。"
+    ],
+    "ja": [
+      "追尾する星を3つ放ち、命中のたびに自身のダメージが1%上がります。最大15層です。",
+      "強化を重ねたいときは、星が届く相手を狙います。"
+    ]
+  },
+  "10008819:Aquatic Glide": {
+    "group": "debuff",
+    "en": [
+      "Each hit from the falling Water stars removes 3 Energy from that target. After four seconds of glide, moving attacks are available for 15 seconds.",
+      "Keep targets within reach during the setup to use both the drain and the movement window."
+    ],
+    "zh-CN": [
+      "下落的水属性星星每命中一次，就扣除目标3点能量。滑翔4秒后可边移动边攻击15秒。",
+      "启动阶段保持目标在可命中范围内，才能同时用上扣能和移动窗口。"
+    ],
+    "zh-TW": [
+      "落下的水屬性星星每命中一次，就扣除目標3點能量。滑翔4秒後可邊移動邊攻擊15秒。",
+      "啟動時讓目標留在可命中的範圍，才用得上扣能和移動攻擊。"
+    ],
+    "ja": [
+      "落ちる水属性の星は命中するたびに対象のエナジーを3減らします。滑空を4秒維持すると15秒間の移動攻撃が可能です。",
+      "準備中も敵を射程内に入れ、エナジー減少と移動攻撃の両方を活かします。"
+    ]
+  },
+  "10008943:Resting Whirlwind": {
+    "group": "control",
+    "en": [
+      "Two curved whirlwinds pull enemies along their paths. When they meet, the resulting explosion damages the area.",
+      "Aim so their paths cross where enemies will be gathered."
+    ],
+    "zh-CN": [
+      "两道弧形旋风沿途拉动敌人，相遇后爆炸并造成范围伤害。",
+      "让两条弧线在敌人被聚集的位置交会。"
+    ],
+    "zh-TW": [
+      "兩道弧形旋風沿途拉動敵人，相遇後爆炸並造成範圍傷害。",
+      "讓兩條弧線在敵人聚集的位置交會。"
+    ],
+    "ja": [
+      "弧を描く竜巻が2つ進み、進路上の敵を引き寄せます。合流すると範囲攻撃が発生します。",
+      "敵が集まる位置で竜巻が交わるように狙います。"
+    ]
+  },
+  "10008943:Gale Guard": {
+    "group": "shield",
+    "en": [
+      "The stance reduces damage by 20%. When it ends, it grants a 20-second shield starting at 10% max HP. Hits strengthen it by 10% each, up to the stated 100% cap.",
+      "Recast to end the stance early when you need the shield immediately."
+    ],
+    "zh-CN": [
+      "防御姿态减伤20%。结束时生成持续20秒、基础为最大生命10%的护盾。每次受击使该护盾提高10%，上限100%。",
+      "急需护盾时可再次施放，提前结束姿态。"
+    ],
+    "zh-TW": [
+      "防禦姿態減傷20%。結束時生成持續20秒、基礎為最大生命10%的護盾。每次受擊使護盾提高10%，上限100%。",
+      "急需護盾時可再施放一次，提早結束姿態。"
+    ],
+    "ja": [
+      "防御中は被ダメージが20%減ります。終了すると最大HPの10%を基礎とする20秒のシールドを得ます。被弾ごとにシールドは10%増え、上限は100%です。",
+      "すぐにシールドが必要なら再発動で構えを解除します。"
+    ]
+  },
+  "10008943:Truce": {
+    "group": "buff",
+    "en": [
+      "Allies within the field get 35% damage reduction for seven seconds.",
+      "Place it around allies who can remain in range through the dangerous attack."
+    ],
+    "zh-CN": [
+      "区域内队友享有35%减伤，持续7秒。",
+      "把区域放在队友应对危险攻击时能留守的位置。"
+    ],
+    "zh-TW": [
+      "區域內隊友享有35%減傷，持續7秒。",
+      "把區域放在隊友應對危險攻擊時能留守的位置。"
+    ],
+    "ja": [
+      "範囲内の味方の被ダメージを7秒間35%減らします。",
+      "危険な攻撃の間、味方が留まれる場所に展開します。"
+    ]
+  },
+  "10008845:Scream Splitter": {
+    "group": "buff",
+    "en": [
+      "If several projectiles hit the same unit, Cornet gains 30% damage for 15 seconds. Holding the button makes it enter flight after casting.",
+      "Concentrate the shots on one unit for the buff, and hold only if a flying follow-up suits the fight."
+    ],
+    "zh-CN": [
+      "多发弹体命中同一单位时，Cornet 增伤30%，持续15秒。长按会在施放后进入飞行。",
+      "想拿增伤就把弹体集中到同一单位；下步需要飞行时再长按。"
+    ],
+    "zh-TW": [
+      "多枚彈體命中同一單位時，Cornet 增傷30%，持續15秒。長按會在施放後進入飛行。",
+      "想拿增傷就把彈體集中到同一單位；下步需要飛行再長按。"
+    ],
+    "ja": [
+      "複数の弾が同じ敵に当たるとCornetのダメージが15秒間30%上がります。長押しすると発動後に飛行します。",
+      "強化を狙うなら一体に弾を集め、続いて飛びたいときだけ長押しします。"
+    ]
+  },
+  "10008845:Avian Harmony Ensemble": {
+    "group": "damage",
+    "en": [
+      "The beam deals Wind damage. Equipping all three Movements widens the area it hits.",
+      "Confirm the loadout before aiming to catch targets at the edge of the enlarged beam."
+    ],
+    "zh-CN": [
+      "光束造成风伤。装备全部三种乐章时，攻击范围扩大。",
+      "要用扩大后的边缘扫敌前，先确认三种乐章都已装备。"
+    ],
+    "zh-TW": [
+      "光束造成風傷。裝備全部三種樂章時，攻擊範圍擴大。",
+      "要用擴大後的邊緣掃敵前，先確認三種樂章都已裝備。"
+    ],
+    "ja": [
+      "光線が風ダメージを与え、楽章3種を装備すると攻撃範囲が広がります。",
+      "広がった範囲の端を使うなら、先に装備を確認します。"
+    ]
+  },
+  "10008976:Focused Beam": {
+    "group": "buff",
+    "en": [
+      "The beam hits targets ahead. After gaining 24 Dance Power, the next skill cast has a wider range.",
+      "Check Dance Power before using the skill you want to broaden."
+    ],
+    "zh-CN": [
+      "光束攻击前方目标。获得24点舞力后，下一次技能范围扩大。",
+      "准备施放需要扩大范围的技能前先看舞力。"
+    ],
+    "zh-TW": [
+      "光束攻擊前方目標。獲得24點舞力後，下一次技能範圍擴大。",
+      "準備施放需要擴大範圍的技能前，先看舞力。"
+    ],
+    "ja": [
+      "前方へ光線を放ちます。ダンスパワーを24得た後、次のスキルの範囲が広がります。",
+      "範囲を広げたい技の前にダンスパワーを確認します。"
+    ]
+  },
+  "10008839:Nimbi Attack": {
+    "group": "debuff",
+    "en": [
+      "The summoned Nimbi follows the caster, damages targets along the way and applies one Drowsiness stack. Contact with the caster sends it back toward the target.",
+      "Position the caster so both the path to you and the return can cross enemies."
+    ],
+    "zh-CN": [
+      "召唤的 Nimbi 跟随施放者，沿途伤敌并叠1层困意，接触施放者后会冲回目标。",
+      "调整自己的位置，让往返路线都尽量穿过敌人。"
+    ],
+    "zh-TW": [
+      "召喚的 Nimbi 跟隨施放者，沿路傷敵並疊1層困意，碰到施放者後會衝回目標。",
+      "調整自己的位置，讓往返路線都盡量穿過敵人。"
+    ],
+    "ja": [
+      "召喚したNimbiは使用者を追い、進路上の敵にダメージと眠気1層を与えます。使用者に触れると敵へ戻ります。",
+      "往路と戻りの進路が敵に重なるように位置を取ります。"
+    ]
+  },
+  "10008839:Hypnotic Cloud Shot": {
+    "group": "debuff",
+    "en": [
+      "The shot explodes around its target, damaging enemies in the blast and applying one Drowsiness stack.",
+      "Use the explosion at a cluster when you want to build Drowsiness on more than one enemy."
+    ],
+    "zh-CN": [
+      "弹体在目标处爆炸，伤害范围内敌人并各叠1层困意。",
+      "想同时给多名敌人积累困意时，瞄准聚集点。"
+    ],
+    "zh-TW": [
+      "彈體在目標處爆炸，傷害範圍內敵人並各疊1層困意。",
+      "想同時替多名敵人疊困意時，瞄準聚集點。"
+    ],
+    "ja": [
+      "弾が敵の位置で爆発し、範囲内の敵を攻撃して眠気を1層付けます。",
+      "複数の敵に眠気を付けるなら、敵が集まったところを狙います。"
+    ]
+  },
+  "10008795:Collectible Drop": {
+    "group": "healing",
+    "en": [
+      "Turbo drops seven pickups. Collecting one restores 6% HP.",
+      "Deploy them where pickups can be collected safely before counting on the healing."
+    ],
+    "zh-CN": [
+      "Turbo 掉出7件可拾取物，每拾取一件回复6%生命。",
+      "在能安全拾取的位置使用，再按能捡到的数量估算回复。"
+    ],
+    "zh-TW": [
+      "Turbo 掉出7件可拾取物，每撿一件回復6%生命。",
+      "在能安全撿取的位置使用，再按撿得到的數量估算回復。"
+    ],
+    "ja": [
+      "Turboが拾えるアイテムを7個落とし、1個拾うとHPが6%回復します。",
+      "安全に拾える場所で出し、回収できる分を回復の目安にします。"
+    ]
+  },
+  "10008983:Euphoric Sonic Blast": {
+    "group": "recovery",
+    "en": [
+      "The scream damages enemies in a frontal cone and restores 10 Energy.",
+      "Turn toward the group before casting to use the cone alongside the refill."
+    ],
+    "zh-CN": [
+      "尖啸伤害正面扇形的敌人并恢复10点能量。",
+      "先朝向敌群，让扇形伤害和回能一并发挥作用。"
+    ],
+    "zh-TW": [
+      "尖嘯傷害正面扇形內的敵人並恢復10點能量。",
+      "先朝向敵群，讓扇形傷害和回能一併發揮作用。"
+    ],
+    "ja": [
+      "叫び声で前方扇形の敵を攻撃し、エナジーを10回復します。",
+      "回復と攻撃を兼ねるなら、敵の集まりに向き直ってから使います。"
+    ]
+  },
+  "10008921:Annihilation Bomb": {
+    "group": "damage",
+    "en": [
+      "The thrown annihilation energy causes a large area of damage at the target.",
+      "Choose a target surrounded by others to use the area effect."
+    ],
+    "zh-CN": [
+      "投出的湮灭能量在目标处造成大范围伤害。",
+      "选择周围还有其他敌人的目标，以利用范围伤害。"
+    ],
+    "zh-TW": [
+      "投出的湮滅能量在目標處造成大範圍傷害。",
+      "選擇附近還有其他敵人的目標，以利用範圍傷害。"
+    ],
+    "ja": [
+      "投げたエネルギーが敵の位置で広範囲を攻撃します。",
+      "範囲を活かせるよう、周りにも敵がいる相手を狙います。"
+    ]
+  },
+  "10008972:Draw Nourishment": {
+    "group": "healing",
+    "en": [
+      "Rooting gives the caster and Hummins 20% BREAK efficiency, restores 50% HP to all Hummins, and heals the caster and nearby Hummins for 2% HP per second.",
+      "Separate the immediate team of Hummins from those close enough for the ongoing heal."
+    ],
+    "zh-CN": [
+      "扎根使自身及 Hummin 的击破效率提高20%，立即为所有 Hummin 回复50%生命，并每秒为自身及附近的 Hummin 回复2%生命。",
+      "安排持续回复时，另看哪些 Hummin 留在附近。"
+    ],
+    "zh-TW": [
+      "扎根使自身和 Hummin 的擊破效率提高20%，立即替所有 Hummin 回復50%生命，並每秒替自身和附近的 Hummin 回復2%生命。",
+      "安排持續回復時，另外確認哪些 Hummin 留在附近。"
+    ],
+    "ja": [
+      "根を張ると自身とHumminのブレイク効率が20%上がり、すべてのHumminのHPを即座に50%回復します。その後、自身と近くのHumminのHPを毎秒2%回復します。",
+      "継続回復を見込む場合は、近くに残るHumminを確認します。"
+    ]
+  },
+  "10008972:Noisy Strikes": {
+    "group": "damage",
+    "en": [
+      "All Hummin units warp to the target and use Gravel Tackle.",
+      "Use when you want the summons to move onto the same enemy instead of remaining spread out."
+    ],
+    "zh-CN": [
+      "所有 Hummin 瞬移到目标身旁并施放 Gravel Tackle。",
+      "需要让召唤物集火而非分散时使用。"
+    ],
+    "zh-TW": [
+      "所有 Hummin 瞬移到目標身旁並施放 Gravel Tackle。",
+      "需要讓召喚物集中在同一目標時使用。"
+    ],
+    "ja": [
+      "すべてのHumminが対象のそばに移動し、Gravel Tackleで攻撃します。",
+      "召喚した個体を一体の敵に集めたい場面で使います。"
+    ]
+  },
+  "10009007:The Luminus Gust": {
+    "group": "debuff",
+    "en": [
+      "Spinning cores continuously damage enemies and apply Earth Debuff for 5.5 seconds.",
+      "Stay close enough for the orbiting cores to reach targets."
+    ],
+    "zh-CN": [
+      "旋转核心持续伤敌并施加岩减益，持续5.5秒。",
+      "让自身保持在旋转核心能够打到敌人的距离。"
+    ],
+    "zh-TW": [
+      "旋轉核心持續傷敵並施加岩減益，持續5.5秒。",
+      "讓自身保持在旋轉核心能打到敵人的距離。"
+    ],
+    "ja": [
+      "周囲を回るコアが5.5秒間、敵を攻撃して岩デバフを付けます。",
+      "コアが敵に届く距離を保ちます。"
+    ]
+  },
+  "10008997:Charged Blow": {
+    "group": "damage",
+    "en": [
+      "The caster can move while charging. Finishing the charge or casting again triggers two swings.",
+      "Reposition during the charge and recast if the target is ready before it fills."
+    ],
+    "zh-CN": [
+      "蓄力时可移动，蓄满或再次施放都会打出两次挥击。",
+      "蓄力时调整位置，目标提前到位就可以再按释放。"
+    ],
+    "zh-TW": [
+      "蓄力時可移動，蓄滿或再次施放都會打出兩次揮擊。",
+      "蓄力時調整位置，目標提早到位就可以再按一次。"
+    ],
+    "ja": [
+      "移動しながら溜められ、溜め切るか再発動すると2回振り回します。",
+      "溜め中に位置を調整し、早く敵に届く場面では再発動します。"
+    ]
+  },
+  "10009016:Icy Gravel Dance": {
+    "group": "debuff",
+    "en": [
+      "The Ice Storm builds Ice Debuff and travels until it hits a wall or an enemy.",
+      "Check obstacles before aiming at a distant enemy."
+    ],
+    "zh-CN": [
+      "冰风暴持续叠冰减益，碰到墙或敌人才停止前进。",
+      "要攻击远处敌人，先检查途中是否有障碍物。"
+    ],
+    "zh-TW": [
+      "冰風暴持續疊冰減益，撞到牆或敵人才停止前進。",
+      "要打遠處敵人，先確認途中有沒有障礙物。"
+    ],
+    "ja": [
+      "氷の嵐は氷デバフを重ねながら進み、壁か敵に当たるまで止まりません。",
+      "離れた敵を狙う前に、間に壁がないか確認します。"
+    ]
+  },
+  "10008883:Flutter Heal": {
+    "group": "healing",
+    "en": [
+      "Entering as the active Aniimo raises healing by 20%. Off field, its phantom restores 0.5% max HP when another Aniimo uses a skill or Ultimate.",
+      "Choose active healing or off-field support based on who will be casting."
+    ],
+    "zh-CN": [
+      "主动出场进入战斗时治疗提高20%。离场时，其他伊莫使用技能或终结技可触发幻影回复0.5%最大生命。",
+      "按接下来由谁施放技能，选择主动治疗或离场支援。"
+    ],
+    "zh-TW": [
+      "主動上場進入戰鬥時治療提高20%。退場時，其他伊莫使用技能或終結技可觸發幻影回復0.5%最大生命。",
+      "依接下來由誰施放技能，選擇主動治療或退場支援。"
+    ],
+    "ja": [
+      "操作中に戦闘へ入ると回復が20%強化されます。控えでは他のAniimoのスキルか必殺技に合わせ、幻影が最大HPの0.5%を回復します。",
+      "誰がスキルを使うかに合わせ、前に出て回復するか控えから支援するかを選びます。"
+    ]
+  },
+  "10008883:Phantom Dance": {
+    "group": "cleanse",
+    "en": [
+      "It cleanses the caster. When Gracewing is off field, Gracewing appears automatically to cleanse the active ally.",
+      "Check who needs the cleanse before choosing whether Gracewing stays active."
+    ],
+    "zh-CN": [
+      "清除施放者的减益。Gracewing 离场时会自动出现，清除当前出战队友的减益。",
+      "先确认谁需要净化，再决定 Gracewing 是否留在场上。"
+    ],
+    "zh-TW": [
+      "清除施放者的減益。Gracewing 退場時會自動出現，清除目前出戰隊友的減益。",
+      "先確認誰需要淨化，再決定是否讓 Gracewing 留在場上。"
+    ],
+    "ja": [
+      "使用者の弱体を解除します。Gracewingが控えにいると自動で現れ、操作中の味方の弱体を解除します。",
+      "誰の弱体を解除したいかで、Gracewingを出すか控えに置くか決めます。"
+    ]
+  },
+  "10008883:Wind of Rejuvenation": {
+    "group": "healing",
+    "en": [
+      "The team recovers 9% of the caster’s max HP over eight seconds. Wind Aniimo receive an extra 3%.",
+      "Reserve it for team-wide damage that can be healed over time, especially with Wind allies."
+    ],
+    "zh-CN": [
+      "8秒内为全队回复等同于施放者最大生命9%的生命，风属性伊莫额外获得3%。",
+      "队伍普遍受伤且有时间慢慢回复时使用，尤其适合带风队友时。"
+    ],
+    "zh-TW": [
+      "8秒內替全隊回復相當於施放者最大生命9%的生命，風屬性伊莫額外獲得3%。",
+      "隊伍普遍受傷且有時間慢慢回復時使用，尤其適合帶風隊友時。"
+    ],
+    "ja": [
+      "8秒かけて、使用者の最大HPの9%分をチーム全体に回復します。風属性のAniimoにはさらに3%分が加わります。",
+      "味方全体が削られ、時間をかけて回復できるときに使います。"
+    ]
+  },
+  "10008883:Wind of Regeneration": {
+    "group": "shield",
+    "en": [
+      "Allies within the selected area get a shield worth 12% of the caster’s max HP for 20 seconds.",
+      "Target the area where the allies needing protection are already standing."
+    ],
+    "zh-CN": [
+      "目标区域内队友获得等同于施放者最大生命12%的护盾，持续20秒。",
+      "选需要保护的队友所在的区域。"
+    ],
+    "zh-TW": [
+      "目標區域內的隊友獲得相當於施放者最大生命12%的護盾，持續20秒。",
+      "選需要保護的隊友所在的區域。"
+    ],
+    "ja": [
+      "指定範囲内の味方に、使用者の最大HPの12%分のシールドを20秒間付与します。",
+      "守りたい味方が立っている場所を指定します。"
+    ]
+  },
+  "10009000:Phantom Flame Cannon": {
+    "group": "debuff",
+    "en": [
+      "The giant fireball explodes on landing, damaging a wide area and applying 12 Fire Debuff stacks.",
+      "Place the impact before using a follow-up that needs Fire stacks."
+    ],
+    "zh-CN": [
+      "大火球落地爆炸，造成大范围伤害并叠12层火减益。",
+      "先安排落点，再接需要火层的技能。"
+    ],
+    "zh-TW": [
+      "大火球落地爆炸，造成大範圍傷害並疊12層火減益。",
+      "先安排落點，再接需要火層的技能。"
+    ],
+    "ja": [
+      "大きな火球が着弾で爆発し、広範囲を攻撃して炎デバフを12層付けます。",
+      "炎の層が必要な追撃の前に、火球の着弾点を合わせます。"
+    ]
+  },
+  "10008932:Phantomfly": {
+    "group": "recovery",
+    "en": [
+      "After a three-second delay, touching the Phantomfly restores 20 EP to teammates. Up to two can coexist.",
+      "Put the pickup along the route allies will take after the delay."
+    ],
+    "zh-CN": [
+      "幻蝶出现3秒后，触碰的队友可回复20 EP，场上最多同时有两只。",
+      "把幻蝶放在队友3秒后会经过的路线。"
+    ],
+    "zh-TW": [
+      "幻蝶出現3秒後，碰到的隊友可回復20 EP，場上最多同時有兩隻。",
+      "把幻蝶放在隊友3秒後會經過的路線。"
+    ],
+    "ja": [
+      "3秒後、触れた味方がEPを20回復します。同時に置ける幻蝶は2体までです。",
+      "3秒後に味方が通る場所に置きます。"
+    ]
+  },
+  "10008890:Judgment Storm": {
+    "group": "buff",
+    "en": [
+      "Applying a debuff raises the team’s Wind damage by 16% for 20 seconds.",
+      "Apply a confirmed debuff before Wind teammates begin their casts."
+    ],
+    "zh-CN": [
+      "给目标施加减益后，全队风伤提高16%，持续20秒。",
+      "让风队友出手前，先用已确认能施加减益的招式。"
+    ],
+    "zh-TW": [
+      "替目標施加減益後，全隊風傷提高16%，持續20秒。",
+      "讓風隊友出手前，先用確認能施加減益的招式。"
+    ],
+    "ja": [
+      "敵に弱体を付けると、味方全体の風ダメージが20秒間16%上がります。",
+      "風属性の味方が攻撃する前に、弱体を付けられる技を当てます。"
+    ]
+  },
+  "10008794:Target Weakness": {
+    "group": "debuff",
+    "en": [
+      "It marks all targets in view and lowers their Wind Resistance by 20% for 30 seconds.",
+      "Bring the intended group into view before using it for Wind follow-ups."
+    ],
+    "zh-CN": [
+      "标记视野内所有目标，并使其风抗降低20%，持续30秒。",
+      "要接风伤前，先让目标群进入视野。"
+    ],
+    "zh-TW": [
+      "標記視野內所有目標，並使其風抗降低20%，持續30秒。",
+      "要接風傷前，先讓目標群進入視野。"
+    ],
+    "ja": [
+      "視界内のすべての敵に印を付け、風耐性を30秒間20%下げます。",
+      "風属性で追撃する敵を視界に入れてから使います。"
+    ]
+  },
+  "10008861:Thorny Defense": {
+    "group": "buff",
+    "en": [
+      "The stance reduces incoming damage by 20% and counters hits. A hit exactly as the stance starts grants 30% critical rate for 15 seconds.",
+      "Time the start for a readable enemy strike to pursue the critical bonus."
+    ],
+    "zh-CN": [
+      "防御姿态减伤20%并反击来袭攻击。施放瞬间受击，暴击率提高30%，持续15秒。",
+      "想触发暴击加成时，卡在容易预判的攻击命中前开启。"
+    ],
+    "zh-TW": [
+      "防禦姿態減傷20%，並反擊來襲攻擊。施放瞬間受擊，暴擊率提高30%，持續15秒。",
+      "想觸發暴擊加成時，抓準容易預判的攻擊命中前開啟。"
+    ],
+    "ja": [
+      "構え中は被ダメージを20%減らし、攻撃に反撃します。発動した瞬間に被弾すると、会心率が15秒間30%上がります。",
+      "会心強化を狙うなら、予測しやすい一撃に発動を合わせます。"
+    ]
+  },
+  "10008861:Thorny Impact": {
+    "group": "buff",
+    "en": [
+      "Landing the thrust raises the caster’s critical rate by 15% for 15 seconds.",
+      "Make sure the thrust connects before committing the critical-hit follow-up."
+    ],
+    "zh-CN": [
+      "突刺命中使自身暴击率提高15%，持续15秒。",
+      "确认突刺命中，再用需要暴击的后续技能。"
+    ],
+    "zh-TW": [
+      "突刺命中使自身暴擊率提高15%，持續15秒。",
+      "確認突刺命中，再用需要暴擊的後續招式。"
+    ],
+    "ja": [
+      "突きが当たると自身の会心率が15秒間15%上がります。",
+      "会心を狙う追撃の前に、突きが当たったことを確認します。"
+    ]
+  },
+  "10008962:Aqua Defense": {
+    "group": "control",
+    "en": [
+      "The stance reduces damage by 20% and counters incoming hits. A hit at cast time applies Lockdown to the attacker for 12 seconds.",
+      "Use the cast-time counter when control matters. Later counters only have the stance’s ordinary effect in the description."
+    ],
+    "zh-CN": [
+      "姿态减伤20%并反击。施放时正好受击，会使攻击者进入12秒封锁。",
+      "需要封锁时对准受击瞬间；姿态后续的反击没有同样的已证实效果。"
+    ],
+    "zh-TW": [
+      "姿態減傷20%並反擊。施放時剛好受擊，會使攻擊者進入12秒封鎖。",
+      "需要封鎖時要對準受擊瞬間；姿態後續的反擊沒有同樣的已證實效果。"
+    ],
+    "ja": [
+      "構え中は被ダメージを20%減らして反撃します。発動と同時に被弾すると、攻撃者に12秒のLockdownを付けます。",
+      "行動を制限したいときは被弾に発動を合わせます。"
+    ]
+  },
+  "10008962:Lightning Impact": {
+    "group": "buff",
+    "en": [
+      "The thrust increases the caster’s critical rate by 15% for 15 seconds on hit.",
+      "Choose a target within reach to set up the short critical window."
+    ],
+    "zh-CN": [
+      "突刺命中后，自身暴击率提高15%，持续15秒。",
+      "选当前能扎中的敌人开启这段暴击窗口。"
+    ],
+    "zh-TW": [
+      "突刺命中後，自身暴擊率提高15%，持續15秒。",
+      "選當下能刺中的敵人開啟這段暴擊時段。"
+    ],
+    "ja": [
+      "突きが命中すると自身の会心率が15秒間15%上がります。",
+      "短い強化時間を始めるため、確実に届く相手を選びます。"
+    ]
+  },
+  "10008962:Thorny Rain": {
+    "group": "damage",
+    "en": [
+      "Rapid thorn blade attacks can be used up to three times in a row.",
+      "Check reach before each recast if the target is moving away."
+    ],
+    "zh-CN": [
+      "用荆棘刃快速攻击，最多连续施放3次。",
+      "敌人退开时，每次接放前检查距离。"
+    ],
+    "zh-TW": [
+      "用荊棘刃快速攻擊，最多連續施放3次。",
+      "敵人退開時，每次接招前確認距離。"
+    ],
+    "ja": [
+      "トゲの刃で連続攻撃し、最大3回続けて使えます。",
+      "敵が離れる場合、再発動のたびに届くかを確認します。"
+    ]
+  },
+  "10008954:Wild Show": {
+    "group": "break",
+    "en": [
+      "Hold to charge and release a frontal sound wave. A well-timed release adds 30% BREAK damage.",
+      "Practice the release timing on a target that stays in front."
+    ],
+    "zh-CN": [
+      "按住为麦克风蓄力，松开打出正面声波。时机合适时多造成30%击破伤害。",
+      "先用留在正面的目标练习松手时机。"
+    ],
+    "zh-TW": [
+      "按住替麥克風蓄力，鬆開打出正面聲波。放開時機合適可多造成30%擊破傷害。",
+      "先用留在正面的目標練習放開時機。"
+    ],
+    "ja": [
+      "長押しで溜め、離すと前方へ音波を放ちます。適切なタイミングで離すとブレイクダメージが30%増えます。",
+      "正面に留まる敵で離すタイミングを練習します。"
+    ]
+  },
+  "10008914:Dangerous Fragrance": {
+    "group": "debuff",
+    "en": [
+      "Damage dealt to a target lowers its Dark Resistance by 12% for 20 seconds.",
+      "Hit the enemy you intend to focus before the team’s Dark attacks."
+    ],
+    "zh-CN": [
+      "对目标造成伤害会使其暗抗降低12%，持续20秒。",
+      "队友接暗伤前，先命中准备集火的目标。"
+    ],
+    "zh-TW": [
+      "對目標造成傷害會使其暗抗降低12%，持續20秒。",
+      "隊友接暗傷前，先命中準備集火的目標。"
+    ],
+    "ja": [
+      "ダメージを与えた相手の闇耐性を20秒間12%下げます。",
+      "闇属性の追撃に先立ち、集中攻撃する敵に当てます。"
+    ]
+  },
+  "10008914:Blossoming Moment": {
+    "group": "shield",
+    "en": [
+      "The caster jumps to dodge and dive-pecks the enemy. A successful dodge grants a 20-second shield worth 10% max HP.",
+      "Use the jump against a readable attack if the shield is your priority."
+    ],
+    "zh-CN": [
+      "跳起闪避后俯冲啄击。闪避成功获得相当于最大生命10%的护盾，持续20秒。",
+      "以拿盾为目标时，把起跳留给容易预判的攻击。"
+    ],
+    "zh-TW": [
+      "跳起閃避後俯衝啄擊。閃避成功獲得相當於最大生命10%的護盾，持續20秒。",
+      "以取得護盾為目標時，把起跳留給容易預判的攻擊。"
+    ],
+    "ja": [
+      "跳んで回避し、急降下して敵をつつきます。回避に成功すると最大HPの10%分のシールドを20秒間得ます。",
+      "シールドを狙うなら予測しやすい攻撃にジャンプを合わせます。"
+    ]
+  },
+  "10008974:Forest Whirl": {
+    "group": "buff",
+    "en": [
+      "The spin hits nearby targets four times with Grass damage. Each hit raises the caster’s damage by 4%, capped at 32% for 10 seconds.",
+      "Use it near clustered enemies to build the brief damage bonus."
+    ],
+    "zh-CN": [
+      "旋斩对周围敌人造成4次草伤。每次命中提高自身4%伤害，最多32%，持续10秒。",
+      "靠近聚集的敌人使用，以积累这段短时增伤。"
+    ],
+    "zh-TW": [
+      "旋斬對周圍敵人造成4次草傷。每次命中提高自身4%傷害，最多32%，持續10秒。",
+      "靠近聚集的敵人使用，以累積這段短時增傷。"
+    ],
+    "ja": [
+      "周囲の敵に草ダメージを4回与えます。命中ごとに自分のダメージが4%増え、最大32%で10秒間続きます。",
+      "短い強化を積みたいときは敵が集まる位置で使います。"
+    ]
+  },
+  "10008987:Secret Fragrance Mark": {
+    "group": "debuff",
+    "en": [
+      "Targets ahead are hit and marked for 20 seconds. Dark basic attacks deal 50% extra damage to marked targets.",
+      "Place the mark on the enemy the Dark basic attacker will focus."
+    ],
+    "zh-CN": [
+      "伤害并标记前方目标20秒。暗属性普攻对标记目标多造成50%伤害。",
+      "把标记给负责暗普攻的队友打算集火的敌人。"
+    ],
+    "zh-TW": [
+      "傷害並標記前方目標20秒。暗屬性普攻對標記目標多造成50%傷害。",
+      "把標記給暗普攻隊友打算集火的敵人。"
+    ],
+    "ja": [
+      "前方の敵を攻撃し、20秒間印を付けます。印のある敵への闇属性通常攻撃はダメージが50%増えます。",
+      "闇属性の通常攻撃役が狙う敵に印を付けます。"
+    ]
+  },
+  "10008987:Fragrance Bomb": {
+    "group": "buff",
+    "en": [
+      "The fragrance increases team Dark Elemental Boost by 20% for 30 seconds and briefly charms enemies in range.",
+      "Cast near enemies just before the group’s Dark damage window. The exact charm duration is unspecified."
+    ],
+    "zh-CN": [
+      "香气让全队暗元素增益提高20%，持续30秒，并短暂魅惑范围内敌人。",
+      "队友准备打暗伤时靠近敌人施放。魅惑的具体时长待核。"
+    ],
+    "zh-TW": [
+      "香氣讓全隊暗元素增益提高20%，持續30秒，並短暫魅惑範圍內敵人。",
+      "隊友準備打暗傷時靠近敵人施放。魅惑的具體時間待確認。"
+    ],
+    "ja": [
+      "チーム全員の闇属性強化が30秒間20%上がり、範囲内の敵を短時間魅了します。",
+      "味方が闇属性で攻める直前に敵の近くで使います。魅了の正確な時間は未確認です。"
+    ]
+  },
+  "10008797:Fire Dash": {
+    "group": "buff",
+    "en": [
+      "The fire tackle grants five seconds of Super Armor after casting.",
+      "Use the brief armor window when moving into the next action under pressure."
+    ],
+    "zh-CN": [
+      "火焰冲撞施放后获得5秒霸体。",
+      "需要顶着压力接下一动作时，利用这段短时霸体。"
+    ],
+    "zh-TW": [
+      "火焰衝撞施放後獲得5秒霸體。",
+      "需要在壓力下接續動作時，利用這段短暫的霸體。"
+    ],
+    "ja": [
+      "炎の突進を使った後、5秒間スーパーアーマーを得ます。",
+      "攻撃を受けやすい位置で次の行動に移るとき、短い強化時間を活かします。"
+    ]
+  },
+  "10008821:Biting Wind": {
+    "group": "buff",
+    "en": [
+      "Damage against a target with more than five Ice Debuff stacks gains 15% critical rate.",
+      "Look for at least six stacks before expecting the critical bonus."
+    ],
+    "zh-CN": [
+      "对冰减益超过5层的目标造成伤害时，该次伤害的暴击率提高15%。",
+      "要吃到暴击加成，先确认至少有6层。"
+    ],
+    "zh-TW": [
+      "對冰減益超過5層的目標造成傷害時，該次傷害的暴擊率提高15%。",
+      "要吃到暴擊加成，先確認至少有6層。"
+    ],
+    "ja": [
+      "氷デバフが5層を超える敵へのダメージは会心率が15%上がります。",
+      "会心強化を見込むなら、6層以上を確認します。"
+    ]
+  },
+  "10008922:Prismana Slash": {
+    "group": "damage",
+    "en": [
+      "A forward lunge creates a field that fires three light blades for three hits.",
+      "Check the landing position before using the lunge as part of a close-range sequence."
+    ],
+    "zh-CN": [
+      "向前突进后生成场域，发出3道光刃造成3次伤害。",
+      "把突进接进近战连段前，先看最终站位。"
+    ],
+    "zh-TW": [
+      "向前突進後生成場域，發出3道光刃造成3次傷害。",
+      "把突進接進近戰連段前，先確認最後站位。"
+    ],
+    "ja": [
+      "前へ踏み込み、発生したフィールドから光の刃を3枚飛ばして3回攻撃します。",
+      "近接の連係に組み込む前に、踏み込み後の位置を確認します。"
+    ]
+  },
+  "10008846:Lightning Cross": {
+    "group": "damage",
+    "en": [
+      "The forward Lightning claw mark hits up to three times and gains 50% additional critical rate for this skill.",
+      "Aim down the target’s likely path so the mark can keep connecting."
+    ],
+    "zh-CN": [
+      "向前的雷爪印最多命中3次，本招额外获得50%暴击率。",
+      "让爪印朝敌人即将经过的方向，争取连续命中。"
+    ],
+    "zh-TW": [
+      "向前的雷爪印最多命中3次，這招額外獲得50%暴擊率。",
+      "讓爪印朝敵人即將經過的方向，爭取連續命中。"
+    ],
+    "ja": [
+      "前進する雷の爪痕は最大3回当たり、この技の会心率が50%上がります。",
+      "複数回当たるよう、敵が進む方向に合わせます。"
+    ]
+  },
+  "10008846:Dark Claw": {
+    "group": "control",
+    "en": [
+      "The Dark claw sequence hits the target and silences it for four seconds.",
+      "Use it when a short silence helps more than a critical-hit setup."
+    ],
+    "zh-CN": [
+      "连续暗爪伤害目标并使其沉默4秒。",
+      "需要短时间压制施法，而非准备暴击时选择。"
+    ],
+    "zh-TW": [
+      "連續暗爪傷害目標並使其沉默4秒。",
+      "需要短暫壓制施法，而非準備暴擊時選擇。"
+    ],
+    "ja": [
+      "闇の爪で連続攻撃し、相手を4秒間沈黙させます。",
+      "会心の準備より短時間の沈黙が必要な場面で選びます。"
+    ]
+  },
+  "10008846:Lightning Claw": {
+    "group": "damage",
+    "en": [
+      "The close-range Lightning claw combo hits three times and has 50% additional critical rate for the skill.",
+      "Use within claw reach rather than judging it by the reach of the forward Lightning mark."
+    ],
+    "zh-CN": [
+      "近身雷爪连击共3段，本招额外获得50%暴击率。",
+      "在爪击距离内使用，不要按向前飞出的雷爪印估算距离。"
+    ],
+    "zh-TW": [
+      "近身雷爪連擊共3段，這招額外獲得50%暴擊率。",
+      "在爪擊距離內使用，不要按向前飛出的雷爪印估算距離。"
+    ],
+    "ja": [
+      "近距離で雷の爪を3回当てる技で、会心率が50%上がります。",
+      "前進する爪痕の技と距離を混同せず、爪が届く位置で使います。"
+    ]
+  },
+  "10008846:Lightning Flash": {
+    "group": "buff",
+    "en": [
+      "The leap and slam puts the caster into Overcharged.",
+      "Use it before a follow-up that specifically checks Overcharged, and confirm the state after landing."
+    ],
+    "zh-CN": [
+      "跳起砸向目标后，自身进入过载。",
+      "需要过载的后续技能前使用，落地后先确认状态。"
+    ],
+    "zh-TW": [
+      "跳起砸向目標後，自身進入過載。",
+      "有後續招式需要過載時先用，落地後確認狀態。"
+    ],
+    "ja": [
+      "跳び上がって敵に叩きつけた後、過充電に入ります。",
+      "過充電が条件の追撃の前に使い、着地後に状態を確認します。"
+    ]
+  },
+  "10008829:Pinecone Bomb": {
+    "group": "debuff",
+    "en": [
+      "The pinecone bursts on impact and scatters three fragments. Targets hit receive Pinecone marks.",
+      "Use it before a follow-up that requires the mark and check which targets were hit."
+    ],
+    "zh-CN": [
+      "松果碰撞后爆开，向四周散出3个碎片，命中的目标获得松果标记。",
+      "需要松果标记的招式前用，并检查哪些敌人已被标记。"
+    ],
+    "zh-TW": [
+      "松果碰撞後爆開，向四周散出3個碎片，命中的目標獲得松果標記。",
+      "需要松果標記的招式前用，並看哪些敵人已被標記。"
+    ],
+    "ja": [
+      "松ぼっくりが着弾で弾け、破片を3つ飛ばします。当たった敵には松ぼっくりの印が付きます。",
+      "印が必要な連係の前に使い、どの敵に印が付いたか確認します。"
+    ]
+  },
+  "10008862:Wrath of the Sea": {
+    "group": "buff",
+    "en": [
+      "The wave damages targets and grants party members 20% Water Elemental Boost for 30 seconds.",
+      "Send the wave before the group commits its Water attacks."
+    ],
+    "zh-CN": [
+      "巨浪伤敌，并让队友的水元素增益提高20%，持续30秒。",
+      "在队友集中打水伤前先放巨浪。"
+    ],
+    "zh-TW": [
+      "巨浪傷敵，並讓隊友的水元素增益提高20%，持續30秒。",
+      "在隊友集中打水傷前先放巨浪。"
+    ],
+    "ja": [
+      "大波が敵を攻撃し、味方の水属性強化を30秒間20%上げます。",
+      "味方が水属性で攻める直前に波を放ちます。"
+    ]
+  },
+  "10009039:Hydro Roll": {
+    "group": "mobility",
+    "en": [
+      "Rolling forward costs stamina and damages enemies on contact. Stamina recovery is limited to once per three seconds, and the roll ends with a puddle.",
+      "Plan the stop point if you need that puddle for the next skill."
+    ],
+    "zh-CN": [
+      "向前滚动持续耗体力，撞敌造成伤害。体力回复最多每3秒一次，结束后留下水洼。",
+      "下一招需要水洼时，先想好在哪里停。"
+    ],
+    "zh-TW": [
+      "向前滾動持續耗體力，撞敵造成傷害。體力回復最多每3秒一次，結束後留下水窪。",
+      "下一招需要水窪時，先想好在哪裡停。"
+    ],
+    "ja": [
+      "スタミナを使って前進し、接触した敵を攻撃します。スタミナ回復は3秒に1回までで、終了地点に水たまりができます。",
+      "次の技に水たまりが必要なら、止まる場所を先に決めます。"
+    ]
+  },
+  "10008879:Overloaded Engine": {
+    "group": "buff",
+    "en": [
+      "Movement and skills charge Overload Energy. At full charge the next skill deals 40% extra damage and Sandstorm Spin reaches top speed immediately.",
+      "Reserve the full-charge cast for the intended action."
+    ],
+    "zh-CN": [
+      "移动和施放技能积累过载能量。充满后下一招增伤40%，沙暴旋转立刻达到最高速度。",
+      "留好满充能后的首次施放，给原本打算强化的动作。"
+    ],
+    "zh-TW": [
+      "移動和施放技能累積過載能量。充滿後下一招增傷40%，沙暴旋轉立刻達到最高速度。",
+      "把滿充能後的第一次施放，留給原本要強化的動作。"
+    ],
+    "ja": [
+      "移動とスキルで過負荷エナジーを溜めます。満タン時は次の技のダメージが40%増え、Sandstorm Spinはすぐ最高速になります。",
+      "満タン後の最初の技は、強化したい行動に残します。"
+    ]
+  },
+  "10008879:Sandstorm Spin": {
+    "group": "break",
+    "en": [
+      "Spinning spends EP continuously and deals 20% extra damage to BREAK targets. Hit frequency ramps by up to 100% without raising the EP cost.",
+      "Start with room to keep spinning and watch remaining EP during the ramp."
+    ],
+    "zh-CN": [
+      "旋转持续消耗 EP，对已击破的目标追加20%伤害。命中频率逐步提高，最多100%，但 EP 消耗不随之增加。",
+      "找能持续旋转的位置启动，并在加速时留意 EP 余量。"
+    ],
+    "zh-TW": [
+      "旋轉持續消耗 EP，對已擊破的目標追加20%傷害。命中頻率逐步提高，最多100%，但 EP 消耗不跟著增加。",
+      "找能持續旋轉的位置啟動，並在加速時留意 EP 剩餘量。"
+    ],
+    "ja": [
+      "回転中はEPを消費し、ブレイク中の敵へのダメージが20%増えます。EP消費を増やさず攻撃頻度が最大100%上がります。",
+      "回転を続けられる場所で使い、加速中も残りEPを確認します。"
+    ]
+  },
+  "10009038:Boulder Blast": {
+    "group": "damage",
+    "en": [
+      "Bouldus gathers debris while spinning and detonates for area damage, leaving six Rock Piles nearby.",
+      "Choose the blast location with the resulting Rock Piles in mind."
+    ],
+    "zh-CN": [
+      "Bouldus 旋转聚拢碎石，爆炸造成范围伤害，并在附近生成6堆石堆。",
+      "选择爆炸位置时，把后续石堆出现的地方也考虑进去。"
+    ],
+    "zh-TW": [
+      "Bouldus 旋轉聚攏碎石，爆炸造成範圍傷害，並在附近生成6座石堆。",
+      "選擇爆炸位置時，把後續石堆出現的地方也考慮進去。"
+    ],
+    "ja": [
+      "Bouldusは回転しながら破片を集め、爆発で範囲攻撃を行い、周囲に岩の山を6つ生成します。",
+      "後で岩の山を使いやすい場所を選んで爆発させます。"
+    ]
+  },
+  "10008896:Radiant Dart": {
+    "group": "debuff",
+    "en": [
+      "Each hit along the dart’s path applies one Healing Reduction stack. Each stack cuts healing received by 5% for 20 seconds, up to 16 stacks.",
+      "Aim through targets that are receiving healing to make use of the stacking effect."
+    ],
+    "zh-CN": [
+      "飞镖沿途每次命中叠1层治疗削减，每层使目标受到的治疗降低5%，持续20秒，最多16层。",
+      "让飞镖穿过正在接受治疗的目标，以发挥叠层作用。"
+    ],
+    "zh-TW": [
+      "飛鏢沿路每次命中疊1層治療削減，每層使目標受到的治療降低5%，持續20秒，最多16層。",
+      "讓飛鏢穿過正在接受治療的目標，以發揮疊層作用。"
+    ],
+    "ja": [
+      "矢が当たるたびに回復量低下が1層付き、1層につき受ける回復が20秒間5%減ります。最大16層です。",
+      "効果を重ねたいなら回復を受けている敵を進路に入れます。"
+    ]
+  },
+  "10008896:Thunderfeather Volley": {
+    "group": "damage",
+    "en": [
+      "It fires five Lightning arrows at the target. Thunderwing Stance adds five arrows and a final explosion worth 20 Might.",
+      "Confirm the stance before planning around the additional volley."
+    ],
+    "zh-CN": [
+      "向目标发射5支雷箭。雷翼姿态下追加5支，最后引发威能为20的爆炸。",
+      "想用追加齐射时，先确认雷翼姿态已生效。"
+    ],
+    "zh-TW": [
+      "向目標發射5支雷箭。雷翼姿態下追加5支，最後引發威能為20的爆炸。",
+      "想用追加齊射時，先確認雷翼姿態已生效。"
+    ],
+    "ja": [
+      "敵へ雷の矢を5本放ちます。雷翼の構え中はさらに5本放ち、最後にMight 20相当の爆発が起きます。",
+      "追加の斉射を使うなら、先に構えを確認します。"
+    ]
+  },
+  "10009010:Guardbreak Smash": {
+    "group": "control",
+    "en": [
+      "The smash may be cast three times in succession. The third hit stuns the target for one second.",
+      "Check whether the target will stay within reach for the third hit."
+    ],
+    "zh-CN": [
+      "最多连续砸击3次，第3击使目标眩晕1秒。",
+      "想打出眩晕前，先确认目标到第3击时仍在范围内。"
+    ],
+    "zh-TW": [
+      "最多連續砸擊3次，第3擊使目標暈眩1秒。",
+      "想打出暈眩前，先確認目標到第3擊時仍在範圍內。"
+    ],
+    "ja": [
+      "叩きつけは最大3回続けて使えます。3回目が当たると相手を1秒間スタンさせます。",
+      "スタンを狙うなら、3回目まで届く相手か確認します。"
+    ]
+  },
+  "10009004:Hookshot": {
+    "group": "mobility",
+    "en": [
+      "The extended arm pulls the caster toward a wall or enemy when it connects. Hold the button to aim.",
+      "Pick the intended anchor carefully because it moves the caster toward it."
+    ],
+    "zh-CN": [
+      "伸出的手臂碰到墙或敌人时会把自己拉过去。长按可瞄准。",
+      "这招会改变自己的位置，先选好想靠近的落点。"
+    ],
+    "zh-TW": [
+      "伸出的手臂碰到牆或敵人時會把自己拉過去。長按可瞄準。",
+      "這招會改變自己的位置，先選好想靠近的地方。"
+    ],
+    "ja": [
+      "伸ばした腕が壁や敵に当たると、使用者がそこへ引き寄せられます。長押しで狙えます。",
+      "自分の位置が動くため、近づきたい場所を先に選びます。"
+    ]
+  },
+  "10009004:Elastic Sword": {
+    "group": "control",
+    "en": [
+      "The thrown sword pulls common targets in front of the caster on its return.",
+      "Use the return to gather ordinary enemies. Pull behavior for other target types is unconfirmed."
+    ],
+    "zh-CN": [
+      "飞剑返回时，把普通目标拉到自己面前。",
+      "用回程来聚拢普通敌人。其他目标类型能否拉动尚未确认。"
+    ],
+    "zh-TW": [
+      "飛劍返回時，把普通目標拉到自己面前。",
+      "用回程聚攏普通敵人。其他目標類型能否拉動尚未確認。"
+    ],
+    "ja": [
+      "投げた剣が戻るとき、通常の敵を使用者の正面に引き寄せます。",
+      "通常の敵を集める用途に使います。他の対象を引けるかは未確認です。"
+    ]
+  },
+  "10008988:Ballistic Guard": {
+    "group": "buff",
+    "en": [
+      "Landing damages nearby targets and starts Ballistic Guard. It reduces damage by 20%, improves interruption resistance and emits a 10 Might shockwave when hit, at intervals of at least 0.2 seconds.",
+      "Use the landing to enter pressure. Hits closer than the interval do not each guarantee a shockwave."
+    ],
+    "zh-CN": [
+      "落地伤害附近目标并进入防护状态。减伤20%、加强抗打断，受击释放威能10的冲击波，间隔至少0.2秒。",
+      "用落点切入承压区域。短于间隔的连续受击不应按每次都反震估算。"
+    ],
+    "zh-TW": [
+      "落地傷害附近目標並進入防護狀態。減傷20%、加強抗打斷，受擊放出威能10的衝擊波，間隔至少0.2秒。",
+      "用落點切進承壓區域。短於間隔的連續受擊不應按每次都反震估算。"
+    ],
+    "ja": [
+      "着地で周囲を攻撃し、Ballistic Guardに入ります。被ダメージが20%減り、割り込み耐性が上がります。被弾でMight 10の衝撃波が出ますが、間隔は最低0.2秒です。",
+      "敵の攻撃が集まる場所へ着地するときに使います。短い間隔の連続被弾をすべて反撃に数えません。"
+    ]
+  },
+  "10008868:Fiery Charge": {
+    "group": "shield",
+    "en": [
+      "A hit grants a shield worth 5% max HP for 10 seconds. Casting in flight makes the caster dive and end flight.",
+      "Use it when a grounded follow-up and short shield suit the plan."
+    ],
+    "zh-CN": [
+      "命中获得相当于最大生命5%的护盾，持续10秒。飞行中使用会俯冲并结束飞行。",
+      "下一步要在地面行动且需要短时护盾时使用。"
+    ],
+    "zh-TW": [
+      "命中獲得相當於最大生命5%的護盾，持續10秒。飛行中使用會俯衝並結束飛行。",
+      "下一步要在地面行動且需要短暫護盾時使用。"
+    ],
+    "ja": [
+      "命中で最大HPの5%分のシールドを10秒間得ます。飛行中に使うと急降下して飛行を終えます。",
+      "地上で追撃しつつ短いシールドが欲しい場面で使います。"
+    ]
+  },
+  "10008868:Gale Charge": {
+    "group": "control",
+    "en": [
+      "The charge reflects incoming projectiles during its motion. Casting in flight makes it dive and leave flight.",
+      "Align with the projectile path only if ending flight fits your next move."
+    ],
+    "zh-CN": [
+      "前冲过程中反弹飞来的弹体。飞行中施放会俯冲并结束飞行。",
+      "下一步允许落地时，再为反弹弹体对准其路线。"
+    ],
+    "zh-TW": [
+      "前衝過程中反彈飛來的彈體。飛行中施放會俯衝並結束飛行。",
+      "下一步允許落地時，再為反彈彈體對準其路線。"
+    ],
+    "ja": [
+      "突進中に飛来する弾を反射します。飛行中に使うと急降下して飛行を終えます。",
+      "着地してよい場合に、弾の進路と突進を合わせます。"
+    ]
+  },
+  "10008868:Hot Breath": {
+    "group": "debuff",
+    "en": [
+      "Breath from the air damages targets over a large frontal area and applies eight Fire Debuff stacks.",
+      "While airborne, face the enemies that need Fire stacks before you start the breath."
+    ],
+    "zh-CN": [
+      "从空中向前方大范围喷吐伤害，并附加8层火减益。",
+      "滞空时先面对需要叠火层的敌人，再开始吐息。"
+    ],
+    "zh-TW": [
+      "從空中向前方大範圍噴吐傷害，並附加8層火減益。",
+      "滯空時先面對需要疊火層的敵人，再開始吐息。"
+    ],
+    "ja": [
+      "空中から前方広範囲にブレスを当て、炎デバフを8層付けます。",
+      "空中で炎の層を付けたい敵に向き直ってから吹きます。"
+    ]
+  },
+  "10008823:Fanatic Clawing": {
+    "group": "buff",
+    "en": [
+      "Landing the third claw doubles the next skill’s Rage gain. Enraged claw hits add two Claw Mark stacks each, up to six.",
+      "Finish the claw sequence before the Rage-building skill, then check the mark count before a spender."
+    ],
+    "zh-CN": [
+      "第3次爪击命中后，下一技能获得双倍怒气。狂怒时每次命中加2层爪印，最多6层。",
+      "先打完爪击再用积怒技能，清印前另看爪印数量。"
+    ],
+    "zh-TW": [
+      "第3次爪擊命中後，下一招獲得雙倍怒氣。狂怒時每次命中加2層爪印，最多6層。",
+      "先打完爪擊再用累積怒氣的招式，清印前另看爪印數量。"
+    ],
+    "ja": [
+      "3撃目が当たると次の技で得る怒りが倍になります。激怒中は命中ごとに爪印が2層付き、最大6層です。",
+      "怒りを稼ぐ技の前に連撃を終え、印を消費する前には層数を確認します。"
+    ]
+  },
+  "10009045:Critical Hit": {
+    "group": "damage",
+    "en": [
+      "The strike removes all Claw Marks and adds damage worth 10% of Might for each stack removed.",
+      "Spend the marks after the intended stack-building hits have landed."
+    ],
+    "zh-CN": [
+      "重击清除目标全部爪印，每清一层追加相当于10%威能的伤害。",
+      "计划的叠印攻击都命中后，再用这招清印。"
+    ],
+    "zh-TW": [
+      "重擊清除目標全部爪印，每清一層追加相當於10%威能的傷害。",
+      "預定的疊印攻擊都命中後，再用這招清印。"
+    ],
+    "ja": [
+      "強打で相手の爪印をすべて消し、消した1層につきMightの10%分を追加します。",
+      "印を付ける攻撃を終えてから、この技で消費します。"
+    ]
+  },
+  "10009045:Rock Smash": {
+    "group": "damage",
+    "en": [
+      "The leap grants 100 Rage immediately and enters Enraged. The landing deals delayed area damage.",
+      "Plan the Enraged follow-up separately from the delayed impact position."
+    ],
+    "zh-CN": [
+      "跳起时立即获得100点怒气并进入狂怒。落地在撞击点周围造成延迟伤害。",
+      "把进入狂怒后的接招和延迟伤害落点分开考虑。"
+    ],
+    "zh-TW": [
+      "跳起時立即獲得100點怒氣並進入狂怒。落地後在撞擊點周圍造成延遲傷害。",
+      "把進入狂怒後的接招和延遲傷害落點分開考慮。"
+    ],
+    "ja": [
+      "跳び上がるとすぐ怒りを100得て激怒に入ります。着地地点の周囲には時間差でダメージが出ます。",
+      "激怒後の連係と、遅れて攻撃が出る着地点を分けて考えます。"
+    ]
+  },
+  "10009025:Swift Retreat": {
+    "group": "control",
+    "en": [
+      "The retreat leaves a clone that attacks with Lightning Discharge and slows targets by 15% for 10 seconds.",
+      "Withdraw while leaving the clone where it can reach the enemies you want to slow."
+    ],
+    "zh-CN": [
+      "后撤留下分身，以雷放电伤敌，并减速15%，持续10秒。",
+      "后撤时，让分身留在够得到减速目标的位置。"
+    ],
+    "zh-TW": [
+      "後撤留下分身，以雷放電傷敵，並減速15%，持續10秒。",
+      "撤離時，讓分身留在夠得到減速目標的位置。"
+    ],
+    "ja": [
+      "後退時に残す分身が雷放電で攻撃し、相手の移動速度を10秒間15%下げます。",
+      "減速させたい敵に分身の攻撃が届く場所から後退します。"
+    ]
+  },
+  "10008982:Water Rush": {
+    "group": "healing",
+    "en": [
+      "Holding the jet drains up to two Energy per second from enemies in range and restores 2% HP per second to Water allies in range.",
+      "Line up the enemies and eligible teammates before committing to the channel."
+    ],
+    "zh-CN": [
+      "长按水流可每秒从范围内敌人夺取最多2点能量，并为范围内水队友每秒回2%生命。",
+      "开始持续施放前，先确认敌人和符合条件的队友都在范围内。"
+    ],
+    "zh-TW": [
+      "長按水流可每秒從範圍內敵人奪取最多2點能量，並替範圍內水隊友每秒回2%生命。",
+      "開始持續施放前，先確認敵人和符合條件的隊友都在範圍內。"
+    ],
+    "ja": [
+      "水流を長押しすると、範囲内の敵から毎秒最大2エナジーを奪い、水属性の味方のHPを毎秒2%回復します。",
+      "持続させる前に、敵と対象になる味方が範囲にいるか確認します。"
+    ]
+  },
+  "10008982:Lightning Surge": {
+    "group": "buff",
+    "en": [
+      "Lightning teammates gain 27% basic attack damage and 16% BREAK efficiency for 20 seconds when recharged.",
+      "Use before those teammates take over and begin their basic attacks or BREAK sequence."
+    ],
+    "zh-CN": [
+      "回能时，雷队友的普攻伤害提高27%、击破效率提高16%，持续20秒。",
+      "雷队友即将接手普攻或击破前给出强化。"
+    ],
+    "zh-TW": [
+      "回能時，雷隊友的普攻傷害提高27%、擊破效率提高16%，持續20秒。",
+      "雷隊友即將接手普攻或擊破前給出強化。"
+    ],
+    "ja": [
+      "エナジーを補う際、雷属性の味方の通常攻撃ダメージが27%、ブレイク効率が16%上がります。20秒間続きます。",
+      "対象の味方が通常攻撃やブレイクに移る直前に使います。"
+    ]
+  },
+  "10008838:Bubble Blast": {
+    "group": "control",
+    "en": [
+      "The shot knocks enemies back and leaves a bubble for nine seconds. Up to three charges can be stored.",
+      "Use one charge for spacing and keep the others if the group is leaving the area."
+    ],
+    "zh-CN": [
+      "气泡击退并伤害目标，留下持续9秒的气泡。最多存3次施放。",
+      "先用一次调整距离，敌群正离开时保留其余次数。"
+    ],
+    "zh-TW": [
+      "氣泡擊退並傷害目標，留下持續9秒的氣泡。最多可存3次施放。",
+      "先用一次調整距離，敵群正在離開時保留其餘次數。"
+    ],
+    "ja": [
+      "泡を飛ばして敵を押し返し、9秒残る泡を置きます。最大3回分を保持できます。",
+      "距離を取りたいときに1回使い、敵が離れているなら残りを温存します。"
+    ]
+  },
+  "10009014:Electric Dance Frenzy": {
+    "group": "debuff",
+    "en": [
+      "The music space damages targets inside and lowers their Lightning Resistance by 24% for 30 seconds.",
+      "Use it on the group your Lightning teammates will focus."
+    ],
+    "zh-CN": [
+      "音乐空间伤害其中的敌人，并降低其24%雷抗，持续30秒。",
+      "对雷队友接下来要集火的敌群使用。"
+    ],
+    "zh-TW": [
+      "音樂空間傷害其中的敵人，並降低其24%雷抗，持續30秒。",
+      "對雷隊友接下來要集火的敵群使用。"
+    ],
+    "ja": [
+      "音楽空間にいる敵を攻撃し、雷耐性を30秒間24%下げます。",
+      "雷属性の味方が集中攻撃する敵を巻き込みます。"
+    ]
+  },
+  "10008867:Showhand": {
+    "group": "damage",
+    "en": [
+      "The thrown Coinwisp explodes on hit. Lower target HP increases bonus damage, capped at 100% of Might.",
+      "Save the attack for enemies already low on HP if you want the health-dependent bonus."
+    ],
+    "zh-CN": [
+      "投出的 Coinwisp 命中爆炸，目标生命越低，附加伤害越高，上限为100%威能。",
+      "想用低生命加成时，把攻击留给已被削血的目标。"
+    ],
+    "zh-TW": [
+      "投出的 Coinwisp 命中爆炸，目標生命越低，附加傷害越高，上限為100%威能。",
+      "想用低生命加成時，把攻擊留給已被削血的目標。"
+    ],
+    "ja": [
+      "投げたCoinwispが着弾で爆発します。対象のHPが低いほど追加ダメージが増え、Mightの100%が上限です。",
+      "追加ダメージを狙うなら、すでにHPを削った敵に使います。"
+    ]
+  },
+  "10008867:Gold-Siphon Nali": {
+    "group": "control",
+    "en": [
+      "It pulls enemies inside a frontal cone, damages the group and reduces movement speed by 20% for eight seconds.",
+      "Face the group before casting, then let allies follow up while enemies are slowed."
+    ],
+    "zh-CN": [
+      "先拉拢正面扇形内的敌人，再造成范围伤害并减速20%，持续8秒。",
+      "施放前先朝向敌群，再让队友接减速窗口。"
+    ],
+    "zh-TW": [
+      "先拉攏正面扇形內的敵人，再造成範圍傷害並減速20%，持續8秒。",
+      "施放前先朝向敵群，再讓隊友利用減速時段接招。"
+    ],
+    "ja": [
+      "前方扇形の敵を引き寄せて範囲攻撃し、移動速度を8秒間20%下げます。",
+      "集めたい敵に向き、減速中に味方が追撃できるようにします。"
+    ]
+  },
+  "10008831:Baa-Baa Leaf Shot": {
+    "group": "debuff",
+    "en": [
+      "The Grass orb reduces the hit target’s Grass Resistance by 8% for 20 seconds. Full Energy also raises team Grass Aniimo damage by 15% for 20 seconds.",
+      "Check both the hit and Full Energy before budgeting the two benefits."
+    ],
+    "zh-CN": [
+      "草球命中降低目标8%草抗，持续20秒。满能量时还使队内草属性伊莫增伤15%，持续20秒。",
+      "预计同时获得两项收益前，先确认命中和满能量。"
+    ],
+    "zh-TW": [
+      "草球命中降低目標8%草抗，持續20秒。滿能量時也使隊內草屬性伊莫增傷15%，持續20秒。",
+      "預計同時取得兩項效果前，先確認命中和滿能量。"
+    ],
+    "ja": [
+      "草の球が当たると相手の草耐性を20秒間8%下げます。エナジー満タン時はチーム内の草属性Aniimoのダメージも20秒間15%上がります。",
+      "二つの効果を見込むときは、命中と満タン状態をそれぞれ確認します。"
+    ]
+  },
+  "10008831:Baa-Baa Wind Bomb": {
+    "group": "debuff",
+    "en": [
+      "The Wind Bomb reduces healing received by the hit target by 44% for 20 seconds. Full Energy also boosts team Grass Aniimo damage by 15% for 20 seconds.",
+      "Target an enemy receiving heals and check Full Energy if the Grass boost matters."
+    ],
+    "zh-CN": [
+      "风弹命中使目标受治疗量降低44%，持续20秒。满能量时也使队内草属性伊莫增伤15%，持续20秒。",
+      "瞄准正在接受治疗的敌人；需要草增伤时再检查满能量。"
+    ],
+    "zh-TW": [
+      "風彈命中使目標受到的治療降低44%，持續20秒。滿能量時也使隊內草屬性伊莫增傷15%，持續20秒。",
+      "瞄準正在接受治療的敵人；需要草增傷時再看是否滿能量。"
+    ],
+    "ja": [
+      "風弾を当てた相手の被回復量を20秒間44%下げます。エナジー満タン時はチーム内の草属性Aniimoのダメージも20秒間15%上がります。",
+      "回復を受けている敵を狙い、草属性の強化も欲しい場合は満タンを確認します。"
+    ]
+  },
+  "10008831:Leafwave Bubble": {
+    "group": "cleanse",
+    "en": [
+      "Allies in range are cleansed and healed. The caster also restores 21% of its own max HP over two seconds.",
+      "Group allies in range before cleansing; the 21% figure belongs to the caster’s recovery."
+    ],
+    "zh-CN": [
+      "清除范围内队友的全部减益并治疗他们。施放者在2秒内回复自身21%最大生命。",
+      "净化前把队友纳入范围。21%是施放者自身回复数值。"
+    ],
+    "zh-TW": [
+      "清除範圍內隊友的全部減益並治療他們。施放者在2秒內回復自身21%最大生命。",
+      "淨化前把隊友納入範圍。21%是施放者自身回復數值。"
+    ],
+    "ja": [
+      "範囲内の味方の弱体をすべて解除し、HPを回復します。使用者自身は2秒で最大HPの21%を回復します。",
+      "解除したい味方を範囲に入れます。21%は使用者自身の回復量です。"
+    ]
+  },
+  "10008936:Puff Lightshot": {
+    "group": "debuff",
+    "en": [
+      "A Puffby drops an attack at the end of its route, or sooner on recast. For 20 seconds, an affected target loses 10 Energy when switching Aniimo.",
+      "Recast for an early drop when the target is near the current part of the route."
+    ],
+    "zh-CN": [
+      "Puffby 在路线终点投放攻击物，可再按一次提早投放。受影响的目标在20秒内切换伊莫会失去10点能量。",
+      "目标靠近当前路线段时，用再施放提前投放。"
+    ],
+    "zh-TW": [
+      "Puffby 在路線終點投放攻擊物，可再按一次提早投放。受影響的目標在20秒內切換伊莫會失去10點能量。",
+      "目標靠近目前路段時，用再次施放提早投放。"
+    ],
+    "ja": [
+      "Puffbyが進路の終点で攻撃を落とし、再発動すると早く落とせます。効果を受けた相手は20秒間、Aniimoを交代するとエナジーを10失います。",
+      "敵が進路の途中にいるときは、再発動で早めに落とします。"
+    ]
+  },
+  "10008897:Darkwing Spin": {
+    "group": "debuff",
+    "en": [
+      "The spin slashes nearby targets and cuts their healing received by 70% for 15 seconds.",
+      "Move into reach of the healing targets before using the spin."
+    ],
+    "zh-CN": [
+      "旋斩伤害附近目标并降低其70%受治疗量，持续15秒。",
+      "施放前先进入接受治疗的目标附近。"
+    ],
+    "zh-TW": [
+      "旋斬傷害附近目標並降低其70%受治療量，持續15秒。",
+      "施放前先靠近正在接受治療的目標。"
+    ],
+    "ja": [
+      "周囲の敵を斬り、受ける回復量を15秒間70%下げます。",
+      "回復を受ける敵に近づいてから使います。"
+    ]
+  },
+  "10008830:Honor Among Thieves": {
+    "group": "break",
+    "en": [
+      "The dive passes behind the enemy for wide-area damage and steals 20% BREAK efficiency from that target for 20 seconds.",
+      "Check where you will end up before using it to start a BREAK sequence."
+    ],
+    "zh-CN": [
+      "俯冲越到目标身后造成大范围伤害，并从目标偷取20%击破效率，持续20秒。",
+      "要接击破连段时，先看越过目标后的站位。"
+    ],
+    "zh-TW": [
+      "俯衝越到目標身後造成大範圍傷害，並從目標竊取20%擊破效率，持續20秒。",
+      "要接擊破連段時，先確認越過目標後的站位。"
+    ],
+    "ja": [
+      "急降下して敵の背後に抜け、広範囲を攻撃し、対象からブレイク効率を20秒間20%奪います。",
+      "ブレイクの連係を始める前に、敵を通り抜けた後の位置を見ます。"
+    ]
+  },
+  "10008809:Irisalis Shadow": {
+    "group": "damage",
+    "en": [
+      "A hit from Iris Shot summons an Iris Clone for 30 seconds, which immediately fires a beam at the target. A recast resets the clones.",
+      "Confirm the hit and check existing clones before recasting to renew the setup."
+    ],
+    "zh-CN": [
+      "Iris Shot 命中后召唤一个 Iris 分身30秒，并立即向目标发射光束。再次施放会重置分身。",
+      "先确认命中和现有分身，再决定是否重放刷新。"
+    ],
+    "zh-TW": [
+      "Iris Shot 命中後召喚一個 Iris 分身30秒，並立即朝目標發射光束。再次施放會重設分身。",
+      "先確認命中和現有分身，再決定是否重放更新。"
+    ],
+    "ja": [
+      "Iris Shotが当たると分身が30秒間現れ、すぐ敵へ光線を放ちます。再発動で分身がリセットされます。",
+      "命中と今いる分身を確認してから、再発動するか決めます。"
+    ]
+  },
+  "10008891:Spring Thrust": {
+    "group": "buff",
+    "en": [
+      "The caster blinks near the target and thrusts repeatedly. During Elastic Burst, casting gives the caster 40% extra damage for 20 seconds.",
+      "Confirm Elastic Burst first if the 20-second damage window is the aim."
+    ],
+    "zh-CN": [
+      "闪到目标附近后连续突刺。在弹力爆发中施放，自身增伤40%，持续20秒。",
+      "想开启这段增伤，先确认弹力爆发已生效。"
+    ],
+    "zh-TW": [
+      "閃到目標附近後連續突刺。在彈力爆發中施放，自身增傷40%，持續20秒。",
+      "想開啟這段增傷，先確認彈力爆發已生效。"
+    ],
+    "ja": [
+      "敵のそばへ瞬間移動し、連続で突きます。Elastic Burst中に使うと自身のダメージが20秒間40%上がります。",
+      "ダメージ強化を狙うなら、先にElastic Burstを確認します。"
+    ]
+  },
+  "10009049:Gale Bind": {
+    "group": "control",
+    "en": [
+      "Targets hit by the Wind Bomb are put in Lockdown for 12 seconds.",
+      "Aim at the targets your group needs to restrict rather than using it as an untargeted opener."
+    ],
+    "zh-CN": [
+      "风弹命中的目标进入12秒封锁。",
+      "优先命中队伍需要限制的目标。"
+    ],
+    "zh-TW": [
+      "風彈命中的目標進入12秒封鎖。",
+      "優先命中隊伍需要限制的目標。"
+    ],
+    "ja": [
+      "風弾が当たった敵に12秒のLockdownを付けます。",
+      "味方が動きを制限したい敵を優先します。"
+    ]
+  },
+  "10009049:Bewinged Kaleido-Eye": {
+    "group": "control",
+    "en": [
+      "Enemies are pulled toward a point eight meters ahead. After one second the blast damages enemies in range and confuses them for three seconds.",
+      "Face the desired collection point before casting so allies can follow the pull."
+    ],
+    "zh-CN": [
+      "把敌人拉向前方8米处，1秒后爆炸伤害范围内目标并使其混乱3秒。",
+      "施放前朝向队友便于接招的聚怪点。"
+    ],
+    "zh-TW": [
+      "把敵人拉向前方8公尺處，1秒後爆炸傷害範圍內目標並使其混亂3秒。",
+      "施放前朝向隊友方便接招的聚怪點。"
+    ],
+    "ja": [
+      "前方8メートルに敵を引き寄せ、1秒後の爆発で範囲攻撃と3秒の混乱を与えます。",
+      "味方が追撃できる集合地点に向いて使います。"
+    ]
+  },
+  "10008895:Thunder Sweep": {
+    "group": "buff",
+    "en": [
+      "The spinning kick damages and pulls targets in front. It raises the whole team’s critical rate for Lightning damage by 20% for 20 seconds.",
+      "Use the pull before the group’s Lightning attacks so those hits fall inside the critical window."
+    ],
+    "zh-CN": [
+      "旋踢伤害并拉拢正面目标，全队雷伤的暴击率提高20%，持续20秒。",
+      "先聚怪，再让队友在暴击加成时段内集中打雷伤。"
+    ],
+    "zh-TW": [
+      "旋踢傷害並拉攏正面目標，全隊雷傷的暴擊率提高20%，持續20秒。",
+      "先聚怪，再讓隊友在暴擊加成時段內集中打雷傷。"
+    ],
+    "ja": [
+      "前方の敵を回し蹴りで攻撃して引き寄せます。チーム全体の雷ダメージの会心率が20秒間20%上がります。",
+      "引き寄せた後、強化時間内に味方が雷属性で追撃できるようにします。"
+    ]
+  },
+  "10008895:Lightning Storm": {
+    "group": "debuff",
+    "en": [
+      "The moving storm can deal 12 hits to targets in range, applying one Lightning Debuff stack per hit.",
+      "Move with the group to keep targets in range while the stacks build."
+    ],
+    "zh-CN": [
+      "可移动的雷暴对范围内敌人最多按12段攻击，每段命中叠1层雷减益。",
+      "顺着敌群移动，叠层时尽量让敌人保持在范围内。"
+    ],
+    "zh-TW": [
+      "可移動的雷暴對範圍內敵人打出12段攻擊，每段命中疊1層雷減益。",
+      "跟著敵群移動，疊層時盡量讓敵人留在範圍內。"
+    ],
+    "ja": [
+      "移動しながら範囲内へ12回攻撃し、命中するたびに雷デバフを1層付けます。",
+      "層を重ねる間、敵が範囲に入るよう移動します。"
+    ]
+  },
+  "10008966:Thunder Rush Call": {
+    "group": "buff",
+    "en": [
+      "The ground slam grants ten Thunderstorm stacks and five seconds of Super Armor.",
+      "Use it to build stacks before a skill that consumes or checks them."
+    ],
+    "zh-CN": [
+      "砸地后获得10层雷暴和5秒霸体。",
+      "要用消耗或检查雷暴层数的招式前，可先用这招叠层。"
+    ],
+    "zh-TW": [
+      "砸地後獲得10層雷暴與5秒霸體。",
+      "要用消耗或檢查雷暴層數的招式前，可先用這招疊層。"
+    ],
+    "ja": [
+      "地面を叩き、雷嵐を10層とスーパーアーマーを5秒得ます。",
+      "層を消費する技や層数が条件の技に先立って使います。"
+    ]
+  },
+  "10009028:Energy Orb": {
+    "group": "damage",
+    "en": [
+      "Holding consumes ten Energy every 0.6 seconds, up to four increments. The five stages deal 1/2/3/4.5/6 times Might.",
+      "Release earlier if saving Energy for the next action matters more than the next charge stage."
+    ],
+    "zh-CN": [
+      "长按每0.6秒花10点能量强化，最多强化4次。五阶段依次为1／2／3／4.5／6倍威能。",
+      "下一动作需要留能量时，可提前松手，放弃继续蓄力。"
+    ],
+    "zh-TW": [
+      "長按每0.6秒花10點能量強化，最多強化4次。五階段依次為1／2／3／4.5／6倍威能。",
+      "下一個動作需要留能量時，可提早放開，放棄繼續蓄力。"
+    ],
+    "ja": [
+      "長押し中は0.6秒ごとにエナジーを10使って強化し、最大4段階上げられます。5段階の威力は順にMightの1／2／3／4.5／6倍です。",
+      "次の行動にエナジーを残したいなら、途中で離します。"
+    ]
+  },
+  "10009015:Quicksand Trap": {
+    "group": "control",
+    "en": [
+      "Quicksand ahead damages targets and stuns them for three seconds.",
+      "Place it in the route of the enemy you want to stop, then use the short opening for a follow-up."
+    ],
+    "zh-CN": [
+      "前方流沙伤害目标并眩晕3秒。",
+      "把流沙放在要拦截的敌人路线上，再接短时输出。"
+    ],
+    "zh-TW": [
+      "前方流沙傷害目標並暈眩3秒。",
+      "把流沙放在要攔截的敵人路線上，再接短時輸出。"
+    ],
+    "ja": [
+      "前方に流砂を作り、敵にダメージと3秒のスタンを与えます。",
+      "止めたい敵の進路に置き、短い間に追撃します。"
+    ]
   }
 }

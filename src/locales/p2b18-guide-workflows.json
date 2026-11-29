@@ -1,8 +1,6 @@
 {
   "release-date-platforms": {
     "source": "https://www.aniimo.com/newslist/detail/100137",
-    "role": "reefish",
-    "skill": "Coral Thicket",
     "tool": "launch",
     "en": [
       "Find the current client without following the launch timer",
@@ -35,8 +33,6 @@
   },
   "server-launch-times": {
     "source": "https://www.aniimo.com/newslist/detail/100312",
-    "role": "jaguaraun",
-    "skill": "Thunder Rush Claw",
     "tool": "server-status",
     "en": [
       "Convert an announced window without mixing server clocks",
@@ -69,8 +65,6 @@
   },
   "pre-registration": {
     "source": "https://www.aniimo.com/newslist/detail/100342",
-    "role": "jaguaraun",
-    "skill": "Blink Strike",
     "tool": "events",
     "en": [
       "Troubleshoot a missing Season 2 mailbox reward",
@@ -103,8 +97,6 @@
   },
   "preorder-bundles": {
     "source": "https://www.playstation.com/en-us/games/aniimo/",
-    "role": "pouchwisp-prismana",
-    "skill": "Coin Boost",
     "tool": "launch",
     "en": [
       "Trace an old PlayStation pack that is missing",
@@ -137,8 +129,6 @@
   },
   "steam-deck": {
     "source": "https://store.steampowered.com/app/4126040/Aniimo/",
-    "role": "hoptail",
-    "skill": "Hop Dash",
     "tool": "launch",
     "en": [
       "Use the current rating before trying a repeatable sequence",
@@ -171,8 +161,6 @@
   },
   "languages-voice-acting": {
     "source": "https://store.steampowered.com/app/4126040/Aniimo/",
-    "role": "iris",
-    "skill": "Disco Aniimo",
     "tool": "launch",
     "en": [
       "Check interface, subtitles and full audio separately",

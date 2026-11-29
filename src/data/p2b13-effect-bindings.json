@@ -26,6 +26,11 @@
       "note": "10008794:Tactical Kick",
       "sha256": "b982501a99c1cdaa17b436204bc13bd7552c5aa993e7bc0af2771d3711a1cede",
       "original": "Quickly charges toward the target, performs a backflip kick to deal damage, then jumps back to the initial position, reducing the Movement Speed of the target hit by 30% for 10s."
+    },
+    "Target Weakness": {
+      "note": "10008794:Target Weakness",
+      "sha256": "711500871abe1af47dfa0d478f94570a670e9c7b3cbbce7823c8084af4c8c9bc",
+      "original": "Applies Weakness Mark to all targets within view range for 30s. Also reduces targets’ Wind Resistance by 20% for 30s."
     }
   },
   "10008795": {
@@ -58,6 +63,11 @@
       "note": "10008795:Nebula Burst",
       "sha256": "76267129ec3a73d52aafccd4760eec88d7de4034463d846e30eeeae6c5526964",
       "original": "Inhales, then slams the ground, triggering an explosion that deals AoE damage in a circular area around itself. Increases party members’ Dark damage by 15% for 20s. If the user is [Shrouded in Mist], the Dark damage boost also applies to all nearby allies, with the boost increased to 30%."
+    },
+    "Collectible Drop": {
+      "note": "10008795:Collectible Drop",
+      "sha256": "a9f036734a1472dcc41cb3d5776b0cbe354b1115bb54f527bae6641246fed3d8",
+      "original": "Turbo sneezes, shaking 7 collectibles out of its wool. Picking up a collectible restores 6% HP."
     }
   },
   "10008797": {
@@ -80,6 +90,11 @@
       "note": "10008797:Dark Soul",
       "sha256": "c1e020b8d7c099d70c3cb341634d8c6186b008ee506e69301093a421c74966a1",
       "original": "Transports itself to a target and attacks. If the target has less than 50% HP left, for each 1% HP lost, increases the Aniimo’s damage by 1%. Defeating a target with this skill grants a time-limited free recast."
+    },
+    "Fire Dash": {
+      "note": "10008797:Fire Dash",
+      "sha256": "f426bff7c4bae57c8c71f7005c45af8db876072c952dbe2b8df171375907a492",
+      "original": "Tackles the target with the power of flame. After casting the skill, gains [Super Armor] for 5s."
     }
   },
   "10008798": {
@@ -254,6 +269,11 @@
       "note": "10008809:Florae Descent",
       "sha256": "dd9e5356e2da8903217357fd099fe61229a2483b765e85e0b39894f2910b8978",
       "original": "Condenses energy into a massive phantom that dives down and slams into the ground, dealing area damage and leaving 1 Irisalis clone that lasts 30s. This clone can coexist with the clone summoned by Irisalis Shadow. Recasting the Ultimate resets the clone."
+    },
+    "Irisalis Shadow": {
+      "note": "10008809:Irisalis Shadow",
+      "sha256": "22e7f3c77c2ec430c214b4ca0bdb84cea8f250c6ec10b9dd380dba5f73eab8d5",
+      "original": "After Iris Shot hits a target, summons 1 Iris Clone for 30s. The clone immediately fires a Floral Gleam Beam at the target. Casting the skill again resets the clones."
     }
   },
   "10008813": {
@@ -342,6 +362,21 @@
       "note": "10008819:Chill Glide",
       "sha256": "cc0b0f0a2e18c261f2499c8f3978e74099f622eb160f70b1b2cd716e5330f833",
       "original": "Flies while dropping Ice element stars to attack the target for damage. Every 1 hits on a target applies 1 stack of Ice Debuff. After maintaining the skill state for 4s, can attack while moving for 15s."
+    },
+    "Shooting Star Glide": {
+      "note": "10008819:Shooting Star Glide",
+      "sha256": "e7d16d3b005f5aeceb9491ec310a95637a340612f81d58eceed56e0812b9f47f",
+      "original": "Flies while dropping stars to attack the target for damage. Hitting the same target 3 times increases the Aniimo’s Energy recovery speed by 10% for 10s. After maintaining the skill state for 4s, can attack while moving for 15s."
+    },
+    "Shooting Stars": {
+      "note": "10008819:Shooting Stars",
+      "sha256": "1c280643791864e03cdcfffe68290c1d9cd4a449692436884d37a3e703fb6c63",
+      "original": "Fires 3 homing stars. Each time a star damages a target, the user gains a 1% Damage Boost, stacking up to 15 times."
+    },
+    "Aquatic Glide": {
+      "note": "10008819:Aquatic Glide",
+      "sha256": "e5aedb5449d03f454bd55eb7ab96049df9d1d1a4795f0633b4ea27c84681a54d",
+      "original": "Flies while dropping Water element stars to attack the target for damage. Each hit reduces the target’s Energy by 3. After maintaining the skill state for 4s, can attack while moving for 15s."
     }
   },
   "10008821": {
@@ -359,6 +394,11 @@
       "note": "10008920:Night Slash",
       "sha256": "b3b90055d0afdbc6add28f19a7e86ee2d2a2f606eef65f670b1bb8dd0b45514d",
       "original": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s."
+    },
+    "Biting Wind": {
+      "note": "10008821:Biting Wind",
+      "sha256": "93568cbb8fb1016e8697eba381967df36fc64b4f0fcc871a56ffdaa5076604e2",
+      "original": "When dealing damage to targets with more than 5 stacks of [Ice Debuff], increases Crit Rate of that damage by 15%."
     }
   },
   "10008823": {
@@ -371,6 +411,11 @@
       "note": "10008823:Earthquake",
       "sha256": "6367066d54c0a2e4dd66e463f4f28c34bf1ea3bfb82f90abb791f26a06e15a30",
       "original": "Stomps the ground to shockwave-strike targets in front, dealing damage and clearing all Claw Mark effects on the target. Each stack of Claw Mark deals additional damage equal to 10% Might and inflicts 2s of stun."
+    },
+    "Fanatic Clawing": {
+      "note": "10008823:Fanatic Clawing",
+      "sha256": "1d600380ed686ea5baab4f017ead2176049074338c82819af980717d1cb370b8",
+      "original": "Claws the target up to 3 times. When the third hit lands, the next skill gains double [Rage].In the [Enraged] state, each hit applies 2 stacks of [Claw Mark], up to 6 stacks."
     }
   },
   "10008824": {
@@ -403,6 +448,11 @@
       "note": "10008824:Scorching Flames",
       "sha256": "18653072670d747ecf86c0d3c70f16b699538f9e8c79fe8fb5626822ceb8f303",
       "original": "Increases damage dealt to elementally countered targets by 25%."
+    },
+    "Falling Star": {
+      "note": "10008824:Falling Star",
+      "sha256": "f9e54a2904ea2b0089c70c2fd840013d8bdbd88880de2498d9dc98cdeaf112c8",
+      "original": "Jumps up and slams down with a flame-encircled fist, dealing damage to a large area."
     }
   },
   "10008825": {
@@ -432,6 +482,11 @@
       "note": "10009050:Heavy Tail Strike",
       "sha256": "2e63ac29b6d6bce72516237963ba226ead3e9929a548429056404b4f2dfa9d82",
       "original": "Throws a punch forward. If the target hit has a [Pinecone] Mark, consumes the Mark to deal 50% more damage, launch the target, and stuns it for [Stun]2.5s."
+    },
+    "Pinecone Bomb": {
+      "note": "10008829:Pinecone Bomb",
+      "sha256": "8124e365d12117e110e6b6de371527d298db54461a923da2da4c8076a794fe10",
+      "original": "Throws a flaming pinecone that bursts on impact, scattering an additional 3 pinecone fragments in all directions. Targets hit are marked with [Pinecone]."
     }
   },
   "10008830": {
@@ -449,6 +504,11 @@
       "note": "10008830:Guilty Hook",
       "sha256": "c59e11a98f1f21cd12ac356fcad250f58ef8658da531c3228fb27326497eb146",
       "original": "Launches a Hookshot to damage targets in a frontal cone. Then retracts the Hookshot to damage them again and pulls non-Alpha targets in front of the caster."
+    },
+    "Honor Among Thieves": {
+      "note": "10008830:Honor Among Thieves",
+      "sha256": "f712d519777cd49ff28df71d1d9ee53fddc8cb8d54351fedc9204093987c9510",
+      "original": "Dives and surges behind the target to deal wide-area damage. Steals 20% BREAK Efficiency from the target for 20s."
     }
   },
   "10008831": {
@@ -471,6 +531,21 @@
       "note": "10008840:ATK",
       "sha256": "ef7a52f592b8dc8fe571b66eb048bd8bde9cf3cbdc468f83629cd2a58c0203b3",
       "original": "Wields the power of grass to attack targets from a distance."
+    },
+    "Baa-Baa Leaf Shot": {
+      "note": "10008831:Baa-Baa Leaf Shot",
+      "sha256": "0eb228729fe265fc906b9f80f0e9dc39d97537d20191c79b7d2885015bf923f0",
+      "original": "Launches a Grass Orb at the target. On hit, reduces its 8%Grass Resistance for 20s. While in the [Energy Full] state, Grass-type Aniimo in your team deal 15% increased damage for 20s."
+    },
+    "Baa-Baa Wind Bomb": {
+      "note": "10008831:Baa-Baa Wind Bomb",
+      "sha256": "e02e0f58810b37334b38392c1b3540aeadb6c9fa82b77ea8ac5e58690a9aa159",
+      "original": "Launches a Wind Bomb at the target. On hit, reduces the target’s healing received by 44% for 20s. While in the [Energy Full] state, Grass-type Aniimo in your team deal 15% increased damage for 20s."
+    },
+    "Leafwave Bubble": {
+      "note": "10008831:Leafwave Bubble",
+      "sha256": "4994aa2535611e3e2fbee53f59f18c48b584b238b9adba76c6374b9afea2b62a",
+      "original": "Cleanses all debuffs from allies within range and restores HP to all allies within range. Over 2s, the caster recovers 21% of their max HP."
     }
   },
   "10008833": {
@@ -505,6 +580,11 @@
       "note": "10008838:Here Comes the Bubble",
       "sha256": "a696f610ce51bb0bdb87e24346c0bee8e9ef61bc07061c4f3441ac63ab1e3b53",
       "original": "Releases a giant bubble, reducing the movement speed of targets within range by 15% and their EP recovery rate by 20%. Also increases the movement speed of allies within range by 15%. Lasts for 15s."
+    },
+    "Bubble Blast": {
+      "note": "10008838:Bubble Blast",
+      "sha256": "93309648ecea083eb4b485cdaff5b375a7955f32ddba0644e97e2851348eb1a0",
+      "original": "Shoots a bubble in the target direction, knocking targets back and dealing damage, while leaving a bubble behind that lasts 9s. This skill can be cast consecutively, storing up to 3 charges."
     }
   },
   "10008839": {
@@ -522,6 +602,16 @@
       "note": "10008839:Dream Blast",
       "sha256": "e31351722076dbe740d21e435e5d08f72695a083c4dc37b64c26f81ba4727877",
       "original": "Deals damage to targets in range and applies 2 stacks of [Drowsiness]. Increases the whole team’s Dark damage by 20% for 30s."
+    },
+    "Nimbi Attack": {
+      "note": "10008839:Nimbi Attack",
+      "sha256": "1d7638207b4bba3b5cf185121c7d9cc8e5fdb02c415b59fef77ec50aea50a4f4",
+      "original": "Summons a Nimbi that follows the caster, damaging targets in its path and applying 1 stack of [Drowsiness]. When hitting the caster, the Nimbi charges back toward the target."
+    },
+    "Hypnotic Cloud Shot": {
+      "note": "10008839:Hypnotic Cloud Shot",
+      "sha256": "a26746f6370ec0dc2c8456cfba3ecb4644785c9e83e65ea9be6cc9dd8398fb7f",
+      "original": "Fires a Hypnotic Cloud Shot at the target. After it explodes, it deals damage to targets in the area and applies 1 stack of Drowsiness."
     }
   },
   "10008840": {
@@ -605,6 +695,16 @@
       "note": "10008852:Leaf Tornado",
       "sha256": "02d588bc3fdae951938720059d8937680c1c5b159e34344553ce549233ad5976",
       "original": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption."
+    },
+    "Scream Splitter": {
+      "note": "10008845:Scream Splitter",
+      "sha256": "bb2321d2f91d72addbbfec805b2b837c3a32b964fbe8d291238c5ccd5e53259e",
+      "original": "Fires multiple Screech Rounds at nearby targets. If multiple projectiles hit the same unit, Cornet’s damage increases by 30% for 15s. Hold the Skill button to automatically enter the Fly state after the skill is cast."
+    },
+    "Avian Harmony Ensemble": {
+      "note": "10008845:Avian Harmony Ensemble",
+      "sha256": "9b80ebdab80e85f055c94e4415a5f86191eb55c4eacf7a6437c6a97ff38aefca",
+      "original": "Fires a powerful wind-type beam at the target. If you have all three Movements equipped, the attack’s area of effect expands."
     }
   },
   "10008846": {
@@ -617,6 +717,26 @@
       "note": "10008846:Electrified Impact",
       "sha256": "77e2fc1ad1d1f0ddc3dbd3ec1b871f3b4f20d5f61c057299f4bdc1d203840f5b",
       "original": "Dashes toward the target with electricity and cannot be blocked during the dash. Restores 5 EP when landing a critical hit."
+    },
+    "Lightning Cross": {
+      "note": "10008846:Lightning Cross",
+      "sha256": "ba2302cad897638a1ddb2dd1be211031eb9162954a019a52f74fefb11b50634e",
+      "original": "Channels the power of lightning, sending a lightning claw mark surging forward that deals up to 3 hits to the target. This skill grants an additional 50% CRIT Rate."
+    },
+    "Dark Claw": {
+      "note": "10008846:Dark Claw",
+      "sha256": "745235375a794ad6f5f6dbaa448d1cf8202d0bbd8554c7151f601899c0df7cc5",
+      "original": "Unleashes consecutive Dark claw strikes on the target, dealing damage and [silencing] the target for 4s."
+    },
+    "Lightning Claw": {
+      "note": "10008846:Lightning Claw",
+      "sha256": "c8c82b172aa9d76c757a0f7227f66f868a48ff7c441157e0a2ec2c431a605153",
+      "original": "Channels the power of lightning and strikes the target with a three-hit claw combo. This skill grants an additional 50% CRIT Rate."
+    },
+    "Lightning Flash": {
+      "note": "10008846:Lightning Flash",
+      "sha256": "d4a638f53d759ff7e608af68f5cd048c76a5dd4e286204ce854029b4236c192a",
+      "original": "Leaps up at high speed, gathers electricity, then slams down onto the target and enters the [Overcharged] state."
     }
   },
   "10008847": {
@@ -688,6 +808,26 @@
       "note": "10008852:Leaf Tornado",
       "sha256": "02d588bc3fdae951938720059d8937680c1c5b159e34344553ce549233ad5976",
       "original": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption."
+    },
+    "Tornado Wind Orb": {
+      "note": "10008852:Tornado Wind Orb",
+      "sha256": "22c6fb495159f3c5ffccb811490b5c967a9c69b97a000783c525c6b8dc98a688",
+      "original": "Launches a tornado wind orb that explodes on impact and generates a forward-propelling tornado."
+    },
+    "March": {
+      "note": "10008852:March",
+      "sha256": "e99b2bae2beb2164e51d7234151d68bf0499c457a66cbb619100ac7136ee9bca",
+      "original": "Plays music and gains the movement-series buff: [March], restoring 0.8% max HP every second for 20s. With 3 movement-series buffs active, all effects from those buffs are increased by 30%."
+    },
+    "Water Tornado": {
+      "note": "10008852:Water Tornado",
+      "sha256": "9fc63153627fceae93f17c796ca773c5b990d157c054bd0351405deaa4a0792f",
+      "original": "Releases a water vortex at the target location, dealing damage and pulling enemies toward the center. Each hit deducts 4 Energy from the target."
+    },
+    "Tornado": {
+      "note": "10008852:Tornado",
+      "sha256": "3e6d5984af6683cf55e737189fbb9a46341746baf0f21b1e3f4dafcc06c0c2ec",
+      "original": "Releases an air vortex at the target location, dealing damage and pulling enemies toward the center."
     }
   },
   "10008854": {
@@ -827,6 +967,16 @@
       "note": "10008962:Sword Dance",
       "sha256": "e37bb9c0974be2b23c73465a81b100f96986ae00e73ebdc78865335a7c32796b",
       "original": "Each skill used grants 1 stack of [Sword Dance], up to 4 stacks, lasting 15s. Each basic attack costs 1 stack of [Sword Dance] to deal 180% extra damage."
+    },
+    "Thorny Defense": {
+      "note": "10008861:Thorny Defense",
+      "sha256": "06ad538dbcd16e59579a46818c144591fd14fc86414e5b9c5c560169056c44cc",
+      "original": "Enters a defensive stance, reducing damage taken by 20%. While in this state, it counters when attacked. If attacked just as the skill is used, its Crit Rate increases by 30% for 15s."
+    },
+    "Thorny Impact": {
+      "note": "10008861:Thorny Impact",
+      "sha256": "d99f1f14baa79ec9269bf3ba9a42df11d1899878fc01508f299d817ee37d90e9",
+      "original": "Thrusts toward the target. On hit, increases this Aniimo’s Crit Rate by 15% for 15s."
     }
   },
   "10008862": {
@@ -844,6 +994,11 @@
       "note": "10008862:Surf",
       "sha256": "ccf5f28b703d27f8b7aea4593b4b0fa0b7a2da02a10fc9d7909bd4685d81b04a",
       "original": "Summons a wave underfoot, rides it toward the target to deal damage, and creates 4 puddles."
+    },
+    "Wrath of the Sea": {
+      "note": "10008862:Wrath of the Sea",
+      "sha256": "ebb9664a9d6fe5e955a29f8c504019d34486a47c7676da53911a1e5296a5d03a",
+      "original": "Summons a huge wave toward the target to deal damage. Also increases Water Elemental Boost for party members by 20% for 30s."
     }
   },
   "10008864": {
@@ -890,6 +1045,16 @@
       "note": "10008866:High-Roller Toss",
       "sha256": "ea47b18d4cd62263c6f6576970c48792500c26b85b6a6d9bb73e5601b5dcb861",
       "original": "Throws a giant Pennywisp that explodes on hit, dealing AoE damage and applying [Charm] to nearby targets for 3s."
+    },
+    "Showhand": {
+      "note": "10008867:Showhand",
+      "sha256": "4e9f7702a3591cebfff7887b3a4d6d715af0ccf1ad10e7647f8e8effabbf6374",
+      "original": "Throws a giant Coinwisp that explodes on hit, dealing AoE damage. The lower the target’s HP, the higher the damage, with bonus damage capped at 100% of Might."
+    },
+    "Gold-Siphon Nali": {
+      "note": "10008867:Gold-Siphon Nali",
+      "sha256": "86da587f54e7ce933bd03486b163ee1cd54cb7f4e71d6c3f832faa6fe27531c5",
+      "original": "Pulls in targets within a frontal fan-shaped area, then deals AoE damage and reduces their Movement Speed by 20% for 8s."
     }
   },
   "10008868": {
@@ -907,6 +1072,21 @@
       "note": "10008868:Lava Breath",
       "sha256": "ec22bcff97fcb575e635d97161e49f7f9974b06c40cc87033dc4aea62438cc6a",
       "original": "Breathes fire forward, attacking targets and applying 8 stacks of [Fire Debuff]."
+    },
+    "Fiery Charge": {
+      "note": "10008868:Fiery Charge",
+      "sha256": "72cefdf8e0444de5a3730c3bdea6f6cf1751553d36c9b435c8833e4001680830",
+      "original": "Charges at the target to deal damage. If used while flying, dives at the target and stops flying. On hit, gains a shield equal to 5% of max HP for 10s."
+    },
+    "Gale Charge": {
+      "note": "10008868:Gale Charge",
+      "sha256": "c620af76a4f65dd23f6eb9ab76b452a9a7768d9ac6b927eb14698ed384a70354",
+      "original": "Rushes toward the target, dealing Damage. If used while in Fly state, dives at the target and ends Fly. During the charge, reflects incoming Projectile attacks."
+    },
+    "Hot Breath": {
+      "note": "10008868:Hot Breath",
+      "sha256": "05ff392b5e4e21b43d32f0725dae2e417fef571c082f269ed79331227e874a5d",
+      "original": "Breathes powerful Lava Breath from the air, dealing damage to all targets within a large area in front and applying 8 stacks of [Fire Debuff]."
     }
   },
   "10008869": {
@@ -1007,6 +1187,16 @@
       "note": "10009030:Mud Ball Drift",
       "sha256": "028e01b3a7d3c51355ee37c212db9bf5d1c78e2cbfb75f449e0029c6f05916a5",
       "original": "Spins around to deal damage to a target in front. Each hit increases damage by 8% for 20s, stacking up to 4 times."
+    },
+    "Overloaded Engine": {
+      "note": "10008879:Overloaded Engine",
+      "sha256": "d58eba005d6f438fe4c6d759c328345e59e75c775e5550b69b3747649eb92033",
+      "original": "Moving and using skills builds [Overload Energy]. When fully charged, the next skill deals 40% extra damage and immediately brings [Sandstorm Spin] to maximum speed."
+    },
+    "Sandstorm Spin": {
+      "note": "10008879:Sandstorm Spin",
+      "sha256": "cf43f03118b4682b7b52c476c96bad862d61c9584714ca55a013a4de98b46754",
+      "original": "Spins around by continuously consuming EP, dealing damage. Deals 20% extra damage to BREAK targets. Spin speed gradually increases, raising damage frequency by up to 100% without increasing EP cost."
     }
   },
   "10008881": {
@@ -1063,6 +1253,26 @@
       "note": "10008883:Healing Dance",
       "sha256": "56aa9c1ee455c19faba5c5fc3bdac00f21746a7f8cf61f7bdf5bc774fbc2e4b2",
       "original": "Creates a warm wind area beneath the caster, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Aniimo within the area also gain 40% BREAK damage reduction."
+    },
+    "Flutter Heal": {
+      "note": "10008883:Flutter Heal",
+      "sha256": "195b91303ec2fd595ed2d89c3c0f0a21e3a497672581762af0c9afb9b4074010",
+      "original": "When entering battle as the active Aniimo, increases healing by 20%. If off field, appears as a phantom. When other Aniimo cast skills or Ultimates, restores HP equal to 0.5% of max HP."
+    },
+    "Phantom Dance": {
+      "note": "10008883:Phantom Dance",
+      "sha256": "c03886d6ba7a86051789c7c74d2c1e84d4415a5d7f7a47e7f23e3a9f2822cb1d",
+      "original": "Removes debuffs from the caster. When off-field, Gracewing automatically appears to remove debuffs from the active teammate."
+    },
+    "Wind of Rejuvenation": {
+      "note": "10008883:Wind of Rejuvenation",
+      "sha256": "a6a70f143cd473592bf4cd8cac597565da5e0948a59da78a9bb6f259bd8a3c1c",
+      "original": "Creates a warm wind area beneath the feet, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Wind-type Aniimo receive an additional 3% healing."
+    },
+    "Wind of Regeneration": {
+      "note": "10008883:Wind of Regeneration",
+      "sha256": "5f836bfd8a18479904ca85724cd3ca0d77b8d463b171f1b1bcdc040c62af083c",
+      "original": "Grants allies within the target area a shield equal to 12% of the caster’s Max HP for 20s."
     }
   },
   "10008886": {
@@ -1141,6 +1351,11 @@
       "note": "10008890:Sonar Attack",
       "sha256": "6ee2af82e09ab358c675bf9a06652be8f7396b96f9ccfebe93547c26605abc24",
       "original": "Fires a Sonar Attack in a cone, dealing damage 10 times to targets within range. The final hit applies Weakness Mark, reducing the Crit Resistance Rate of targets hit by 12% for 5s."
+    },
+    "Judgment Storm": {
+      "note": "10008890:Judgment Storm",
+      "sha256": "d4966726450cf3f882b4eab674ea2144d522e59f593ce0103429dc873ef42d6b",
+      "original": "When applies a debuff to a target, Wind damage for the whole team increases by 16% for 20s."
     }
   },
   "10008891": {
@@ -1158,6 +1373,11 @@
       "note": "10008891:Tail Flick Combo",
       "sha256": "b6fee9e39aa0f395cd7af1a226e4ff3e89aaff8046a6609bd3b72d223e7f3446",
       "original": "Leaps into the air and slams the ground with its spring tail, dealing damage to the target. Can be used 3 times in a row. The third attack can consume [Elastic Burst] to enhance the skill, dealing additional damage equal to 80% Might."
+    },
+    "Spring Thrust": {
+      "note": "10008891:Spring Thrust",
+      "sha256": "39ef38258d7a70e11ccaefd81a7e7c0803a7eb681b85df2bbe0226475104a197",
+      "original": "Blinks near the target and attacks with a rapid series of thrusts. Using this while [Elastic Burst] is active increases the caster's damage by 40% for 20s."
     }
   },
   "10008893": {
@@ -1182,6 +1402,16 @@
       "note": "10008895:Electricity Shock",
       "sha256": "058868d8de8e4fc539eee6ce0403e5474c83b47812ef9ae417545d2fafd35f67",
       "original": "Curls into a ball and dashes at the target, dealing damage and applying 5 stacks of Lightning Debuff. If the target has more than 5 stacks of Lightning Debuff after being hit, applies [Paralysis] for 5s."
+    },
+    "Thunder Sweep": {
+      "note": "10008895:Thunder Sweep",
+      "sha256": "baf4ca0154507cdc4e678618983fcc3359d73d14f3a266d1d90f6c2862de2ad7",
+      "original": "Performs a rapid spinning kick, dealing area damage and pulling in nearby targets in front of the user. Increases the entire team’s CRIT Rate for Lightning damage by 20% for 20s."
+    },
+    "Lightning Storm": {
+      "note": "10008895:Lightning Storm",
+      "sha256": "b675dfc8f725662e49521c9317b33dafed3acd9f0e6998ff6eff6f8edb7df21e",
+      "original": "Spins upside down on its head at high speed, creating a massive lightning storm. During the skill, deals 12 hits of damage to targets in range, and each hit applies 1 stack of [Lightning Debuff]. The user can move while casting."
     }
   },
   "10008896": {
@@ -1204,6 +1434,16 @@
       "note": "10008896:Thunder Imprint",
       "sha256": "001866e6d5357a1d5c250984ffdc0cee3dab672ce6091ddb8c0572f22cb0ab76",
       "original": "Gains [Thunder Imprint]. While active, each hit against a target stores the damage dealt on the target. When the effect ends, all stored damage is dealt at once. Recasting the skill during this period triggers the stored damage early. Lasts 8s. If the target has 10 stacks of [Lightning Debuff], consumes them to deal an additional 100% damage."
+    },
+    "Radiant Dart": {
+      "note": "10008896:Radiant Dart",
+      "sha256": "43e9be7f63e00dd904cb4673f2f079df4c4031fa0fb47ead76021e1fa7b2dbf6",
+      "original": "Launches a Radiant Dart at the target, continuously dealing damage to targets along its path. Each hit applies 1 stack of [Healing Reduction], up to 16 stacks. Each stack reduces healing received by 5% for 20s."
+    },
+    "Thunderfeather Volley": {
+      "note": "10008896:Thunderfeather Volley",
+      "sha256": "c59455da35b13947aedde711363ad800ce72609f852d6a4d8f28bf0f0598eb77",
+      "original": "Transforms the lightning wrapped around both wings into 5 arrows and fires them at the target. If in Thunderwing Stance, fires 5 additional arrows and finally deals explosion damage equal to 20 Might."
     }
   },
   "10008897": {
@@ -1226,6 +1466,11 @@
       "note": "10008939:Aqua Wing Spin",
       "sha256": "681a14fc4392e1b8a5a9a1ab6d28f75aff6243cb6d990855767807487d6136c3",
       "original": "Spins to slash surrounding targets and reduce their Water resistance by 15% for 20s."
+    },
+    "Darkwing Spin": {
+      "note": "10008897:Darkwing Spin",
+      "sha256": "779df313d4d3806cdf4ad0d4f6847bfa4179a0d93aaecb5b3116ccd23635cf36",
+      "original": "Spins to slash nearby targets, reducing the healing they receive by 70% for 15s."
     }
   },
   "10008900": {
@@ -1335,6 +1580,16 @@
       "note": "10008987:Withering Bloom",
       "sha256": "71087f031d54d77c8fb267dcef73582fb56fa6608ff1e9b43086a629dad10f4b",
       "original": "Releases a fragrance, dealing damage to targets within range and restoring HP to all team members equal to 5% of its own max HP. If there is only one target in range, the healing amount is doubled."
+    },
+    "Dangerous Fragrance": {
+      "note": "10008914:Dangerous Fragrance",
+      "sha256": "4497573849d894953412f63271c5636f9810ba1a17ac94a115bfbbc0857391f1",
+      "original": "When deals damage to a target, reduces the target’s Dark Resistance by 12% for 20s."
+    },
+    "Blossoming Moment": {
+      "note": "10008914:Blossoming Moment",
+      "sha256": "d5d64edf951218c7c89ada776c086752ad38a14591534d76c8584962a7d29fc0",
+      "original": "Jumps up to dodge an attack, allowing a scent to encircle itself before dive-pecking the targets to deal damage. A successful dodge will generate a shield equal to 10% of max HP for 20s."
     }
   },
   "10008915": {
@@ -1438,6 +1693,11 @@
       "note": "10008921:Euphoric Sonic Blast",
       "sha256": "e65d5f0387c562906d843e5cd6189d563b0468636d44f43ab89183ee7533d9da",
       "original": "Lets out a special scream, piercing all enemies ahead and restoring 10 Energy."
+    },
+    "Annihilation Bomb": {
+      "note": "10008921:Annihilation Bomb",
+      "sha256": "baee7eda2c0cc0841f33573a69507ea6126350ff36277e46284b36e2e4db38d4",
+      "original": "Gathers annihilation energy in the palm and hurls it toward the target, dealing massive AoE damage."
     }
   },
   "10008922": {
@@ -1460,6 +1720,11 @@
       "note": "10008920:Night Slash",
       "sha256": "b3b90055d0afdbc6add28f19a7e86ee2d2a2f606eef65f670b1bb8dd0b45514d",
       "original": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s."
+    },
+    "Prismana Slash": {
+      "note": "10008922:Prismana Slash",
+      "sha256": "5e465cc02602cf01aeed5fff4c559d6f2ea4f4040f89f4e5fe32bfca929cd27a",
+      "original": "Lunges forward and spins to create a magic field that fires 3 light blades for 3 hits, dealing damage."
     }
   },
   "10008923": {
@@ -1501,6 +1766,31 @@
       "note": "10008928:Full Energy",
       "sha256": "68dfdbac86e576803ca56e09c5b7d5bbd7664b4e54221cca0bf21080da40180e",
       "original": "After using 8 basic attacks in battle, Inferlupa enters Full Energy, enhancing its next skill. Damage dealt by that skill is treated as basic attack damage."
+    },
+    "Blazing Wolf Assault": {
+      "note": "10008928:Blazing Wolf Assault",
+      "sha256": "1e47214b1207d7975bdcd94fb9e05a61dd347ea5f704d9a000ac9789b279791a",
+      "original": "Summons 2 clones to attack the selected location. Summons 1 extra clone that gains [Super Armor] for 10s while in the [Full Energy] state."
+    },
+    "Hunting Pack": {
+      "note": "10008928:Hunting Pack",
+      "sha256": "f43993ade147b1889d8d9d2ecd6fc1cd8b3a55c919435d95afc433a4b855042e",
+      "original": "Summons 2 clones to attack the selected location. Summons 1 extra clone while in the [Full Energy] state."
+    },
+    "Crossfire": {
+      "note": "10008928:Crossfire",
+      "sha256": "476701b2ed3c8699db0e9a0ede8eb7ee88a1178e63d338115dca7ac4209cfcbb",
+      "original": "Fires a flame ray that penetrates targets and deals up to 9 hits of damage. While [Full Energy] is active, Might increases by 45%."
+    },
+    "Unbroken Flameruff Spirit": {
+      "note": "10008928:Unbroken Flameruff Spirit",
+      "sha256": "3a7ac00d8731dee8e181e61f07686892470ff6991c0a334e354fa7afd9ad5888",
+      "original": "Fires a Flameruff Spirit that ricochets between targets, increasing BREAK efficiency against them by 10% per stack, up to 3 stacks, for 20s. Ricochets 5 times by default. While in the [Full Energy] state, ricochets 7 times."
+    },
+    "Wolfpack Onslaught": {
+      "note": "10008928:Wolfpack Onslaught",
+      "sha256": "83b522f14ae7ed0c21992b94edbe5ca65a0885d64e0449045a7dee515cc09248",
+      "original": "Summons a soul clone to perform a forward Tackle. Upon hitting a target, it explodes, dealing damage."
     }
   },
   "10008932": {
@@ -1513,6 +1803,11 @@
       "note": "10008883:Healing Dance",
       "sha256": "56aa9c1ee455c19faba5c5fc3bdac00f21746a7f8cf61f7bdf5bc774fbc2e4b2",
       "original": "Creates a warm wind area beneath the caster, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Aniimo within the area also gain 40% BREAK damage reduction."
+    },
+    "Phantomfly": {
+      "note": "10008932:Phantomfly",
+      "sha256": "cae849364ef72b0c7f133277f3a936a1710090a5f40dbfbe2f9dbcff6632e44d",
+      "original": "Creates a Phantomfly at the location, restoring 20 EP to all teammates that touch it after a 3s delay. There can be up to 2 Phantomflies at the same time."
     }
   },
   "10008933": {
@@ -1569,6 +1864,11 @@
       "note": "10008935:Queen’s Protection",
       "sha256": "b05f5e8049dc87ff14b2c2aa395d5fe0635e9f2546404c237e0b384619f86ad5",
       "original": "Royalby restores 4 EP when casting a skill. When its own skill damages a target, it restores 2 EP."
+    },
+    "Puff Lightshot": {
+      "note": "10008936:Puff Lightshot",
+      "sha256": "f4adf473936c6d04c4e8477eeff0cbf426d32a511185a032bda0d190ff22925d",
+      "original": "Summons a Puffby to move forward. When it reaches the set distance, Puffby drops a Pollen Puff, dealing damage. In addition, within 20s, the target loses 10 Energy upon Aniimo switch. Cast the skill again to drop the Pollen Puff early."
     }
   },
   "10008938": {
@@ -1615,6 +1915,21 @@
       "note": "10008852:Leaf Tornado",
       "sha256": "02d588bc3fdae951938720059d8937680c1c5b159e34344553ce549233ad5976",
       "original": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption."
+    },
+    "Resting Whirlwind": {
+      "note": "10008943:Resting Whirlwind",
+      "sha256": "c5a784834ebc749e1c0ca53f3842b72ca23556738b0e114aba3f3e77ad7b1026",
+      "original": "Flaps its wings to fire 2 arcing whirlwinds, pulling targets along their paths. When the whirlwinds meet, they explode and deal AoE damage."
+    },
+    "Gale Guard": {
+      "note": "10008943:Gale Guard",
+      "sha256": "66ef320ab0f724caf9e09d7c34006e243fd62d4302d6d13c0c684d7bd9e8c87d",
+      "original": "Assumes a defensive stance and gains 20% Damage Reduction. When the defensive stance ends, gains a shield equal to 10% max HP for 20s. press the skill again to end it early. While in the defensive stance, each hit taken increases the shield gained by 10%, up to 100%."
+    },
+    "Truce": {
+      "note": "10008943:Truce",
+      "sha256": "548ece599b75a5adf6e9f0ef290b44c492313c135e9fec9c57f7795c27445022",
+      "original": "Creates a field that continuously grants allies within range 35% damage reduction for 7s."
     }
   },
   "10008944": {
@@ -1720,6 +2035,11 @@
       "note": "10008961:ATK",
       "sha256": "f2e83f290cf9f910afa28ee3b2b333f6afca66f6d8391537d90e432596b63ffb",
       "original": "(BREAK) Wields the power of grass to attack targets at close range."
+    },
+    "Wild Show": {
+      "note": "10008954:Wild Show",
+      "sha256": "0601b052c9b2ceb0b7b484f1b9eeb44bc000ee12bc1381d1a37c507aa3fd13fd",
+      "original": "Hold to charge the microphone, then release to unleash a massive sound wave, damaging targets in front. A well-timed release deals an additional 30% BREAK damage."
     }
   },
   "10008961": {
@@ -1759,6 +2079,21 @@
       "note": "10008962:Sword Dance",
       "sha256": "e37bb9c0974be2b23c73465a81b100f96986ae00e73ebdc78865335a7c32796b",
       "original": "Each skill used grants 1 stack of [Sword Dance], up to 4 stacks, lasting 15s. Each basic attack costs 1 stack of [Sword Dance] to deal 180% extra damage."
+    },
+    "Aqua Defense": {
+      "note": "10008962:Aqua Defense",
+      "sha256": "f7733d1579cb5b6228498c5938cb7c37e9739681d8ffe407551e55854d9a200f",
+      "original": "Enters a defensive stance, reducing damage taken by 20%. If attacked during the stance, counterattacks the target. If attacked at the moment the skill is cast, applies [Lockdown] to the target for 12s."
+    },
+    "Lightning Impact": {
+      "note": "10008962:Lightning Impact",
+      "sha256": "d99f1f14baa79ec9269bf3ba9a42df11d1899878fc01508f299d817ee37d90e9",
+      "original": "Thrusts toward the target. On hit, increases this Aniimo’s Crit Rate by 15% for 15s."
+    },
+    "Thorny Rain": {
+      "note": "10008962:Thorny Rain",
+      "sha256": "d89ab3b8d9683e627d38358444f5ce12a5007ab935b11d70cc343ab531a0d362",
+      "original": "Rapidly attacks the target with its thorn blade. Can be used up to 3 times in a row."
     }
   },
   "10008966": {
@@ -1771,6 +2106,11 @@
       "note": "10008966:Blink Strike",
       "sha256": "3a16f1428c5fd042066a13380cd75db44e53d4ff2a6e67130d8a1626f54ed328",
       "original": "Blinks forward in a dash, dealing damage to targets along the path. When cast in the [Overcharge] state, inflicts [Lockdown] on hit targets for 15s."
+    },
+    "Thunder Rush Call": {
+      "note": "10008966:Thunder Rush Call",
+      "sha256": "08a70c4f275fc40832e81284891b7c3ec117f3643bfc63d0e76da3b7a87c6ad2",
+      "original": "Absorbs thundercloud energy, then slams the ground to send surging lightning outward, gaining 10 stacks of [Thunderstorm]. Also gains the [Super Armor] state for 5s."
     }
   },
   "10008968": {
@@ -1815,6 +2155,16 @@
       "note": "10008961:ATK",
       "sha256": "f2e83f290cf9f910afa28ee3b2b333f6afca66f6d8391537d90e432596b63ffb",
       "original": "(BREAK) Wields the power of grass to attack targets at close range."
+    },
+    "Draw Nourishment": {
+      "note": "10008972:Draw Nourishment",
+      "sha256": "c377fa07f6546fe6b33554f7e727a5a44b6c0686577191aae003e11503e6c727",
+      "original": "Roots itself firmly in the soil, granting self and Hummin 20% BREAK efficiency.Instantly restores 50% HP to all Hummins, and heals self and nearby Hummins for 2% HP every second."
+    },
+    "Noisy Strikes": {
+      "note": "10008972:Noisy Strikes",
+      "sha256": "0aa2849c515a8fd5d9ba86c139ef809c5a55a728266f3fc2e1446830c4726398",
+      "original": "Teleports all Hummin units next to the target to unleash Gravel Tackle, dealing damage."
     }
   },
   "10008973": {
@@ -1844,6 +2194,11 @@
       "note": "10008974:Dark Dash",
       "sha256": "3a5504ea8cea1f7fc9efe173a5b3924193da3d14a316641999dac5a0e98012d1",
       "original": "Tackles the target with the power of shadows, increasing basic attack damage by 40% for 10s after casting."
+    },
+    "Forest Whirl": {
+      "note": "10008974:Forest Whirl",
+      "sha256": "7874cc8ba8c16ae295de5aa45fb6532deab541dcade531280edd83f0b7a0f97c",
+      "original": "Spins to slash, dealing Grass damage 4 times to all nearby targets. Each hit increases own damage by 4%, up to 32%, for 10s."
     }
   },
   "10008976": {
@@ -1871,6 +2226,11 @@
       "note": "10008907:Vortex of Petals",
       "sha256": "ffc558d8c6c07e09c2c26d5841944d8681be515a2426a5dac77ebaa35d895aac",
       "original": "Generates a large vortex of petals at the feet of the target to attack it."
+    },
+    "Focused Beam": {
+      "note": "10008976:Focused Beam",
+      "sha256": "2495c80920fafafdd9a04be58a990779717212cd7195d82d001a8b773e44d1b7",
+      "original": "Fires an energy beam at targets ahead. After gaining 24 points of [Dance Power], the next skill cast has a larger range."
     }
   },
   "10008982": {
@@ -1888,6 +2248,16 @@
       "note": "10008952:Arc Surge",
       "sha256": "cb908824c83cc0cc7eb9d0330248f1d4914a8a7ab9e9bcd794291ebef57cb8b0",
       "original": "Teammates who receive this Aniimo’s skill buff also gain a 12% Lightning boost for 20s."
+    },
+    "Water Rush": {
+      "note": "10008982:Water Rush",
+      "sha256": "eead1dff64be10874ac687e5661972eee8fe608ec3cbdad673a2d6004f64e692",
+      "original": "Fires a water jet. Hold the skill key to continuously cast, dealing damage to enemies in range and stealing up to 2 Energy per second from targets. Also restores 2% HP per second to Water element allies in range."
+    },
+    "Lightning Surge": {
+      "note": "10008982:Lightning Surge",
+      "sha256": "6834429b96f695dc7d47b66bfdc9b0e9352c23d3e92ba8cdc9945dc444c7ee09",
+      "original": "Channels energy to recharge allies. Lightning-type teammates’ basic attack damage increases by 27%, and their BREAK efficiency increases by 16% for 20s."
     }
   },
   "10008983": {
@@ -1895,6 +2265,11 @@
       "note": "10008961:ATK",
       "sha256": "f2e83f290cf9f910afa28ee3b2b333f6afca66f6d8391537d90e432596b63ffb",
       "original": "(BREAK) Wields the power of grass to attack targets at close range."
+    },
+    "Euphoric Sonic Blast": {
+      "note": "10008983:Euphoric Sonic Blast",
+      "sha256": "0e1d997b25c2ec9126f326257017fa30df1feaedeb9891669bd5ee044276f75f",
+      "original": "Lets out a special scream, dealing damage to enemies in a frontal cone and restoring 10 energy."
     }
   },
   "10008984": {
@@ -1919,6 +2294,16 @@
       "note": "10008987:Withering Bloom",
       "sha256": "71087f031d54d77c8fb267dcef73582fb56fa6608ff1e9b43086a629dad10f4b",
       "original": "Releases a fragrance, dealing damage to targets within range and restoring HP to all team members equal to 5% of its own max HP. If there is only one target in range, the healing amount is doubled."
+    },
+    "Secret Fragrance Mark": {
+      "note": "10008987:Secret Fragrance Mark",
+      "sha256": "b5180184bda57ff7b246c4ded82f84d0002909dce1648621c77ffdd8266b41b0",
+      "original": "Deals damage to targets in front and applies Secret Fragrance for 20s. While the marks are active, Dark-type basic attacks deal 50% extra damage to the targets."
+    },
+    "Fragrance Bomb": {
+      "note": "10008987:Fragrance Bomb",
+      "sha256": "a4a08b347e93aabd5c845859777f51eb5f89d5c14ededea1ad3ce5468bf2ee2f",
+      "original": "Flaps its wings to release a fragrance, increasing Dark Elemental Boost for all team members by 20% for 30s. Also [charms] targets within range, leaving them dizzy for a short duration."
     }
   },
   "10008988": {
@@ -1926,6 +2311,11 @@
       "note": "10009010:Guardbreak Slam",
       "sha256": "3f215c2823150e22d452dc53632ed99ae43af64ed989df3521f7a98531384e2f",
       "original": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s."
+    },
+    "Ballistic Guard": {
+      "note": "10008988:Ballistic Guard",
+      "sha256": "3666372692776e1b28584b2008f7a3ffc1414158372b2161d3ada0ad4e87e5ba",
+      "original": "Turns into a ball and jumps high into the air, damaging targets at the landing point. Enters [Ballistic Guard], increasing own damage reduction by 20% and greatly enhancing anti-interruption. When attacked, releases a shockwave around self that deals damage equal to 10 Might. Interval: No less than 0.2s."
     }
   },
   "10008990": {
@@ -2004,6 +2394,11 @@
       "note": "10009007:Verdant Beam",
       "sha256": "0acf7c58b6f997e08770b9d769054606aae7dacd645bd14db415a29ae62c4041",
       "original": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might."
+    },
+    "Charged Blow": {
+      "note": "10008997:Charged Blow",
+      "sha256": "5ec905f4e28e85db6786052985c33a5fd9b1a135e43306e41cab6c5c2acbc295",
+      "original": "Raises its pincers to charge. When fully charged or when the skill is cast again, performs 2 quick swings. Can move while charging."
     }
   },
   "10008999": {
@@ -2038,6 +2433,11 @@
       "note": "10009000:Trick Fire Ring",
       "sha256": "60869a1e4c07d48733955915bb9be5055882bd40f0808ca9e76509ea65db600a",
       "original": "Launches a fire ring that expands then contracts to attack the target. The farther the target is, the more damage it will take, up to 50% increased damage."
+    },
+    "Phantom Flame Cannon": {
+      "note": "10009000:Phantom Flame Cannon",
+      "sha256": "48a746835490f931959c0596d9f7264d44f3d7b9f6c6bc71cbc7b5e6638429ae",
+      "original": "Jumps up and throws a giant fireball at the target. It explodes on landing, dealing wide-area damage and applying 12 stacks of [Fire Debuff]."
     }
   },
   "10009001": {
@@ -2084,6 +2484,16 @@
       "note": "10009004:Ironclad Armament",
       "sha256": "d32e26bf22fd031a868690576606602496b2f5a715f342f62c91d20834e409ba",
       "original": "Lowers the mask and hardens the body, increasing EP recovery rate by 10% and dealing 30% extra damage to BREAK targets for 15s. During this effect, the Ultimate can be used again to unleash Dragon Slayer Strike, dealing heavy damage to targets ahead."
+    },
+    "Hookshot": {
+      "note": "10009004:Hookshot",
+      "sha256": "5d17e16193db0cb443dde9812de47efb78f3f45946b6d1eb902d82ed48f73622",
+      "original": "Stretch your arm toward the center of view. Pull yourself to walls or enemies on hit. Hold skill button to aim."
+    },
+    "Elastic Sword": {
+      "note": "10009004:Elastic Sword",
+      "sha256": "36804a7d80a1b45553bbb4c0364126633d7412d99271a98e92a16a4a64c15ded",
+      "original": "Extends its arm and throws its sword at targets ahead. When the sword returns, it pulls common targets in front of itself."
     }
   },
   "10009007": {
@@ -2101,6 +2511,11 @@
       "note": "10009007:Verdant Beam",
       "sha256": "0acf7c58b6f997e08770b9d769054606aae7dacd645bd14db415a29ae62c4041",
       "original": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might."
+    },
+    "The Luminus Gust": {
+      "note": "10009007:The Luminus Gust",
+      "sha256": "a97bfb283d930a328439edc25cba3507cecdfbdd02117d49f262006f8772d4c0",
+      "original": "Spins Cores around itself, continuously dealing damage and applying [Earth Debuff] for 5.5s."
     }
   },
   "10009008": {
@@ -2113,6 +2528,26 @@
       "note": "10008852:Leaf Tornado",
       "sha256": "02d588bc3fdae951938720059d8937680c1c5b159e34344553ce549233ad5976",
       "original": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption."
+    },
+    "Take Off": {
+      "note": "10009008:Take Off",
+      "sha256": "c501e29c3a8e0a4c5ce15d846ee3243d169ebfcd203aa5140831d727749976ab",
+      "original": "Enters the Flying state to evade attacks from ground enemies. Takes more DMG while airborne."
+    },
+    "Spiral Blade": {
+      "note": "10009008:Spiral Blade",
+      "sha256": "f58b2eb237f9102d46ad8d54fbb148580a6fce2d7a04f0cc53dc6f24b1c0d763",
+      "original": "Fires a Wind Bomb at the target, dealing damage. After 1s, a second explosion erupts around the hit target, dealing additional AoE damage equal to 30% of the original Might. The second explosion reduces the Wind Resistance of hit targets by 3%, up to 5 stacks, for 20s."
+    },
+    "Waltz": {
+      "note": "10009008:Waltz",
+      "sha256": "f368d2efaf7ff139586cc8c3edb4e71ebee04d7008a18013a1c5ec5743557369",
+      "original": "Plays music and gains the movement-series buff: [Waltz], increasing Crit Damage by 27% for 20s. With 3 movement-series buffs active, all effects from those buffs are increased by 30%."
+    },
+    "Zephyr’s Breath": {
+      "note": "10009008:Zephyr’s Breath",
+      "sha256": "b453fa18310d99491c29d8e2b8fe1017ca1e25225ee74c70c81408d808012b25",
+      "original": "Deals Wind damage over a large area and increases all party members’ Wind damage by 25% for 30s."
     }
   },
   "10009010": {
@@ -2123,6 +2558,11 @@
     },
     "Guardbreak Slam": {
       "note": "10009010:Guardbreak Slam",
+      "sha256": "3f215c2823150e22d452dc53632ed99ae43af64ed989df3521f7a98531384e2f",
+      "original": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s."
+    },
+    "Guardbreak Smash": {
+      "note": "10009010:Guardbreak Smash",
       "sha256": "3f215c2823150e22d452dc53632ed99ae43af64ed989df3521f7a98531384e2f",
       "original": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s."
     }
@@ -2137,6 +2577,11 @@
       "note": "10009014:Charged Geyser",
       "sha256": "5da776879e05ffc1ca0f96e2fec273a059a01efb83be29b7e6e5851f8fcc5105",
       "original": "Restores 15 Energy and restores 0.8 Energy per second for 12s."
+    },
+    "Electric Dance Frenzy": {
+      "note": "10009014:Electric Dance Frenzy",
+      "sha256": "e70dd3fe59e339337118c8b55f56bbef6b4bb93613a7bde96f34fff41a71879c",
+      "original": "Creates an independent music space and deals damage to the targets within the space, lowering their Lightning resistance by 24% for 30s."
     }
   },
   "10009015": {
@@ -2149,6 +2594,11 @@
       "note": "10009015:Coral Thicket",
       "sha256": "586a38f1e5b5820f67cbc07a0ae8ad1f03705acb8b9fbcca788e1290a3678eae",
       "original": "Creates a patch of [Coral Thicket] in front that lasts 5s. It deals damage to the targets every second and applies 1 stack of [Earth Debuff]."
+    },
+    "Quicksand Trap": {
+      "note": "10009015:Quicksand Trap",
+      "sha256": "9c96ee70162213ff262470953c4c9b0276ecd6f6afe19259f06e0308c996cc68",
+      "original": "Creates quicksand ahead, dealing damage to targets and applying [Stun] for 3s."
     }
   },
   "10009016": {
@@ -2171,6 +2621,11 @@
       "note": "10009016:Frost Slam",
       "sha256": "83be8d4d9e7b2c7733cbb42093dd8d3980919b20e62873587ad54917c52b2428",
       "original": "Gathers icy vapor in both pincers, then slams them down to deal AoE damage in front and create an ice wall for 5s."
+    },
+    "Icy Gravel Dance": {
+      "note": "10009016:Icy Gravel Dance",
+      "sha256": "065e3241330b7433756652fe451467ce59b1d9f847368be2491694580072ebe8",
+      "original": "Summons an Ice Storm that continuously builds up [Ice Debuff] on targets. The Ice Storm keeps moving forward until it hits a wall or a target."
     }
   },
   "10009017": {
@@ -2202,6 +2657,11 @@
       "note": "10008952:Arc Surge",
       "sha256": "cb908824c83cc0cc7eb9d0330248f1d4914a8a7ab9e9bcd794291ebef57cb8b0",
       "original": "Teammates who receive this Aniimo’s skill buff also gain a 12% Lightning boost for 20s."
+    },
+    "Swift Retreat": {
+      "note": "10009025:Swift Retreat",
+      "sha256": "1975afd091c2ce89433e5559f061e915178726c38b31d0cf37593bcb6709b524",
+      "original": "Quickly retreats, leaving behind a jellyfish clone that releases a Lightning Discharge to attack targets and slow them by 15% for 10s."
     }
   },
   "10009028": {
@@ -2219,6 +2679,11 @@
       "note": "10009028:Ethereal Light Wave",
       "sha256": "3026435d17553cc3a0a667231fbcf34351c3152c7944bb3764f4490d88031d55",
       "original": "Sends a light wave forward, absorbing enemy projectiles and increasing EP recovery rate by 24% for teammates along its path for 20s."
+    },
+    "Energy Orb": {
+      "note": "10009028:Energy Orb",
+      "sha256": "8daa06b56d4901c5f9ae882dce5fa55b4a29baa6780d1ec0b0e9be10bf66725c",
+      "original": "Charges and gathers Energy above the target, then drops it to strike the target. Hold the Skill button to charge. Every 0.6s, consumes 10 Energy to increase the skill damage, up to 4 times. Stages 1 to 5 deal damage equal to 1/2/3/4.5/6x Might, respectively."
     }
   },
   "10009030": {
@@ -2282,6 +2747,11 @@
       "note": "10009038:Rock Empowerment",
       "sha256": "229a6c634ea15badf17af53f8770f19b476c86d4df03b272162d229dc547d3c0",
       "original": "[Rock Piles] created by Bouldus can be destroyed by Waleetle’s [Stone Ball Drift], releasing shock waves and applying [Disintegration] to the target. [Disintegration]: Each stack reduces Earth Resistance by 6% and Movement Speed by 5% for 20s, up to 6 stacks."
+    },
+    "Boulder Blast": {
+      "note": "10009038:Boulder Blast",
+      "sha256": "958a267aeb8c0c39c33f784660dd142a56b1364d1346aabb86578f44ae274fce",
+      "original": "Spins rapidly across the ground, pulling in debris before detonating violently. On explosion, deals AoE damage and generates 6 [Rock Piles] around the Bouldus."
     }
   },
   "10009039": {
@@ -2294,6 +2764,11 @@
       "note": "10009042:Torrent Slam",
       "sha256": "5623fcb9d60d0eada3a3de3cbeebfa5e90062891aed00eac2056857d20c926bc",
       "original": "Throws a shell at the target. If there are nearby puddles, puddles within the hit area deal additional damage equal to 30% of the original Might and increase Damage Amp by 15% for 20s."
+    },
+    "Hydro Roll": {
+      "note": "10009039:Hydro Roll",
+      "sha256": "7bfb701f138f2669bbaeaf79aee2e3d875ceb309c90407abf61be0657c97ba2a",
+      "original": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s."
     }
   },
   "10009042": {
@@ -2318,6 +2793,16 @@
       "note": "10008823:Earthquake",
       "sha256": "6367066d54c0a2e4dd66e463f4f28c34bf1ea3bfb82f90abb791f26a06e15a30",
       "original": "Stomps the ground to shockwave-strike targets in front, dealing damage and clearing all Claw Mark effects on the target. Each stack of Claw Mark deals additional damage equal to 10% Might and inflicts 2s of stun."
+    },
+    "Critical Hit": {
+      "note": "10009045:Critical Hit",
+      "sha256": "5fdce066ef63532a0cc9fe19d78fa10442e879aac7ee02536ad20998f01d1f65",
+      "original": "Strikes hard to deal high damage and remove all [Claw Mark] effects from the target. Each stack of [Claw Mark] deals additional damage equal to 10% of Might."
+    },
+    "Rock Smash": {
+      "note": "10009045:Rock Smash",
+      "sha256": "74a43fad93f3671b0eb10db9dbc5703b295d7784e43bff53c892a766f840838d",
+      "original": "Leaps high, immediately gains 100 [Rage], and becomes [Enraged], then crashes down with thunderous force, dealing delayed burst damage to targets around the impact point."
     }
   },
   "10009049": {
@@ -2335,6 +2820,16 @@
       "note": "10009049:Gleamwing Chase",
       "sha256": "00800e7d11a2a389d120cb5e5e67b9ceaae4391e458f5cd9e5f4c81ad0b40df7",
       "original": "Removes debuffs on the caster, then fires feathers to deal damage and drops [Refracted Feathers] on the left and right sides of the locked-on target. If there is a [Refracted Feather Array] on the field, moves the [Refracted Feather Array] under the target."
+    },
+    "Gale Bind": {
+      "note": "10009049:Gale Bind",
+      "sha256": "9ddc841081495fc64b5ad59a0ef3bba3bf883502379aaf071b441f02c049dcf9",
+      "original": "Fires a Wind Bomb to deal damage to the targets. Hit targets enter [Lockdown] for 12s."
+    },
+    "Bewinged Kaleido-Eye": {
+      "note": "10009049:Bewinged Kaleido-Eye",
+      "sha256": "8176917c389ff9ca3eaab592d03c7b9685da31f92b3a8f025099e8b1e1368344",
+      "original": "Pulls targets in the area toward a point 8 m in front. After 1s, it detonates, dealing damage to targets within range and applying [Confused] for 3s."
     }
   },
   "10009050": {

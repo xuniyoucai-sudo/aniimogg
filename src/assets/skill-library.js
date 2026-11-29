@@ -3,7 +3,7 @@ const find=selector=>library.querySelector(selector);
 const {packedRows,rowFields,strings,formDetails,text}=JSON.parse(find('[data-skill-config]').textContent);
 const rows=packedRows.map(values=>{
   const row=Object.fromEntries(rowFields.map((key,i)=>[key,Array.isArray(values[i])?strings[values[i][0]]:values[i]]));
-  return {...row,...formDetails[row.form]};
+  return {...row,id:row.form+':'+row.slot,...formDetails[row.form]};
 });
 const esc=value=>String(value??text.unknown).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalize=value=>value.normalize('NFKC').toLocaleLowerCase().trim();

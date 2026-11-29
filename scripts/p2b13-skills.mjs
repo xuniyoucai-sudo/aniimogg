@@ -53,7 +53,7 @@ export function p2b13SkillPage(l,forms,profileRoutes,assets,urlPath,e){
       const binding=bindings[form.sourceRecordId]?.[namesEn[i]];
       const review=effects[binding?.note];
       return {
-        id:form.entityId+':'+i, form:form.entityId, name, english:namesEn[i], group:groups[i], groupName:groupsLocal[i], cost,power,
+        slot:i, form:form.entityId, name, english:namesEn[i], group:groups[i], groupName:groupsLocal[i], cost,power,
         ...(review?{effect:review[l.lang][0],trigger:review[l.lang][1],kind:review.group,original:binding.original}:{}),
       };
     });
@@ -63,7 +63,7 @@ export function p2b13SkillPage(l,forms,profileRoutes,assets,urlPath,e){
   const filters=[['form',Array.from(new Map(rows.map(row=>[row.form,formDetails[row.form].formName])))],['element',Object.entries(elements)],['effect',[...Object.entries(kinds),['unknown',text.unknown]]]];
   const metrics=[['zero',zero],['positive',positive],['unknown',text.unknown]];
   filters.push(['costFilter',metrics],['powerFilter',metrics]);
-  const rowFields=['id','form','name','english','group','groupName','cost','power','effect','trigger','kind','original'];
+  const rowFields=['slot','form','name','english','group','groupName','cost','power','effect','trigger','kind','original'];
   const strings=[];
   const uniqueStrings=new Map();
   const pack=value=>{
