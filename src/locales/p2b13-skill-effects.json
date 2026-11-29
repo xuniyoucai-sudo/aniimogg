@@ -5073,5 +5073,100 @@
       "使用者のレベルに応じて大きな追加ブレイクダメージを与えます。",
       "ブレイクを進めたい場面で使います。レベルに応じた計算式は未確認です。"
     ]
+  },
+  "10008921:Luminous Seed": {
+    "group": "mobility",
+    "en": [
+      "The thrown seeds light their landing area.",
+      "Aim at the route you want to inspect. The Wiki gives no lighting radius or duration."
+    ],
+    "zh-CN": [
+      "投出的发光种子落地后会照亮附近。",
+      "把种子投向想观察的路段。照明半径和持续时间待核。"
+    ],
+    "zh-TW": [
+      "拋出的發光種子落地後會照亮附近。",
+      "把種子投向想觀察的路段。照明半徑與持續時間待確認。"
+    ],
+    "ja": [
+      "投げた光る種が着地点の周囲を照らします。",
+      "通り道の先を確認したいときに使います。照明の範囲と持続時間は未確認です。"
+    ]
+  },
+  "10008921:Euphoric Sonic Blast": {
+    "group": "recovery",
+    "en": [
+      "The scream pierces enemies ahead and restores 10 Energy.",
+      "Line up the enemies in front before casting if you want to combine the hit with Energy recovery."
+    ],
+    "zh-CN": [
+      "尖啸贯穿前方敌人并恢复10点能量。",
+      "想兼顾打击和回能时，先让目标位于正前方。"
+    ],
+    "zh-TW": [
+      "尖嘯貫穿前方敵人並恢復10點能量。",
+      "想兼顧打擊和回能時，先讓目標位於正前方。"
+    ],
+    "ja": [
+      "叫び声が前方の敵を貫通し、エナジーを10回復します。",
+      "攻撃も兼ねるなら、前方に敵が並ぶ位置に立ってから使います。"
+    ]
+  },
+  "10008803:Scurry": {
+    "group": "mobility",
+    "en": [
+      "Moves the caster forward a short distance.",
+      "Use it for a small position change. Its official entry gives no invulnerability window."
+    ],
+    "zh-CN": [
+      "向前移动一小段。",
+      "用于小幅调整站位。官方记录未给出无敌时间。"
+    ],
+    "zh-TW": [
+      "向前移動一小段。",
+      "用於小幅調整站位。官方資料未列出無敵時間。"
+    ],
+    "ja": [
+      "短い距離を前進します。",
+      "少し位置をずらしたいときに使えます。無敵時間は未確認です。"
+    ]
+  },
+  "10008887:Hustle": {
+    "group": "mobility",
+    "en": [
+      "Moves at high speed while continuously spending stamina.",
+      "Plan where to stop before a long crossing so you can check stamina at the next obstacle."
+    ],
+    "zh-CN": [
+      "高速移动时持续消耗体力。",
+      "穿越长路段前先选停点，到下一处障碍前检查体力。"
+    ],
+    "zh-TW": [
+      "高速移動會持續消耗體力。",
+      "穿越長路段前先選好停點，到下一處障礙前檢查體力。"
+    ],
+    "ja": [
+      "スタミナを消費し続けながら高速で移動します。",
+      "長い距離を移動する前に、次の障害物の手前で残量を確認できる場所を決めます。"
+    ]
+  },
+  "10008801:Hustle": {
+    "group": "mobility",
+    "en": [
+      "Moves at high speed while continuously spending stamina.",
+      "Use a short burst to close travel distance and check remaining stamina before continuing uphill or over broken terrain."
+    ],
+    "zh-CN": [
+      "高速移动会持续消耗体力。",
+      "用短距离加速缩短赶路时间，继续上坡或穿过崎岖路段前先确认剩余体力。"
+    ],
+    "zh-TW": [
+      "高速移動會持續消耗體力。",
+      "以短距離加速節省趕路時間，繼續上坡或穿越崎嶇地形前先查看剩餘體力。"
+    ],
+    "ja": [
+      "高速で移動する間、スタミナが減り続けます。",
+      "移動を短く区切り、上り坂や足場の悪い区間に入る前に残量を確認します。"
+    ]
   }
 }

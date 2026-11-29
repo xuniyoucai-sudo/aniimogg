@@ -161,6 +161,11 @@
       "note": "10008801:Helios’ Judgment",
       "sha256": "8c1ff34e401583955384709f80f8c56296354bb804a874dd3e964205301a627f",
       "original": "Unleashes Helios’ Judgment on nearby targets, dealing massive damage. Evolves into Soleon, increases its own Damage Amp by 15% until leaving combat, and gains  Ring of the Golden Sun."
+    },
+    "Hustle": {
+      "note": "10008801:Hustle",
+      "sha256": "8313d88cbb99fa06bf67f0b81ee28783b703591f77cfb7951e3c5d5bfff20a8e",
+      "original": "Enters the Hustle state to move at high speed by continuously consuming stamina."
     }
   },
   "10008802": {
@@ -215,6 +220,11 @@
       "note": "10008803:Lightning Dart",
       "sha256": "16b56b2bb133bbb422a5fa6e2d2c8eaae3e8a12194f4d96467daa4418acfcd0a",
       "original": "Launches a lightning dart at the target, dealing damage to all targets along the way while drawing them closer over time."
+    },
+    "Scurry": {
+      "note": "10008803:Scurry",
+      "sha256": "5f79b8c101029211607b68c4d645ead7a12ff432353119efe1ab79d653444b61",
+      "original": "Rushes forward a short distance."
     }
   },
   "10008807": {
@@ -1107,6 +1117,11 @@
       "note": "10008887:Lunar Eclipse",
       "sha256": "d3e2ed31788f3f4a431a5a6bf124d94d324ff7ae6ff2f602de2ccce885a37725",
       "original": "Pours the power of moonlight onto the target, dealing massive additional BREAK damage based on the Aniimo’s level."
+    },
+    "Hustle": {
+      "note": "10008887:Hustle",
+      "sha256": "8313d88cbb99fa06bf67f0b81ee28783b703591f77cfb7951e3c5d5bfff20a8e",
+      "original": "Enters the Hustle state to move at high speed by continuously consuming stamina."
     }
   },
   "10008889": {
@@ -1413,6 +1428,16 @@
       "note": "10008921:Shard Impact",
       "sha256": "bdca87060138d8dfa5b32cfdd3462cb453cc6bec9ff82aadfb7b46c84540f7aa",
       "original": "Quickly steps back while leaving an Earthen sigil beneath the target—shrapnel continuously launches from the sigil to strike and Stun them for 2s."
+    },
+    "Luminous Seed": {
+      "note": "10008921:Luminous Seed",
+      "sha256": "952384e0219da37ccbcb1011caed79f911117d8bf1f0d0212ad0d3da714e1e29",
+      "original": "Throws luminous seeds that light up the surrounding area when they land."
+    },
+    "Euphoric Sonic Blast": {
+      "note": "10008921:Euphoric Sonic Blast",
+      "sha256": "e65d5f0387c562906d843e5cd6189d563b0468636d44f43ab89183ee7533d9da",
+      "original": "Lets out a special scream, piercing all enemies ahead and restoring 10 Energy."
     }
   },
   "10008922": {
