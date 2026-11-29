@@ -4,12 +4,27 @@
       "note": "10008819:Grand Sorcerer",
       "sha256": "ccf496d0f98b13eaabbcca37b30728dd478248315b82a2978af7fea3f713ef28",
       "original": "For 5s after using a skill, basic attack hits deal additional damage equal to 6 Might."
+    },
+    "Star Glide": {
+      "note": "10008267:Star Glide",
+      "sha256": "78a1ea5114d08fc5a820bb0b909dfc0439b5c97da1c43624231a1daf0b29f5ed",
+      "original": "Flies overhead, dropping stars that damage targets. Hitting the same target 3 times increases this Aniimo’s EP recovery rate by 10% for 10s."
     }
   },
   "10008794": {
     "Arc Strike": {
       "note": "10008794",
       "sha256": "23e55f0f9209cc1b049ec4fa45838a4db94656b9f287be9ba7b78249153df5f8"
+    },
+    "Detect Weakness": {
+      "note": "10008794:Detect Weakness",
+      "sha256": "7b875059b6d5186cd404b895f6250e6c6fff9aa2c97c7186a1e8fd1bb2412038",
+      "original": "Uses its tail amplifier to continuously emit sonar, detecting the weak points of targets within range. Keeping the target’s Weakness at the center for 0.8s applies Weakness Mark to it, reducing its CRIT resistance by 12% for 20s."
+    },
+    "Tactical Kick": {
+      "note": "10008794:Tactical Kick",
+      "sha256": "b982501a99c1cdaa17b436204bc13bd7552c5aa993e7bc0af2771d3711a1cede",
+      "original": "Quickly charges toward the target, performs a backflip kick to deal damage, then jumps back to the initial position, reducing the Movement Speed of the target hit by 30% for 10s."
     }
   },
   "10008795": {
@@ -33,6 +48,11 @@
       "note": "10009034:Cloud Orb",
       "sha256": "361e49514f556e82c100c96c9418eccbae36c6375040004bee83dccbf58ffa60",
       "original": "Throws a missile condensed from clouds at the target. If the user is [Shrouded in Mist], the missile creates a larger explosion on hit, dealing damage equal to 180% Might."
+    },
+    "Nebula Burst": {
+      "note": "10008795:Nebula Burst",
+      "sha256": "76267129ec3a73d52aafccd4760eec88d7de4034463d846e30eeeae6c5526964",
+      "original": "Inhales, then slams the ground, triggering an explosion that deals AoE damage in a circular area around itself. Increases party members’ Dark damage by 15% for 20s. If the user is [Shrouded in Mist], the Dark damage boost also applies to all nearby allies, with the boost increased to 30%."
     }
   },
   "10008797": {
@@ -50,6 +70,22 @@
       "note": "10008974:Dark Dash",
       "sha256": "3a5504ea8cea1f7fc9efe173a5b3924193da3d14a316641999dac5a0e98012d1",
       "original": "Tackles the target with the power of shadows, increasing basic attack damage by 40% for 10s after casting."
+    },
+    "Dark Soul": {
+      "note": "10008797:Dark Soul",
+      "sha256": "c1e020b8d7c099d70c3cb341634d8c6186b008ee506e69301093a421c74966a1",
+      "original": "Transports itself to a target and attacks. If the target has less than 50% HP left, for each 1% HP lost, increases the Aniimo’s damage by 1%. Defeating a target with this skill grants a time-limited free recast."
+    }
+  },
+  "10008798": {
+    "Power Sustain": {
+      "note": "10008846",
+      "sha256": "84495f8b2120d62b2458c7b5e28a26f34a9f7107e2a8e34f65ece2490308d7ca"
+    },
+    "Thunder Tail": {
+      "note": "10008798:Thunder Tail",
+      "sha256": "3c04cacdeaf53a872fbd9de1c9318a103beb901c2268b18806381fb1c9a83ebd",
+      "original": "Channels the power of lightning, swinging its tail to attack targets ahead. This skill grants 50% additional Crit Rate."
     }
   },
   "10008801": {
@@ -139,6 +175,16 @@
       "note": "10008813:Rain-Pond Leaf Strike",
       "sha256": "8182c7a118d4fb66873154d6be50b829ec48ffcf6aec0bfaa20ef40c0c240e15",
       "original": "Dashes forward and launches upward, reducing the target’s healing received by 70% for 20s."
+    },
+    "Thoughtful Service": {
+      "note": "10008854:Thoughtful Service",
+      "sha256": "094ea0361855af3a7a188f9050738e5d657552ed117be9e954bb21d7168d22c9",
+      "original": "The final hit of a Basic Attack marks the target on the farther side with [Sludge]. Hitting the marked side with a skill removes it, dealing damage equal to 35 Might, and heals the caster for 3% Max HP."
+    },
+    "Limber-Up Rapid Kicks": {
+      "note": "10008854:Limber-Up Rapid Kicks",
+      "sha256": "d9b3656f954ceb2c775ce25dbfc3390d01d461b9c22d27f9035a3656dd89a4dc",
+      "original": "Unleashes consecutive flying kicks forward, and restores 3% of own max HP."
     }
   },
   "10008815": {
@@ -179,6 +225,23 @@
       "note": "10008819:Grand Sorcerer",
       "sha256": "ccf496d0f98b13eaabbcca37b30728dd478248315b82a2978af7fea3f713ef28",
       "original": "For 5s after using a skill, basic attack hits deal additional damage equal to 6 Might."
+    },
+    "Chill Glide": {
+      "note": "10008819:Chill Glide",
+      "sha256": "cc0b0f0a2e18c261f2499c8f3978e74099f622eb160f70b1b2cd716e5330f833",
+      "original": "Flies while dropping Ice element stars to attack the target for damage. Every 1 hits on a target applies 1 stack of Ice Debuff. After maintaining the skill state for 4s, can attack while moving for 15s."
+    }
+  },
+  "10008821": {
+    "Ice Strikes": {
+      "note": "10008821:Ice Strikes",
+      "sha256": "2f177a51828a3c2ebbebac0493388e693bec8381ea416d6ac0aa9ac225fd937e",
+      "original": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff]."
+    },
+    "Boomerang Blade": {
+      "note": "10008821:Boomerang Blade",
+      "sha256": "329bca9febfdbd072b914bf3bec2b99a2ac14ad681276389bec95ef9e9a06e74",
+      "original": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it."
     }
   },
   "10008824": {
@@ -243,6 +306,23 @@
       "note": "10008840:ATK",
       "sha256": "ef7a52f592b8dc8fe571b66eb048bd8bde9cf3cbdc468f83629cd2a58c0203b3",
       "original": "Wields the power of grass to attack targets from a distance."
+    }
+  },
+  "10008839": {
+    "Counting Sheep": {
+      "note": "10008839:Counting Sheep",
+      "sha256": "762325a198c3a142384d6f015ec50c19117c2e0dfc9213e8694ce3c985a032a5",
+      "original": "Every 10s, the next skill applies 1 stack of [Drowsiness] to the target. At 3 stacks, the target enters [Nightmare] for 20s. Targets in [Nightmare] have their Dark Resistance reduced by 27% and cannot move or cast skills for 3s. Taking damage removes the control effect."
+    },
+    "Nightmare Devourer": {
+      "note": "10008839:Nightmare Devourer",
+      "sha256": "100a43a00ad94198abd05ea08f60fc513bdcb0a246a9163b703f8350e9832894",
+      "original": "Restores 5% HP to this Aniimo and nearby allies, then absorbs [Nightmare] from nearby targets. Each absorbed [Nightmare] status increases healing by 2%, up to 3 stacks."
+    },
+    "Dream Blast": {
+      "note": "10008839:Dream Blast",
+      "sha256": "e31351722076dbe740d21e435e5d08f72695a083c4dc37b64c26f81ba4727877",
+      "original": "Deals damage to targets in range and applies 2 stacks of [Drowsiness]. Increases the whole team’s Dark damage by 20% for 30s."
     }
   },
   "10008840": {
@@ -311,10 +391,27 @@
       "original": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit triggers its trait effect. After charging, the attack range increases and deals additional equal to 80% Might to shields. The first and second charged attacks knock the target back; after the third charged attack hits, dashes forward."
     }
   },
+  "10008845": {
+    "Lightning Splitter": {
+      "note": "10008845:Lightning Splitter",
+      "sha256": "3b8b359cb752219a8958e8bcd655b01c28b02a6a84e2db88c0964cae3927c0aa",
+      "original": "Fires multiple Electric Projectiles at nearby targets. If multiple projectiles hit the same unit, [paralyzes] the target for 5s. Hold the skill button to automatically enter the Fly state after the skill is cast."
+    },
+    "Leaf Tornado": {
+      "note": "10008852:Leaf Tornado",
+      "sha256": "02d588bc3fdae951938720059d8937680c1c5b159e34344553ce549233ad5976",
+      "original": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption."
+    }
+  },
   "10008846": {
     "Power Sustain": {
       "note": "10008846",
       "sha256": "84495f8b2120d62b2458c7b5e28a26f34a9f7107e2a8e34f65ece2490308d7ca"
+    },
+    "Electrified Impact": {
+      "note": "10008846:Electrified Impact",
+      "sha256": "77e2fc1ad1d1f0ddc3dbd3ec1b871f3b4f20d5f61c057299f4bdc1d203840f5b",
+      "original": "Dashes toward the target with electricity and cannot be blocked during the dash. Restores 5 EP when landing a critical hit."
     }
   },
   "10008847": {
@@ -326,6 +423,21 @@
       "note": "10008946:Ice Orb",
       "sha256": "fa4ccf0706ddefeef8e6f571604d043e1a74c9b93f4e9c58ccf1d1944bc0a281",
       "original": "Fires an Ice Orb at the target, putting the target into a [Frozen] state for 2.5s. Hold the skill key to aim."
+    },
+    "Water Spirit": {
+      "note": "10008882:Water Spirit",
+      "sha256": "3019a236f527470ba3f989e1d2b17c90c24ad5c42373d8811fe39819c36b8de4",
+      "original": "While in water terrain, reduces the EP cost of all skills by 16%."
+    },
+    "Water Orb": {
+      "note": "10008882:Water Orb",
+      "sha256": "60532a8f1a59f3007eb8b77320fb71b91cb59164b2fa647276e97aaee0d18a76",
+      "original": "Shoots Water Orbs to attack a target. Press and hold the skill button to aim."
+    },
+    "ATK": {
+      "note": "10008882:ATK",
+      "sha256": "9661107e4f5a01aa00def4d4c2ea5eb09a4dace681d929157aed874cbeb9a0a6",
+      "original": "Wields the power of water to attack targets from a distance."
     }
   },
   "10008850": {
@@ -358,6 +470,40 @@
       "note": "10008850:ATK",
       "sha256": "c4703614bdc5ceef84fbceea6b9fb96c4fbe6d51f3f02ff2f5f876bde5b5df11",
       "original": "Wields the power of grass to attack targets at close range."
+    }
+  },
+  "10008852": {
+    "Band Member": {
+      "note": "10008852:Band Member",
+      "sha256": "171c43df2e7f00a4756bb09326beb67615a91683629f30f52c0cfa96fde77989",
+      "original": "When switching Aniimo in battle, restores 20 EP to the next Chirpi family member switched in. Triggers once every 20s at most."
+    },
+    "Leaf Tornado": {
+      "note": "10008852:Leaf Tornado",
+      "sha256": "02d588bc3fdae951938720059d8937680c1c5b159e34344553ce549233ad5976",
+      "original": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption."
+    }
+  },
+  "10008854": {
+    "Sludge Clearing": {
+      "note": "10008813:Sludge Clearing",
+      "sha256": "31b4af156e2fd61246d08e2051e73e7618c60ec09d3927bea89379970498a191",
+      "original": "The final hit of a basic attack marks the target on the side farther from the caster with [Bruise]. When a skill hits the [Bruise] side, removes [Bruise], deals damage equal to 35 Might, and applies 6 stacks of [Water Debuff]."
+    },
+    "Frogs Love Baths": {
+      "note": "10008813:Frogs Love Baths",
+      "sha256": "7f924e261969bfb26cc6f4934f747607fc81c5186b7d59cf52a7f469d6c92a33",
+      "original": "Swings forward to deal 3 hits of damage. If the target has at least 10 stacks of [Water Debuff], consumes 3 stacks to increase this skill’s Might by 35%."
+    },
+    "Thoughtful Service": {
+      "note": "10008854:Thoughtful Service",
+      "sha256": "094ea0361855af3a7a188f9050738e5d657552ed117be9e954bb21d7168d22c9",
+      "original": "The final hit of a Basic Attack marks the target on the farther side with [Sludge]. Hitting the marked side with a skill removes it, dealing damage equal to 35 Might, and heals the caster for 3% Max HP."
+    },
+    "Limber-Up Rapid Kicks": {
+      "note": "10008854:Limber-Up Rapid Kicks",
+      "sha256": "d9b3656f954ceb2c775ce25dbfc3390d01d461b9c22d27f9035a3656dd89a4dc",
+      "original": "Unleashes consecutive flying kicks forward, and restores 3% of own max HP."
     }
   },
   "10008856": {
@@ -403,6 +549,23 @@
       "note": "10008859:Shadow Bubble",
       "sha256": "140c81e91e71d84e677ab4c048efd6c2bf9806f6c338cad353c978f1aa4ccc63",
       "original": "Spits Dark Element bubbles at the target, dealing damage and inflicting [Silence] for 8s."
+    },
+    "ATK": {
+      "note": "10008882:ATK",
+      "sha256": "9661107e4f5a01aa00def4d4c2ea5eb09a4dace681d929157aed874cbeb9a0a6",
+      "original": "Wields the power of water to attack targets from a distance."
+    }
+  },
+  "10008860": {
+    "Ice Strikes": {
+      "note": "10008821:Ice Strikes",
+      "sha256": "2f177a51828a3c2ebbebac0493388e693bec8381ea416d6ac0aa9ac225fd937e",
+      "original": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff]."
+    },
+    "Boomerang Blade": {
+      "note": "10008821:Boomerang Blade",
+      "sha256": "329bca9febfdbd072b914bf3bec2b99a2ac14ad681276389bec95ef9e9a06e74",
+      "original": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it."
     }
   },
   "10008862": {
@@ -488,18 +651,69 @@
       "note": "10008877:Whirlpool Dewdrop",
       "sha256": "c5ff0d22c81cd5ca76367dba9b6e3aac97b761769ce9a3767bf2dd3dcf3be4d0",
       "original": "Fires a dewdrop that creates a whirlpool field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and applies 1 stack(s) of [Water Debuff], lasting 6s."
+    },
+    "Rapids Dewdrop": {
+      "note": "10008915:Rapids Dewdrop",
+      "sha256": "3e72282ee4746ca3e7ca68dc3c427685cdf2d6e6a60a3c6353667542169de43d",
+      "original": "Fires a dewdrop that creates a rapids field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and drains 10 Energy from them each second, lasting 6s."
+    },
+    "Water Spray": {
+      "note": "10008915:Water Spray",
+      "sha256": "8cdf2a9164bac779d37907184223094330de5988a17bc229b03b0988d0dee15f",
+      "original": "Sprays water continuously."
+    },
+    "ATK": {
+      "note": "10008882:ATK",
+      "sha256": "9661107e4f5a01aa00def4d4c2ea5eb09a4dace681d929157aed874cbeb9a0a6",
+      "original": "Wields the power of water to attack targets from a distance."
     }
   },
   "10008879": {
     "Darkwheel Slash": {
       "note": "10008879",
       "sha256": "5d3a1c8f3d292789d0bccb365c0cc9379865ed31608ce18bdf57162ba733145a"
+    },
+    "Mud Ball Drift": {
+      "note": "10009030:Mud Ball Drift",
+      "sha256": "028e01b3a7d3c51355ee37c212db9bf5d1c78e2cbfb75f449e0029c6f05916a5",
+      "original": "Spins around to deal damage to a target in front. Each hit increases damage by 8% for 20s, stacking up to 4 times."
+    }
+  },
+  "10008882": {
+    "Healing Water": {
+      "note": "10008847",
+      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
+    },
+    "Ice Orb": {
+      "note": "10008946:Ice Orb",
+      "sha256": "fa4ccf0706ddefeef8e6f571604d043e1a74c9b93f4e9c58ccf1d1944bc0a281",
+      "original": "Fires an Ice Orb at the target, putting the target into a [Frozen] state for 2.5s. Hold the skill key to aim."
+    },
+    "Water Spirit": {
+      "note": "10008882:Water Spirit",
+      "sha256": "3019a236f527470ba3f989e1d2b17c90c24ad5c42373d8811fe39819c36b8de4",
+      "original": "While in water terrain, reduces the EP cost of all skills by 16%."
+    },
+    "Water Orb": {
+      "note": "10008882:Water Orb",
+      "sha256": "60532a8f1a59f3007eb8b77320fb71b91cb59164b2fa647276e97aaee0d18a76",
+      "original": "Shoots Water Orbs to attack a target. Press and hold the skill button to aim."
+    },
+    "ATK": {
+      "note": "10008882:ATK",
+      "sha256": "9661107e4f5a01aa00def4d4c2ea5eb09a4dace681d929157aed874cbeb9a0a6",
+      "original": "Wields the power of water to attack targets from a distance."
     }
   },
   "10008883": {
     "Purifying Dance": {
       "note": "10008932",
       "sha256": "093e4c110dc59b942f87c64505025a4805e431f4f7e337474108be4e3a5417aa"
+    },
+    "Healing Dance": {
+      "note": "10008883:Healing Dance",
+      "sha256": "56aa9c1ee455c19faba5c5fc3bdac00f21746a7f8cf61f7bdf5bc774fbc2e4b2",
+      "original": "Creates a warm wind area beneath the caster, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Aniimo within the area also gain 40% BREAK damage reduction."
     }
   },
   "10008887": {
@@ -528,6 +742,23 @@
       "original": "Unleashes Selene’s Judgment on nearby targets, dealing massive damage, evolves into Fennelun, and increases its Damage Amp by 15% until combat ends. Also gains 4 stacks of Silvermoon Mark."
     }
   },
+  "10008891": {
+    "Elastic Potential": {
+      "note": "10008891:Elastic Potential",
+      "sha256": "bc5c476433ee35cde33ffa23785f258411822e44a638f7c07ccb38cffd0e901e",
+      "original": "Upon entering combat, Hoptail gains 1 stack of [Elasticity] each time it lands a tail attack hit or bounces. At 4 stacks of [Elasticity], gains [Elastic Burst], enhancing its skills."
+    },
+    "Hop Dash": {
+      "note": "10008891:Hop Dash",
+      "sha256": "020e75041b4c0257e2dc9dfb8a3fc907fbe720fbda67e8b93d8ae203caa8f307",
+      "original": "Gathers lightning power and dashes toward the target. Hold to charge and release; at full charge, the attack range increases and damage is increased by 50%, and also inflicts [Paralysis] for 6s. In the [Elastic Burst] state, releasing without charging will also inflict [Paralysis]."
+    },
+    "Tail Flick Combo": {
+      "note": "10008891:Tail Flick Combo",
+      "sha256": "b6fee9e39aa0f395cd7af1a226e4ff3e89aaff8046a6609bd3b72d223e7f3446",
+      "original": "Leaps into the air and slams the ground with its spring tail, dealing damage to the target. Can be used 3 times in a row. The third attack can consume [Elastic Burst] to enhance the skill, dealing additional damage equal to 80% Might."
+    }
+  },
   "10008896": {
     "Thunder Field": {
       "note": "10008803",
@@ -541,6 +772,11 @@
       "note": "10008803:Lightning Dart",
       "sha256": "16b56b2bb133bbb422a5fa6e2d2c8eaae3e8a12194f4d96467daa4418acfcd0a",
       "original": "Launches a lightning dart at the target, dealing damage to all targets along the way while drawing them closer over time."
+    },
+    "Thunder Imprint": {
+      "note": "10008896:Thunder Imprint",
+      "sha256": "001866e6d5357a1d5c250984ffdc0cee3dab672ce6091ddb8c0572f22cb0ab76",
+      "original": "Gains [Thunder Imprint]. While active, each hit against a target stores the damage dealt on the target. When the effect ends, all stored damage is dealt at once. Recasting the skill during this period triggers the stored damage early. Lasts 8s. If the target has 10 stacks of [Lightning Debuff], consumes them to deal an additional 100% damage."
     }
   },
   "10008901": {
@@ -558,6 +794,82 @@
       "note": "10008901:Cozite Nest Sentry",
       "sha256": "0d5e88ce04b9e7e168c397a13c7967c3ea630f5d4a31c74c701df993e9ff3703",
       "original": "Launches Cozite to hover around itself. When a party member uses a Skill or Ultimate, Cozite performs a coordinated attack. Lasts 15s."
+    }
+  },
+  "10008907": {
+    "ATK": {
+      "note": "10008840:ATK",
+      "sha256": "ef7a52f592b8dc8fe571b66eb048bd8bde9cf3cbdc468f83629cd2a58c0203b3",
+      "original": "Wields the power of grass to attack targets from a distance."
+    },
+    "Disco Aniimo": {
+      "note": "10008907:Disco Aniimo",
+      "sha256": "bae22e2169f71b92ce9593771428091b3cf36e277d798b04bfc6cc3bf75bf9f3",
+      "original": "While on Turf, Damage Amp increases by 30%. After entering battle, each skill hit grants 1 [Dance Power]. Hitting multiple targets does not grant extra [Dance Power]. At 24, the next skill costs no EP."
+    },
+    "Floral Storm": {
+      "note": "10008907:Floral Storm",
+      "sha256": "661aeaa57fd207e0cdab0c790917f1f8469cabb32d34a2fb27f5036fe4228d12",
+      "original": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting."
+    },
+    "Blooming": {
+      "note": "10008907:Blooming",
+      "sha256": "cab1c04b409559789591d3b7e67fdc066bf653cecef0318d6cb5903fd1701937",
+      "original": "Flowers bloom wherever it dances."
+    },
+    "Vortex of Petals": {
+      "note": "10008907:Vortex of Petals",
+      "sha256": "ffc558d8c6c07e09c2c26d5841944d8681be515a2426a5dac77ebaa35d895aac",
+      "original": "Generates a large vortex of petals at the feet of the target to attack it."
+    }
+  },
+  "10008908": {
+    "Tunnel": {
+      "note": "10009007:Tunnel",
+      "sha256": "7a6626d95cb1d8fcee825c73f2b35833c79c3ec9341ca4bfeec5cad06b3d2a06",
+      "original": "Enters the Tunneling state, becoming immune to ranged attacks while continuously consuming stamina, but can be knocked into the air by pound skills."
+    },
+    "Earth Affinity": {
+      "note": "10008908:Earth Affinity",
+      "sha256": "af896c9d248dac2ececc815b24eabc7d84dd2c3fe732b6de650d54cda5e1f269",
+      "original": "While in [Tunneling] state, can cast skills and deal 20% extra BREAK damage."
+    },
+    "Seismic Wave": {
+      "note": "10008908:Seismic Wave",
+      "sha256": "056c0afb9ffb33328ff3201815f9b03027c1c565b42f1a04ca28590530ede43a",
+      "original": "Continuously releases shock waves, dealing damage every second for 8s."
+    }
+  },
+  "10008915": {
+    "Dewtide Surge": {
+      "note": "10008877:Dewtide Surge",
+      "sha256": "2bf10712605f57ccc7fd3502af80d4a2fc9e9df2ed12291e54002c4dc01e951f",
+      "original": "When a Water-type Aniimo on the team deals damage to a target with at least 10 stacks of Water Debuff, each stack provides 1.2% Water Elemental Boost. Also, the caster permanently gains 20 stacks of [Water Debuff]."
+    },
+    "Current Jet": {
+      "note": "10008877:Current Jet",
+      "sha256": "575f102b648716192074c53467aa56dc0b7721650cba3c9557e35f1b08b8c091",
+      "original": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might."
+    },
+    "Whirlpool Dewdrop": {
+      "note": "10008877:Whirlpool Dewdrop",
+      "sha256": "c5ff0d22c81cd5ca76367dba9b6e3aac97b761769ce9a3767bf2dd3dcf3be4d0",
+      "original": "Fires a dewdrop that creates a whirlpool field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and applies 1 stack(s) of [Water Debuff], lasting 6s."
+    },
+    "Rapids Dewdrop": {
+      "note": "10008915:Rapids Dewdrop",
+      "sha256": "3e72282ee4746ca3e7ca68dc3c427685cdf2d6e6a60a3c6353667542169de43d",
+      "original": "Fires a dewdrop that creates a rapids field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and drains 10 Energy from them each second, lasting 6s."
+    },
+    "Water Spray": {
+      "note": "10008915:Water Spray",
+      "sha256": "8cdf2a9164bac779d37907184223094330de5988a17bc229b03b0988d0dee15f",
+      "original": "Sprays water continuously."
+    },
+    "ATK": {
+      "note": "10008882:ATK",
+      "sha256": "9661107e4f5a01aa00def4d4c2ea5eb09a4dace681d929157aed874cbeb9a0a6",
+      "original": "Wields the power of water to attack targets from a distance."
     }
   },
   "10008921": {
@@ -590,6 +902,16 @@
     "Frost Tail Strike": {
       "note": "10008922",
       "sha256": "dd1f4726e16a1f16ec5fe9f29008ec732db11d73fdfa7a01f7a36ad8c96ef28d"
+    },
+    "Ice Strikes": {
+      "note": "10008821:Ice Strikes",
+      "sha256": "2f177a51828a3c2ebbebac0493388e693bec8381ea416d6ac0aa9ac225fd937e",
+      "original": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff]."
+    },
+    "Boomerang Blade": {
+      "note": "10008821:Boomerang Blade",
+      "sha256": "329bca9febfdbd072b914bf3bec2b99a2ac14ad681276389bec95ef9e9a06e74",
+      "original": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it."
     }
   },
   "10008923": {
@@ -609,10 +931,39 @@
       "original": "Tosses a pudding to a designated location. It explodes on landing to deal AoE damage. The target at the center of the blast radius deals 50% less Physical Damage for 8s."
     }
   },
+  "10008927": {
+    "Reliable Fire Companion": {
+      "note": "10008927:Reliable Fire Companion",
+      "sha256": "d40780d1714af0bc2c30ab1acd3a2d8d2683ad33687e57812e948e48261c474d",
+      "original": "When in a party, increases party 15% Fire Elemental Boost. When Energy is above 40, the effect increases to 20%."
+    },
+    "Treat Feed": {
+      "note": "10008927:Treat Feed",
+      "sha256": "8cfb59ff6cdc8f13ba9fda88b7cedd8affcc87537abba51a101dcba3f05da1a1",
+      "original": "Pulls out food to heal the team for 8% of the Sparkelf’s HP. If the unit’s HP is below 50%/25%, instead heals them for 12%/16% of the Sparkelf’s HP."
+    },
+    "Leaping Sparks": {
+      "note": "10008927:Leaping Sparks",
+      "sha256": "fd2d6ad28df2e4d10ab38374495d60165aab8fdd9699ae18d62a6abc90360ceb",
+      "original": "Hurls an empowered fireball that explodes on impact, dealing area damage and causing affected targets to take 100% increased damage while shielded for 20s."
+    }
+  },
+  "10008928": {
+    "Full Energy": {
+      "note": "10008928:Full Energy",
+      "sha256": "68dfdbac86e576803ca56e09c5b7d5bbd7664b4e54221cca0bf21080da40180e",
+      "original": "After using 8 basic attacks in battle, Inferlupa enters Full Energy, enhancing its next skill. Damage dealt by that skill is treated as basic attack damage."
+    }
+  },
   "10008932": {
     "Purifying Dance": {
       "note": "10008932",
       "sha256": "093e4c110dc59b942f87c64505025a4805e431f4f7e337474108be4e3a5417aa"
+    },
+    "Healing Dance": {
+      "note": "10008883:Healing Dance",
+      "sha256": "56aa9c1ee455c19faba5c5fc3bdac00f21746a7f8cf61f7bdf5bc774fbc2e4b2",
+      "original": "Creates a warm wind area beneath the caster, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Aniimo within the area also gain 40% BREAK damage reduction."
     }
   },
   "10008933": {
@@ -658,12 +1009,39 @@
       "note": "10008938:Crazy Bubbles",
       "sha256": "9f07332487c4931ad14fcb0ec6b45f025b7c2df6a8fe7fe8ddeae173907c870b",
       "original": "Quickly creates 6 bubbles and increases party members’ Water damage by 16% for 30s."
+    },
+    "ATK": {
+      "note": "10008882:ATK",
+      "sha256": "9661107e4f5a01aa00def4d4c2ea5eb09a4dace681d929157aed874cbeb9a0a6",
+      "original": "Wields the power of water to attack targets from a distance."
+    }
+  },
+  "10008939": {
+    "Turbo Boost": {
+      "note": "10008968:Turbo Boost",
+      "sha256": "1cfab5951d901835fe75efec5caf095b8f9bf98cba092c64bf4bc37199406698",
+      "original": "Using a skill or Ultimate grants the caster 1 stack of [Turbo Boost], causing the next Basic Attack to deal an additional 65% damage and BREAK. Up to 2 stacks can exist at a time. Upon entering combat, Jeburst gains one Ultimate that costs no resources. This refreshes every 120s."
+    },
+    "Waterfall Pool": {
+      "note": "10008939:Waterfall Pool",
+      "sha256": "07d4a1b1876a4b0e1c1af54a1d00869062052c071aabb1966b7e1fc5ffa59909",
+      "original": "Channels water element and slams it into the ground, boosting BREAK Efficiency by 25% for20s."
+    },
+    "Aqua Wing Spin": {
+      "note": "10008939:Aqua Wing Spin",
+      "sha256": "681a14fc4392e1b8a5a9a1ab6d28f75aff6243cb6d990855767807487d6136c3",
+      "original": "Spins to slash surrounding targets and reduce their Water resistance by 15% for 20s."
     }
   },
   "10008943": {
     "Victory Concerto": {
       "note": "10008943",
       "sha256": "f4ba99ae9b86918d2ba117018be7e39b566f00ca6ce954241a84f733ebbef1cb"
+    },
+    "Leaf Tornado": {
+      "note": "10008852:Leaf Tornado",
+      "sha256": "02d588bc3fdae951938720059d8937680c1c5b159e34344553ce549233ad5976",
+      "original": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption."
     }
   },
   "10008946": {
@@ -690,6 +1068,75 @@
       "note": "10008946:Bubble Rush",
       "sha256": "d79ed656d472f0837704776a0a76c73c68d1f987d533068c78d520ce34d44df0",
       "original": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit."
+    },
+    "Water Spirit": {
+      "note": "10008882:Water Spirit",
+      "sha256": "3019a236f527470ba3f989e1d2b17c90c24ad5c42373d8811fe39819c36b8de4",
+      "original": "While in water terrain, reduces the EP cost of all skills by 16%."
+    },
+    "Water Orb": {
+      "note": "10008882:Water Orb",
+      "sha256": "60532a8f1a59f3007eb8b77320fb71b91cb59164b2fa647276e97aaee0d18a76",
+      "original": "Shoots Water Orbs to attack a target. Press and hold the skill button to aim."
+    },
+    "ATK": {
+      "note": "10008882:ATK",
+      "sha256": "9661107e4f5a01aa00def4d4c2ea5eb09a4dace681d929157aed874cbeb9a0a6",
+      "original": "Wields the power of water to attack targets from a distance."
+    }
+  },
+  "10008954": {
+    "Tuning": {
+      "note": "10008961:Tuning",
+      "sha256": "75cdc465af2554788cadfcf5032e10988bceb248127de2ffc764b855112fc0a9",
+      "original": "Each skill cast grants 1 stack of [Volume], up to 6 stacks. At 6 stacks of [Volume], increases Crit Rate by 20% for 15s."
+    },
+    "Rhythm Combo": {
+      "note": "10008961:Rhythm Combo",
+      "sha256": "a2f0c8e50caf10432423ed9f56aed68d128443b5fbbb20526d6600e50f4c8b1e",
+      "original": "Performs a rhythmic combo on the target. Can be used up to 3 times in a row.Casting with the right timing adds 1 extra stack of [Volume]."
+    },
+    "Jittering Beats": {
+      "note": "10008961:Jittering Beats",
+      "sha256": "dceaef8c4fdbc1c7774f5738c971f340b03b1dde1bdf8ea58a9830975744efe8",
+      "original": "Strikes targets around itself. Targets hit enter a [Silence] state for 4s."
+    },
+    "Frost Strike": {
+      "note": "10008961:Frost Strike",
+      "sha256": "5a061804c8420ebbee5bb1d51b10cb8c067d2d62eb69345886fc534ef471b1f7",
+      "original": "Strikes targets around itself. Targets hit enter a Frozen state for 2.5s."
+    },
+    "ATK": {
+      "note": "10008961:ATK",
+      "sha256": "f2e83f290cf9f910afa28ee3b2b333f6afca66f6d8391537d90e432596b63ffb",
+      "original": "(BREAK) Wields the power of grass to attack targets at close range."
+    }
+  },
+  "10008961": {
+    "Tuning": {
+      "note": "10008961:Tuning",
+      "sha256": "75cdc465af2554788cadfcf5032e10988bceb248127de2ffc764b855112fc0a9",
+      "original": "Each skill cast grants 1 stack of [Volume], up to 6 stacks. At 6 stacks of [Volume], increases Crit Rate by 20% for 15s."
+    },
+    "Rhythm Combo": {
+      "note": "10008961:Rhythm Combo",
+      "sha256": "a2f0c8e50caf10432423ed9f56aed68d128443b5fbbb20526d6600e50f4c8b1e",
+      "original": "Performs a rhythmic combo on the target. Can be used up to 3 times in a row.Casting with the right timing adds 1 extra stack of [Volume]."
+    },
+    "Jittering Beats": {
+      "note": "10008961:Jittering Beats",
+      "sha256": "dceaef8c4fdbc1c7774f5738c971f340b03b1dde1bdf8ea58a9830975744efe8",
+      "original": "Strikes targets around itself. Targets hit enter a [Silence] state for 4s."
+    },
+    "Frost Strike": {
+      "note": "10008961:Frost Strike",
+      "sha256": "5a061804c8420ebbee5bb1d51b10cb8c067d2d62eb69345886fc534ef471b1f7",
+      "original": "Strikes targets around itself. Targets hit enter a Frozen state for 2.5s."
+    },
+    "ATK": {
+      "note": "10008961:ATK",
+      "sha256": "f2e83f290cf9f910afa28ee3b2b333f6afca66f6d8391537d90e432596b63ffb",
+      "original": "(BREAK) Wields the power of grass to attack targets at close range."
     }
   },
   "10008962": {
@@ -697,6 +1144,11 @@
       "note": "10008850:ATK",
       "sha256": "c4703614bdc5ceef84fbceea6b9fb96c4fbe6d51f3f02ff2f5f876bde5b5df11",
       "original": "Wields the power of grass to attack targets at close range."
+    },
+    "Sword Dance": {
+      "note": "10008962:Sword Dance",
+      "sha256": "e37bb9c0974be2b23c73465a81b100f96986ae00e73ebdc78865335a7c32796b",
+      "original": "Each skill used grants 1 stack of [Sword Dance], up to 4 stacks, lasting 15s. Each basic attack costs 1 stack of [Sword Dance] to deal 180% extra damage."
     }
   },
   "10008968": {
@@ -709,6 +1161,16 @@
       "note": "10008968:Skyward Torrent",
       "sha256": "c5c4d5d1392082721447fe1438c6243a216d0bc077960ec17cc217871b147203",
       "original": "Enters the [Jet Flight] state for 10s. During this time, basic attacks are enhanced, each dealing damage equal to 30 Might. Exits [Jet Flight] when time runs out or after being hit 15 times."
+    },
+    "Waterfall Pool": {
+      "note": "10008939:Waterfall Pool",
+      "sha256": "07d4a1b1876a4b0e1c1af54a1d00869062052c071aabb1966b7e1fc5ffa59909",
+      "original": "Channels water element and slams it into the ground, boosting BREAK Efficiency by 25% for20s."
+    },
+    "Aqua Wing Spin": {
+      "note": "10008939:Aqua Wing Spin",
+      "sha256": "681a14fc4392e1b8a5a9a1ab6d28f75aff6243cb6d990855767807487d6136c3",
+      "original": "Spins to slash surrounding targets and reduce their Water resistance by 15% for 20s."
     }
   },
   "10008972": {
@@ -726,6 +1188,11 @@
       "note": "10008972:Breaking Roar",
       "sha256": "6ee8a98a334678a6b7e2f196a5875674e4b221a4eb42631530091b4b1fba76c5",
       "original": "Restores Hummin units to their maximum number, then roars with them to release a massive shockwave at the target."
+    },
+    "ATK": {
+      "note": "10008961:ATK",
+      "sha256": "f2e83f290cf9f910afa28ee3b2b333f6afca66f6d8391537d90e432596b63ffb",
+      "original": "(BREAK) Wields the power of grass to attack targets at close range."
     }
   },
   "10008973": {
@@ -762,6 +1229,40 @@
       "note": "10008840:ATK",
       "sha256": "ef7a52f592b8dc8fe571b66eb048bd8bde9cf3cbdc468f83629cd2a58c0203b3",
       "original": "Wields the power of grass to attack targets from a distance."
+    },
+    "Disco Aniimo": {
+      "note": "10008907:Disco Aniimo",
+      "sha256": "bae22e2169f71b92ce9593771428091b3cf36e277d798b04bfc6cc3bf75bf9f3",
+      "original": "While on Turf, Damage Amp increases by 30%. After entering battle, each skill hit grants 1 [Dance Power]. Hitting multiple targets does not grant extra [Dance Power]. At 24, the next skill costs no EP."
+    },
+    "Floral Storm": {
+      "note": "10008907:Floral Storm",
+      "sha256": "661aeaa57fd207e0cdab0c790917f1f8469cabb32d34a2fb27f5036fe4228d12",
+      "original": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting."
+    },
+    "Blooming": {
+      "note": "10008907:Blooming",
+      "sha256": "cab1c04b409559789591d3b7e67fdc066bf653cecef0318d6cb5903fd1701937",
+      "original": "Flowers bloom wherever it dances."
+    },
+    "Vortex of Petals": {
+      "note": "10008907:Vortex of Petals",
+      "sha256": "ffc558d8c6c07e09c2c26d5841944d8681be515a2426a5dac77ebaa35d895aac",
+      "original": "Generates a large vortex of petals at the feet of the target to attack it."
+    }
+  },
+  "10008982": {
+    "Healing Impact": {
+      "note": "10008982:Healing Impact",
+      "sha256": "facd4269ad3eb55eba257bb5fd87973442b76e78325fec68da85999f3c6e72fc",
+      "original": "Fires an energy beam. Hold the skill key to keep firing, dealing damage to enemies in range and restoring 2% HP per second to allies in range. After 3s of continuous casting, removes negative status effects on self."
+    }
+  },
+  "10008983": {
+    "ATK": {
+      "note": "10008961:ATK",
+      "sha256": "f2e83f290cf9f910afa28ee3b2b333f6afca66f6d8391537d90e432596b63ffb",
+      "original": "(BREAK) Wields the power of grass to attack targets at close range."
     }
   },
   "10008984": {
@@ -774,6 +1275,20 @@
       "note": "10008984:Shadow Avatar",
       "sha256": "c512becd6dd796aed3fcbd01cd3573cc545298784505d3506a783b63da04fbc2",
       "original": "Blinks to the target and deals damage once. Cast the second stage to slam the ground. If the second-stage damage lands a Crit, immediately gains max stacks of [Shadow] (8 stacks). The second-stage skill grants additional Crit Rate ranging from 0% to 30%; the farther the target, the higher the bonus."
+    }
+  },
+  "10008987": {
+    "Withering Bloom": {
+      "note": "10008987:Withering Bloom",
+      "sha256": "71087f031d54d77c8fb267dcef73582fb56fa6608ff1e9b43086a629dad10f4b",
+      "original": "Releases a fragrance, dealing damage to targets within range and restoring HP to all team members equal to 5% of its own max HP. If there is only one target in range, the healing amount is doubled."
+    }
+  },
+  "10008988": {
+    "Guardbreak Slam": {
+      "note": "10009010:Guardbreak Slam",
+      "sha256": "3f215c2823150e22d452dc53632ed99ae43af64ed989df3521f7a98531384e2f",
+      "original": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s."
     }
   },
   "10008995": {
@@ -869,6 +1384,11 @@
       "note": "10009001:Counter Strike",
       "sha256": "445607c1a9ab3d3a4f96f3de14973bc05d848a68f6e8f17484a5d188233153de",
       "original": "After being attacked, increases BREAK efficiency by 25% for 10s."
+    },
+    "Wind Tackle": {
+      "note": "10009017:Wind Tackle",
+      "sha256": "e2eab668059120143d620c7c5f841b9794cb18d701cb8c4fbb7850ae9780005c",
+      "original": "Tackles and pushes small-sized targets. Increases own damage reduction by 15% for 10s."
     }
   },
   "10009004": {
@@ -905,6 +1425,76 @@
       "original": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might."
     }
   },
+  "10009008": {
+    "Band Member": {
+      "note": "10008852:Band Member",
+      "sha256": "171c43df2e7f00a4756bb09326beb67615a91683629f30f52c0cfa96fde77989",
+      "original": "When switching Aniimo in battle, restores 20 EP to the next Chirpi family member switched in. Triggers once every 20s at most."
+    },
+    "Leaf Tornado": {
+      "note": "10008852:Leaf Tornado",
+      "sha256": "02d588bc3fdae951938720059d8937680c1c5b159e34344553ce549233ad5976",
+      "original": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption."
+    }
+  },
+  "10009010": {
+    "Ballistic Guard": {
+      "note": "10009010:Ballistic Guard",
+      "sha256": "6fc875a951d12516a8b8f080385d5fc3964607c6ba03eb8784d47a425d516f10",
+      "original": "Enters the [Ballistic Guard] state, increasing the user’s damage reduction by 20% and greatly boosting interruption resistance. When attacked, releases a shock wave around the user that deals damage equal to 10 Might. This can trigger no more than once every 0.2s."
+    },
+    "Guardbreak Slam": {
+      "note": "10009010:Guardbreak Slam",
+      "sha256": "3f215c2823150e22d452dc53632ed99ae43af64ed989df3521f7a98531384e2f",
+      "original": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s."
+    }
+  },
+  "10009016": {
+    "Tunnel": {
+      "note": "10009007:Tunnel",
+      "sha256": "7a6626d95cb1d8fcee825c73f2b35833c79c3ec9341ca4bfeec5cad06b3d2a06",
+      "original": "Enters the Tunneling state, becoming immune to ranged attacks while continuously consuming stamina, but can be knocked into the air by pound skills."
+    },
+    "Frostbite Sunder": {
+      "note": "10009016:Frostbite Sunder",
+      "sha256": "5f0e73b9fa1a0bad8ec95629457c17f2565b64f9321154f275f82d7c80634f08",
+      "original": "Basic attacks apply [Ice Debuff]. Deals 35% extra BREAK to targets with more than 5 stacks of [Ice Debuff]."
+    },
+    "Ice Spikes": {
+      "note": "10009016:Ice Spikes",
+      "sha256": "40eb8b75664ef68f51eeb0aa5e6d48cf8f8d6c0f26140a884f214b493420cfe9",
+      "original": "Creates an ice spike ahead, attacking and [freezing] the target for 2.5s. Can be used during tunneling. Afterward, dashes forward and emerges from underground."
+    },
+    "Frost Slam": {
+      "note": "10009016:Frost Slam",
+      "sha256": "83be8d4d9e7b2c7733cbb42093dd8d3980919b20e62873587ad54917c52b2428",
+      "original": "Gathers icy vapor in both pincers, then slams them down to deal AoE damage in front and create an ice wall for 5s."
+    }
+  },
+  "10009017": {
+    "Counter Strike": {
+      "note": "10009001:Counter Strike",
+      "sha256": "445607c1a9ab3d3a4f96f3de14973bc05d848a68f6e8f17484a5d188233153de",
+      "original": "After being attacked, increases BREAK efficiency by 25% for 10s."
+    },
+    "Wind Tackle": {
+      "note": "10009017:Wind Tackle",
+      "sha256": "e2eab668059120143d620c7c5f841b9794cb18d701cb8c4fbb7850ae9780005c",
+      "original": "Tackles and pushes small-sized targets. Increases own damage reduction by 15% for 10s."
+    }
+  },
+  "10009030": {
+    "Overloaded Engine": {
+      "note": "10009030:Overloaded Engine",
+      "sha256": "6df33de1f6229b9914b4d9d6c7c9b334698db98152fe3b3f330669b916771003",
+      "original": "Moving and using skills builds [Overload Energy]. When [Overload Energy] is full, the next skill gains 40% bonus damage."
+    },
+    "Mud Ball Drift": {
+      "note": "10009030:Mud Ball Drift",
+      "sha256": "028e01b3a7d3c51355ee37c212db9bf5d1c78e2cbfb75f449e0029c6f05916a5",
+      "original": "Spins around to deal damage to a target in front. Each hit increases damage by 8% for 20s, stacking up to 4 times."
+    }
+  },
   "10009034": {
     "Cloud Shield": {
       "note": "10009034",
@@ -928,6 +1518,18 @@
     "Rock Tackle": {
       "note": "10009038",
       "sha256": "5e3fc1e91e42a493a7e274aaf6f65fa2c2c033c4708fb497d5774d06ef533846"
+    },
+    "Rock Empowerment": {
+      "note": "10009038:Rock Empowerment",
+      "sha256": "229a6c634ea15badf17af53f8770f19b476c86d4df03b272162d229dc547d3c0",
+      "original": "[Rock Piles] created by Bouldus can be destroyed by Waleetle’s [Stone Ball Drift], releasing shock waves and applying [Disintegration] to the target. [Disintegration]: Each stack reduces Earth Resistance by 6% and Movement Speed by 5% for 20s, up to 6 stacks."
+    }
+  },
+  "10009045": {
+    "Raging Rampage": {
+      "note": "10009045:Raging Rampage",
+      "sha256": "3bc65f1f0024b1c80917815374ce2f706749cc66999d6d5d2f5063f831fae0f6",
+      "original": "Builds [Rage] during battle. Basic attacks grant 2 points, every 10 EP spent on skills grants 10, and taking damage grants 2. At 100 points, enters the [Enraged] state.[Enraged] increases own skill damage by 30%, increases the REGEN rate by 25%, and prevents [Rage] gain. Lasts 20s."
     }
   },
   "10009049": {

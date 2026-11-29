@@ -6,6 +6,8 @@ const pages=['','zh-cn/','zh-tw/','ja/'].map(prefix=>[prefix,fs.readFileSync(pre
 const cases=JSON.parse(fs.readFileSync('src/locales/p2b13-guide-cases.json'));
 const batch4=JSON.parse(fs.readFileSync('src/data/aniimo-batch4-evidence.json')).profiles;
 const batch5=JSON.parse(fs.readFileSync('src/data/aniimo-batch5-evidence.json')).profiles;
+const batch6=JSON.parse(fs.readFileSync('src/data/aniimo-batch6-evidence.json')).profiles;
+const b17Workflows=JSON.parse(fs.readFileSync('src/locales/p2b17-guide-workflows.json'));
 const furtherWorkflows=JSON.parse(fs.readFileSync('src/locales/p2b16-guide-workflows.json'));
 const workflows=JSON.parse(fs.readFileSync('src/locales/p2b15-guide-workflows.json'));
 const bindings=JSON.parse(fs.readFileSync('src/data/p2b13-effect-bindings.json'));
@@ -19,10 +21,10 @@ for(const [prefix,html]of pages){
   const rows=entries.map(row=>({...row,...formDetails[row.form]}));
   baseline??=comparable(rows);
   assert.deepEqual(comparable(rows),baseline,prefix+' skill identities and metrics');
-  assert.ok(rows.length>=530);
-  assert.ok(rows.filter(row=>row.effect&&row.trigger).length>=167);
-  assert.ok(rows.filter(row=>row.original).length>=127);
-  for(const profile of Object.values({...batch4,...batch5})){
+  assert.ok(rows.length>=618);
+  assert.ok(rows.filter(row=>row.effect&&row.trigger).length>=267);
+  assert.ok(rows.filter(row=>row.original).length>=225);
+  for(const profile of Object.values({...batch4,...batch5,...batch6})){
     const selected=rows.filter(row=>row.source===profile[prefix==='zh-cn/'?'zh-CN':prefix==='zh-tw/'?'zh-TW':prefix==='ja/'?'ja':'en'].source);
     assert.equal(selected.length,profile.en.skills.length,profile.en.name+' exact form skills');
     assert.equal(new Set(selected.map(row=>row.form)).size,1);
@@ -33,7 +35,7 @@ for(const [prefix,html]of pages){
     for(const row of selected.filter(row=>row.effect)){
       assert.ok(profileHtml.includes('skills/?skill='+encodeURIComponent(row.id)),row.id+' exact skill link');
     }
-    if(Object.hasOwn(batch5,profile.en.sourceRecordId)){
+    if(Object.hasOwn(batch5,profile.en.sourceRecordId)||Object.hasOwn(batch6,profile.en.sourceRecordId)){
       const [path]=selected[0].guide;
       assert.ok(fs.existsSync('.'+path+'index.html'),path);
       assert.ok(profileHtml.includes('href="'+path+'"'),path);
@@ -60,6 +62,16 @@ for(const [prefix,html]of pages){
       assert.ok(additions.includes('href="/'+prefix+route+'/'),slug+' link to '+route);
       assert.ok(fs.existsSync(prefix+route+'/index.html'),route);
     }
+  }
+  for(const [slug,data]of Object.entries(b17Workflows)){
+    const article=fs.readFileSync(prefix+'guides/'+slug+'/index.html','utf8');
+    const workflow=article.match(/<section[^>]*id="p2b17-workflow".*?<\/section>/s)?.[0];
+    assert.ok(workflow?.includes(data.source),slug+' source');
+    assert.match(workflow,/<details><summary>/,slug+' FAQ');
+    const row=rows.find(row=>row.english===data.skill&&row.profile==='/'+prefix+'aniimo/'+data.role+'/');
+    assert.ok(row,slug+' exact form and skill');
+    assert.ok(workflow.includes('/'+prefix+'skills/?skill='+encodeURIComponent(row.id)),slug+' exact skill URL');
+    assert.ok(fs.existsSync(prefix+data.tool+'/index.html'),slug+' tool');
   }
   for(const [slug,data]of Object.entries(cases)){
     const article=fs.readFileSync(prefix+'guides/'+slug+'/index.html','utf8');

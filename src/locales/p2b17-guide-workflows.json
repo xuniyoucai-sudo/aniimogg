@@ -1,0 +1,342 @@
+{
+  "controls-keyboard-controller-mobile": {
+    "source": "https://wiki.aniimo.com/item/10004/basic-form/1000",
+    "role": "hoptail",
+    "skill": "Hop Dash",
+    "tool": "team-builder",
+    "en": [
+      "Check whether a skill needs a hold or a second press",
+      "Open Hoptail’s Hop Dash before trying the controls. Hold then release for its full-charge version. If you have Elastic Burst, the quick release can still paralyze, but check the target rather than assuming immunity rules.",
+      "Test one input at a time in a safe encounter. For Tail Flick Combo, count the three casts separately. If the input is unclear, read the equipped skill and on-screen prompt before copying a PC shortcut to controller or mobile.",
+      "Why did a quick press work once?",
+      "The skill’s enhanced state changes its behavior. Compare with and without the state before editing a binding."
+    ],
+    "zh-CN": [
+      "判断是要长按，还是要再次按键",
+      "练习前先打开 Hoptail 的 Hop Dash。按住再松开可蓄力；有强化时快放也可麻痹，但能否控制还要看目标。",
+      "在安全遭遇里一次只试一种动作。练 Tail Flick Combo 时分开数三次施放。按键不明就先看装备技能和屏幕提示，别把 PC 键位直接套到手柄或手机。",
+      "为什么点按有时也有效？",
+      "强化状态会改变技能行为，改键前先对照有无强化。"
+    ],
+    "zh-TW": [
+      "判斷要長按還是再按一次",
+      "練習前先打開 Hoptail 的 Hop Dash。按住後放開可蓄力；有強化時直接放也可麻痺，但仍要看目標能否受控。",
+      "在安全遭遇一次只測一種動作。練 Tail Flick Combo 時分開數三次施放。不清楚就先看裝備技能及畫面提示，別把 PC 鍵位直接搬到手把或手機。",
+      "為什麼有時輕按也有效？",
+      "強化狀態會改變技能，改鍵前先對照有無強化。"
+    ],
+    "ja": [
+      "長押しと再使用を見分ける",
+      "練習前にHoptailのHop Dashを開きます。長押しして離すと溜め攻撃になり、強化中はすぐ放っても麻痺を付けられます。対象に効くかは別途確認します。",
+      "安全な場面で操作は一つずつ試します。Tail Flick Comboは3回の使用を数えます。操作が不明なら装備中の技と画面表示を読み、PCのキーを別機種に当てはめないようにします。",
+      "短押しで成功するのはなぜですか。",
+      "強化状態で技が変わります。キーを変える前に状態の有無を比べます。"
+    ]
+  },
+  "photo-mode": {
+    "source": "https://www.aniimo.com/newslist/detail/100298",
+    "role": "bolty",
+    "skill": "High Jump",
+    "tool": "events",
+    "en": [
+      "Check the target type before retaking the photo",
+      "For the dated November Prismana Snapshots rules, first match the featured form and phase. Photograph a new regular Sparkling type and check the event counter before changing camera settings.",
+      "If it was Dazzling or Shadow, check the separate special reward. It does not fill the five regular types. Once the event ends, use the normal camera or a current research clue instead of repeating a past event objective.",
+      "Will another photo of the same type add progress?",
+      "Under the November rules, repeated types do not earn duplicate progress."
+    ],
+    "zh-CN": [
+      "重拍前先核对目标类型",
+      "按11月 Prismana Snapshots 的日期限定规则，先核对当期形态。拍一张新的普通闪光类型后查活动计数，再决定是否调整相机。",
+      "如果拍到炫彩或暗影类型，就查特殊奖励栏，它不计入五种普通类型。活动结束后改用普通相机或当前研究线索。",
+      "同类再拍会涨进度吗？",
+      "按11月规则，重复类型不会重复计数。"
+    ],
+    "zh-TW": [
+      "重拍前先核對目標類型",
+      "依11月 Prismana Snapshots 的限時規則，先核對當期形態。拍一個新的普通閃光類型後先查活動計數，再看要不要改相機。",
+      "拍到炫彩或暗影類型就查特殊獎勵欄，它不算入五種普通類型。活動結束後改用普通相機或現行研究線索。",
+      "同類再拍會增加進度嗎？",
+      "按11月規則，重複類型不會再計。"
+    ],
+    "ja": [
+      "撮り直す前に対象の種類を確認する",
+      "11月のPrismana Snapshotsでは期と対象フォルムを確認し、未撮影の通常の種類を1つ撮ってから進捗を見ます。カメラ設定の変更はその後です。",
+      "DazzlingかShadowなら特別報酬を確認します。通常5種類には入りません。終了後は通常撮影か現行の研究へ切り替えます。",
+      "同じ種類を撮り直すと進みますか。",
+      "11月の規則では重複分の進捗は付きません。"
+    ]
+  },
+  "crossplay-cross-save": {
+    "source": "https://www.aniimo.com/newslist/detail/100137",
+    "role": "pranky",
+    "skill": "Healing Water",
+    "tool": "team-builder",
+    "en": [
+      "Verify the account before creating another character",
+      "On the device where your character exists, note the server and the linked sign-in method. On the new device, choose that same account and server, then compare the existing character’s name and progress.",
+      "If the opening tutorial appears, stop and recheck region and sign-in. Keep the old device signed in while resolving the discrepancy. Use support before unlinking a platform account whose outcome is unknown.",
+      "Does crossplay recover a character from another server?",
+      "Official cross-save requires the same server. Check the server before comparing accounts."
+    ],
+    "zh-CN": [
+      "创建新角色前核对账号",
+      "先在原设备记下角色服务器及绑定登录方式。新设备选同一账号和同一服务器，再比对角色名和进度。",
+      "若出现开场引导，先停下查区服和登录方式。排查时保留旧设备登录。平台解绑后果未明时先联系支持。",
+      "跨平台能找回另一服务器的角色吗？",
+      "官方进度互通要求同服，先比区服再查账号。"
+    ],
+    "zh-TW": [
+      "建立新角色前核對帳號",
+      "先在原裝置記下角色伺服器及綁定登入方式。新裝置選同一帳號與伺服器，再比對角色名和進度。",
+      "若出現開場教學，先停下查區服及登入方式。排查時保留舊裝置登入。平台解除綁定後果不明時先找支援。",
+      "跨平台能找回另一伺服器的角色嗎？",
+      "官方進度共用要求同服，先比區服再查帳號。"
+    ],
+    "ja": [
+      "新規キャラクターを作る前にアカウントを照合する",
+      "元の端末でサーバーと連携したログイン方法を控えます。新しい端末で同じアカウントとサーバーを選び、名前と進捗を照合します。",
+      "序盤のチュートリアルが出たらサーバーとログイン方法を確認します。調査中は元の端末を残します。連携解除の結果が不明ならサポートを使います。",
+      "別サーバーのキャラクターをクロスプレイで戻せますか。",
+      "進捗共有は同じサーバーが条件です。"
+    ]
+  },
+  "download-preload": {
+    "source": "https://www.aniimo.com/newslist/detail/100089",
+    "role": "lilipole",
+    "skill": "Thoughtful Service",
+    "tool": "launch",
+    "en": [
+      "Tell an installation problem from a sign-in problem",
+      "Start from the official store for your device. If the store cannot install the game, read the exact message and check free space and the download state before switching stores or installers.",
+      "If the game starts but the character is missing, keep the installation and check account and server instead. Use the download guidance if the install failed, and the account guide if it opens successfully.",
+      "Can I still use the preload window?",
+      "The September preload is historical. Use the current store’s installation or update button."
+    ],
+    "zh-CN": [
+      "先分清安装故障和登录故障",
+      "从设备对应的官方商店开始。装不了时先记错误提示并查可用空间和下载进度，再决定是否切换安装入口。",
+      "能启动但没有原角色，就先保留安装，检查账号和服务器。安装失败看下载排查；能进游戏则查账号指南。",
+      "还能使用预下载窗口吗？",
+      "9月预下载是历史记录，现用商店安装或更新。"
+    ],
+    "zh-TW": [
+      "先分清安裝故障與登入故障",
+      "從裝置對應的官方商店開始。裝不了時先記錯誤提示，查看可用空間和下載進度，再決定是否切換入口。",
+      "能啟動但找不到原角色，就先保留安裝，檢查帳號與伺服器。安裝失敗查下載；能進遊戲則查帳號指南。",
+      "還能用預載窗口嗎？",
+      "9月預載屬歷史，現在用商店安裝或更新。"
+    ],
+    "ja": [
+      "インストールとログインの問題を切り分ける",
+      "端末に合った公式ストアを開きます。インストールできなければ表示を控え、空き容量とダウンロード状況を確認します。",
+      "起動できてキャラクターだけが見つからないなら、再インストール前にアカウントとサーバーを見ます。起動するかで、ダウンロードとアカウントの手順を選びます。",
+      "事前ダウンロードは使えますか。",
+      "9月の案内は過去のものです。現在はストアから入手または更新します。"
+    ]
+  },
+  "launch-troubleshooting": {
+    "source": "https://www.aniimo.com/newslist/detail/100275",
+    "role": "pomegg",
+    "skill": "Rhythm Combo",
+    "tool": "server-status",
+    "en": [
+      "Reproduce one fault before changing graphics or controls",
+      "Read the client build and identify the failing screen. The November 6 notice lists specific fixes, so test the same screen and input that originally failed.",
+      "Change one setting or input method at a time, and repeat the same movement or cast. If the menu works but a timed combo fails, check the skill timing and the device binding separately.",
+      "What if only one run fails?",
+      "Record the build, platform and whether the issue recurs. Check live status for sign-in trouble and prefer support over deleting local data."
+    ],
+    "zh-CN": [
+      "先复现同一故障，再改画面或按键",
+      "记客户端版本，确认出问题的界面。11月6日公告只列具体修复，用原先失败的界面和输入回测。",
+      "每次只改一个设置或输入设备，再做同样移动或出招。菜单能用但按时连段失败时，分开核对技能时机与键位。",
+      "只坏了一次怎么办？",
+      "记录版本、平台及复现情况。登录问题先查状态，必要时联系支持。"
+    ],
+    "zh-TW": [
+      "先復現同一故障，再改畫面或按鍵",
+      "記下客戶端版本，確認出問題的畫面。11月6日公告列的是具體修復，用本來失敗的畫面與輸入回測。",
+      "每次只改一個設定或輸入裝置，再做相同移動或出招。選單正常但定時連段失敗時，分開查技能時機與鍵位。",
+      "只出錯一次怎麼辦？",
+      "記錄版本、平台和是否重現。登入先查狀態，必要時聯繫支援。"
+    ],
+    "ja": [
+      "画質や操作を変える前に同じ不具合を試す",
+      "クライアントのビルドと発生画面を記録します。11月6日の告知は特定の修正なので、失敗した画面と入力で再確認します。",
+      "設定か入力機器を一つだけ変え、同じ移動や技を試します。メニューが動いて連携だけ失敗するなら技のタイミングと割り当てを別々に調べます。",
+      "一度だけ失敗した場合は。",
+      "ビルド、機種、再現性を記録します。ログインなら稼働状況を確認し、必要ならサポートへ連絡します。"
+    ]
+  },
+  "mobile-launch": {
+    "source": "https://www.aniimo.com/newslist/detail/100137",
+    "role": "hoptail",
+    "skill": "Hop Dash",
+    "tool": "launch",
+    "en": [
+      "Move to mobile without losing track of your character",
+      "Install from the official mobile listing, then compare the sign-in method and server with the original device before starting a new character.",
+      "After loading the existing character, test camera movement, untargeted movement and one hold-to-charge skill separately. Use the mobile prompt for the hold rather than copying the desktop shortcut.",
+      "What if my server is missing?",
+      "Check the selected account and storefront region and confirm with support. Keep the old device available until you find your character."
+    ],
+    "zh-CN": [
+      "切到手机时先找回原角色",
+      "从官方手机商店安装，登录前对照原设备的登录方式和区服，先别建新角色。",
+      "加载原角色后，分别试转镜头、无锁定移动和一个长按蓄力技能。长按按手机提示练，别照搬桌面快捷键。",
+      "找不到原区服怎么办？",
+      "查登录账号和商店地区，并向支持确认。找到角色前保留原设备。"
+    ],
+    "zh-TW": [
+      "切到手機先找回原角色",
+      "從官方手機商店安裝，登入前對照原裝置的登入方式和區服，先別建新角色。",
+      "載入原角色後，分別試轉鏡頭、無鎖定移動和一個長按蓄力招式。按手機提示長按，別照搬桌面快捷鍵。",
+      "找不到原區服怎麼辦？",
+      "查看帳號和商店地區，再向支援確認。找到角色前保留原裝置。"
+    ],
+    "ja": [
+      "モバイルに移るときに元のキャラクターを確認する",
+      "公式ストアから入手し、新規作成前に元の端末とログイン方法、サーバーを照合します。",
+      "元のキャラクターを読み込んだら、カメラ、ロックしない移動、長押し技を一つずつ試します。長押しはモバイルの表示に従います。",
+      "サーバーが見つからないときは。",
+      "アカウントとストア地域を確認してサポートに照会します。見つかるまで元の端末を残します。"
+    ]
+  },
+  "accessibility-features": {
+    "source": "https://www.playstation.com/en-us/games/aniimo/",
+    "role": "pomegg",
+    "skill": "Rhythm Combo",
+    "tool": "launch",
+    "en": [
+      "Verify the setting that would help with your specific action",
+      "On the regional PS5 listing, check the named accessibility feature first. Basic subtitles, game speed and control reminders each address a different need.",
+      "In the client, change one setting and test the same action. For a timed combo, compare input cues before deciding whether a control reminder actually helps. For dialogue, check a scene with spoken lines separately.",
+      "Does a listed controller guarantee an accessibility option?",
+      "Controller compatibility and feature support are separate. Check the platform’s listing and in-game menu."
+    ],
+    "zh-CN": [
+      "先核对能帮助当前操作的选项",
+      "先查本区 PS5 商店标注的辅助功能。基础字幕、游戏速度、操作提醒分别解决不同问题。",
+      "在客户端一次改一项，再做同样动作。练时机连段时比较输入提示；检查字幕则选一段有对白的场景单独试。",
+      "手柄兼容就有某功能吗？",
+      "设备兼容和无障碍支持要分别核对商店与游戏菜单。"
+    ],
+    "zh-TW": [
+      "先核對能幫助目前操作的選項",
+      "先查看本區 PS5 商店標示的無障礙功能。基礎字幕、遊戲速度、操作提示各自對應不同需求。",
+      "在客戶端一次改一項，再做相同動作。測節奏連段時看輸入提示；測字幕則挑一段有對話的場景單獨試。",
+      "手把相容就有某個功能嗎？",
+      "裝置相容與無障礙功能要分別核對商店及遊戲選單。"
+    ],
+    "ja": [
+      "必要な操作を助ける設定か確認する",
+      "地域のPS5ストアで機能名を確かめます。基本字幕、ゲーム速度、操作リマインダーはそれぞれ用途が異なります。",
+      "設定を一つ変え、同じ行動を試します。タイミング技なら操作表示、字幕なら音声付き会話を別に確認します。",
+      "対応コントローラーなら機能も使えますか。",
+      "機器対応とアクセシビリティは別です。ストアとゲーム内で確認します。"
+    ]
+  },
+  "system-requirements": {
+    "source": "https://www.aniimo.com/newslist/detail/100100",
+    "role": "hoptail",
+    "skill": "Hop Dash",
+    "tool": "launch",
+    "en": [
+      "Check the limiting component before chasing general performance",
+      "Compare the actual CPU, graphics hardware, RAM and free storage with the publisher’s matching PC tier. A minimum specification is an eligibility check, not a frame rate promise.",
+      "If installation is fine but the game stutters, use a repeatable scene and change one graphics setting. If only a held skill behaves differently, check the game input separately before blaming hardware.",
+      "Can the requirements predict handheld performance?",
+      "PC specifications do not provide handheld test results. Check the separate device evidence before treating it as compatible."
+    ],
+    "zh-CN": [
+      "先找瓶颈硬件，再排查帧率",
+      "把实际 CPU、显卡、内存及可用存储和发行方同一档规格逐项对照。最低配置是门槛，不能用来保证帧率。",
+      "能安装但卡顿时，用可重复场景每次只改一项画面设置。如果只有长按招式表现有差异，先单独查输入。",
+      "配置能预测掌机表现吗？",
+      "PC 配置不能代替掌机实测，应另查对应设备证据。"
+    ],
+    "zh-TW": [
+      "先找瓶頸硬體，再排查幀率",
+      "把實際 CPU、顯示硬體、記憶體與可用儲存和發行方同一檔規格逐項對照。最低配置是門檻，不能用來保證幀率。",
+      "能安裝但卡頓時，用可重複場景逐項改畫質設定。若只有長按招式有異常，先另查輸入。",
+      "規格能預測掌機表現嗎？",
+      "PC 規格不等於掌機實測，應另查對應裝置的證據。"
+    ],
+    "ja": [
+      "性能を追う前に足りない機材を確認する",
+      "使っているCPU、GPU、メモリー、空き容量を公式の同じ区分の仕様と比較します。最低要件は動作条件で、フレームレートの保証ではありません。",
+      "インストールできて動作が重いなら、同じ場面で画質を一項目ずつ変えます。長押し技だけが違うなら、機材より先に入力を確認します。",
+      "要件で携帯型PCの性能も分かりますか。",
+      "PC要件は実機テストの結果ではありません。対象機種の記録を確認します。"
+    ]
+  },
+  "getting-started": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "role": "dewlop",
+    "skill": "Rapids Dewdrop",
+    "tool": "map",
+    "en": [
+      "Pick between story progress and another training run",
+      "Check the next story objective before spending resources. In the November 26 rules, the island quest level and title requirements are Lv. 50 and Wayfarer III. Finish the Breezy Plains prerequisite before expecting the next quest.",
+      "If the quest is already available, advance it before repeating a generic run. Pick one documented form to learn support and recovery. Dewlop’s Rapids drain and Whirlpool stacks answer different team needs.",
+      "What if I am blocked below the gate?",
+      "Check the exact level or title requirement. Choose a training activity that advances that condition before upgrading unrelated skills."
+    ],
+    "zh-CN": [
+      "决定先推主线还是再训练一次",
+      "花资源前先看下一个主线目标。11月26日规则中，群岛要求50级和 Wayfarer III，先完成风吻平原前置再等新任务。",
+      "如果任务已可接，先推进，不必重复刷通用内容。挑一个证据清楚的形态学辅助和回能。Dewlop 的 Rapids 扣能、Whirlpool 叠水，服务不同需求。",
+      "等级没到怎么办？",
+      "先看卡的是等级还是称号，再做能推进那项条件的训练。"
+    ],
+    "zh-TW": [
+      "決定先推主線還是再練一次",
+      "花資源前先看下一個主線目標。11月26日規則中，群島要求50級和 Wayfarer III，要先完成風吻平原前置。",
+      "任務已可接就先推進，不用重刷一般內容。挑一個資料清楚的形態學輔助和回能。Dewlop 的 Rapids 扣能、Whirlpool 疊水，適用場合不同。",
+      "等級不夠怎麼辦？",
+      "先查卡的是等級或稱號，再選會推進該項條件的訓練。"
+    ],
+    "ja": [
+      "物語と追加の訓練のどちらを進めるか決める",
+      "素材を使う前に次のメインクエストを見ます。11月26日の案内では群島はLv.50とWayfarer IIIが条件です。平原の前提課題を先に終えます。",
+      "受注できるなら繰り返しより先に物語を進めます。支援の練習には資料があるフォルムを選びます。DewlopのRapidsはエナジー減少、Whirlpoolは水デバフが目的です。",
+      "条件に届かない場合は。",
+      "レベルと称号のどちらかを確認し、必要な方が進む訓練を選びます。"
+    ]
+  },
+  "potential-personality": {
+    "source": "https://aniimo.com/newslist/detail/100064",
+    "role": "bolty",
+    "skill": "Power Sustain",
+    "tool": "team-builder",
+    "en": [
+      "Check what the build needs before spending on Potential",
+      "Choose the first condition you need to meet in combat, then check which part comes from the skill. Bolty’s Overcharged needs six skill criticals, and no UP is gained during the window.",
+      "Compare the displayed Potential and Personality independently before committing scarce materials. A successful trigger changes the skill window. It does not show whether an attribute investment improved it.",
+      "What if the desired setup still fails?",
+      "Recheck the equipped skill and trigger first. Keep a workable current teammate and save scarce materials until you know which requirement is missing."
+    ],
+    "zh-CN": [
+      "花资源培养潜能前先看技能卡在哪",
+      "先选战斗里要达成的第一个条件，再查哪些来自技能。Bolty 的超载需6次技能暴击，窗口内不能获得UP。",
+      "准备花稀缺材料前，分开比较显示的潜能和个性。一次成功触发只能说明技能条件满足。",
+      "想要的连段还是失败怎么办？",
+      "先复查装备技能和触发条件。暂时用现有可用队友，确认缺哪一项再投入。"
+    ],
+    "zh-TW": [
+      "花資源培養潛能前先看技能卡在哪",
+      "先選戰鬥裡第一個要達成的條件，再查哪些來自技能。Bolty 的超載需6次技能暴擊，期間不能獲得UP。",
+      "花稀缺材料前，把顯示的潛能與個性分開比較。一次成功觸發只代表技能條件滿足。",
+      "連段還是失敗怎麼辦？",
+      "先查已裝備技能和觸發條件。暫用可用的隊友，確認缺哪一項再投入。"
+    ],
+    "ja": [
+      "ポテンシャルに素材を使う前に技の条件を見る",
+      "戦闘で最初に満たしたい条件を選び、技側の条件を確認します。Boltyはスキル会心6回で過充電になり、その間はUPを得ません。",
+      "貴重な素材を使う前に、表示されたポテンシャルと性格を別々に比べます。発動しただけでは育成の効果までは分かりません。",
+      "連携が失敗するときは。",
+      "装備した技と発動条件を見直します。足りない条件が分かるまでは手持ちの味方を使います。"
+    ]
+  }
+}

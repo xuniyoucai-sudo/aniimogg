@@ -1,0 +1,422 @@
+{
+  "10008798": {
+    "guide": "potential-personality",
+    "notes": {
+      "en": [
+        "Overcharged lasts 6 s: a 5% HP shield, skills cost 12 less EP, and UP gain stops. Land six skill critical hits.",
+        "Use Thunder Tail while building the six skill criticals. Once Overcharged, pick skills for the EP discount window and delay any plan that requires gaining UP."
+      ],
+      "zh-CN": [
+        "超载持续6秒：获得5%生命护盾，技能少耗12 EP，无法获得UP。 技能暴击命中6次。",
+        "用 Thunder Tail 攒6次技能暴击。超载后趁降耗放关键技能，需要攒UP的动作放到窗口外。"
+      ],
+      "zh-TW": [
+        "超載維持6秒：獲得5%生命護盾，技能少耗12 EP，無法獲得UP。 技能暴擊命中6次。",
+        "用 Thunder Tail 攢6次技能暴擊。超載後趁降耗放關鍵技能，要攢UP的動作放到窗口外。"
+      ],
+      "ja": [
+        "過充電は6秒間続き、HPの5%分のシールドを得て技の消費EPが12減ります。UPは増えません。 スキルを6回クリティカルさせます。",
+        "Thunder Tailで技の会心を6回ためます。過充電中は消費軽減を使い、UPをためる行動は終了後に回します。"
+      ]
+    },
+    "comparison": [
+      "blazen",
+      "Blazen and Bolty have their own critical-trigger window. Compare costs during Overcharged and read the available skills on each form.",
+      "Blazen 和 Bolty 各有暴击触发窗口。对比超载消耗及各自可用技能。",
+      "Blazen 和 Bolty 各有暴擊觸發窗口。比較超載消耗及實際技能。",
+      "BlazenとBoltyはそれぞれの過充電中の消費と、使える技を比べます。"
+    ]
+  },
+  "10008839": {
+    "guide": "potential-personality",
+    "notes": {
+      "en": [
+        "Three stacks put the target in Nightmare for 20 s, reducing Dark resistance by 27%. Movement and skill use stop for 3 s unless damage breaks that control. Every 10 s, the next skill applies a Drowsiness stack.",
+        "Set up Nightmare before the Dark team unloads. If you need the three-second control, separate it from damage that will end it. Near allies, trade the Nightmare stacks for recovery if needed."
+      ],
+      "zh-CN": [
+        "3层进入梦魇20秒，暗抗下降27%。无法移动和施法3秒，受伤会解除控制。 每10秒下一招附加1层困倦。",
+        "先准备梦魇再打暗伤。如果要用3秒控制，先安排好会打断控制的伤害。靠队友时也可吸收附近梦魇换治疗。"
+      ],
+      "zh-TW": [
+        "3層進入夢魘20秒，暗抗降低27%。3秒內無法移動或施法，受傷會解除控制。 每10秒下一招附加1層困倦。",
+        "先準備夢魘再打暗傷。要用3秒控制，就先安排好會打斷控制的傷害。靠近隊友時，也可吸收附近夢魘換治療。"
+      ],
+      "ja": [
+        "3層で20秒間悪夢になり、闇耐性が27%下がります。行動と技は3秒間止まり、被ダメージで拘束が解けます。 10秒ごとに次の技が眠気を1層付けます。",
+        "闇の味方の攻撃前に悪夢を準備します。3秒の拘束を使うなら、解除するダメージのタイミングをずらします。味方の近くなら悪夢を回復に使えます。"
+      ]
+    },
+    "comparison": [
+      "witchin",
+      "Hexxin’s pull does not require stacking Drowsiness. Dreaple can instead turn Nightmare into extra healing.",
+      "Hexxin 的拉拽不用攒困倦，Dreaple 则能把梦魇用来增强治疗。",
+      "Hexxin 的拉扯不用攢困倦，Dreaple 則可用夢魘增強治療。",
+      "Hexxinは眠気をためずに引き寄せられます。Dreapleは悪夢を回復強化に使えます。"
+    ]
+  },
+  "10008854": {
+    "guide": "getting-started",
+    "notes": {
+      "en": [
+        "A skill that removes the mark deals 35 Might and heals the caster for 3% max HP. Finish a basic sequence, then strike the far-side mark with a skill.",
+        "Finish the basic sequence, circle the target and hit the far-side mark. Choose the equipped mark skill before the encounter depending on whether you want a self-heal or Water stacks."
+      ],
+      "zh-CN": [
+        "技能破标记造成35威能伤害，自身回复3%生命上限。 打完普攻连段，再从远侧标记命中。",
+        "打完普攻后绕到敌人远侧破标。遇敌前按需要自身治疗或叠水选择标记技能。"
+      ],
+      "zh-TW": [
+        "技能破標記造成35威能傷害，自己回復3%生命上限。 打完普攻連段，再從遠側標記命中。",
+        "打完普攻後繞到敵人遠側破標。遇敵前按自己需要補血或疊水來選標記技能。"
+      ],
+      "ja": [
+        "スキルで印を消すとMight 35分のダメージと自身の最大HP3%回復が発生します。 通常攻撃の最終段を当ててから、敵の奥側へ回って技を当てます。",
+        "通常攻撃を最後まで当て、敵の奥側に回って印を消します。自己回復と水デバフのどちらが必要かで印の技を選びます。"
+      ]
+    },
+    "comparison": [
+      "scrubbit",
+      "Compare Lilipole and Scrubbit’s far-side marks, using each form’s available follow-up skills.",
+      "Lilipole 和 Scrubbit 都检查远侧标记，后续出招按各自可用技能。",
+      "Lilipole 和 Scrubbit 都檢查遠側標記，後續依各自可用技。",
+      "LilipoleとScrubbitはどちらも奥側の印を使います。追撃に使える技はフォルム別に確認します。"
+    ]
+  },
+  "10008882": {
+    "guide": "getting-started",
+    "notes": {
+      "en": [
+        "All skills cost 16% less EP on water terrain. Check the caster’s footing before judging affordability.",
+        "Use water terrain when repeat casts are tight. Compare EP before and after leaving water, then choose Healing Water if several allies need recovery or Ice Orb if control is the priority."
+      ],
+      "zh-CN": [
+        "水域中所有技能少耗16% EP。 判断能否出招前，先确认自己脚下的地形。",
+        "连续出招缺能量时先站水域。离水前后看耗能；多名队友掉血用 Healing Water，优先控场则考虑 Ice Orb。"
+      ],
+      "zh-TW": [
+        "水域中所有技能少耗16% EP。 判斷能否出招前，先看自己腳下的地形。",
+        "連續出招缺能量時先站水域。離水前後看耗能；多名隊友掉血用 Healing Water，控場優先可用 Ice Orb。"
+      ],
+      "ja": [
+        "水地形で全技の消費EPが16%減ります。 技を使えるか確認する前に足元を見ます。",
+        "連続で技を使うなら水場で消費を確認します。複数の味方の回復にはHealing Water、足止めを優先するならIce Orbを検討します。"
+      ]
+    },
+    "comparison": [
+      "glacy",
+      "Pranky offers a team heal and separate self-heal, while Glacy also offers a fixed recovery area. Compare ally position before choosing.",
+      "Pranky 治疗队友并另行回自己，Glacy 还有固定治疗区域。选前先看队友站位。",
+      "Pranky 治療隊友並另外回自己，Glacy 還有固定治療區。選前先看隊友位置。",
+      "Prankyは味方と自身を別々に回復できます。Glacyには固定の回復範囲もあるため、味方の位置で選びます。"
+    ]
+  },
+  "10008891": {
+    "guide": "controls-keyboard-controller-mobile",
+    "notes": {
+      "en": [
+        "Four Elasticity stacks activate Elastic Burst and enhance skills. In combat, land tail attacks or bounce to gain stacks.",
+        "Check for four Elasticity stacks. Charge Hop Dash while the target stays in reach, or use the Burst quick release when the opening is short. Save Burst for the third tail slam when damage is the priority."
+      ],
+      "zh-CN": [
+        "弹性满4层触发强化技能状态。 战斗中用尾击命中或弹跳积层。",
+        "先看弹性是否满4层。时间够时蓄 Hop Dash，窗口短则用强化快放；以伤害为先时留给第三段尾击。"
+      ],
+      "zh-TW": [
+        "彈性滿4層觸發強化技能狀態。 戰鬥中尾擊命中或彈跳可疊層。",
+        "先看彈性是否滿4層。時間夠時蓄 Hop Dash，窗口短則用強化快放；要傷害可留給第三段尾擊。"
+      ],
+      "ja": [
+        "弾性4層でElastic Burstに入り、技が強化されます。 戦闘中にしっぽ攻撃を当てるか跳ねて層をためます。",
+        "弾性が4層あるか確認します。余裕があればHop Dashを溜め、短い隙では強化で即時に放ちます。ダメージを優先するならしっぽの3段目に強化を残します。"
+      ]
+    },
+    "comparison": [
+      "inferlupa",
+      "Inferlupa’s enhancement checks eight basics. Hoptail can use tail hits or bounces, and its spender is skill-specific.",
+      "Inferlupa 看8次普攻，Hoptail 可用尾击或弹跳攒层，消耗还看具体技能。",
+      "Inferlupa 看8次普攻，Hoptail 可用尾擊或彈跳攢層，消耗還看實際技能。",
+      "Inferlupaは通常攻撃8回、Hoptailはしっぽの命中や跳ねで強化します。消費は使う技で確認します。"
+    ]
+  },
+  "10008907": {
+    "guide": "getting-started",
+    "notes": {
+      "en": [
+        "Turf grants 30% Damage Amp. After 24 Dance Power, the next skill is free. In combat each skill hit grants one stack; hitting multiple targets yields no extra stacks.",
+        "Place Turf with a partner before attacking. Check Dance Power separately from the terrain buff, and keep a target in range until you can spend the free cast."
+      ],
+      "zh-CN": [
+        "草地上获得30%增伤。舞力达24层后下一招免耗。 战斗中技能每次命中加1层，同时命中多个目标不额外加层。",
+        "先让队友铺草地再攻击。把舞力和地形增伤分开看，维持命中直到免耗技能就绪。"
+      ],
+      "zh-TW": [
+        "草地上獲得30%增傷。舞力達24層後，下一招免耗。 戰鬥中技能每次命中加1層，同時打多個目標不額外疊層。",
+        "先讓隊友鋪草地再攻擊。舞力和地形增傷分開看，讓目標留在範圍到免耗技就緒。"
+      ],
+      "ja": [
+        "芝生上でダメージが30%増幅します。Dance Powerが24になると次の技のEP消費がなくなります。 戦闘中の技命中で1層増えます。複数の敵に当てても追加はありません。",
+        "先に味方に芝生を作ってもらいます。芝生の強化とDance Powerは別々に確認し、無料の技が使えるまで敵を範囲に残します。"
+      ]
+    },
+    "comparison": [
+      "leafy",
+      "Leafy creates Turf and supports Grass allies. Iris uses Turf for damage and builds a separate hit resource.",
+      "Leafy 铺草地并辅助草队友，Iris 借草地增伤，另靠命中攒舞力。",
+      "Leafy 鋪草地輔助草隊友，Iris 借草地增傷，另靠命中攢舞力。",
+      "Leafyは芝生を作って草属性を支援し、Irisは芝生で火力を上げて命中でも別の層をためます。"
+    ]
+  },
+  "10008908": {
+    "guide": "controls-keyboard-controller-mobile",
+    "notes": {
+      "en": [
+        "While tunneling, Minespine can cast skills and deals 20% additional BREAK damage. Enter Tunneling before the planned BREAK hit.",
+        "Use Tunneling against ranged pressure before a short BREAK sequence. If the target uses pound attacks, stay above ground and use Seismic Wave when the target can remain in reach."
+      ],
+      "zh-CN": [
+        "Minespine 钻地时可施放技能，并多造成20%击破伤害。 计划打击破前先进入钻地。",
+        "受远程压制时先钻地，再打短击破连段。对手频繁重砸时留在地上，目标能站住再用 Seismic Wave。"
+      ],
+      "zh-TW": [
+        "Minespine 鑽地時可使用技能，並多造成20%擊破傷害。 要打擊破前先進入鑽地。",
+        "受遠程壓制時先鑽地，再打短擊破連段。對手常重砸時留在地上，目標能留在範圍再用 Seismic Wave。"
+      ],
+      "ja": [
+        "潜行中に技が使え、ブレイクダメージが20%増えます。 ブレイクを狙う技の前に潜ります。",
+        "遠距離攻撃を避けるなら潜ってから短いブレイク連携を使います。叩きつけが多い敵には地上に残り、敵が留まれる場面でSeismic Waveを使います。"
+      ]
+    },
+    "comparison": [
+      "budclaw",
+      "Budclaw builds Momentum when dealing damage. Minespine’s additional BREAK checks Tunneling at the time of the skill.",
+      "Budclaw 靠造成伤害攒动量，Minespine 的额外击破看出招时是否在地下。",
+      "Budclaw 靠造成傷害攢動量，Minespine 的額外擊破看出招時是否在地下。",
+      "BudclawはダメージでMomentumをためます。Minespineは技を使うときに潜行中かが条件です。"
+    ]
+  },
+  "10008915": {
+    "guide": "getting-started",
+    "notes": {
+      "en": [
+        "The field pulls once, then damages and drains 10 Energy per second for 6 s. Place the field where targets will remain.",
+        "Choose Whirlpool to add Water stacks or Rapids to drain Energy. If you need the ten-stack team condition, do not count Rapids as a stack builder."
+      ],
+      "zh-CN": [
+        "场地先聚拢一次，随后每秒伤害并扣10能量，持续6秒。 把场地放在目标会停留的位置。",
+        "要叠水选 Whirlpool，要扣能量选 Rapids。需要全队10层条件时，别把 Rapids 算进叠层。"
+      ],
+      "zh-TW": [
+        "場地先聚攏一次，再每秒造成傷害並扣10能量，維持6秒。 把場地放在目標會停留的位置。",
+        "要疊水選 Whirlpool，要扣能量選 Rapids。要全隊10層條件時，別把 Rapids 算進疊層。"
+      ],
+      "ja": [
+        "範囲の敵を一度引き寄せ、6秒間毎秒ダメージを与えながらエナジーを10減らします。 敵が留まりやすい位置に置きます。",
+        "水デバフならWhirlpool、エナジー減少ならRapidsを使います。10層条件を狙う場合、Rapidsを層の供給に数えません。"
+      ]
+    },
+    "comparison": [
+      "dewple",
+      "Both Dewlop and Dewple separate the caster’s own stacks from the target’s. Use the exact-form card before choosing a field.",
+      "Dewlop 和 Dewple 都把自身与敌方层数分开，先查具体形态再选场地。",
+      "Dewlop 和 Dewple 都把自身與敵方層數分開，先查實際形態再選場地。",
+      "DewlopもDewpleも自分と敵の層が別です。設置前に選んだフォルムの技を確認します。"
+    ]
+  },
+  "10008927": {
+    "guide": "potential-personality",
+    "notes": {
+      "en": [
+        "The party gets 15% Fire Elemental Boost, or 20% while Energy is above 40. Check Energy before spending if the larger boost matters.",
+        "Check Energy first when planning a Fire boost. If the group needs healing, look at ally HP before casting Treat Feed. Use Leaping Sparks for the shield case only after checking the enemy’s shield."
+      ],
+      "zh-CN": [
+        "队伍获得15%火属性增益，能量超过40时为20%。 需要高档增益时，消耗能量前先看数值。",
+        "规划火属性增益时先看能量。团队需要治疗时，按队友血量选择 Treat Feed；要打护盾案例时先看敌方是否有盾。"
+      ],
+      "zh-TW": [
+        "隊伍獲得15%火屬性增益，能量超過40時為20%。 需要較高增益時，消耗能量前先看數值。",
+        "規劃火屬性增益時先看能量。隊伍要補血時，按隊友血量選 Treat Feed；要打護盾案例時先看敵方有無盾。"
+      ],
+      "ja": [
+        "チームの火属性効果が15%上がり、エナジーが40を超える間は20%になります。 大きい方の強化が必要なら消費前にエナジーを確認します。",
+        "火の支援を考える前にエナジーを確認します。回復なら味方のHPを見てTreat Feedを使います。Leaping Sparksの追加効果は敵のシールドを確認して狙います。"
+      ]
+    },
+    "comparison": [
+      "flamerion",
+      "Flamerion restores EP from enemy Fire stacks. Sparkelf’s stronger party boost checks its own Energy.",
+      "Flamerion 根据敌方火层回能，Sparkelf 提高队伍增益看自己能量。",
+      "Flamerion 依敵方火層回能，Sparkelf 提高隊伍增益看自己能量。",
+      "Flamerionは敵の火デバフで回復し、Sparkelfは自身のエナジーでチーム強化が変わります。"
+    ]
+  },
+  "10008939": {
+    "guide": "getting-started",
+    "notes": {
+      "en": [
+        "The caster gains 25% BREAK efficiency for 20 s. Use the water slam before the intended BREAK sequence.",
+        "Use Waterfall Pool before a BREAK sequence. If the next teammate needs Water damage, land Aqua Wing Spin on the target before switching."
+      ],
+      "zh-CN": [
+        "施放者获得25%击破效率，持续20秒。 计划打击破前先用水击。",
+        "击破连段前用 Waterfall Pool。下一位打水伤时，换人前先让 Aqua Wing Spin 命中。"
+      ],
+      "zh-TW": [
+        "施放者獲得25%擊破效率，維持20秒。 計畫打擊破前先用水擊。",
+        "擊破連段前用 Waterfall Pool。下一位要打水傷時，換人前先讓 Aqua Wing Spin 命中。"
+      ],
+      "ja": [
+        "使用者のブレイク効率が20秒間25%上がります。 ブレイクを狙う連携の前に使います。",
+        "ブレイク連携の前にWaterfall Poolを使います。次の味方が水攻撃をするなら、交代前にAqua Wing Spinを当てます。"
+      ]
+    },
+    "comparison": [
+      "jeburst",
+      "Compare the same BREAK and Water-resistance skills with Jeburst. Do not infer its free Ultimate from a description that names Jeburst.",
+      "可与 Jeburst 对照同名击破和降水抗技能。原文指名 Jeburst 的免耗终极技不据此推给 Jeglid。",
+      "可與 Jeburst 對照同名擊破和降水抗技能。原文只點名 Jeburst 的免耗終極技不據此推給 Jeglid。",
+      "Jeburstと同名のブレイク技、水耐性低下技を比較できます。Jeburstと明記された無料必殺技はJeglidの根拠に使いません。"
+    ]
+  },
+  "10008961": {
+    "guide": "controls-keyboard-controller-mobile",
+    "notes": {
+      "en": [
+        "Six Volume stacks grant 20% critical rate for 15 s. Casting skills adds one stack each, up to six.",
+        "Use Rhythm Combo to practice the cast timing and watch the Volume counter. Choose Jittering Beats for nearby silence instead of forcing a third cast when control is needed."
+      ],
+      "zh-CN": [
+        "音量满6层增加20%暴击率，持续15秒。 每次施放技能加1层，最多6层。",
+        "用 Rhythm Combo 练出招时机并观察音量计数。急需控制时，近身用 Jittering Beats，别硬打第三段。"
+      ],
+      "zh-TW": [
+        "音量滿6層增加20%暴擊率，維持15秒。 每次施放技能加1層，最多6層。",
+        "用 Rhythm Combo 練出招時機並看音量計數。急需控制時，近身用 Jittering Beats，別硬出第三段。"
+      ],
+      "ja": [
+        "Volumeが6層で会心率が15秒間20%上がります。 技を使うたびに1層、最大6層です。",
+        "Rhythm Comboでタイミングを練習し、Volumeを見ます。すぐ制御したい場合は3段目を待たず、近くでJittering Beatsを使います。"
+      ]
+    },
+    "comparison": [
+      "pomawk",
+      "Pomawk can add BREAK on a well-timed release. Pomegg’s combo timing instead adds Volume toward its critical window.",
+      "Pomawk 正确松键会加击破，Pomegg 连段时机则加音量以打开暴击窗口。",
+      "Pomawk 正確放開會加擊破，Pomegg 連段時機則加音量以進入暴擊窗口。",
+      "Pomawkは放すタイミングでブレイクが増え、Pomeggは連携のタイミングで会心に必要なVolumeを得ます。"
+    ]
+  },
+  "10009010": {
+    "guide": "controls-keyboard-controller-mobile",
+    "notes": {
+      "en": [
+        "The stance gives 20% damage reduction and more interruption resistance. Being hit releases a 10-Might wave, at most every 0.2 s. Activate before incoming attacks.",
+        "Activate Ballistic Guard before a predictable hit. If you instead need a stun, land the third slam and verify the target is susceptible."
+      ],
+      "zh-CN": [
+        "架势提供20%减伤与更强抗打断。受击时放出10威能冲击波，间隔至少0.2秒。 攻击到来前先开启架势。",
+        "在可预判的受击前开 Ballistic Guard。需要眩晕时打中第三段，并检查敌人是否吃控制。"
+      ],
+      "zh-TW": [
+        "架勢提供20%減傷與更強抗打斷。受擊會放出10威能衝擊波，間隔至少0.2秒。 攻擊到來前先開架勢。",
+        "在能預判的受擊前開 Ballistic Guard。要暈眩時打中第三段，並確認敵人能受控。"
+      ],
+      "ja": [
+        "構えで被ダメージを20%軽減し、中断されにくくなります。被弾の衝撃波はMight 10で、間隔は0.2秒以上です。 攻撃を受ける前に構えます。",
+        "被弾のタイミングが読めるときにBallistic Guardを先に使います。スタンが必要なら3段目を当て、相手に効くか確かめます。"
+      ]
+    },
+    "comparison": [
+      "rookey",
+      "Helmut and Rookey share a third-hit control pattern. Use the exact form’s guard separately.",
+      "Helmut 与 Rookey 都能用第三击控制，架势分别按形态查。",
+      "Helmut 與 Rookey 都能以第三擊控制，架勢分別查實際形態。",
+      "HelmutとRookeyは3段目で制御できます。構えの効果はフォルム別に確認します。"
+    ]
+  },
+  "10009016": {
+    "guide": "controls-keyboard-controller-mobile",
+    "notes": {
+      "en": [
+        "Basic attacks apply Ice Debuff. Extra BREAK is 35% against targets above five stacks. Build and check the enemy’s Ice stacks before the BREAK window.",
+        "Build Ice with basics first. If you need a freeze now, use Ice Spikes and account for emerging from Tunneling before the follow-up."
+      ],
+      "zh-CN": [
+        "普攻加冰减益。目标冰层超过5层时多打35%击破。 打击破前先叠冰并查目标层数。",
+        "先用普攻叠冰。急需冻结就放 Ice Spikes，并考虑钻地后出地的落点，再接下一招。"
+      ],
+      "zh-TW": [
+        "普攻加冰減益。目標冰層超過5層時多打35%擊破。 打擊破前先疊冰並查看目標層數。",
+        "先用普攻疊冰。急需凍結就用 Ice Spikes，並考慮鑽地出地的位置，再接下一招。"
+      ],
+      "ja": [
+        "通常攻撃で氷デバフを付け、5層を超える敵へのブレイクが35%増えます。 先に敵へ氷を重ねて層数を確認します。",
+        "先に通常攻撃で氷を付けます。すぐ凍結させたいときはIce Spikesを使い、潜行から出る位置を考えて追撃します。"
+      ]
+    },
+    "comparison": [
+      "minespine",
+      "Geoclaw’s extra BREAK checks enemy Ice stacks. Minespine’s checks the caster’s own Tunneling.",
+      "Geoclaw 的额外击破看敌方冰层，Minespine 看自己的钻地状态。",
+      "Geoclaw 的額外擊破看敵方冰層，Minespine 則看自己的鑽地狀態。",
+      "Geoclawは敵の氷の層、Minespineは自分の潜行状態が追加ブレイクの条件です。"
+    ]
+  },
+  "10009017": {
+    "guide": "getting-started",
+    "notes": {
+      "en": [
+        "Pushes small targets and gives the caster 15% damage reduction for 10 s. Use against small targets for the push; check caster protection separately.",
+        "Check target size before using Wind Tackle to move an enemy. For BREAK, wait for the ten-second Counter Strike window from being attacked."
+      ],
+      "zh-CN": [
+        "推开小型目标，给自己15%减伤10秒。 推开效果看目标体型，自身减伤另看。",
+        "用 Wind Tackle 推人前先看体型。要打击破，等受击触发10秒 Counter Strike 再动手。"
+      ],
+      "zh-TW": [
+        "推開小型目標，自己獲得15%減傷10秒。 推開看目標體型，自身減傷另行確認。",
+        "用 Wind Tackle 推人前先看體型。要打擊破，等受擊觸發10秒 Counter Strike 再出手。"
+      ],
+      "ja": [
+        "小型の敵を押し、自身の被ダメージが10秒間15%減ります。 押し出しには相手の大きさを確認します。自身の軽減とは別です。",
+        "Wind Tackleで押す前に相手の大きさを確認します。ブレイク狙いなら被弾後のCounter Strikeの10秒に合わせます。"
+      ]
+    },
+    "comparison": [
+      "helgon",
+      "Jawling and Helgon share the passive window. Helgon’s timed guard is a separate active skill.",
+      "Jawling 和 Helgon 共享被动窗口，Helgon 的精准架势则是独立主动技能。",
+      "Jawling 和 Helgon 共享被動窗口，Helgon 的精準架勢是獨立主動技。",
+      "JawlingとHelgonは同じ特性を持ちます。Helgonのタイミング型の構えは別の技です。"
+    ]
+  },
+  "10009030": {
+    "guide": "controls-keyboard-controller-mobile",
+    "notes": {
+      "en": [
+        "Full Overload Energy gives the next skill 40% bonus damage. Move and use skills to fill the resource, then choose the next cast.",
+        "Build Overload Energy while moving. Check whether it is full before spending the next cast. Use Mud Ball Drift hits if you can maintain the attack window."
+      ],
+      "zh-CN": [
+        "超负荷能量满后，下一招增伤40%。 移动和施放技能来充能，再选择下一招。",
+        "移动时积超负荷能量，出下一招前先看是否已满。能持续命中时再靠 Mud Ball Drift 叠增伤。"
+      ],
+      "zh-TW": [
+        "超負荷能量滿後，下一招增傷40%。 移動與施放技能來充能，再選下一招。",
+        "移動時累積超負荷能量，下一招前先看有沒有滿。能持續命中時，再靠 Mud Ball Drift 疊增傷。"
+      ],
+      "ja": [
+        "オーバーロードが満タンになると次の技のダメージが40%上がります。 移動や技でため、次に使う技を選びます。",
+        "移動でゲージをため、次の技を使う前に満タンか確認します。命中を維持できるならMud Ball Driftで強化を重ねます。"
+      ]
+    },
+    "comparison": [
+      "waleetle",
+      "Compare Baleetle’s single next-cast enhancement with Waleetle’s Sandstorm Spin bonus. The same trait name does not make their bonuses identical.",
+      "Baleetle 强化下一招，Waleetle 另有旋转提速。特性同名，效果范围要分别查。",
+      "Baleetle 強化下一招，Waleetle 還有旋轉提速。同名特性要分別查效果。",
+      "Baleetleは次の技を強化し、Waleetleには回転を速くする効果もあります。同名でも内容を別に見ます。"
+    ]
+  }
+}
