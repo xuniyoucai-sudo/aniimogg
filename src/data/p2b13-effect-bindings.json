@@ -1,0 +1,150 @@
+{
+  "10008794": {
+    "Arc Strike": {
+      "note": "10008794",
+      "sha256": "23e55f0f9209cc1b049ec4fa45838a4db94656b9f287be9ba7b78249153df5f8"
+    }
+  },
+  "10008795": {
+    "Cloud Shield": {
+      "note": "10009034",
+      "sha256": "ece2c825a235e25b40c73b3d98511a5295feed0b02d7d27f10d8f93c422369a6"
+    }
+  },
+  "10008801": {
+    "Sun-Kissed": {
+      "note": "10008801",
+      "sha256": "b663c1600d1868b9ca31a3741ab24d6fe71eb714c6dd5d6306c1b592b61bd077"
+    }
+  },
+  "10008802": {
+    "Healing Rose": {
+      "note": "10008802",
+      "sha256": "711568b6b09d8637f1f50233b7c606384b46ae3eac12cad601bf88d6ea27f4f0"
+    }
+  },
+  "10008803": {
+    "Thunder Field": {
+      "note": "10008803",
+      "sha256": "5bdb51badbb43dd97063a2a41536e5def6942fe06f7034ae3e48df2e3007d3c2"
+    }
+  },
+  "10008815": {
+    "Magma Surge": {
+      "note": "10008815",
+      "sha256": "296e943bea736cd5c72232f16e39cb180a6a5821db9ae010ac0dedcf9cd96d4e"
+    }
+  },
+  "10008824": {
+    "Burn Breaker": {
+      "note": "10008824",
+      "sha256": "975dc8435124aa7312b6df84f167aa5ec86f0f15f097d365f5769f1a39090c14"
+    },
+    "Fire Bolt": {
+      "note": "10008933",
+      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+    }
+  },
+  "10008846": {
+    "Power Sustain": {
+      "note": "10008846",
+      "sha256": "84495f8b2120d62b2458c7b5e28a26f34a9f7107e2a8e34f65ece2490308d7ca"
+    }
+  },
+  "10008847": {
+    "Healing Water": {
+      "note": "10008847",
+      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
+    }
+  },
+  "10008857": {
+    "Lightning Blade Impact": {
+      "note": "10008857",
+      "sha256": "2649c85a39bd9638af7c0dc46daae50f25c73dc1d4ee6282c21decfe5b922c93"
+    }
+  },
+  "10008879": {
+    "Darkwheel Slash": {
+      "note": "10008879",
+      "sha256": "5d3a1c8f3d292789d0bccb365c0cc9379865ed31608ce18bdf57162ba733145a"
+    }
+  },
+  "10008883": {
+    "Purifying Dance": {
+      "note": "10008932",
+      "sha256": "093e4c110dc59b942f87c64505025a4805e431f4f7e337474108be4e3a5417aa"
+    }
+  },
+  "10008887": {
+    "Moon-Washed": {
+      "note": "10008887",
+      "sha256": "a5fd6c68171cea1755b0b7152fa35db9031fe9c99cf0e22af8323411abeb3b5b"
+    }
+  },
+  "10008896": {
+    "Thunder Field": {
+      "note": "10008803",
+      "sha256": "5bdb51badbb43dd97063a2a41536e5def6942fe06f7034ae3e48df2e3007d3c2"
+    }
+  },
+  "10008921": {
+    "Malicious Outburst": {
+      "note": "10008921",
+      "sha256": "e685d94c99e70fffe164bccaf3b4eb5514d62c1ba04d6b4d218b60eda5d90298"
+    }
+  },
+  "10008922": {
+    "Frost Tail Strike": {
+      "note": "10008922",
+      "sha256": "dd1f4726e16a1f16ec5fe9f29008ec732db11d73fdfa7a01f7a36ad8c96ef28d"
+    }
+  },
+  "10008932": {
+    "Purifying Dance": {
+      "note": "10008932",
+      "sha256": "093e4c110dc59b942f87c64505025a4805e431f4f7e337474108be4e3a5417aa"
+    }
+  },
+  "10008933": {
+    "Fire Bolt": {
+      "note": "10008933",
+      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+    }
+  },
+  "10008943": {
+    "Victory Concerto": {
+      "note": "10008943",
+      "sha256": "f4ba99ae9b86918d2ba117018be7e39b566f00ca6ce954241a84f733ebbef1cb"
+    }
+  },
+  "10008946": {
+    "Healing Water": {
+      "note": "10008847",
+      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
+    }
+  },
+  "10008996": {
+    "Hydro Roll": {
+      "note": "10008996",
+      "sha256": "041007009a25b66b9aa6625f8c81977f54d63d5f30f382a4709fe675050b7c00"
+    }
+  },
+  "10008999": {
+    "Fire Bolt": {
+      "note": "10008933",
+      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+    }
+  },
+  "10009034": {
+    "Cloud Shield": {
+      "note": "10009034",
+      "sha256": "ece2c825a235e25b40c73b3d98511a5295feed0b02d7d27f10d8f93c422369a6"
+    }
+  },
+  "10009038": {
+    "Rock Tackle": {
+      "note": "10009038",
+      "sha256": "5e3fc1e91e42a493a7e274aaf6f65fa2c2c033c4708fb497d5774d06ef533846"
+    }
+  }
+}

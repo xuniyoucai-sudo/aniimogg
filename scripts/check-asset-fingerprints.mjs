@@ -24,6 +24,7 @@ const expected=Object.values(manifest.assets).map(a=>a.file).sort();
 const refsFor=keys=>keys.map(k=>manifest.assets[k].file).sort();
 const region=refsFor(['app','styles','siteContent','accessibility','region','regionStyle']);
 const event=refsFor(['app','styles','siteContent','accessibility','events','eventStyle']);
+const skills=refsFor(['app','styles','siteContent','accessibility','skillLibrary','skillLibraryStyle']);
 const shared=refsFor(['app','styles','siteContent','accessibility']),catalogue=refsFor(['app','styles','siteContent','accessibility','compendium','compendiumStyle']),team=refsFor(['styles','siteContent','accessibility','team','teamStyle']);
 for(const file of html){
   const text=fs.readFileSync(file,'utf8');
@@ -35,7 +36,7 @@ for(const file of html){
   const refs=[...text.matchAll(/<(?:script|link)\b[^>]*(?:src|href)="([^"]+)"[^>]*>/g)].map(m=>m[1]).filter(s=>/\.(?:js|css)(?:\?|$)/.test(s)&&!s.startsWith('https:'));
   assert.equal(new Set(refs).size,refs.length,file+' duplicate asset');
   for(const ref of refs)assert.ok(expected.includes(ref),file+' must use manifest asset');
-  if(file.endsWith('index.html')||file==='404.html')assert.deepEqual(refs.sort(),file.includes('guides/confirmed-aniimo/')?catalogue:file.includes('team-builder/')?team:/^(?:zh-cn\/|zh-tw\/|ja\/)?map\//.test(file)?region:/^(?:zh-cn\/|zh-tw\/|ja\/)?(?:events|codes|patch-notes)\//.test(file)?event:shared,file+' page-specific bundle');
+  if(file.endsWith('index.html')||file==='404.html')assert.deepEqual(refs.sort(),file.includes('guides/confirmed-aniimo/')?catalogue:file.includes('team-builder/')?team:/^(?:zh-cn\/|zh-tw\/|ja\/)?skills\//.test(file)?skills:/^(?:zh-cn\/|zh-tw\/|ja\/)?map\//.test(file)?region:/^(?:zh-cn\/|zh-tw\/|ja\/)?(?:events|codes|patch-notes)\//.test(file)?event:shared,file+' page-specific bundle');
   for(const ref of refs){assert.ok(ref.startsWith('/assets/'));assert.ok(!ref.includes('?'));assert.ok(fs.existsSync('.'+ref));}
   assert.ok(!/\/(?:app\.js|[^"\s]+\.css)\?v=/.test(text),file+' fixed query');
   assert.ok(!/file:\/\/|localhost:\d|127\.0\.0\.1:\d|\/Users\//.test(text),file+' machine-specific URL');

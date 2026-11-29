@@ -95,7 +95,7 @@ for(const prefix of ['', 'zh-cn/', 'zh-tw/', 'ja/']){
 for(const prefix of ['', 'zh-cn/', 'zh-tw/', 'ja/']){
   const catalogue=fs.readFileSync(path.join(root,prefix,'guides/confirmed-aniimo/index.html'),'utf8');
   for(const item of aniimoIndex)if(!catalogue.includes(`href="${localizedEntryUrl(item,prefix)}"`))errors.push(`${prefix}compendium: missing public number/form route ${item[0]}`);
-  for(const token of ['"dateModified":"2026-11-14"','Witchin','Little Fire Spirit','data-aniimo-save="021"','data-aniimo-save="11001"','<td>021</td><td>Hexxin</td><td>Witchin</td>','<td>11001</td><td>Sparkelf</td><td>Little Fire Spirit</td>'])if(!catalogue.includes(token))errors.push(`${prefix}compendium: missing migration protection ${token}`);
+  for(const token of ['"dateModified":"2026-11-29"','Witchin','Little Fire Spirit','data-aniimo-save="021"','data-aniimo-save="11001"','<td>021</td><td>Hexxin</td><td>Witchin</td>','<td>11001</td><td>Sparkelf</td><td>Little Fire Spirit</td>'])if(!catalogue.includes(token))errors.push(`${prefix}compendium: missing migration protection ${token}`);
   const profile=fs.readFileSync(path.join(root,prefix,'aniimo/witchin/index.html'),'utf8');
   const hexxin=aniimoIndex.find(row=>entryKey(row)==='021');
   const localName=localizations.records[hexxin[1]].localizedNames[localeByPrefix[prefix]];

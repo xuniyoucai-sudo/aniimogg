@@ -1,0 +1,63 @@
+const library=document.querySelector('[data-skills]');
+const find=selector=>library.querySelector(selector);
+const {rows,text,kinds,elements}=JSON.parse(find('[data-skill-config]').textContent);
+const esc=value=>String(value??text.unknown).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const normalize=value=>value.normalize('NFKC').toLocaleLowerCase().trim();
+const controls=Object.fromEntries([...library.querySelectorAll('[data-skill-filter]')].map(node=>[node.dataset.skillFilter,node]));
+const requested=new URLSearchParams(location.search).get('form');
+if([...controls.form.options].some(o=>o.value===requested))controls.form.value=requested;
+const search=find('[data-skill-search]');
+const status=find('[data-skill-status]');
+const results=find('[data-skill-results]');
+const more=find('[data-skill-more]');
+const comparison=find('[data-skill-comparison]');
+const compared=find('[data-skill-compared]');
+const byId=new Map(rows.map(row=>[row.id,row]));
+const selected=new Set();
+const pageSize=24;
+let limit=pageSize;
+const matches=row=>{
+  const q=normalize(search.value);
+  return (!q||normalize([row.name,row.english,row.formName,row.officialName].join(' ')).includes(q))
+    && (!controls.form.value||row.form===controls.form.value)
+    && (!controls.element.value||row.elements.includes(controls.element.value))
+    && (!controls.effect.value||(row.kind||'unknown')===controls.effect.value);
+};
+const comparisonButton=row=>`<button type="button" data-skill-id="${esc(row.id)}" aria-pressed="${selected.has(row.id)}">${esc(selected.has(row.id)?text.remove:text.compare)}<span class="sr-only"> ${esc(row.name)} · ${esc(row.formName)}</span></button>`;
+const stats=row=>`<dl class="skill-metrics"><div><dt>${esc(text.cost)}</dt><dd>${esc(row.cost)}</dd></div><div><dt>${esc(text.power)}</dt><dd>${esc(row.power)}</dd></div></dl>`;
+const card=row=>`<article><h2>${esc(row.name)}</h2><p><a href="${esc(row.profile)}">${esc(row.formName)}</a> · ${esc(row.groupName)}</p>${stats(row)}<p><strong>${esc(text.effect)}</strong> ${esc(row.effect??text.unknown)}</p><p><strong>${esc(text.trigger)}</strong> ${esc(row.trigger??text.unknown)}</p><p><a href="${esc(row.source)}">Wiki</a></p>${comparisonButton(row)}</article>`;
+function render(message=''){
+  const filtered=rows.filter(matches).sort((a,b)=>Number(Boolean(b.effect))-Number(Boolean(a.effect)));
+  results.innerHTML=filtered.length?filtered.slice(0,limit).map(card).join(''):`<p>${esc(text.empty)}</p>`;
+  status.textContent=message||text.count+': '+filtered.length;
+  more.hidden=filtered.length<=limit;
+  comparison.hidden=selected.size===0;
+  compared.innerHTML=[...selected].map(id=>{const row=byId.get(id);return `<article><h3>${esc(row.name)} · ${esc(row.formName)}</h3><p>${esc(row.groupName)}</p>${stats(row)}${comparisonButton(row)}</article>`;}).join('');
+}
+function resetPage(){limit=pageSize;render();}
+search.addEventListener('input',resetPage);
+Object.values(controls).forEach(control=>control.addEventListener('change',resetPage));
+more.addEventListener('click',()=>{
+  const first=limit;limit+=pageSize;render();
+  results.querySelectorAll('[data-skill-id]')[first]?.focus();
+});
+find('[data-skill-clear]').addEventListener('click',()=>{selected.clear();render();search.focus()});
+library.addEventListener('click',event=>{
+  const button=event.target.closest('[data-skill-id]');
+  if(!button)return;
+  const id=button.dataset.skillId;
+  const fromResults=results.contains(button);
+  if(selected.has(id))selected.delete(id);
+  else{
+    const group=byId.get(id).group;
+    if(selected.size===3||[...selected].some(key=>byId.get(key).group!==group)){
+      status.textContent=text.guard;
+      return;
+    }
+    selected.add(id);
+  }
+  render();
+  const target=(fromResults?results:compared).querySelector(`[data-skill-id="${CSS.escape(id)}"]`)||results.querySelector(`[data-skill-id="${CSS.escape(id)}"]`);
+  (target||search).focus();
+});
+render();

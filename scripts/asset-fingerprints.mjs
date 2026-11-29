@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 
-export const assetInputs={app:'app.js',styles:'styles.css',siteContent:'site-content.css',accessibility:'accessibility.css',aniimoModel:'aniimo-model.js',teamModel:'team-model.js',team:'team-builder.js',teamStyle:'team-builder.css',compendium:'compendium.js',compendiumStyle:'compendium.css',regionModel:'region-model.js',region:'region-explorer.js',regionStyle:'region-explorer.css',eventModel:'event-model.js',events:'events-center.js',eventStyle:'events-center.css'};
+export const assetInputs={app:'app.js',styles:'styles.css',siteContent:'site-content.css',accessibility:'accessibility.css',aniimoModel:'aniimo-model.js',teamModel:'team-model.js',team:'team-builder.js',teamStyle:'team-builder.css',compendium:'compendium.js',compendiumStyle:'compendium.css',regionModel:'region-model.js',region:'region-explorer.js',regionStyle:'region-explorer.css',eventModel:'event-model.js',events:'events-center.js',eventStyle:'events-center.css',skillLibrary:'skill-library.js',skillLibraryStyle:'skill-library.css'};
 export const sha256=bytes=>createHash('sha256').update(bytes).digest('hex');
 export function fingerprintAssets(root){
   const assets={};
