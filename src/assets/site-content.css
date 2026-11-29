@@ -109,3 +109,10 @@
 @media (max-width: 650px) {
   .species-profile .species-hero img { max-height: 17rem; }
 }
+
+@media (max-width: 650px) {
+  .species-profile .profile-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .species-profile .profile-stats > div { padding-inline: 0.75rem; }
+}

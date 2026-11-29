@@ -1,5 +1,6 @@
 {
   "en": {
+    "profile": "Battle guide",
     "title": "Region Explorer",
     "lead": "Explore the regions of Idyll and discover the Aniimo that inhabit them.",
     "overview": "Idyll world overview",
@@ -44,6 +45,7 @@
     "guideHint": "The linked Homeland/RV guide includes historical world names. Use this page’s verified hierarchy for current region classification."
   },
   "zh-CN": {
+    "profile": "实战资料",
     "title": "地区探索中心",
     "lead": "探索 Idyll 世界的地图区域，了解各地区环境、角色与相关故事。",
     "overview": "Idyll 世界总览",
@@ -88,6 +90,7 @@
     "guideHint": "关联的家园／RV 攻略包含历史世界名称；当前地区层级请以本页核验资料为准。"
   },
   "zh-TW": {
+    "profile": "實戰資料",
     "title": "地區探索中心",
     "lead": "探索 Idyll 的地圖區域，認識當地環境、伊莫及相關故事。",
     "overview": "Idyll 世界概覽",
@@ -132,6 +135,7 @@
     "guideHint": "連結的家園／RV 攻略保留歷史世界名稱；現行地區分類請以本頁查核結果為準。"
   },
   "ja": {
+    "profile": "戦い方ガイド",
     "title": "地域エクスプローラー",
     "lead": "Idyllの各地域を巡り、環境や暮らすAniimo、関連する物語を調べましょう。",
     "overview": "Idyllの世界",

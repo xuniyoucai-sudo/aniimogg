@@ -1,0 +1,86 @@
+{
+  "10008933": [
+    "Fire Kick",
+    "Fire Kick rewards a successful dodge with a damage boost. Practice against a telegraphed strike: time the jump for the incoming hit, then use the opening to attack. If the target is out of reach, use Fire Bolt, which can be aimed by holding the skill button.",
+    "火焰踢成功闪避后可获得伤害增益。练习时先选前摇明显的攻击，在命中前起跳，再利用空档输出。目标离得较远时，可长按火球技能键瞄准。",
+    "成功以火焰踢閃過攻擊可提高傷害。練習時先挑前置動作明顯的招式，在命中前起跳，再趁空檔輸出。目標離得較遠時，可長按火球技能鍵瞄準。",
+    "炎のキックは回避に成功すると与ダメージが上がります。予備動作が見やすい攻撃で、着弾直前に跳ぶ練習をしましょう。相手が離れている場合は、火球のスキルボタンを長押しして狙えます。"
+  ],
+  "10008824": [
+    "Falling Star",
+    "Falling Star deals area damage around the landing point. Wait until enemies bunch together before committing the leap. Against a single target with a clear attack tell, Fire Kick offers a dodge-triggered damage boost instead.",
+    "坠落攻击会对落点周围造成范围伤害。等敌人聚集再起跳。单挑且对手招式前摇明显时，可使用火焰踢，成功闪避后获得伤害增益。",
+    "墜落攻擊會對落點周圍造成範圍傷害。等敵人聚攏後再起跳。單挑時若對手的攻擊前兆明顯，也可用火焰踢，閃避成功後提高傷害。",
+    "落下攻撃は着地点の周囲を巻き込みます。敵が集まってから跳びましょう。単体戦で相手の予備動作を読みやすいときは、回避成功でダメージが上がる炎のキックも選べます。"
+  ],
+  "10009034": [
+    "Shrouded in Mist",
+    "Reach four stacks by using basic attacks or keeping Nimbi off the field. The next skill consumes the resulting state. Use Thunder Bolt when paralysis matters, or Cloud Orb when a wider explosion helps.",
+    "普攻或让云朵羊离场积攒层数，达到四层后进入强化状态。下一次技能会消耗它。需要麻痹时选雷击，需要较大爆炸范围时选云球。",
+    "用普攻或讓雲朵羊退場累積層數，達四層會進入強化狀態，並在下次施放技能時消耗。需要麻痺時可選雷擊，想擴大爆炸範圍則可用雲球。",
+    "通常攻撃か控えに回ることでスタックをため、4つで強化状態になります。次のスキルで消費するので、麻痺が必要なら雷の技、広い範囲を巻き込みたいなら雲の弾を選びます。"
+  ],
+  "10008946": [
+    "Spring of Life",
+    "Spring of Life heals allies who stay inside its fixed area. Place it where the party expects to stand during the next attack window. If everyone has to spread out, Healing Water restores party HP without requiring them to stay in that zone.",
+    "生命之泉设在固定位置，队友需留在区域内接受治疗。预判下一轮输出的站位再放置；如果队友必须分散，可用不依赖这片区域的群体治疗技能。",
+    "生命之泉固定在施放位置，隊友在範圍內才會受到治療。可先確認下一輪輸出的位置再施放。隊伍需要分散時，可改用不受該區域限制的群體治療技能。",
+    "回復エリアの位置は固定され、中にいる味方が回復します。次に攻撃を続けられる場所を選んで設置しましょう。散開が必要なら、エリアにとどまる必要のない全体回復が使えます。"
+  ],
+  "10008996": [
+    "Appeal",
+    "The BREAK bonus checks for an opposite-sex member of the Susuta family when Panpanta enters combat. Confirm both requirements when selecting teammates. Water Cannon still creates a puddle without relying on that trait.",
+    "入战时，队里需要有异性的羞羞獭家族成员，才能触发破韧效率增益。配队时同时核对家族和性别。水炮制造水洼不依赖这项特性。",
+    "入戰時，隊伍需有異性的羞羞獺家族成員，才會觸發破韌效率加成。組隊時請同時確認家族與性別。水砲形成水窪無須觸發此特性。",
+    "戦闘開始時に、性別が異なるシュシュタ系統の仲間がいるとブレイク効率が上がります。編成時に系統と性別の両方を確認しましょう。水の大砲で水たまりを作る効果は、この特性を必要としません。"
+  ],
+  "10008815": [
+    "Magma Surge",
+    "Magma Surge can stun a target with more than five Fire Debuff stacks. Check the stack count before casting, and hold Lava Punch until afterward if you still need those stacks, since the punch removes them.",
+    "目标身上的火减益超过五层时，岩浆攻击可使其眩晕。出手前先看层数。如果还需要叠层触发控制，先别用会清除火减益的熔岩拳。",
+    "目標的火減益超過五層時，岩漿攻擊可使其暈眩。施放前先確認層數。若要靠層數觸發控制，先保留會清除火減益的熔岩拳。",
+    "対象の火のデバフが5スタックを超えると、マグマの技でスタンを狙えます。発動前に数を確認し、スタックを消費する溶岩のパンチは後に回しましょう。"
+  ],
+  "10008803": [
+    "Thunder Field",
+    "Thunder Field follows the target. Lightning attacks against targets in the field trigger extra Lightning hits and apply Lightning Debuff, subject to a trigger interval. Coordinate Lightning attacks while the field is active.",
+    "雷场会跟随目标。雷属性攻击命中场内目标可追加雷击并施加雷减益，触发有间隔限制。组队时可把雷属性攻击安排在雷场生效期间。",
+    "雷場會跟著目標移動。雷屬性攻擊命中場內目標時，可追加雷擊並施加雷減益，觸發有間隔限制。組隊時可集中在雷場生效期間出手。",
+    "雷のフィールドは対象を追います。範囲内の敵に雷属性攻撃を当てると追加攻撃と雷のデバフが発生し、連続発動には間隔があります。味方の雷属性攻撃を展開中に合わせましょう。"
+  ],
+  "10008857": [
+    "Lightning Blade Storm",
+    "Lightning Blade Storm spends Energy while chaining slashes. It ends with a spinning slash when Energy runs out or when you trigger it again. Extend the chain only when the enemy is likely to stay within reach.",
+    "雷刃连斩会持续消耗能量。能量耗尽或再次按键时会接回旋斩。只有目标短时间内仍在攻击范围时，才适合延长连斩。",
+    "雷刃連斬會持續消耗能量。能量耗盡或再次按鍵時，會接上迴旋斬。預期敵人仍會留在攻擊範圍時，再延長連斬。",
+    "雷刃の連続斬りは途中でエネルギーを消費し、エネルギー切れか再入力で回転斬りに移ります。敵を攻撃範囲にとどめられそうな場面で連撃を伸ばしましょう。"
+  ],
+  "10008802": [
+    "Healing Rose",
+    "Healing Rose marks a target. The mark needs three critical hits on that target before it heals nearby allies. Use it on an enemy the party is already focusing, so attacks and healing can happen in the same area.",
+    "治疗玫瑰会标记目标。该目标受到三次暴击后，才会触发对附近队友的治疗。优先标记队伍正在集火的目标，让输出和治疗集中在同一区域。",
+    "治療玫瑰會在目標身上留下標記。待目標受到三次暴擊，才會治療附近隊友。可先標記隊伍正在集火的敵人，讓攻擊與治療落在同一區域。",
+    "回復のバラが敵に印を付け、その敵へのクリティカルが3回に達すると近くの味方が回復します。味方が集中攻撃している敵に印を付けると、攻撃と回復を同じ場所で進められます。"
+  ],
+  "10008801": [
+    "Solar Grace",
+    "Four basic attacks grant Solar Halo, which enhances the next skill. Use the charged skill on the target you want to prioritize. Holy Roar, for example, applies all three Light Damage Amp stacks at once when enhanced.",
+    "四次普攻后会获得强化下一次技能的状态。把强化留给当前优先目标。例如，强化后的咆哮命中时可一次叠满三层光伤加成。",
+    "四次普攻後會取得強化下一次技能的狀態。可把強化留給優先目標，例如強化後的咆哮命中時，可一次疊滿三層光屬性傷害加成。",
+    "通常攻撃4回で次のスキルを強化する状態になります。優先したい敵に合わせて使いましょう。たとえば強化された咆哮が命中すると、光ダメージ増加を一度に3スタック得られます。"
+  ],
+  "10008887": [
+    "Lunar Power",
+    "Casting a skill or Ultimate grants four marks. Each basic attack that lands uses a mark for extra damage and a small heal. Practice following a skill with basic attacks while the target stays in range.",
+    "施放技能或终结技可获得四层标记。每次普攻命中消耗一层，造成额外伤害并少量回血。可练习在技能结束后、目标还在射程内时接普攻。",
+    "施放技能或終結技後會取得四層標記。普攻命中時消耗一層，造成額外傷害並回復少量生命。可練習趁目標仍在射程內時接普攻。",
+    "スキルか必殺技を使うと印を4つ得ます。通常攻撃が当たるたびに印を1つ消費し、追加ダメージと少量の回復が発生します。敵が射程にいるうちに通常攻撃をつなげてみましょう。"
+  ],
+  "10008921": [
+    "Malicious Outburst",
+    "Malicious Outburst reduces the value of shields enemies gain after being hit. Use it before an expected shield refresh. For an Energy recovery window, Euphoric Sonic Blast restores Energy and can hit enemies lined up in front.",
+    "恶意爆发会削弱命中后敌方新获得的护盾。预判对手即将补盾时使用。需要回能时，可使用能贯穿前方敌人并恢复能量的声波技能。",
+    "惡意爆發會降低敵人被擊中後新取得的護盾量。可在對手即將補盾前施放。若需要回能，聲波技能可貫穿前方敵人並恢復能量。",
+    "エネルギーの爆発を当てると、その後に敵が得るシールドが弱くなります。敵がシールドを張り直す前に使いましょう。エネルギーが必要なら、正面の敵を貫通して回復できる音波の技も使えます。"
+  ]
+}

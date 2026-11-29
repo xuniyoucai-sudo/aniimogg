@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+import {p2bProfileNotes} from './p2b-profile-notes.mjs';
 
 const evidence = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-profile-evidence.json', import.meta.url)));
 const localizations = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-localizations.json', import.meta.url)));
@@ -55,6 +56,6 @@ export function speciesProfileContent(wikiId, lang, escape) {
     reviewed: q.reviewed + ' · ' + evidence.verifiedAt,
     heading: q.source,
     scope: q.scope,
-    body: stats + skills + habitats + evolution,
+    body: stats + p2bProfileNotes(wikiId, lang, record, evidence.profiles[wikiId].en, escape) + skills + habitats + evolution,
   };
 }

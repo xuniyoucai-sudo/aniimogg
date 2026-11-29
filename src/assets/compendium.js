@@ -1,3 +1,10 @@
+const notes = {
+  'ag-a70278bedef56b5b': ['25% more damage when exploiting an elemental weakness.', '属性克制时伤害提高25%。', '屬性克制時傷害提高25%。', '弱点属性で攻撃すると与ダメージが25%増えます。'],
+  'ag-715f4ad9fe468e54': ['Eight basic attacks in combat enhance the next skill. Its damage counts as basic attack damage.', '战斗中普攻八次强化下次技能。强化技能的伤害按普攻计算。', '戰鬥中普攻八次強化下一次技能，其傷害視為普攻傷害。', '戦闘中に通常攻撃を8回行うと次のスキルが強化され、通常攻撃ダメージ扱いになります。'],
+  'ag-ad6232569c52545a': ['Defeating a target grants a 20-second damage buff. Stacks twice.', '击败目标后获得20秒伤害增益，最多两层。', '擊敗目標後獲得20秒傷害增益，最多兩層。', '敵を倒すと20秒のダメージ強化を獲得し、最大2スタックまで重なります。'],
+};
+const formNote = (id, language) => notes[id]?.[['en','zh-CN','zh-TW','ja'].indexOf(language)];
+
 import {normalizeQuery,matchesForm,displayName} from './aniimo-model.js';
 export {normalizeQuery,matchesForm};
 export function createCollection(records,getStorage,warn,copy){
@@ -46,7 +53,7 @@ if(typeof document!=='undefined')document.querySelectorAll('.aniimo-index[data-c
  };
  const detail=find('.form-detail'),comparison=find('.form-comparison');let detailOpener=null,compareOpener=null;
  const detailRows=r=>[[q.entity,r.entityId],[q.officialName,r.officialName],[q.localizedName,r.localizedNames[document.documentElement.lang]||q.unknown],[q.number,r.entryNo],[q.form,x.formLabels[r.formType]],[q.elements,r.elements.map(v=>x.elementLabels[v]||v).join(' / ')],[q.roles,r.roles.map(v=>x.roleLabels[v]||v).join(' / ')],[q.group,String(r.indexGroupId)],[q.stage,labelStage(r)],[q.aliases,r.aliases.join(' / ')||q.unknown],[q.sourceId,r.sourceRecordId],[q.verified,date],[q.localizationVerified,localizationDate||q.unknown],[q.status,q.official]];
- const showDetails=(id,opener)=>{const r=byId.get(id);if(!r)return;detailOpener=opener;detail.querySelector('.detail-content').innerHTML=`<h2 id="form-detail-title">${name(r)}</h2><dl>${detailRows(r).map(([k,v])=>`<div><dt>${escape(k)}</dt><dd>${escape(v)}</dd></div>`).join('')}<div><dt>${escape(q.sourceUrl)}</dt><dd><a href="${escape(r.localizedSourceUrl||r.sourceUrl)}" target="_blank" rel="nofollow noopener">Wiki ↗</a></dd></div></dl><p>${escape(q.groupNote)}</p><p>${escape(q.boundary)}</p><div class="detail-actions">${saveButton(r)}${compareButton(r)}</div>`;syncSaved();detail.showModal();};
+ const showDetails=(id,opener)=>{const r=byId.get(id);if(!r)return;detailOpener=opener;const note=formNote(id,document.documentElement.lang);detail.querySelector('.detail-content').innerHTML=`<h2 id="form-detail-title">${name(r)}</h2><dl>${detailRows(r).map(([k,v])=>`<div><dt>${escape(k)}</dt><dd>${escape(v)}</dd></div>`).join('')}<div><dt>${escape(q.sourceUrl)}</dt><dd><a href="${escape(r.localizedSourceUrl||r.sourceUrl)}" target="_blank" rel="nofollow noopener">Wiki ↗</a></dd></div></dl>${note?`<p class="form-mechanic-note">${escape(note)}</p>`: ''}<p>${escape(q.groupNote)}</p><p>${escape(q.boundary)}</p><div class="detail-actions">${saveButton(r)}${compareButton(r)}</div>`;syncSaved();detail.showModal();};
  const renderCompare=()=>{
   const restoreComparisonFocus=comparison.open&&comparison.contains(document.activeElement);
   const items=[...selected].map(id=>byId.get(id)),tray=find('.compare-tray');tray.hidden=items.length===0;

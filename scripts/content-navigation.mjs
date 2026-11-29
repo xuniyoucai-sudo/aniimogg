@@ -7,7 +7,7 @@ const copy = {
     facing: 'Compare forms and plan a team',
     officialArt: 'Official artwork',
     regionField: 'Official Wiki region',
-    profileTitle: 'Elements, role and official Aniimo entry',
+    profileTitle: 'Skills, stats and official Aniimo entry',
   },
   'zh-CN': {
     contents: '本文目录', next: '下一步怎么查', regions: '按地区探索',
@@ -17,7 +17,7 @@ const copy = {
     facing: '对比形态与规划队伍',
     officialArt: '官方形象图',
     regionField: '官方图鉴地区',
-    profileTitle: '属性、定位与官方图鉴',
+    profileTitle: '技能、面板与官方图鉴',
   },
   'zh-TW': {
     contents: '本頁目錄', next: '接下來可以查什麼', regions: '依地區探索',
@@ -27,7 +27,7 @@ const copy = {
     facing: '比較形態與規劃隊伍',
     officialArt: '官方角色圖',
     regionField: '官方圖鑑地區',
-    profileTitle: '屬性、定位與官方圖鑑',
+    profileTitle: '技能、面板與官方圖鑑',
   },
   ja: {
     contents: 'この記事の目次', next: '次に確認すること', regions: '地域から探す',
@@ -37,7 +37,7 @@ const copy = {
     facing: 'フォルム比較と編成の準備',
     officialArt: '公式イラスト',
     regionField: '公式図鑑での地域',
-    profileTitle: '属性・役割と公式図鑑',
+    profileTitle: 'スキル・ステータスと公式図鑑',
   },
 };
 
