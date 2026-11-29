@@ -10,18 +10,18 @@ const costs=read('aniimo-profile-training').records;
 const bindings=read('p2b13-effect-bindings');
 const effects=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b13-skill-effects.json',import.meta.url)));
 const copy={
- en:['Skill reference','Search named skills and compare the listed cost and power. Elements refer to the form.','Search skill or form','Form','Form element','Verified effect','All','Name','Official group','Cost','Power','Trigger','Compare','Remove','Clear comparison','Select up to three skills from the same official group.','No results','Show more','Results','Unknown','Skill details','Healing','Recovery','Control','Shield','Damage','Debuff','BREAK','Buff','Cleanse','Mobility'],
- 'zh-CN':['技能资料库','搜索技能，比较官方消耗与威力。属性指角色形态属性。','搜索技能或形态','形态','形态属性','已核实效果','全部','技能','官方分类','消耗','威力','触发条件','比较','移除','清空比较','请选择最多三个同一官方分类的技能。','没有结果','查看更多','结果','未知','技能详情','治疗','回复','控制','护盾','伤害','减益','击破','增益','净化','位移'],
- 'zh-TW':['技能資料庫','搜尋技能，比較官方消耗與威力。屬性指角色形態屬性。','搜尋技能或形態','形態','形態屬性','已核實效果','全部','技能','官方分類','消耗','威力','觸發條件','比較','移除','清空比較','請選擇最多三個同一官方分類的技能。','沒有結果','顯示更多','結果','未知','技能詳情','治療','回復','控制','護盾','傷害','減益','擊破','增益','淨化','位移'],
- ja:['スキル資料','スキルを検索し、公式の消費と威力を比較できます。属性はフォルムの属性です。','スキル・フォルム名で検索','フォルム','フォルムの属性','確認済みの効果','すべて','スキル','公式分類','消費','威力','発動条件','比較','解除','比較をクリア','同じ公式分類のスキルを3つまで選べます。','該当なし','さらに表示','結果','未確認','スキル詳細','回復','エナジー回復','行動制限','シールド','ダメージ','弱体','ブレイク','強化','弱体解除','移動'],
+ en:['Skill reference','Search named skills and compare the listed cost and power. Elements refer to the form.','Search skill or form','Form','Form element','Verified effect','All','Name','Official group','Cost','Power','Use notes and conditions','Compare','Remove','Clear comparison','Select up to three skills from the same official group.','No results','Show more','Results','Unknown','Skill details','Healing','Recovery','Control','Shield','Damage','Debuff','BREAK','Buff','Cleanse','Mobility'],
+ 'zh-CN':['技能资料库','搜索技能，比较官方消耗与威力。属性指角色形态属性。','搜索技能或形态','形态','形态属性','已核实效果','全部','技能','官方分类','消耗','威力','使用建议与条件','比较','移除','清空比较','请选择最多三个同一官方分类的技能。','没有结果','查看更多','结果','未知','技能详情','治疗','回复','控制','护盾','伤害','减益','击破','增益','净化','位移'],
+ 'zh-TW':['技能資料庫','搜尋技能，比較官方消耗與威力。屬性指角色形態屬性。','搜尋技能或形態','形態','形態屬性','已核實效果','全部','技能','官方分類','消耗','威力','使用建議與條件','比較','移除','清空比較','請選擇最多三個同一官方分類的技能。','沒有結果','顯示更多','結果','未知','技能詳情','治療','回復','控制','護盾','傷害','減益','擊破','增益','淨化','位移'],
+ ja:['スキル資料','スキルを検索し、公式の消費と威力を比較できます。属性はフォルムの属性です。','スキル・フォルム名で検索','フォルム','フォルムの属性','確認済みの効果','すべて','スキル','公式分類','消費','威力','使い方と条件','比較','解除','比較をクリア','同じ公式分類のスキルを3つまで選べます。','該当なし','さらに表示','結果','未確認','スキル詳細','回復','エナジー回復','行動制限','シールド','ダメージ','弱体','ブレイク','強化','弱体解除','移動'],
 };
 const names=['title','lead','search','form','element','effect','all','name','group','cost','power','trigger','compare','remove','clear','guard','empty','more','count','unknown','detail'];
 const classes=['healing','recovery','control','shield','damage','debuff','break','buff','cleanse','mobility'];
 const metricCopy={
- en:['Cost filter','Power filter','Zero','Above zero','Official description','Original Wiki text (English)'],
- 'zh-CN':['筛选消耗','筛选威力','为零','大于零','官方资料说明','Wiki 英文原文'],
- 'zh-TW':['篩選消耗','篩選威力','為零','大於零','官方資料說明','Wiki 英文原文'],
- ja:['消費で絞り込む','威力で絞り込む','0','0より大きい','公式資料に基づく説明','Wikiの英語原文'],
+ en:['Cost filter','Power filter','Zero','Above zero','Effect and use','Original Wiki text (English)'],
+ 'zh-CN':['筛选消耗','筛选威力','为零','大于零','效果与用法','Wiki 英文原文'],
+ 'zh-TW':['篩選消耗','篩選威力','為零','大於零','效果與用法','Wiki 英文原文'],
+ ja:['消費で絞り込む','威力で絞り込む','0','0より大きい','効果と使い方','Wikiの英語原文'],
 };
 const noSharedMetrics={
  en:'The selected skills have no common verified cost or power field.',
