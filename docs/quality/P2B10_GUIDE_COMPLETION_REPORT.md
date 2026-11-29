@@ -1,0 +1,11 @@
+# P2-B10 攻略完成度
+
+已检查 34 篇现有英文攻略的标题与章节意图，完成 3 篇四语正文增量。有独立意图的页面保留独立路由。其余 31 篇本轮未做逐段深度重写。
+
+| 四语路径 | 本轮增加的实际操作 | 依据 |
+|---|---|---|
+| /guides/getting-started/ | 主线受阻时按等级、称号、任务进度和客户端顺序排查 | 11 月 26 日官方公告 |
+| /guides/catching-twine/ | 用目标形态的官方栖息地与客户端分布共同核对，以 Nimbi 的 Crescent Bay 为例 | 官方 Nimbi Wiki |
+| /guides/evolution-forms/ | 用 Emberpup 家族分支和两个战斗机制选择目标形态，再看客户端进化条件 | 官方 Emberpup、Scorchhowl、Inferlupa Wiki |
+
+待补主题包括更全面的培养、Homeland、Egg Heist、路线、好友交易与资源管理案例。客户端实测记录仍待取得。
