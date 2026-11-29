@@ -1,0 +1,92 @@
+{
+  "10008883": {
+    "en":["Purifying Dance clears debuffs from nearby allies and grants a 20% EP recovery rate boost for 10 seconds after a successful cleanse.","Hold it for the team’s next shared debuff. Use Healing Dance when the immediate need is healing over time."],
+    "zh-CN":["净化舞可清除附近队友的减益，成功清除后使其 EP 回复速度提高20%，持续10秒。","把技能留到队伍将受到减益时。眼下更需要持续治疗的话，可改用治疗舞。"],
+    "zh-TW":["淨化舞能解除附近隊友的減益，成功解除後提高 EP 回復速率20%，持續10秒。","可留到下一波隊伍減益出現時再用。若眼下需要持續治療，可選治療舞。"],
+    "ja":["浄化の舞は周囲の味方の弱体効果を解除し、解除後はEP回復速度を10秒間20%上げます。","味方が同時に弱体効果を受ける場面まで温存します。継続回復が急ぎなら回復の舞を使います。"]
+  },
+  "10008852": {
+    "en":["Band Member restores 20 EP to the next Chirpi-family member switched in. It can trigger once per 20 seconds.","Check the recipient’s family and the time since the last trigger before swapping. Plan the swap for a skill that needs the EP."],
+    "zh-CN":["换入下一位 Chirpi 家族成员时，乐队特性为其回复20点 EP，最多每20秒触发一次。","先看换入成员的家族以及上一轮触发时间，把回复机会留给需要 EP 的技能。"],
+    "zh-TW":["切換至下一名 Chirpi 家族成員時，樂團特性為其回復20點 EP，每20秒最多觸發一次。","換人前先確認家族和上次觸發時間，把回復機會留給需要 EP 的技能。"],
+    "ja":["交代で出した次のChirpi系統の仲間にEPを20回復します。発動間隔は最短20秒です。","交代先の系統と前回の発動を確認し、EPが必要なスキルに合わせて交代します。"]
+  },
+  "10008845": {
+    "en":["Flight evades attacks from ground enemies but increases damage taken while airborne. Air Superiority adds 20% critical rate in flight.","Lift off when a ground attack would otherwise hit. Reconsider staying airborne if the enemy can still hit you there."],
+    "zh-CN":["飞行可躲避地面敌人的攻击，但在空中受到的伤害更高；制空特性在飞行时提高20%暴击率。","地面攻击即将命中时再起飞。如果对方仍能打到空中的你，就重新评估是否继续滞空。"],
+    "zh-TW":["飛行能避開地面敵人的攻擊，但在空中承受的傷害提高；制空特性在飛行時提高20%暴擊率。","地面攻擊即將打中時再起飛。若對手能打到空中，就重新評估是否繼續滯空。"],
+    "ja":["飛行で地上の敵の攻撃をかわす一方、空中では被ダメージが増えます。飛行中は特性で会心率が20%上がります。","地上攻撃が当たりそうなときに離陸します。空中にも届く攻撃がある場合は飛び続けるか見直しましょう。"]
+  },
+  "10008999": {
+    "en":["A successful Fire Kick dodge grants a temporary damage boost. Pebble Kick instead applies Lockdown to enemies hit after a successful dodge.","Read the same enemy telegraph, then choose the kick according to whether you need follow-up damage or control."],
+    "zh-CN":["火焰踢成功闪避后提供临时伤害增益，岩石踢成功闪避后则会为命中的敌人施加限制状态。","根据同一招的前摇练习闪避，并按接下来需要输出还是控制，选择不同的踢击。"],
+    "zh-TW":["火焰飛踢閃避成功後提高傷害，碎岩飛踢則在閃避成功後限制命中的敵人。","用同一種攻擊前兆練習閃避，再依後續需要輸出或控場選擇踢擊。"],
+    "ja":["炎のキックは回避成功後に与ダメージが上がり、岩のキックは成功後に当てた敵を拘束します。","同じ攻撃の予備動作を目印に回避し、その後の火力と拘束のどちらが必要かで技を選びます。"]
+  },
+  "10009008": {
+    "en":["Spiral Blade’s second blast follows the hit target after one second and reduces Wind Resistance of targets it hits.","Use it before a planned Wind damage window. Consider a pulling tornado if spreading targets are the immediate problem."],
+    "zh-CN":["旋刃命中后约一秒会在目标周围二次爆炸，降低被二次爆炸命中的目标的风抗。","可在队伍准备打风伤前先用旋刃。如果眼下需要处理分散目标，可优先用带聚怪效果的龙卷。"],
+    "zh-TW":["旋刃命中後一秒會以目標為中心再次爆炸，降低二次爆炸命中對象的風抗。","可在隊伍準備打風屬性傷害前先用旋刃。若要立刻處理分散的敵人，可先用有聚怪效果的龍捲。"],
+    "ja":["旋刃は命中の1秒後に対象の周囲で再び爆発し、その爆発が当たった敵の風耐性を下げます。","風属性で攻める前に使います。敵が散らばっている場合は、先に引き寄せ効果のある竜巻も候補です。"]
+  },
+  "10008795": {
+    "en":["Four mist stacks empower the next skill. Nimbi Burst boosts damage and BREAK, while Nebula Burst boosts Dark damage.","Check which damage type your team plans to use, then spend the charged state on the corresponding burst."],
+    "zh-CN":["四层迷雾强化下次技能。一种爆发提升伤害和击破效率，另一种提升暗属性伤害。","先看队伍接下来要打什么伤害，再把强化状态用到对应的爆发上。"],
+    "zh-TW":["迷霧達四層會強化下次技能。一種爆發提高傷害與擊破效率，另一種強化暗屬性傷害。","先看隊伍接下來要打哪種傷害，再把強化狀態留給對應技能。"],
+    "ja":["霧が4スタックになると次のスキルが強化されます。一方の爆発はダメージとブレイク効率、もう一方は闇ダメージを上げます。","次に味方が使う攻撃を確認し、目的に合う爆発に強化を使いましょう。"]
+  },
+  "10008983": {
+    "en":["Energized scales BREAK damage with max HP. Euphoric Sonic Blast restores 10 Energy and hits a frontal cone.","When EP is low, face several targets before using the blast. Compare HP and BREAK on your actual build before choosing a training priority."],
+    "zh-CN":["充能特性按生命上限提高击破伤害。声波技能攻击前方扇形并回复10点能量。","能量低时可面对一群敌人再放声波。决定培养路线前，先对比实装配置下的生命与击破表现。"],
+    "zh-TW":["充能特性會依生命上限提高擊破傷害；聲波技能打擊前方扇形並回復10點能量。","缺能量時可先面向一群敵人再放聲波。選培養方向前，可比較目前配裝的生命與擊破表現。"],
+    "ja":["特性は最大HPに応じてブレイクダメージを増やします。音波の技は前方の扇形に当たり、エナジーを10回復します。","エナジーが不足したら敵を正面に集めてから使います。育成の優先順位は今の装備でHPとブレイクを比べて決めます。"]
+  },
+  "10008932": {
+    "en":["Flutter Heal has different benefits on and off the field. Phantom Dance cleanses the caster, or the active teammate when Gracewing appears from off field.","Decide who needs the cleanse before selecting the active form. For a Gracewing you raised before the November balance update, check the separately dated reset guide."],
+    "zh-CN":["蝴蝶治疗在场与离场时效果不同。幻影之舞可清除自身减益，也可在 Gracewing 离场代为现身时净化当前队友。","先确定要净化谁，再选上场的伊莫。若在11月平衡更新前已培养该形态，可另查限时重置攻略。"],
+    "zh-TW":["蝴蝶治療在場和退場時效果不同。幻影之舞可解除自身減益，也可在 Gracewing 從場外現身時淨化當前隊友。","先決定需要淨化的對象，再選上場的伊莫。若在11月平衡更新前已培養此形態，可另查限時重置說明。"],
+    "ja":["特性の回復効果は出場中と控えで異なります。幻影の舞は使用者を浄化し、控えから現れた場合は出場中の仲間を浄化します。","誰を浄化したいか決めてから出場フォルムを選びます。11月の調整前から育てている場合は、期間限定リセットのガイドも確認してください。"]
+  },
+  "10008797": {
+    "en":["Dark Soul strengthens against targets below half HP. A kill with it opens a brief free recast, and defeating targets also feeds Battle Fervor.","Save it for a low-health target when you can realistically secure the defeat, then check for the recast before moving to the next target."],
+    "zh-CN":["暗魂对生命低于一半的目标伤害更高。用它击败目标会获得短时间免费再放机会，击败也能触发战斗增益。","当低血目标有把握击败时再用。转下一个目标前，先确认免费再放是否已触发。"],
+    "zh-TW":["暗魂對生命低於一半的目標更強。用此技能擊敗敵人會短暫取得免費再施放機會，擊敗也能觸發戰鬥增益。","確定有機會收掉低血敵人再用，換目標前先看看免費再施放是否已觸發。"],
+    "ja":["闇の技はHPが半分未満の敵に強くなります。この技で倒すと短時間だけ無料で再発動でき、撃破時には特性も発動します。","倒し切れそうな低HPの敵に使い、次の敵に移る前に再発動できるか確認します。"]
+  },
+  "10008922": {
+    "en":["Boomerang Blade adds Ice Debuff while spinning and consumes Energy until recalled. Frost Tail Strike can spend 10 Ice Debuff stacks for more damage.","Watch both the target’s stacks and your Energy. Recall the blade when you want to stop its drain, then check the tail strike condition."],
+    "zh-CN":["回旋冰刃旋转时叠冰减益并持续消耗能量，再按可收回。尾击可消耗10层冰减益来增加伤害。","同时盯目标层数和自身能量。想停止消耗时收回冰刃，再确认尾击的叠层条件。"],
+    "zh-TW":["冰刃旋轉時會疊加冰減益並持續耗能，再按一次可收回。尾擊可消耗10層冰減益提高傷害。","同時看敵方層數與自身能量。想停止耗能時先收回冰刃，再確認尾擊條件。"],
+    "ja":["回転中の氷の刃は氷デバフを付けながらエナジーを消費し、再入力で回収できます。尻尾の技は氷デバフ10スタックを消費してダメージを上げます。","敵のスタックと自分のエナジーを見て、消費を止めたいときに刃を回収し、尻尾の技の条件を確認します。"]
+  },
+  "10008879": {
+    "en":["Movement and skill use charge Overload. A full charge strengthens the next skill and lets Sandstorm Spin start at maximum speed. Darkwheel Slash specializes in damage to shields.","Decide whether the next priority is a shield or a rapid Sandstorm Spin. Plan what will consume the charge before using another skill."],
+    "zh-CN":["移动和施放技能可累积过载。充满后会强化下次技能，并可让沙暴旋转直接达到最高速度；暗轮斩对护盾有额外伤害。","先判断下一步要破盾还是快速启动沙暴旋转，再选用哪项技能消耗过载。"],
+    "zh-TW":["移動與施放技能可累積過載。充滿後會強化下一招，也能令沙暴旋轉直接達到最高速度；暗輪斬對護盾有額外傷害。","先決定要處理護盾還是快速啟動沙暴旋轉，再選擇消耗蓄力的技能。"],
+    "ja":["移動やスキルで過負荷がたまります。最大時に次の技が強化され、砂嵐の回転は最初から最高速に達します。闇の斬撃はシールドに強い技です。","次にシールドを削るか、砂嵐をすぐ加速させるか決めてから、たまった効果を使います。"]
+  },
+  "10008982": {
+    "en":["Healing Impact heals allies in the beam and clears the caster’s negative effects after three seconds of continuous casting. Water Rush heals Water allies in range.","Line up with the allies you intend to heal. If self-cleansing is the goal, wait for an opening long enough to channel the beam."],
+    "zh-CN":["治疗光束会回复范围内队友，持续施放三秒后可解除自身负面状态。水流技能则治疗范围内水属性队友。","先对准需要治疗的队友。如果目标是解除自身减益，等到有足够时间持续施放再出手。"],
+    "zh-TW":["治療光束會回復範圍內的隊友，連續施放三秒後解除自身負面狀態。水流技能則能治療範圍內的水屬性隊友。","先對準需要治療的人。若要解除自身減益，等能持續施放的空檔再用。"],
+    "ja":["回復ビームは範囲内の仲間を回復し、3秒間続けると自身の弱体効果を解除します。水流の技は範囲内の水属性の仲間を回復します。","回復したい仲間に向きを合わせます。自分の弱体解除が目的なら、継続できる時間が取れる機会を待ちます。"]
+  },
+  "10008819": {
+    "en":["Grand Sorcerer adds damage to basic attack hits for five seconds after using a skill. Shadow Magic breaks control and deploys a clone that disappears if it strays too far.","Follow a safe skill cast with basic attacks. When using the clone to escape, plan where you will move before leaving its range."],
+    "zh-CN":["施放技能后的五秒内，法师特性让普攻命中附加伤害。影子技能解除控制并留下分身，距离过远时分身消失。","安全施放技能后可接普攻。想靠分身脱离控制时，先考虑移动方向，避免走出分身的有效范围。"],
+    "zh-TW":["施放技能後五秒內，法師特性能讓普攻命中附加傷害。影子技能解除控制並留下分身，距離過遠時分身消失。","安全出招後可接普攻。用分身解控時先決定移動方向，避免跑出分身有效範圍。"],
+    "ja":["スキル使用後5秒間は通常攻撃に追加ダメージが発生します。影の技は行動制限を解除して分身を残し、離れすぎると分身は消えます。","安全に技を使えたら通常攻撃をつなぎます。分身で抜ける場合は、範囲を離れる前に移動先を考えます。"]
+  },
+  "10008943": {
+    "en":["Victory Concerto boosts BREAK efficiency while shielded. Triggering BREAK gives the team a stamina benefit.","Check for the shield before committing a BREAK sequence. If the shield is about to expire, coordinate a refresh rather than planning around the bonus blindly."],
+    "zh-CN":["护盾存在时，协奏特性提高击破效率；触发击破后可降低队伍体力消耗。","开始打击破前先确认护盾。若护盾快到期，可与队友协调补盾后再利用加成。"],
+    "zh-TW":["護盾生效時，協奏特性會提升擊破效率；成功擊破後可降低全隊耐力消耗。","打擊破前先確認護盾。若快失效，可先和隊友協調補盾再出手。"],
+    "ja":["シールド中は特性でブレイク効率が上がり、ブレイクを起こすと味方のスタミナ消費が減ります。","連続でブレイクを狙う前にシールドを確認します。切れそうなら、味方と張り直すタイミングを合わせましょう。"]
+  },
+  "10008997": {
+    "en":["Damaging targets builds up to six Momentum stacks, twice as quickly while tunneling. At full stacks, BREAK efficiency rises. Tunneling spends stamina and pound attacks can interrupt it.","Use tunneling when ranged attacks are the problem. Watch for pound attacks and time your next BREAK attempt after the stack cap."],
+    "zh-CN":["造成伤害可累积至六层动量，钻地时累积更快。叠满会提高击破效率。钻地消耗体力，也可能被砸地技能打断。","受远程攻击威胁时可利用钻地。躲开砸地攻击，再把下一轮击破留到动量叠满。"],
+    "zh-TW":["造成傷害會累積至六層動量，鑽地時累積速度加倍。疊滿可提升擊破效率。鑽地會消耗耐力，也會受砸地技能打斷。","面對遠程攻擊時可考慮鑽地。注意砸地招式，動量疊滿後再安排下一輪擊破。"],
+    "ja":["ダメージを与えると最大6スタックまでたまり、潜行中は増加量が倍になります。最大でブレイク効率が上がります。潜行はスタミナを消費し、叩きつけ攻撃で止まる場合があります。","遠距離攻撃への対策として潜行を使い、叩きつけに注意します。次のブレイクは最大スタックに合わせましょう。"]
+  }
+}

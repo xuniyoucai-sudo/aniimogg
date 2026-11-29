@@ -1,0 +1,37 @@
+{
+  "resonance-ascension": {
+    "profile":"gracewing",
+    "en":["Check the form’s material before spending","Gracewing’s basic-form Wiki table shows rank 6 at level 60 with one Phenomena Crystal, and rank 7 at level 65 with two.","Open the table for your actual form and compare the level, item name and quantity with the game screen before consuming a crystal."],
+    "zh-CN":["消耗晶体前，先核对目标形态","Gracewing 基础形态官方表列出共鸣6需要60级和1个 Phenomena Crystal，共鸣7需要65级和2个。","打开你实际使用的形态，对照官方表和游戏内所需等级、材料名称与数量，再使用晶体。"],
+    "zh-TW":["使用晶體前先核對形態","Gracewing 基礎形態的官方表列出共鳴6需60級與1個 Phenomena Crystal，共鳴7需65級與2個。","打開你要培養的形態，把表格與遊戲介面上的等級、材料名稱及數量對照後，再使用晶體。"],
+    "ja":["結晶を使う前に対象フォルムを確認する","Gracewing基本フォルムの公式表では、共鳴6はLv.60とPhenomena Crystal 1個、共鳴7はLv.65と同素材2個が条件です。","育てるフォルムのページを開き、レベル・素材名・個数をゲーム画面と照らし合わせてから使います。"]
+  },
+  "elements-roles": {
+    "profile":"waleetle",
+    "en":["Identify the shield before choosing a BREAK skill","Waleetle’s Darkwheel Slash is described as doing extra damage to shields. Tubster’s Victory Concerto instead checks whether Tubster itself is shielded before increasing BREAK efficiency.","First check which side has the shield. Then verify the skill trigger in the form’s panel before testing it against that encounter."],
+    "zh-CN":["选择击破技能前，先看谁有护盾","Waleetle 的暗轮斩对目标护盾有额外伤害。Tubster 的协奏特性则需要自身有护盾，才提高击破效率。","先看护盾在哪一方，再核对条目中的触发条件，最后在该战斗中验证。"],
+    "zh-TW":["選擇擊破技能前，先看護盾在哪一方","Waleetle 的暗輪斬對目標護盾有額外傷害。Tubster 的協奏則在自身有護盾時提高擊破效率。","先看是哪一方持有護盾，對照圖鑑的觸發條件，再到該場戰鬥中測試。"],
+    "ja":["ブレイクを狙う前にシールドの対象を確認する","Waleetleの闇の斬撃は敵のシールドに追加ダメージを与えます。Tubsterの協奏は自身にシールドがあるとブレイク効率を上げます。","まずどちらにシールドがあるか確認し、図鑑で発動条件を確認してからその戦闘で試しましょう。"]
+  },
+  "team-setup": {
+    "profile":"chirpi",
+    "en":["Test a swap that actually returns EP","Chirpi’s Band Member restores 20 EP to an incoming member of its family, with a 20-second trigger interval. Compare one family swap with a swap to an unrelated form.","Keep the target and skill plan the same. Check the incoming form’s EP and the trigger interval before deciding whether the family slot helps."],
+    "zh-CN":["测试一次能真正回 EP 的换人","Chirpi 的乐队特性为换入的同家族成员回复20点 EP，触发间隔20秒。可对照一次同家族换人与一次跨家族换人。","保持目标和技能计划一致，观察换入后的 EP 和触发间隔，再决定这一家族位是否有帮助。"],
+    "zh-TW":["比較會回 EP 的換人時機","Chirpi 的樂團特性替換入的同家族成員回復20點 EP，觸發間隔為20秒。可比較同家族與跨家族各換一次。","使用相同的目標與技能計畫，看看換入後的 EP 及觸發間隔，再決定是否保留家族隊員。"],
+    "ja":["交代でEPが回復する条件を試す","Chirpiの特性は次に出す同系統の仲間のEPを20回復します。発動間隔は20秒です。同系統と別系統への交代を比べてみましょう。","敵や使う技をそろえ、交代後のEPと前回発動からの時間を見て、同系統を編成するか決めます。"]
+  },
+  "core-gameplay": {
+    "profile":"glynsera",
+    "en":["Choose when to stop spending Energy","Glynsera’s spinning blade applies Ice Debuff while continuously spending Energy. Pressing the skill again recalls it.","Watch your Energy and the target’s stacks. Recall the blade to stop the drain, then check whether the target meets the tail strike’s 10-stack spending condition."],
+    "zh-CN":["选好停止耗能的时机","Glynsera 的冰刃旋转时持续耗能并施加冰减益，再按技能键可收回。","同时看自身能量和目标叠层。想停止耗能时先收刃，再看目标是否满足尾击消耗10层的条件。"],
+    "zh-TW":["判斷什麼時候停止耗能","Glynsera 的冰刃旋轉時持續消耗能量並施加冰減益，再按技能鍵可以收回。","同時觀察自身能量與目標層數。要停止耗能時先收刃，再看目標是否符合尾擊消耗10層的條件。"],
+    "ja":["エナジー消費を止めるタイミングを選ぶ","Glynseraの氷刃は回転中にエナジーを消費しながら氷デバフを付与します。再入力で回収できます。","エナジーと敵のスタックを同時に確認します。消費を止めるなら刃を回収し、尻尾の技の10スタック消費条件を確認します。"]
+  },
+  "level-titles-elite-training": {
+    "profile":"luminelle",
+    "en":["Prepare for the listed Luminelle Alpha encounter","The November 26 notice lists Luminelle Alpha at level 57. Confirm the Alpha marker and your title objective before counting the encounter toward promotion.","If you need more time to practice, start with a fight you can already enter. Use the linked profile to plan the playable form separately from the Alpha encounter."],
+    "zh-CN":["准备公告列出的 Luminelle Alpha","11月26日公告列出的 Luminelle Alpha 为57级。挑战前确认 Alpha 标记及当前称号任务，再判断它能否计入晋升。","需要练习时，可先选已经解锁的战斗。下方图鉴对应可用形态，用于独立规划自己的队伍。"],
+    "zh-TW":["準備挑戰公告列出的 Luminelle Alpha","11月26日公告列出的 Luminelle Alpha 為57級。先確認 Alpha 標記及目前稱號任務，再判斷這場是否計入晉升。","若想先練習，可選已解鎖的戰鬥。下方圖鑑對應玩家可用形態，可另作組隊參考。"],
+    "ja":["告知にあるLuminelle Alphaに備える","11月26日の告知ではLuminelle AlphaはLv.57です。挑戦前にAlpha表記と称号の目標を確認し、昇格の対象か判断します。","練習が必要なら、すでに挑める戦闘から始めます。下の図鑑はプレイヤーが使うフォルムの編成に活用してください。"]
+  }
+}

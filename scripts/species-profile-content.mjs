@@ -3,6 +3,15 @@ import assert from 'node:assert/strict';
 import {p2bProfileNotes} from './p2b-profile-notes.mjs';
 
 const evidence = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-profile-evidence.json', import.meta.url)));
+const batch2 = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-batch2-evidence.json', import.meta.url)));
+const batchNotes = JSON.parse(fs.readFileSync(new URL('../src/locales/aniimo-batch2-notes.json', import.meta.url)));
+export const batch2Ids = new Set(Object.keys(batch2.profiles));
+const batchCopy = {
+  en: ['Verified skill interaction', 'Editorial combat example', 'Availability and acquisition requirements remain unknown.'],
+  'zh-CN': ['已核实的技能联动', '本站实战建议', '具体获取方式与条件仍待核实。'],
+  'zh-TW': ['已核實的技能搭配', '本站實戰建議', '具體取得方式與條件仍待查證。'],
+  ja: ['確認済みのスキルの組み合わせ', '当サイトの戦闘例', '具体的な入手方法と条件は未確認です。'],
+};
 const localizations = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-localizations.json', import.meta.url)));
 const reviewedTraining = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-profile-training.json', import.meta.url)));
 const rankCopy = {
@@ -41,7 +50,9 @@ const copy = {
 };
 
 export function speciesProfileContent(wikiId, lang, escape, trainingGuide) {
-  const record = evidence.profiles[wikiId]?.[lang];
+  const extra = batch2Ids.has(wikiId);
+  const source = extra ? batch2 : evidence;
+  const record = source.profiles[wikiId]?.[lang];
   const identity = localizations.records[wikiId]?.localizationEvidence[lang];
   assert.ok(record && identity?.status === 'official', `Missing Wiki profile ${wikiId} in ${lang}`);
   assert.equal(record.source, identity.sourceUrl);
@@ -57,23 +68,32 @@ export function speciesProfileContent(wikiId, lang, escape, trainingGuide) {
   const stats = section(q.stats, `<dl class="profile-stats">${statKeys.map((key, index) => `<div><dt>${escape(q.labels[index])}</dt><dd>${record.stats[key]}</dd></div>`).join('')}</dl>`);
   const [trainingTitle,rank,level,item,costLabel,powerLabel,guideLabel]=rankCopy[lang];
   const mechanics=reviewedTraining.records[wikiId];
-  assert.match(mechanics.sha256, /^[a-f0-9]{64}$/);
-  assert.deepEqual(mechanics.groups.map(group=>group.length),record.groups.map(group=>group.skills.length));
+  const skillMetrics = extra ? new Map(record.skills.map(([name,cost,power])=>[name,[cost,power]])) : null;
+  if(!extra){
+    assert.match(mechanics.sha256, /^[a-f0-9]{64}$/);
+    assert.deepEqual(mechanics.groups.map(group=>group.length),record.groups.map(group=>group.skills.length));
+  }
   const skillLine=(skill,groupIndex,index)=>{
-    const [cost,power]=mechanics.groups[groupIndex][index];
+    const [cost,power]=extra?skillMetrics.get(skill):mechanics.groups[groupIndex][index];
     const fields=[[costLabel,cost],[powerLabel,power]].filter(([,value])=>value!==null);
     return escape(skill)+(fields.length?' <small>'+fields.map(([label,value])=>escape(label)+' '+value).join(' · ')+'</small>':'');
   };
   const skills = section(q.skillList, `<div class="profile-skill-groups">${record.groups.map((group,groupIndex) => `<div><h3>${escape(group.heading)}</h3>${list(group.skills,(skill,index)=>skillLine(skill,groupIndex,index))}</div>`).join('')}</div>`);
-  const training = section(trainingTitle,`<dl class="profile-stats">${reviewedTraining.training.map(([tier,required,quantity])=>`<div><dt>${escape(rank)} ${tier}</dt><dd>${escape(level)} ${required}</dd><p>${escape(item)}: Phenomena Crystal ×${quantity}</p></div>`).join('')}</dl><p><a href="${escape(trainingGuide)}">${escape(guideLabel)}</a></p>`);
+  const training = (extra&&!record.resonance)?'':section(trainingTitle,`<dl class="profile-stats">${reviewedTraining.training.map(([tier,required,quantity])=>`<div><dt>${escape(rank)} ${tier}</dt><dd>${escape(level)} ${required}</dd><p>${escape(item)}: Phenomena Crystal ×${quantity}</p></div>`).join('')}</dl><p><a href="${escape(trainingGuide)}">${escape(guideLabel)}</a></p>`);
 
   const habitats = record.habitats.length ? section(q.habitats, list(record.habitats, escape)) : '';
   const evolution = record.evolution ? section(q.evolution, list([record.evolution], node)) : '';
+  const example = extra ? (() => {
+    const [verifiedLabel,analysisLabel,unknown]=batchCopy[lang];
+    const [mechanism,analysis]=batchNotes[wikiId][lang];
+    return section(verifiedLabel,`<p>${escape(mechanism)} <a href="${escape(record.source)}">Wiki</a></p>`)
+      + section(analysisLabel,`<p>${escape(analysis)}</p><p>${escape(unknown)}</p>`);
+  })() : p2bProfileNotes(wikiId, lang, record, evidence.profiles[wikiId].en, escape);
   return {
     name: record.name, source: record.source,
-    reviewed: q.reviewed + ' · ' + evidence.verifiedAt,
+    reviewed: q.reviewed + ' · ' + source.verifiedAt,
     heading: q.source,
     scope: q.scope,
-    body: stats + p2bProfileNotes(wikiId, lang, record, evidence.profiles[wikiId].en, escape) + skills + habitats + evolution + training,
+    body: stats + example + skills + habitats + evolution + training,
   };
 }
