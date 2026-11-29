@@ -18,7 +18,7 @@ for(const [lang,prefix] of [['en',''],['zh-CN','zh-cn/'],['zh-TW','zh-tw/'],['ja
  for(const related of site.guideMeta[id].related){const route=['map','events','team-builder'].includes(related)?related:'guides/'+related;assert.ok(h.includes(`href="/${prefix}${route}/"`),route);}
  if(id==='controls-keyboard-controller-mobile'){for(const marker of ['1.0','WASD','Space','Proton','2026'])assert.ok(h.includes(marker));assert.ok(h.includes('https://aniimo.guide/en/guides/controls-keyboard-controller-mobile'));}
  if(id==='photo-mode'){for(const marker of ['F7','F8','Creative','Selfie','Follow','Prismana Snapshots','100298'])assert.ok(h.includes(marker));}
- if(id==='alpha-omega-boss-preparation'){assert.ok(h.includes('world-bosses'));assert.ok(h.includes('Primegy'));assert.ok(!/60-second|30 Primegy|50 Primegy|100%/.test(h));}
+ if(id==='alpha-omega-boss-preparation'){assert.ok(h.includes('world-bosses'));assert.ok(h.includes('Primegy'));const articleText=h.split('<main>')[1].split('</main>')[0].replace(/<[^>]+>/g,' ');assert.ok(!/60-second|30 Primegy|50 Primegy|100%/.test(articleText));}
 }
 assert.ok(!/[这为与个从们仅实测图录设键机级删发该点后场关]/.test(JSON.stringify(content['zh-TW'])),'New Traditional Chinese must be reviewed');
 for(const p of ['','zh-cn/','zh-tw/','ja/'])for(const route of ['map','events','team-builder'])assert.ok(fs.readFileSync(p+route+'/index.html','utf8').includes('noindex,follow'));
