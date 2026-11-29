@@ -35,3 +35,34 @@
 @media(max-width:850px){.topbar.nav-open nav{display:grid;grid-template-columns:1fr 1fr;overflow:visible;gap:0 14px}.topbar.nav-open nav a{height:auto;min-height:44px;white-space:normal;place-items:start;align-content:center;padding:7px 0}.topbar.nav-open{max-height:90vh;overflow-y:auto}.hero-content{padding-top:45px}}
 
 .brand{flex-shrink:0}.topbar nav{gap:clamp(10px,1.8vw,25px)}.topbar nav a{min-width:0}.hero-stats span{line-height:1.3}
+
+.article-toc {
+  margin-block: 1.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--line, #384052);
+  border-radius: 0.75rem;
+}
+.article-toc summary { cursor: pointer; font-weight: 700; }
+.article-toc li { margin-block: 0.5rem; }
+.article-toc a { overflow-wrap: anywhere; text-decoration: underline; }
+.article-shell h2[id], .region-choice[id] { scroll-margin-top: 6rem; }
+.species-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
+  gap: clamp(1rem, 4vw, 2rem);
+}
+.species-hero { margin: 0; }
+.species-hero img { display: block; max-width: 100%; height: auto; }
+.species-overview .support-matrix table { min-width: 0; }
+.species-overview .support-matrix td { overflow-wrap: anywhere; }
+@media (max-width: 650px) {
+  .species-overview { grid-template-columns: minmax(0, 1fr); }
+}
+.november-update {
+  margin-block: 1.5rem;
+  padding: clamp(0.75rem, 3vw, 1.5rem);
+  border-inline-start: 3px solid var(--line, #586482);
+  scroll-margin-top: 6rem;
+}
+.november-update a { overflow-wrap: anywhere; }
