@@ -1625,5 +1625,320 @@
       "5秒間、通常攻撃の命中にMight 6相当の追加ダメージが付きます。",
       "スキルで効果を開始し、その時間内に通常攻撃を当てます。"
     ]
+  },
+  "10008801:Light Bombardment": {
+    "skill": "Light Bombardment",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The dive explodes with Light damage on landing. Ring of the Golden Sun adds 30% damage.",
+      "Check for Ring of the Golden Sun before the dive."
+    ],
+    "zh-CN": [
+      "落地时产生光属性爆炸。金日之环使这次伤害提高30%。",
+      "俯冲前确认是否有金日之环。"
+    ],
+    "zh-TW": [
+      "落地時引發光屬性爆炸。金日之環使這次傷害提高30%。",
+      "俯衝前查看是否有金日之環。"
+    ],
+    "ja": [
+      "着地時に光属性の爆発が起きます。Ring of the Golden Sunがあればダメージが30%上がります。",
+      "急降下する前にRing of the Golden Sunを確認します。"
+    ]
+  },
+  "10008815:Dark Energy Surge": {
+    "skill": "Dark Energy Surge",
+    "group": "control",
+    "original": true,
+    "en": [
+      "Dark spikes hit a frontal cone and stun targets for 2.5 seconds.",
+      "Place the target within the cone."
+    ],
+    "zh-CN": [
+      "暗属性岩刺攻击前方锥形区域，并使目标眩晕2.5秒。",
+      "让目标位于锥形范围内。"
+    ],
+    "zh-TW": [
+      "暗屬性岩刺攻擊前方錐形範圍，並使目標暈眩2.5秒。",
+      "讓目標留在錐形範圍內。"
+    ],
+    "ja": [
+      "前方扇状に闇属性のトゲを放ち、当たった敵を2.5秒間スタンさせます。",
+      "対象を前方の範囲に入れます。"
+    ]
+  },
+  "10008815:Lava Breath": {
+    "skill": "Lava Breath",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "Flames deal damage over time and apply Fire Debuff.",
+      "Targets must be in front and get hit by the breath."
+    ],
+    "zh-CN": [
+      "喷火造成持续伤害并施加火减益。",
+      "目标须在前方并被火焰命中。"
+    ],
+    "zh-TW": [
+      "噴火造成持續傷害並施加火減益。",
+      "目標須在前方且被火焰命中。"
+    ],
+    "ja": [
+      "炎で継続ダメージを与え、火デバフを付けます。",
+      "前方の対象に炎を当てます。"
+    ]
+  },
+  "10008857:Lightning Blade Storm": {
+    "skill": "Lightning Blade Storm",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The final spinning slash has 26 Might and gains 100% damage per three consecutive slashes. The sequence spends Energy continuously.",
+      "Recast or let Energy run out to release the final slash."
+    ],
+    "zh-CN": [
+      "结束旋斩为26威能，每累计3次连斩增伤100%。连斩持续消耗能量。",
+      "再按一次或等能量耗尽，触发最终旋斩。"
+    ],
+    "zh-TW": [
+      "結束旋斬為26威能，每累計3次連斬增傷100%。連斬持續消耗能量。",
+      "再按一次或等能量耗盡，觸發最後的旋斬。"
+    ],
+    "ja": [
+      "締めの回転斬りはMight 26相当で、連続斬り3回ごとにダメージが100%上がります。連撃中はエナジーを消費します。",
+      "再使用するかエナジーが尽きると、最後の回転斬りが出ます。"
+    ]
+  },
+  "10008887:Lunar Power": {
+    "skill": "Lunar Power",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "A marked basic hit spends one stack for 100% extra damage and 0.5% HP recovery. Without elemental advantage, final damage rises by 30%.",
+      "A skill or Ultimate grants four Silver Moon Marks. Land a basic hit to spend one."
+    ],
+    "zh-CN": [
+      "普攻命中消耗1层银月标记，追加100%伤害并回0.5%生命。无属性优势时，最终伤害提高30%。",
+      "技能或终极技给4层银月标记，普攻命中花1层。"
+    ],
+    "zh-TW": [
+      "普攻命中會消耗1層銀月標記，追加100%傷害並回復0.5%生命。無屬性優勢時，最終傷害提高30%。",
+      "技能或終極技給4層銀月標記，普攻命中用掉1層。"
+    ],
+    "ja": [
+      "通常攻撃の命中で印を1層使い、100%の追加ダメージとHP0.5%回復を得ます。属性有利がない場合は最終ダメージが30%上がります。",
+      "スキルか必殺技で銀月の印が4層付き、通常攻撃の命中で1層消費します。"
+    ]
+  },
+  "10008887:Lumin Bolts": {
+    "skill": "Lumin Bolts",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "Three Light shots favor different targets. Each hit adds a Fox Mark for 10 seconds, lowering Light resistance by 5% per stack, up to three.",
+      "The projectiles must hit to apply their marks."
+    ],
+    "zh-CN": [
+      "三枚光弹优先打不同目标。命中附加10秒狐标记，每层降低5%光抗，最多3层。",
+      "光弹要命中才会施加标记。"
+    ],
+    "zh-TW": [
+      "三枚光彈優先打不同目標。命中附加10秒狐標記，每層降低5%光抗，最多3層。",
+      "光彈須命中才會加標記。"
+    ],
+    "ja": [
+      "3発の光弾は別々の対象を優先します。命中で狐の印が10秒付き、光耐性が1層につき5%低下します。最大3層です。",
+      "光弾を当てると印が付きます。"
+    ]
+  },
+  "10008887:Moon Impact": {
+    "skill": "Moon Impact",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The moon explodes on the target. Fox Mark adds 10% damage in a small area around that target.",
+      "Hit an enemy carrying Fox Mark for the added area damage."
+    ],
+    "zh-CN": [
+      "月亮在目标处爆炸。目标带狐标记时，周围小范围追加10%伤害。",
+      "要追加范围伤害，须击中带狐标记的敌人。"
+    ],
+    "zh-TW": [
+      "月亮在目標處爆炸。目標帶狐標記時，周圍小範圍追加10%傷害。",
+      "要追加範圍傷害，須擊中帶狐標記的敵人。"
+    ],
+    "ja": [
+      "対象の位置で月が爆発します。狐の印があると、対象の周囲の小範囲に10%の追加ダメージを与えます。",
+      "追加効果を得るには印が付いた敵に当てます。"
+    ]
+  },
+  "10008921:Prank": {
+    "skill": "Prank",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "The next eligible skill curses targets it hits for ten seconds. A Dark basic hit on a cursed enemy returns 0.4 EP.",
+      "The curse becomes available every 18 seconds. Apply it with a skill before landing the Dark basic hit."
+    ],
+    "zh-CN": [
+      "下次符合条件的技能给命中目标施加10秒诅咒。暗属性普攻命中诅咒目标回0.4点 EP。",
+      "诅咒每18秒可用一次，先用技能施加，再用暗属性普攻命中。"
+    ],
+    "zh-TW": [
+      "下次符合條件的技能會詛咒命中的目標10秒。暗屬性普攻命中受詛咒目標回0.4點 EP。",
+      "詛咒每18秒可用一次，先用技能施加，再用暗屬性普攻命中。"
+    ],
+    "ja": [
+      "次の対象スキルが当たった敵に10秒間呪いが付きます。闇属性の通常攻撃を呪い中の敵に当てるとEPが0.4回復します。",
+      "呪いは18秒ごとに使用可能になります。スキルで付けてから闇の通常攻撃を当てます。"
+    ]
+  },
+  "10008921:Oozing Malice": {
+    "skill": "Oozing Malice",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "The shockwave damages enemies and reduces their healing received by 44% for 20 seconds.",
+      "Enemies must be hit by the shockwave around the target."
+    ],
+    "zh-CN": [
+      "冲击波伤害敌人，并降低其受到的治疗44%，持续20秒。",
+      "敌人须被目标周围的冲击波击中。"
+    ],
+    "zh-TW": [
+      "衝擊波傷害敵人，並降低其受到的治療44%，維持20秒。",
+      "敵人須被目標周圍的衝擊波擊中。"
+    ],
+    "ja": [
+      "衝撃波が敵にダメージを与え、受ける回復量を20秒間44%下げます。",
+      "対象の周囲に出る波を敵に当てます。"
+    ]
+  },
+  "10008946:Ice Orb": {
+    "skill": "Ice Orb",
+    "group": "control",
+    "original": true,
+    "en": [
+      "The orb freezes the hit target for 2.5 seconds.",
+      "Hold to aim, then land the projectile."
+    ],
+    "zh-CN": [
+      "冰球使被命中的目标冻结2.5秒。",
+      "长按瞄准，然后命中目标。"
+    ],
+    "zh-TW": [
+      "冰球使被命中的目標凍結2.5秒。",
+      "長按瞄準，再命中目標。"
+    ],
+    "ja": [
+      "氷の弾が当たった対象を2.5秒間凍結させます。",
+      "長押しで照準を合わせ、弾を当てます。"
+    ]
+  },
+  "10008946:Glimmer Shot": {
+    "skill": "Glimmer Shot",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The whole team gains 15% damage for 20 seconds.",
+      "Hold to aim the Light orb and hit a target."
+    ],
+    "zh-CN": [
+      "全队伤害提高15%，持续20秒。",
+      "长按瞄准光球并击中目标。"
+    ],
+    "zh-TW": [
+      "全隊傷害提高15%，維持20秒。",
+      "長按瞄準光球並命中目標。"
+    ],
+    "ja": [
+      "チーム全体のダメージが20秒間15%上がります。",
+      "長押しで光弾を狙い、対象に当てます。"
+    ]
+  },
+  "10008946:Spring of Life": {
+    "skill": "Spring of Life",
+    "group": "healing",
+    "original": true,
+    "en": [
+      "Allies inside the fixed water circle recover 36% of the caster’s maximum HP over six seconds.",
+      "Place the circle where your allies can stay inside it."
+    ],
+    "zh-CN": [
+      "固定水圈内的队友在6秒内回复相当于施放者生命上限36%的生命。",
+      "水圈放在队友能停留的位置。"
+    ],
+    "zh-TW": [
+      "固定水圈內的隊友在6秒內回復相當於施放者生命上限36%的生命。",
+      "將水圈放在隊友能留在其中的位置。"
+    ],
+    "ja": [
+      "固定の水の範囲内にいる味方を、6秒かけて使用者の最大HPの36%分回復します。",
+      "味方が範囲内に留まれる位置に出します。"
+    ]
+  },
+  "10008996:Appeal": {
+    "skill": "Appeal",
+    "group": "break",
+    "original": true,
+    "en": [
+      "Panpanta gains 30% BREAK efficiency for 15 seconds. The effect has a 20-second cooldown.",
+      "Enter combat with an opposite-sex Susuta family member in the party."
+    ],
+    "zh-CN": [
+      "Panpanta 的击破效率提高30%，持续15秒，冷却20秒。",
+      "进入战斗时，队伍内要有异性的 Susuta 家族成员。"
+    ],
+    "zh-TW": [
+      "Panpanta 的擊破效率提高30%，維持15秒，冷卻20秒。",
+      "進入戰鬥時，隊伍內須有異性的 Susuta 家族成員。"
+    ],
+    "ja": [
+      "Panpantaのブレイク効率が15秒間30%上がります。クールダウンは20秒です。",
+      "パーティーに性別の異なるSusuta系統の仲間がいる状態で戦闘に入ります。"
+    ]
+  },
+  "10008996:Splash Shield": {
+    "skill": "Splash Shield",
+    "group": "shield",
+    "original": true,
+    "en": [
+      "The Water Shield absorbs 11% of max HP for 15 seconds. Skill hits add a damage instance, at intervals of 0.5 seconds.",
+      "Land skill hits while the shield is active."
+    ],
+    "zh-CN": [
+      "水盾可吸收相当于生命上限11%的伤害，持续15秒。技能命中会追加一次伤害，触发间隔0.5秒。",
+      "护盾生效时打中技能。"
+    ],
+    "zh-TW": [
+      "水盾可吸收相當於生命上限11%的傷害，維持15秒。技能命中會追加一次傷害，觸發間隔0.5秒。",
+      "護盾生效期間用技能命中。"
+    ],
+    "ja": [
+      "水のシールドは最大HPの11%分を15秒間吸収します。スキル命中で追加ダメージが発生し、間隔は0.5秒です。",
+      "シールド中にスキルを当てます。"
+    ]
+  },
+  "10009034:Cloud Orb": {
+    "skill": "Cloud Orb",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The cloud projectile explodes over a wider area for 180% Might when enhanced.",
+      "Use it while Shrouded in Mist and land the projectile."
+    ],
+    "zh-CN": [
+      "雾团弹强化后会扩大爆炸范围，造成180%威能伤害。",
+      "在迷雾状态下用弹体命中。"
+    ],
+    "zh-TW": [
+      "霧團彈強化後會擴大爆炸範圍，造成180%威能傷害。",
+      "在迷霧狀態下用彈體命中。"
+    ],
+    "ja": [
+      "霧で強化した弾は広い範囲で爆発し、Mightの180%分のダメージを与えます。",
+      "Shrouded in Mist中に弾を当てます。"
+    ]
   }
 }

@@ -28,6 +28,11 @@
     "Nimbi Burst": {
       "note": "10008795:Nimbi Burst",
       "sha256": "93622fa37f1f3f98d542bbc1b9a50da6d9916ece7a650bb9d5ab67fdf4f7a0a7"
+    },
+    "Cloud Orb": {
+      "note": "10009034:Cloud Orb",
+      "sha256": "361e49514f556e82c100c96c9418eccbae36c6375040004bee83dccbf58ffa60",
+      "original": "Throws a missile condensed from clouds at the target. If the user is [Shrouded in Mist], the missile creates a larger explosion on hit, dealing damage equal to 180% Might."
     }
   },
   "10008801": {
@@ -47,6 +52,11 @@
       "note": "10008801:Solar Grace",
       "sha256": "4cf9d155d8a11430d79718de36149c198ac0eafd0947ed5f4cecde7fb72496b1",
       "original": "When not attacking with an advantageous element, final damage increases by 30%. Every 4 basic attacks grants [Solar Halo], enhancing the next skill."
+    },
+    "Light Bombardment": {
+      "note": "10008801:Light Bombardment",
+      "sha256": "00712719806e1d17d505760f2fd380a1f50226d5c945f57b4ab89b1aaa6355c5",
+      "original": "Dives from the air at the target, causing a Holy Light explosion upon landing. If you have Ring of the Golden Sun, this damage is increased by 30%."
     }
   },
   "10008802": {
@@ -121,6 +131,16 @@
       "note": "10008815:Burning Sun",
       "sha256": "49fcc9ba5b7d3b6d66b0ed5d060d12df15caed0598995061d57a358d480b08ec",
       "original": "The crystals on its elbows erupt with magma energy, hurling a massive molten boulder that explodes to deal wide-area damage. Damage increases by 2% for each stack of [Fire Debuff] on the target."
+    },
+    "Dark Energy Surge": {
+      "note": "10008815:Dark Energy Surge",
+      "sha256": "ed2d6c82457a9b50417051dc9729df5fbd337fac6cba0ac1c8407d9911ec1ab8",
+      "original": "Plunges both claws into the underground crystals, causing them to erupt and send a cone-shaped wave of Dark molten rock spikes surging forward. The spikes deal damage to targets and [stun] them for 2.5s."
+    },
+    "Lava Breath": {
+      "note": "10008815:Lava Breath",
+      "sha256": "16a6a2d402dc4f8fcb4c2b21dbb76e4f69330ec221fe51f406d0a044c47fc2ed",
+      "original": "Sprays flames at the target in front, dealing damage over time and applying [Fire Debuff] to the target hit."
     }
   },
   "10008819": {
@@ -220,12 +240,22 @@
     "Healing Water": {
       "note": "10008847",
       "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
+    },
+    "Ice Orb": {
+      "note": "10008946:Ice Orb",
+      "sha256": "fa4ccf0706ddefeef8e6f571604d043e1a74c9b93f4e9c58ccf1d1944bc0a281",
+      "original": "Fires an Ice Orb at the target, putting the target into a [Frozen] state for 2.5s. Hold the skill key to aim."
     }
   },
   "10008857": {
     "Lightning Blade Impact": {
       "note": "10008857",
       "sha256": "2649c85a39bd9638af7c0dc46daae50f25c73dc1d4ee6282c21decfe5b922c93"
+    },
+    "Lightning Blade Storm": {
+      "note": "10008857:Lightning Blade Storm",
+      "sha256": "a50c642904acb494d5ac14032ccc376e1fd4226f109d1f3d2b7fb44a8cf72a1e",
+      "original": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage."
     }
   },
   "10008859": {
@@ -295,6 +325,21 @@
     "Moon-Washed": {
       "note": "10008887",
       "sha256": "a5fd6c68171cea1755b0b7152fa35db9031fe9c99cf0e22af8323411abeb3b5b"
+    },
+    "Lunar Power": {
+      "note": "10008887:Lunar Power",
+      "sha256": "63dbd8cdbd7cec839fad5e4d20e8586db30fb9b30669505d7d7ad46987d3f760",
+      "original": "When not attacking with an advantageous element, final damage increases by 30%.Casting a skill or Ultimate grants 4 stacks of [Silver Moon Mark]. Each basic attack hit consumes 1 stack, deals 100% extra damage, and restores 0.5% HP."
+    },
+    "Lumin Bolts": {
+      "note": "10008887:Lumin Bolts",
+      "sha256": "c37de26a12c24872f819471ae13d1e3aa027ecca9a5cd6879cc58cf96233a76d",
+      "original": "Fires 3 Light missiles at targets, prioritizing different targets. Applies [Fox Mark] to targets hit, reducing their Light Resistance by 5%. Stacks up to 3 times and lasts 10s."
+    },
+    "Moon Impact": {
+      "note": "10008887:Moon Impact",
+      "sha256": "6d08200fedcb980cae9bf029cf683c171611525339f3919cd713aa379583a1f3",
+      "original": "Drops a full moon onto the target, triggering an explosion and dealing damage. If it hits a target with [Fox Mark], deals additional small-area damage around the target equal to 10%."
     }
   },
   "10008896": {
@@ -316,6 +361,16 @@
     "Malicious Outburst": {
       "note": "10008921",
       "sha256": "e685d94c99e70fffe164bccaf3b4eb5514d62c1ba04d6b4d218b60eda5d90298"
+    },
+    "Prank": {
+      "note": "10008921:Prank",
+      "sha256": "895bf17f1b23a8f8c9640459f452ca6c6bb42323eb7aee95665cb869cfb4a08f",
+      "original": "Every 18s, the next skill applies [Curse] to enemies hit for 10s. Dark basic attacks restore 0.4 EP when hitting enemies with [Curse]."
+    },
+    "Oozing Malice": {
+      "note": "10008921:Oozing Malice",
+      "sha256": "44e88447573f3864fbfef69bd4a4bb45c855715fb13c7483c4b57e1ea9f6d219",
+      "original": "Releases an energy shock wave around the target, dealing damage to enemies hit and reducing their healing received by 44% for 20s."
     }
   },
   "10008922": {
@@ -402,6 +457,21 @@
     "Healing Water": {
       "note": "10008847",
       "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
+    },
+    "Ice Orb": {
+      "note": "10008946:Ice Orb",
+      "sha256": "fa4ccf0706ddefeef8e6f571604d043e1a74c9b93f4e9c58ccf1d1944bc0a281",
+      "original": "Fires an Ice Orb at the target, putting the target into a [Frozen] state for 2.5s. Hold the skill key to aim."
+    },
+    "Glimmer Shot": {
+      "note": "10008946:Glimmer Shot",
+      "sha256": "38de11722de7dabb0ad47fe343a9115fbef257e007335fe9a5eae13592c90be9",
+      "original": "Shoots a Light Orb to attack the target. On hit, increases the whole team’s damage by 15% for 20s. Press and hold the skill button to aim."
+    },
+    "Spring of Life": {
+      "note": "10008946:Spring of Life",
+      "sha256": "b32a39e82bf7979ad7145435dc53766b10f382686207d7f5c368346f9dc826cf",
+      "original": "Creates a circular water zone at a fixed location. While within the area, allies are healed for 36% of the caster’s Max HP over 6s."
     }
   },
   "10008968": {
@@ -456,6 +526,16 @@
     "Hydro Roll": {
       "note": "10008996",
       "sha256": "041007009a25b66b9aa6625f8c81977f54d63d5f30f382a4709fe675050b7c00"
+    },
+    "Appeal": {
+      "note": "10008996:Appeal",
+      "sha256": "bb44a045e013b671454f0efa655649bbd2ad1be7763991c268dc717e0dbfd7e4",
+      "original": "When entering battle, if the party has an opposite-sex Susuta family member, increases own BREAK efficiency by 30% for 15s. Cooldown: 20s."
+    },
+    "Splash Shield": {
+      "note": "10008996:Splash Shield",
+      "sha256": "0b577419ff8c997866e46b9557726fd896f83ae7ff195bcc25d91bcf26f705dd",
+      "original": "Gains a Water Shield equal to 11% of max HP for 15s. While active, each skill hit deals one additional instance of skill damage to the target. Trigger interval: 0.5s."
     }
   },
   "10008999": {
@@ -498,6 +578,11 @@
     "Thunder Bolt": {
       "note": "10008795:Thunder Bolt",
       "sha256": "e82105b6d2c1c64445b44a0c7536de7d8c7a2d05211aadd6798d7c9a895048f4"
+    },
+    "Cloud Orb": {
+      "note": "10009034:Cloud Orb",
+      "sha256": "361e49514f556e82c100c96c9418eccbae36c6375040004bee83dccbf58ffa60",
+      "original": "Throws a missile condensed from clouds at the target. If the user is [Shrouded in Mist], the missile creates a larger explosion on hit, dealing damage equal to 180% Might."
     }
   },
   "10009038": {
