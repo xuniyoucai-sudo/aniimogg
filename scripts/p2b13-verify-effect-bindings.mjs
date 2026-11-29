@@ -40,7 +40,7 @@ for(const [id,note]of Object.entries(notes)){
     if(fields[note.skill]?.sha256!==digest)continue;
     if(note.sameNamedFormOnly&&profiles[target].en.name!==profiles[origin].en.name)continue;
     const entry=bindings[target]??={};
-    entry[note.skill]??={note:id,sha256:digest,...(note.original===true?{original:evidence.original}:{})};
+    entry[note.skill]??={note:id,sha256:digest,original:evidence.original};
   }
 }
 fs.writeFileSync(output,JSON.stringify(bindings,null,2)+'\n');

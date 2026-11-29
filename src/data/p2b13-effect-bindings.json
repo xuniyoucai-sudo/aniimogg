@@ -14,7 +14,8 @@
   "10008794": {
     "Arc Strike": {
       "note": "10008794",
-      "sha256": "23e55f0f9209cc1b049ec4fa45838a4db94656b9f287be9ba7b78249153df5f8"
+      "sha256": "23e55f0f9209cc1b049ec4fa45838a4db94656b9f287be9ba7b78249153df5f8",
+      "original": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s."
     },
     "Detect Weakness": {
       "note": "10008794:Detect Weakness",
@@ -30,19 +31,23 @@
   "10008795": {
     "Cloud Shield": {
       "note": "10009034",
-      "sha256": "ece2c825a235e25b40c73b3d98511a5295feed0b02d7d27f10d8f93c422369a6"
+      "sha256": "ece2c825a235e25b40c73b3d98511a5295feed0b02d7d27f10d8f93c422369a6",
+      "original": "Creates a cloud shield to protect itself, absorbing damage up to 15% max HP and reducing stamina consumption by 15% for 20s. While affected by [Shrouded in Mist], the shield absorbs damage up to 18% max HP instead, and stamina consumption is reduced by 18% for 30s."
     },
     "Shrouded in Mist": {
       "note": "10008795:Shrouded in Mist",
-      "sha256": "92ae79ec61f10f53c75f7c6b486bf510fd16bda7d1ba6e6f819fc688ef52b38d"
+      "sha256": "92ae79ec61f10f53c75f7c6b486bf510fd16bda7d1ba6e6f819fc688ef52b38d",
+      "original": "Gains 1 stack after being off the field for 5s or casting a basic attack. At 4 stacks, enters [Shrouded in Mist] state. Casting a skill consumes this state to enhance the skill’s effects."
     },
     "Thunder Bolt": {
       "note": "10008795:Thunder Bolt",
-      "sha256": "e82105b6d2c1c64445b44a0c7536de7d8c7a2d05211aadd6798d7c9a895048f4"
+      "sha256": "e82105b6d2c1c64445b44a0c7536de7d8c7a2d05211aadd6798d7c9a895048f4",
+      "original": "Tosses projectiles formed from thunderclouds to attack the targets. When in the [Shrouded in Mist] state, the projectiles will explode after hitting targets, dealing damage equal to 120% Might and inflicting [Paralysis] on the targets for 5s."
     },
     "Nimbi Burst": {
       "note": "10008795:Nimbi Burst",
-      "sha256": "93622fa37f1f3f98d542bbc1b9a50da6d9916ece7a650bb9d5ab67fdf4f7a0a7"
+      "sha256": "93622fa37f1f3f98d542bbc1b9a50da6d9916ece7a650bb9d5ab67fdf4f7a0a7",
+      "original": "Inhales to trigger an explosion that deals AoE damage. Increases the entire team’s damage and BREAK efficiency by 15% for 20s. If the user is [Shrouded in Mist], the damage and BREAK efficiency boost also applies to all nearby allies, with the boost increased to 30%."
     },
     "Cloud Orb": {
       "note": "10009034:Cloud Orb",
@@ -80,7 +85,8 @@
   "10008798": {
     "Power Sustain": {
       "note": "10008846",
-      "sha256": "84495f8b2120d62b2458c7b5e28a26f34a9f7107e2a8e34f65ece2490308d7ca"
+      "sha256": "84495f8b2120d62b2458c7b5e28a26f34a9f7107e2a8e34f65ece2490308d7ca",
+      "original": "After skills land 6 critical hits, becomes [Overcharged], immediately gaining a shield equal to 5% HP. All skills cost 12 less EP, but UP cannot be gained. Lasts 6s."
     },
     "Thunder Tail": {
       "note": "10008798:Thunder Tail",
@@ -91,19 +97,23 @@
   "10008800": {
     "Healing Rose": {
       "note": "10008802",
-      "sha256": "711568b6b09d8637f1f50233b7c606384b46ae3eac12cad601bf88d6ea27f4f0"
+      "sha256": "711568b6b09d8637f1f50233b7c606384b46ae3eac12cad601bf88d6ea27f4f0",
+      "original": "Summons a rose that explodes and applies Rose Mark to the target. Rose Mark blooms after the target takes 3 critical hits, healing all nearby allies for 5% of Melloblum's HP."
     },
     "Phantom Opening": {
       "note": "10008802:Phantom Opening",
-      "sha256": "333be9c5428ae77a6de4e21ca368a183dfb2e916df61a6803e4617b54eb34826"
+      "sha256": "333be9c5428ae77a6de4e21ca368a183dfb2e916df61a6803e4617b54eb34826",
+      "original": "When a party member deals basic attack damage, gains 1 stack of [Rose Mark], up to 10 stacks. Each stack of [Rose Mark] reduces Melloblum’s EP cost by 3."
     },
     "Sparkling Rose": {
       "note": "10008802:Sparkling Rose",
-      "sha256": "a967985341a922cbbfa05dee9a86a0e25bbca1f6963aefdaad872e957edcdb2f"
+      "sha256": "a967985341a922cbbfa05dee9a86a0e25bbca1f6963aefdaad872e957edcdb2f",
+      "original": "Removes negative effects on the whole team and releases a Light element rose to track and attack the target. The skill has an additional 15% Crit Rate."
     },
     "Rose Garden": {
       "note": "10008802:Rose Garden",
-      "sha256": "e3d850857dba7b6e4e6af6418980f082ea687c5f3d19ca3868c86713e10ee683"
+      "sha256": "e3d850857dba7b6e4e6af6418980f082ea687c5f3d19ca3868c86713e10ee683",
+      "original": "Creates a magic circle beneath itself. Allies within range gain 70% increased Grass Crit Damage for 30s."
     },
     "Thorny Blessing": {
       "note": "10008802:Thorny Blessing",
@@ -124,15 +134,18 @@
   "10008801": {
     "Sun-Kissed": {
       "note": "10008801",
-      "sha256": "b663c1600d1868b9ca31a3741ab24d6fe71eb714c6dd5d6306c1b592b61bd077"
+      "sha256": "b663c1600d1868b9ca31a3741ab24d6fe71eb714c6dd5d6306c1b592b61bd077",
+      "original": "Bathes in sunlight and restores 20 EP. [Solar Halo] enhances the skill, restoring an extra 5 EP."
     },
     "Holy Roar": {
       "note": "10008801:Holy Roar",
-      "sha256": "3b2a08a3bf3aff2348904d58f502e877c02e9d083f026224f71332aece012322"
+      "sha256": "3b2a08a3bf3aff2348904d58f502e877c02e9d083f026224f71332aece012322",
+      "original": "Unleashes a lion’s roar imbued with holy power to attack targets. On hit, increases the user’s Light Damage Amp by 6%, stacking up to 3 times for 20s. [Solar Halo] enhances this skill’s effect, applying 3 stacks each time."
     },
     "Holy Storm": {
       "note": "10008801:Holy Storm",
-      "sha256": "ca13d4b076189c103d00267daf3483e2babca4ace4735ac257ed64ac2ea61b34"
+      "sha256": "ca13d4b076189c103d00267daf3483e2babca4ace4735ac257ed64ac2ea61b34",
+      "original": "Spins and leaps into the air, whipping up a storm that pulls targets toward its center while dealing high BREAK damage based on the Aniimo’s level. [Solar Halo] enhances the skill effect, with the final hit inflicting an additional 1s of stun."
     },
     "Solar Grace": {
       "note": "10008801:Solar Grace",
@@ -153,19 +166,23 @@
   "10008802": {
     "Healing Rose": {
       "note": "10008802",
-      "sha256": "711568b6b09d8637f1f50233b7c606384b46ae3eac12cad601bf88d6ea27f4f0"
+      "sha256": "711568b6b09d8637f1f50233b7c606384b46ae3eac12cad601bf88d6ea27f4f0",
+      "original": "Summons a rose that explodes and applies Rose Mark to the target. Rose Mark blooms after the target takes 3 critical hits, healing all nearby allies for 5% of Melloblum's HP."
     },
     "Phantom Opening": {
       "note": "10008802:Phantom Opening",
-      "sha256": "333be9c5428ae77a6de4e21ca368a183dfb2e916df61a6803e4617b54eb34826"
+      "sha256": "333be9c5428ae77a6de4e21ca368a183dfb2e916df61a6803e4617b54eb34826",
+      "original": "When a party member deals basic attack damage, gains 1 stack of [Rose Mark], up to 10 stacks. Each stack of [Rose Mark] reduces Melloblum’s EP cost by 3."
     },
     "Sparkling Rose": {
       "note": "10008802:Sparkling Rose",
-      "sha256": "a967985341a922cbbfa05dee9a86a0e25bbca1f6963aefdaad872e957edcdb2f"
+      "sha256": "a967985341a922cbbfa05dee9a86a0e25bbca1f6963aefdaad872e957edcdb2f",
+      "original": "Removes negative effects on the whole team and releases a Light element rose to track and attack the target. The skill has an additional 15% Crit Rate."
     },
     "Rose Garden": {
       "note": "10008802:Rose Garden",
-      "sha256": "e3d850857dba7b6e4e6af6418980f082ea687c5f3d19ca3868c86713e10ee683"
+      "sha256": "e3d850857dba7b6e4e6af6418980f082ea687c5f3d19ca3868c86713e10ee683",
+      "original": "Creates a magic circle beneath itself. Allies within range gain 70% increased Grass Crit Damage for 30s."
     },
     "Thorny Blessing": {
       "note": "10008802:Thorny Blessing",
@@ -186,11 +203,13 @@
   "10008803": {
     "Thunder Field": {
       "note": "10008803",
-      "sha256": "5bdb51badbb43dd97063a2a41536e5def6942fe06f7034ae3e48df2e3007d3c2"
+      "sha256": "5bdb51badbb43dd97063a2a41536e5def6942fe06f7034ae3e48df2e3007d3c2",
+      "original": "Generates a thunder field that follows the target. When a target within the thunder field is hit by a Lightning attack, it is hit by an additional Lightning attack and inflicted with Lightning Debuff. Lightning attacks can trigger this effect no more than once every 0.2s. The thunder field lasts for 8s."
     },
     "Thunderbond": {
       "note": "10008803:Thunderbond",
-      "sha256": "22326b92ba66377d0eb4205c516a5ffc5e499519495a47c04df3fcdeeea6f895"
+      "sha256": "22326b92ba66377d0eb4205c516a5ffc5e499519495a47c04df3fcdeeea6f895",
+      "original": "When this Aniimo’s attack hits a target, it gains 1 stack of [Thunderbond]. At 30 stacks, it enters the [Thunderwing Stance] when using its next skill or Ultimate. Lasts 10s."
     },
     "Lightning Dart": {
       "note": "10008803:Lightning Dart",
@@ -264,15 +283,18 @@
   "10008815": {
     "Magma Surge": {
       "note": "10008815",
-      "sha256": "296e943bea736cd5c72232f16e39cb180a6a5821db9ae010ac0dedcf9cd96d4e"
+      "sha256": "296e943bea736cd5c72232f16e39cb180a6a5821db9ae010ac0dedcf9cd96d4e",
+      "original": "Drives both claws into the ground, causing underground crystals to erupt with magma. A cone of molten spikes surges forward, damaging targets. If it hits a target with more than 5 stacks of [Fire Debuff], it [stuns] them for 3.5s."
     },
     "Pyro Charge": {
       "note": "10008815:Pyro Charge",
-      "sha256": "261f1ebb7d659114651ad9d0937622dbe50c4c129014f6502c42bc776f12a270"
+      "sha256": "261f1ebb7d659114651ad9d0937622dbe50c4c129014f6502c42bc776f12a270",
+      "original": "After spending a total of 50 EP, gains [Pyro Charge]. Every 2s, applies 1 stack of [Fire Debuff] to nearby targets for 10s."
     },
     "Lava Punch": {
       "note": "10008815:Lava Punch",
-      "sha256": "00fb39bbdb16a6b1ad0e3d32cff66bdc3e6ff0ac64683d0a843ba4fb5fa96e3e"
+      "sha256": "00fb39bbdb16a6b1ad0e3d32cff66bdc3e6ff0ac64683d0a843ba4fb5fa96e3e",
+      "original": "Dashes forward with a punch, dealing damage and piercing through targets. Also removes all [Fire Debuff] stacks from the target. Each stack of [Fire Debuff] deals additional damage equal to 5% Might."
     },
     "Burning Sun": {
       "note": "10008815:Burning Sun",
@@ -293,7 +315,8 @@
   "10008819": {
     "Shadow Magic": {
       "note": "10008819:Shadow Magic",
-      "sha256": "c946cb99a5029ef68c94ff22e31a017e71875920502f0e3c1ab5fdefd05dbf1a"
+      "sha256": "c946cb99a5029ef68c94ff22e31a017e71875920502f0e3c1ab5fdefd05dbf1a",
+      "original": "Immediately breaks free of control effects and retreats from the target, leaving a clone behind for 20s. The clone cannot be attacked and mimics the user’s basic attacks and skills, dealing damage equal to 20% of the user’s damage. Use the skill again to swap places with the clone. The clone is destroyed if it moves more than 20m away from the user."
     },
     "Grand Sorcerer": {
       "note": "10008819:Grand Sorcerer",
@@ -338,11 +361,13 @@
   "10008824": {
     "Burn Breaker": {
       "note": "10008824",
-      "sha256": "975dc8435124aa7312b6df84f167aa5ec86f0f15f097d365f5769f1a39090c14"
+      "sha256": "975dc8435124aa7312b6df84f167aa5ec86f0f15f097d365f5769f1a39090c14",
+      "original": "After charging, unleashes a powerful blast forward, dealing damage. At max charge, consumes all remaining EP. For every extra 10 EP consumed, deals 30% extra damage."
     },
     "Fire Bolt": {
       "note": "10008933",
-      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd",
+      "original": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim."
     },
     "Fire Kick": {
       "note": "10008933:Fire Kick",
@@ -565,7 +590,8 @@
   "10008846": {
     "Power Sustain": {
       "note": "10008846",
-      "sha256": "84495f8b2120d62b2458c7b5e28a26f34a9f7107e2a8e34f65ece2490308d7ca"
+      "sha256": "84495f8b2120d62b2458c7b5e28a26f34a9f7107e2a8e34f65ece2490308d7ca",
+      "original": "After skills land 6 critical hits, becomes [Overcharged], immediately gaining a shield equal to 5% HP. All skills cost 12 less EP, but UP cannot be gained. Lasts 6s."
     },
     "Electrified Impact": {
       "note": "10008846:Electrified Impact",
@@ -576,7 +602,8 @@
   "10008847": {
     "Healing Water": {
       "note": "10008847",
-      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
+      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a",
+      "original": "Restores all allies’ HP by an amount equal to 8% of the caster’s max HP, and restores HP to the caster equal to 10% of their max HP over 5s."
     },
     "Ice Orb": {
       "note": "10008946:Ice Orb",
@@ -702,7 +729,8 @@
   "10008857": {
     "Lightning Blade Impact": {
       "note": "10008857",
-      "sha256": "2649c85a39bd9638af7c0dc46daae50f25c73dc1d4ee6282c21decfe5b922c93"
+      "sha256": "2649c85a39bd9638af7c0dc46daae50f25c73dc1d4ee6282c21decfe5b922c93",
+      "original": "Hold to enter Aim Mode and fire two Electric Blade Shock Waves. Critical hits inflict [Paralysis] on the target for 6s."
     },
     "Lightning Blade Storm": {
       "note": "10008857:Lightning Blade Storm",
@@ -932,7 +960,8 @@
   "10008879": {
     "Darkwheel Slash": {
       "note": "10008879",
-      "sha256": "5d3a1c8f3d292789d0bccb365c0cc9379865ed31608ce18bdf57162ba733145a"
+      "sha256": "5d3a1c8f3d292789d0bccb365c0cc9379865ed31608ce18bdf57162ba733145a",
+      "original": "Lifts a mud ball and rolls it forward at high speed, dealing damage to enemies ahead and dealing 400% extra damage to shields."
     },
     "Mud Ball Drift": {
       "note": "10009030:Mud Ball Drift",
@@ -960,7 +989,8 @@
   "10008882": {
     "Healing Water": {
       "note": "10008847",
-      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
+      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a",
+      "original": "Restores all allies’ HP by an amount equal to 8% of the caster’s max HP, and restores HP to the caster equal to 10% of their max HP over 5s."
     },
     "Ice Orb": {
       "note": "10008946:Ice Orb",
@@ -986,7 +1016,8 @@
   "10008883": {
     "Purifying Dance": {
       "note": "10008932",
-      "sha256": "093e4c110dc59b942f87c64505025a4805e431f4f7e337474108be4e3a5417aa"
+      "sha256": "093e4c110dc59b942f87c64505025a4805e431f4f7e337474108be4e3a5417aa",
+      "original": "Removes all debuffs on surrounding teammates. Once the debuffs are removed, increases their EP recovery rate by 20% for 10s."
     },
     "Healing Dance": {
       "note": "10008883:Healing Dance",
@@ -1019,7 +1050,8 @@
   "10008887": {
     "Moon-Washed": {
       "note": "10008887",
-      "sha256": "a5fd6c68171cea1755b0b7152fa35db9031fe9c99cf0e22af8323411abeb3b5b"
+      "sha256": "a5fd6c68171cea1755b0b7152fa35db9031fe9c99cf0e22af8323411abeb3b5b",
+      "original": "Bathes in moonlight and recovers 20 EP."
     },
     "Lunar Power": {
       "note": "10008887:Lunar Power",
@@ -1052,7 +1084,8 @@
   "10008890": {
     "Arc Strike": {
       "note": "10008794",
-      "sha256": "23e55f0f9209cc1b049ec4fa45838a4db94656b9f287be9ba7b78249153df5f8"
+      "sha256": "23e55f0f9209cc1b049ec4fa45838a4db94656b9f287be9ba7b78249153df5f8",
+      "original": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s."
     },
     "Sonar Attack": {
       "note": "10008890:Sonar Attack",
@@ -1104,11 +1137,13 @@
   "10008896": {
     "Thunder Field": {
       "note": "10008803",
-      "sha256": "5bdb51badbb43dd97063a2a41536e5def6942fe06f7034ae3e48df2e3007d3c2"
+      "sha256": "5bdb51badbb43dd97063a2a41536e5def6942fe06f7034ae3e48df2e3007d3c2",
+      "original": "Generates a thunder field that follows the target. When a target within the thunder field is hit by a Lightning attack, it is hit by an additional Lightning attack and inflicted with Lightning Debuff. Lightning attacks can trigger this effect no more than once every 0.2s. The thunder field lasts for 8s."
     },
     "Thunderbond": {
       "note": "10008803:Thunderbond",
-      "sha256": "22326b92ba66377d0eb4205c516a5ffc5e499519495a47c04df3fcdeeea6f895"
+      "sha256": "22326b92ba66377d0eb4205c516a5ffc5e499519495a47c04df3fcdeeea6f895",
+      "original": "When this Aniimo’s attack hits a target, it gains 1 stack of [Thunderbond]. At 30 stacks, it enters the [Thunderwing Stance] when using its next skill or Ultimate. Lasts 10s."
     },
     "Lightning Dart": {
       "note": "10008803:Lightning Dart",
@@ -1299,7 +1334,8 @@
   "10008920": {
     "Frost Tail Strike": {
       "note": "10008922",
-      "sha256": "dd1f4726e16a1f16ec5fe9f29008ec732db11d73fdfa7a01f7a36ad8c96ef28d"
+      "sha256": "dd1f4726e16a1f16ec5fe9f29008ec732db11d73fdfa7a01f7a36ad8c96ef28d",
+      "original": "Flips forward toward the target and slams the ground with a tail strike, dealing damage. Can consume 10 stacks of [Ice Debuff] to deal 85% extra damage."
     },
     "Ice Strikes": {
       "note": "10008821:Ice Strikes",
@@ -1320,7 +1356,8 @@
   "10008921": {
     "Malicious Outburst": {
       "note": "10008921",
-      "sha256": "e685d94c99e70fffe164bccaf3b4eb5514d62c1ba04d6b4d218b60eda5d90298"
+      "sha256": "e685d94c99e70fffe164bccaf3b4eb5514d62c1ba04d6b4d218b60eda5d90298",
+      "original": "Releases a wide-area energy burst around the target, dealing damage to targets hit and reducing subsequent shield values gained by 44% for 20s."
     },
     "Prank": {
       "note": "10008921:Prank",
@@ -1346,7 +1383,8 @@
   "10008922": {
     "Frost Tail Strike": {
       "note": "10008922",
-      "sha256": "dd1f4726e16a1f16ec5fe9f29008ec732db11d73fdfa7a01f7a36ad8c96ef28d"
+      "sha256": "dd1f4726e16a1f16ec5fe9f29008ec732db11d73fdfa7a01f7a36ad8c96ef28d",
+      "original": "Flips forward toward the target and slams the ground with a tail strike, dealing damage. Can consume 10 stacks of [Ice Debuff] to deal 85% extra damage."
     },
     "Ice Strikes": {
       "note": "10008821:Ice Strikes",
@@ -1408,7 +1446,8 @@
   "10008932": {
     "Purifying Dance": {
       "note": "10008932",
-      "sha256": "093e4c110dc59b942f87c64505025a4805e431f4f7e337474108be4e3a5417aa"
+      "sha256": "093e4c110dc59b942f87c64505025a4805e431f4f7e337474108be4e3a5417aa",
+      "original": "Removes all debuffs on surrounding teammates. Once the debuffs are removed, increases their EP recovery rate by 20% for 10s."
     },
     "Healing Dance": {
       "note": "10008883:Healing Dance",
@@ -1419,7 +1458,8 @@
   "10008933": {
     "Fire Bolt": {
       "note": "10008933",
-      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd",
+      "original": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim."
     },
     "Fire Kick": {
       "note": "10008933:Fire Kick",
@@ -1503,7 +1543,8 @@
   "10008943": {
     "Victory Concerto": {
       "note": "10008943",
-      "sha256": "f4ba99ae9b86918d2ba117018be7e39b566f00ca6ce954241a84f733ebbef1cb"
+      "sha256": "f4ba99ae9b86918d2ba117018be7e39b566f00ca6ce954241a84f733ebbef1cb",
+      "original": "While shielded, BREAK efficiency +40%.When triggering BREAK, plays [Concerto], reducing the whole team’s stamina cost by 30%.When you have 3 Movement-series buffs, increases all Movement effects by 30%."
     },
     "Leaf Tornado": {
       "note": "10008852:Leaf Tornado",
@@ -1526,7 +1567,8 @@
   "10008946": {
     "Healing Water": {
       "note": "10008847",
-      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
+      "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a",
+      "original": "Restores all allies’ HP by an amount equal to 8% of the caster’s max HP, and restores HP to the caster equal to 10% of their max HP over 5s."
     },
     "Ice Orb": {
       "note": "10008946:Ice Orb",
@@ -1824,7 +1866,8 @@
   "10008990": {
     "Pyro Charge": {
       "note": "10008815:Pyro Charge",
-      "sha256": "261f1ebb7d659114651ad9d0937622dbe50c4c129014f6502c42bc776f12a270"
+      "sha256": "261f1ebb7d659114651ad9d0937622dbe50c4c129014f6502c42bc776f12a270",
+      "original": "After spending a total of 50 EP, gains [Pyro Charge]. Every 2s, applies 1 stack of [Fire Debuff] to nearby targets for 10s."
     },
     "Lava Breath": {
       "note": "10008815:Lava Breath",
@@ -1857,7 +1900,8 @@
   "10008996": {
     "Hydro Roll": {
       "note": "10008996",
-      "sha256": "041007009a25b66b9aa6625f8c81977f54d63d5f30f382a4709fe675050b7c00"
+      "sha256": "041007009a25b66b9aa6625f8c81977f54d63d5f30f382a4709fe675050b7c00",
+      "original": "Rolls continuously to ram targets while draining stamina. If cast near a water environment, absorbs water to increase BREAK Efficiency by 30% for 15s."
     },
     "Appeal": {
       "note": "10008996:Appeal",
@@ -1895,7 +1939,8 @@
   "10008999": {
     "Fire Bolt": {
       "note": "10008933",
-      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+      "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd",
+      "original": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim."
     },
     "Fire Kick": {
       "note": "10008933:Fire Kick",
@@ -2121,15 +2166,18 @@
   "10009034": {
     "Cloud Shield": {
       "note": "10009034",
-      "sha256": "ece2c825a235e25b40c73b3d98511a5295feed0b02d7d27f10d8f93c422369a6"
+      "sha256": "ece2c825a235e25b40c73b3d98511a5295feed0b02d7d27f10d8f93c422369a6",
+      "original": "Creates a cloud shield to protect itself, absorbing damage up to 15% max HP and reducing stamina consumption by 15% for 20s. While affected by [Shrouded in Mist], the shield absorbs damage up to 18% max HP instead, and stamina consumption is reduced by 18% for 30s."
     },
     "Shrouded in Mist": {
       "note": "10008795:Shrouded in Mist",
-      "sha256": "92ae79ec61f10f53c75f7c6b486bf510fd16bda7d1ba6e6f819fc688ef52b38d"
+      "sha256": "92ae79ec61f10f53c75f7c6b486bf510fd16bda7d1ba6e6f819fc688ef52b38d",
+      "original": "Gains 1 stack after being off the field for 5s or casting a basic attack. At 4 stacks, enters [Shrouded in Mist] state. Casting a skill consumes this state to enhance the skill’s effects."
     },
     "Thunder Bolt": {
       "note": "10008795:Thunder Bolt",
-      "sha256": "e82105b6d2c1c64445b44a0c7536de7d8c7a2d05211aadd6798d7c9a895048f4"
+      "sha256": "e82105b6d2c1c64445b44a0c7536de7d8c7a2d05211aadd6798d7c9a895048f4",
+      "original": "Tosses projectiles formed from thunderclouds to attack the targets. When in the [Shrouded in Mist] state, the projectiles will explode after hitting targets, dealing damage equal to 120% Might and inflicting [Paralysis] on the targets for 5s."
     },
     "Cloud Orb": {
       "note": "10009034:Cloud Orb",
@@ -2140,7 +2188,8 @@
   "10009036": {
     "Darkwheel Slash": {
       "note": "10008879",
-      "sha256": "5d3a1c8f3d292789d0bccb365c0cc9379865ed31608ce18bdf57162ba733145a"
+      "sha256": "5d3a1c8f3d292789d0bccb365c0cc9379865ed31608ce18bdf57162ba733145a",
+      "original": "Lifts a mud ball and rolls it forward at high speed, dealing damage to enemies ahead and dealing 400% extra damage to shields."
     },
     "Mud Ball Drift": {
       "note": "10009030:Mud Ball Drift",
@@ -2151,7 +2200,8 @@
   "10009038": {
     "Rock Tackle": {
       "note": "10009038",
-      "sha256": "5e3fc1e91e42a493a7e274aaf6f65fa2c2c033c4708fb497d5774d06ef533846"
+      "sha256": "5e3fc1e91e42a493a7e274aaf6f65fa2c2c033c4708fb497d5774d06ef533846",
+      "original": "Charges briefly in place, then rushes at the target and slams into it, dealing damage and creating 4 [Rock Piles] around the target."
     },
     "Rock Empowerment": {
       "note": "10009038:Rock Empowerment",
