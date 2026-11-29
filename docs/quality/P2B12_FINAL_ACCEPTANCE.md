@@ -33,3 +33,14 @@
 | Team Builder | 23/15/12/12/9/9/5 | 85 | 同字段速览和实页跳转；WebKit 无堆栈异常待查 |
 
 15 个新详情均分 85.33，最高 86。27 个重点路由均分 84.93。标杆和重点平均门槛仍未通过。继续在预览分支验收。
+
+`npm run audit:local`、`git diff --check` 通过。候选四语页面 390 和 1280 像素下检查了属性、字段状态、两级培养、案例、FAQ 展开、配队技能速览与导航。测试在本地及候选预览运行，原始记录保存在 `artifacts/private/p2-b12`。配队正式原生矩阵的结果另见 WebKit 报告。
+
+| 环境 | 源码提交 | 状态 |
+|---|---|---|
+| Preview | `0a83f9eb046e900b476841452080e10c7b901dd6` | GitHub Actions 和 Cloudflare Pages 成功 |
+| Production | `4a9d1844b4bc811464d90b935a86781972755107` | main 和生产 sitemap 匹配，正式地图 HTTP 200，canonical 和 noindex,follow 符合基线 |
+
+[候选预览](https://069e59ef.aniimogg.pages.dev/) · [GitHub Actions](https://github.com/xuniyoucai-sudo/aniimogg/actions/runs/46224885106)
+
+108 页的预览正文、canonical、hreflang、robots、JSON-LD、sitemap 和五个资源 SHA-256 核对通过。保留原 180 个 sitemap URL。九篇旧日期不同的已扩充攻略更新 36 条路径的 lastmod，另一篇原日期已是同日。生产配置未变，未触发部署或 IndexNow。
