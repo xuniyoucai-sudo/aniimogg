@@ -32,3 +32,12 @@
 15 个新详情均分 84.27，最高 85；22 个重点路由均分 84.18。保持预览分支，生产发布门未达到。
 
 本地构建、内容与性能门通过。真实 Chromium 浏览器通过 176 个页面和视口组合，覆盖四语言的技能、培养、地图展开、导航和 SEO 标签。配队双引擎完整矩阵与原生 Promise 证据另见修复报告。
+
+| 环境 | 源码 | 结果 |
+|---|---|---|
+| Preview | `4c91f30d648e6e6619d03f1dbdbf5209ee3167d2` | Cloudflare Pages 和 GitHub Actions 成功 |
+| Production | `4a9d1844b4bc811464d90b935a86781972755107` | 生产 sitemap 与 main 匹配，生产未变更 |
+
+[预览站](https://73f8d836.aniimogg.pages.dev/) · [GitHub Actions](https://github.com/xuniyoucai-sudo/aniimogg/actions/runs/46223424990)
+
+预览 88 页的正文、canonical、hreflang、robots、JSON-LD 及五个资源 SHA-256 已对照。180 条 sitemap 不变，四篇上次修改日不同的攻略共 16 个语言路径更新 lastmod，配队攻略既有日期已是同日。生产保护文件未变更，未触发 IndexNow。
