@@ -1,6 +1,9 @@
 import fs from 'node:fs';
 const read=name=>JSON.parse(fs.readFileSync(new URL('../src/data/'+name+'.json',import.meta.url)));
-const profiles=Object.assign({},...['aniimo-profile-evidence','aniimo-batch2-evidence','aniimo-batch3-evidence','aniimo-batch4-evidence'].map(name=>read(name).profiles));
+const profiles=Object.assign({},...['aniimo-profile-evidence','aniimo-batch2-evidence','aniimo-batch3-evidence','aniimo-batch4-evidence','aniimo-batch5-evidence'].map(name=>read(name).profiles));
+const batch5Notes=JSON.parse(fs.readFileSync(new URL('../src/locales/aniimo-batch5-editorial.json',import.meta.url)));
+const guideByForm={'10008815':'core-gameplay','10008996':'core-gameplay'};
+export const formSkillGuide=id=>batch5Notes[id]?.guide??guideByForm[id];
 const costs=read('aniimo-profile-training').records;
 const bindings=read('p2b13-effect-bindings');
 const effects=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b13-skill-effects.json',import.meta.url)));
@@ -24,9 +27,16 @@ export function p2b13SkillPage(l,forms,profileRoutes,assets,urlPath,e){
   const [costFilter,powerFilter,zero,positive,official,originalText]=metricCopy[l.lang];
   Object.assign(text,{costFilter,powerFilter,official,originalText});
   const kinds=Object.fromEntries(classes.map((id,i)=>[id,words[names.length+i]]));
+  const formDetails={};
   const rows=forms.filter(form=>profileRoutes[form.entityId]).flatMap(form=>{
     const profile=profiles[form.sourceRecordId];
     const record=profile[l.lang];
+    const guideId=formSkillGuide(form.sourceRecordId);
+    formDetails[form.entityId]={
+      formName:record.name, officialName:form.officialName, elements:form.elements,
+      profile:urlPath(l,'aniimo/'+profileRoutes[form.entityId]), source:record.source,
+      ...(guideId?{guide:[urlPath(l,'guides/'+guideId),l.guides[guideId].h1]}:{}),
+    };
     const namesEn=profile.en.groups.flatMap(g=>g.skills);
     const groups=profile.en.groups.flatMap(g=>g.skills.map(()=>g.heading));
     const groupsLocal=record.groups.flatMap(g=>g.skills.map(()=>g.heading));
@@ -35,19 +45,17 @@ export function p2b13SkillPage(l,forms,profileRoutes,assets,urlPath,e){
       const binding=bindings[form.sourceRecordId]?.[namesEn[i]];
       const review=effects[binding?.note];
       return {
-        id:form.entityId+':'+i, form:form.entityId, formName:record.name, officialName:form.officialName,
-        elements:form.elements, name, english:namesEn[i], group:groups[i], groupName:groupsLocal[i], cost,power,
+        id:form.entityId+':'+i, form:form.entityId, name, english:namesEn[i], group:groups[i], groupName:groupsLocal[i], cost,power,
         effect:review?.[l.lang][0]??null, trigger:review?.[l.lang][1]??null, kind:review?.group??null, original:binding?.original,
-        profile:urlPath(l,'aniimo/'+profileRoutes[form.entityId]), source:record.source,
       };
     });
   });
   const elements=l.aniimoIndex.elementLabels;
   const options=entries=>`<option value="">${e(text.all)}</option>${entries.map(([id,label])=>`<option value="${e(id)}">${e(label)}</option>`).join('')}`;
-  const filters=[['form',Array.from(new Map(rows.map(row=>[row.form,row.formName])))],['element',Object.entries(elements)],['effect',[...Object.entries(kinds),['unknown',text.unknown]]]];
+  const filters=[['form',Array.from(new Map(rows.map(row=>[row.form,formDetails[row.form].formName])))],['element',Object.entries(elements)],['effect',[...Object.entries(kinds),['unknown',text.unknown]]]];
   const metrics=[['zero',zero],['positive',positive],['unknown',text.unknown]];
   filters.push(['costFilter',metrics],['powerFilter',metrics]);
-  return `<section class="listing-shell skill-library" data-skills><h1>${e(text.title)}</h1><p class="lead">${e(text.lead)}</p><div class="skill-filters"><label>${e(text.search)}<input type="search" data-skill-search></label>${filters.map(([key,values])=>`<label>${e(text[key])}<select data-skill-filter="${key}">${options(values)}</select></label>`).join('')}</div><p role="status" data-skill-status></p><section data-skill-comparison hidden><h2>${e(text.compare)}</h2><p>${e(text.guard)}</p><button type="button" data-skill-clear>${e(text.clear)}</button><div data-skill-compared></div></section><div data-skill-results></div><button type="button" data-skill-more hidden>${e(text.more)}</button><script type="application/json" data-skill-config>${JSON.stringify({rows,text,kinds,elements}).replace(/</g,'\\u003c')}</script><script src="${assets.skillLibrary.file}" defer></script></section>`;
+  return `<section class="listing-shell skill-library" data-skills><h1>${e(text.title)}</h1><p class="lead">${e(text.lead)}</p><div class="skill-filters"><label>${e(text.search)}<input type="search" data-skill-search></label>${filters.map(([key,values])=>`<label>${e(text[key])}<select data-skill-filter="${key}">${options(values)}</select></label>`).join('')}</div><p role="status" data-skill-status></p><section data-skill-comparison hidden><h2>${e(text.compare)}</h2><p>${e(text.guard)}</p><button type="button" data-skill-clear>${e(text.clear)}</button><div data-skill-compared></div></section><div data-skill-results></div><button type="button" data-skill-more hidden>${e(text.more)}</button><script type="application/json" data-skill-config>${JSON.stringify({rows,formDetails,text,kinds,elements}).replace(/</g,'\\u003c')}</script><script src="${assets.skillLibrary.file}" defer></script></section>`;
 }
 export function p2b13FormEffects(id,lang){
   const p=profiles[id];
@@ -56,6 +64,6 @@ export function p2b13FormEffects(id,lang){
   return Object.entries(bindings[id]||{}).map(([skill,{note}])=>{
     const index=english.indexOf(skill);
     if(index<0)throw Error('Unknown reviewed skill '+id+' '+skill);
-    return [localized[index],...effects[note][lang]];
+    return [localized[index],...effects[note][lang],index];
   });
 }

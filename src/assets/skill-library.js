@@ -1,12 +1,17 @@
 const library=document.querySelector('[data-skills]');
 const find=selector=>library.querySelector(selector);
-const {rows,text,kinds,elements}=JSON.parse(find('[data-skill-config]').textContent);
+const {rows:entries,formDetails,text}=JSON.parse(find('[data-skill-config]').textContent);
+const rows=entries.map(row=>({...row,...formDetails[row.form]}));
 const esc=value=>String(value??text.unknown).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalize=value=>value.normalize('NFKC').toLocaleLowerCase().trim();
 const controls=Object.fromEntries([...library.querySelectorAll('[data-skill-filter]')].map(node=>[node.dataset.skillFilter,node]));
-const requested=new URLSearchParams(location.search).get('form');
+const query=new URLSearchParams(location.search);
+const exact=rows.find(row=>row.id===query.get('skill'));
+const requested=exact?.form??query.get('form');
 if([...controls.form.options].some(o=>o.value===requested))controls.form.value=requested;
 const search=find('[data-skill-search]');
+if(exact)search.value=exact.name;
+let exactId=exact?.id;
 const status=find('[data-skill-status]');
 const results=find('[data-skill-results]');
 const more=find('[data-skill-more]');
@@ -23,6 +28,7 @@ function matchesMetric(value, filter){
   return value>0;
 }
 const matches=row=>{
+  if(exactId&&row.id!==exactId)return false;
   const q=normalize(search.value);
   return (!q||normalize([row.name,row.english,row.formName,row.officialName].join(' ')).includes(q))
     && (!controls.form.value||row.form===controls.form.value)
@@ -34,7 +40,7 @@ const matches=row=>{
 const comparisonButton=row=>`<button type="button" data-skill-id="${esc(row.id)}" aria-pressed="${selected.has(row.id)}">${esc(selected.has(row.id)?text.remove:text.compare)}<span class="sr-only"> ${esc(row.name)} · ${esc(row.formName)}</span></button>`;
 const stats=row=>`<dl class="skill-metrics"><div><dt>${esc(text.cost)}</dt><dd>${esc(row.cost)}</dd></div><div><dt>${esc(text.power)}</dt><dd>${esc(row.power)}</dd></div></dl>`;
 const explanation=row=>`<p><strong>${esc(text.effect)}</strong> ${esc(row.effect)}</p><p><strong>${esc(text.trigger)}</strong> ${esc(row.trigger)}</p>`;
-const card=row=>`<article><h2>${esc(row.name)}</h2><p><a href="${esc(row.profile)}">${esc(row.formName)}</a> · ${esc(row.groupName)}</p>${stats(row)}<details open><summary>${esc(row.effect?text.official:text.detail)}</summary>${explanation(row)}${row.original?`<details lang="en"><summary><span lang="${esc(document.documentElement.lang)}">${esc(text.originalText)}</span></summary><blockquote>${esc(row.original)}</blockquote></details>`:''}<p><a href="${esc(row.source)}">Wiki</a></p></details>${comparisonButton(row)}</article>`;
+const card=row=>`<article><h2>${esc(row.name)}</h2><p><a href="${esc(row.profile)}">${esc(row.formName)}</a> · ${esc(row.groupName)}</p>${stats(row)}<details open><summary>${esc(row.effect?text.official:text.detail)}</summary>${explanation(row)}${row.original?`<details lang="en"><summary><span lang="${esc(document.documentElement.lang)}">${esc(text.originalText)}</span></summary><blockquote>${esc(row.original)}</blockquote></details>`:''}<p><a href="${esc(row.source)}">Wiki</a>${row.guide?` · <a href="${esc(row.guide[0])}">${esc(row.guide[1])}</a>`:''}</p></details>${comparisonButton(row)}</article>`;
 function render(message=''){
   const filtered=rows.filter(matches).sort((a,b)=>Number(Boolean(b.effect))-Number(Boolean(a.effect)));
   results.innerHTML=filtered.length?filtered.slice(0,limit).map(card).join(''):`<p>${esc(text.empty)}</p>`;
@@ -43,7 +49,7 @@ function render(message=''){
   comparison.hidden=selected.size===0;
   compared.innerHTML=[...selected].map(id=>{const row=byId.get(id);return `<article><h3>${esc(row.name)} · ${esc(row.formName)}</h3><p>${esc(row.groupName)}</p>${stats(row)}${explanation(row)}${comparisonButton(row)}</article>`;}).join('');
 }
-function resetPage(){limit=pageSize;render();}
+function resetPage(){exactId=undefined;limit=pageSize;render();}
 search.addEventListener('input',resetPage);
 Object.values(controls).forEach(control=>control.addEventListener('change',resetPage));
 more.addEventListener('click',()=>{

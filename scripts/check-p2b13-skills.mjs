@@ -5,6 +5,8 @@ import {createHash} from 'node:crypto';
 const pages=['','zh-cn/','zh-tw/','ja/'].map(prefix=>[prefix,fs.readFileSync(prefix+'skills/index.html','utf8')]);
 const cases=JSON.parse(fs.readFileSync('src/locales/p2b13-guide-cases.json'));
 const batch4=JSON.parse(fs.readFileSync('src/data/aniimo-batch4-evidence.json')).profiles;
+const batch5=JSON.parse(fs.readFileSync('src/data/aniimo-batch5-evidence.json')).profiles;
+const furtherWorkflows=JSON.parse(fs.readFileSync('src/locales/p2b16-guide-workflows.json'));
 const workflows=JSON.parse(fs.readFileSync('src/locales/p2b15-guide-workflows.json'));
 const bindings=JSON.parse(fs.readFileSync('src/data/p2b13-effect-bindings.json'));
 const originalHashes=new Map(Object.values(bindings).flatMap(skills=>Object.values(skills)
@@ -13,13 +15,14 @@ const sitemap=fs.readFileSync('sitemap.xml','utf8');
 const comparable=rows=>rows.map(({id,form,elements,group,cost,power,kind})=>({id,form,elements,group,cost,power,kind}));
 let baseline;
 for(const [prefix,html]of pages){
-  const {rows}=JSON.parse(html.match(/<script type="application\/json" data-skill-config>(.*?)<\/script>/s)[1]);
+  const {rows:entries,formDetails}=JSON.parse(html.match(/<script type="application\/json" data-skill-config>(.*?)<\/script>/s)[1]);
+  const rows=entries.map(row=>({...row,...formDetails[row.form]}));
   baseline??=comparable(rows);
   assert.deepEqual(comparable(rows),baseline,prefix+' skill identities and metrics');
-  assert.ok(rows.length>=432);
-  assert.ok(rows.filter(row=>row.effect&&row.trigger).length>=110);
-  assert.ok(rows.filter(row=>row.original).length>=70);
-  for(const profile of Object.values(batch4)){
+  assert.ok(rows.length>=530);
+  assert.ok(rows.filter(row=>row.effect&&row.trigger).length>=167);
+  assert.ok(rows.filter(row=>row.original).length>=127);
+  for(const profile of Object.values({...batch4,...batch5})){
     const selected=rows.filter(row=>row.source===profile[prefix==='zh-cn/'?'zh-CN':prefix==='zh-tw/'?'zh-TW':prefix==='ja/'?'ja':'en'].source);
     assert.equal(selected.length,profile.en.skills.length,profile.en.name+' exact form skills');
     assert.equal(new Set(selected.map(row=>row.form)).size,1);
@@ -27,6 +30,14 @@ for(const [prefix,html]of pages){
     assert.match(profileHtml,/<meta name="robots" content="noindex,follow">/);
     assert.ok(!sitemap.includes('<loc>https://aniimogg.com'+selected[0].profile+'</loc>'));
     assert.ok(profileHtml.includes('skills/?form='+selected[0].form));
+    for(const row of selected.filter(row=>row.effect)){
+      assert.ok(profileHtml.includes('skills/?skill='+encodeURIComponent(row.id)),row.id+' exact skill link');
+    }
+    if(Object.hasOwn(batch5,profile.en.sourceRecordId)){
+      const [path]=selected[0].guide;
+      assert.ok(fs.existsSync('.'+path+'index.html'),path);
+      assert.ok(profileHtml.includes('href="'+path+'"'),path);
+    }
   }
   assert.equal(new Set(rows.map(row=>row.id)).size,rows.length,'one stable option per record');
   assert.ok(rows.some(row=>row.cost===0));
@@ -40,9 +51,9 @@ for(const [prefix,html]of pages){
     assert.ok(row.source.startsWith('https://'),row.id);
     if(row.original)assert.equal(createHash('sha256').update(row.original).digest('hex'),originalHashes.get(row.original),row.id);
   }
-  for(const [slug,data]of Object.entries(workflows)){
+  for(const [slug,data]of Object.entries({...workflows,...furtherWorkflows})){
     const article=fs.readFileSync(prefix+'guides/'+slug+'/index.html','utf8');
-    const additions=article.match(/<section[^>]*id="p2b15-workflow".*?<\/section>/s)?.[0];
+    const additions=article.match(/<section[^>]*id="p2b1[56]-workflow".*?<\/section>/s)?.[0];
     assert.ok(additions?.includes(data.source),slug+' workflow source');
     assert.equal(additions.match(/<li>/g).length,3,slug+' workflow steps');
     for(const route of data.links){

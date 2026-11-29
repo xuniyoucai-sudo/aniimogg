@@ -1,0 +1,441 @@
+{
+  "10008840": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "Creates Turf below the teammate. Leafy is off field and the teammate casts three skills.",
+        "Start Leafy off field while a teammate casts three skills. Move the Grass ally across the resulting Turf before placing Vitality Blooms."
+      ],
+      "zh-CN": [
+        "在队友脚下生成草地。 Leafy 离场，队友施放3次技能。",
+        "让 Leafy 先离场，由队友施放3次技能。生成草地后，把草属性队友带到草地附近再放 Vitality Blooms。"
+      ],
+      "zh-TW": [
+        "在隊友腳下生成草地。 Leafy 離場，隊友施放3次技能。",
+        "讓 Leafy 先離場，由隊友施放3次技能。生成草地後，把草屬隊友帶到附近再用 Vitality Blooms。"
+      ],
+      "ja": [
+        "味方の足元に芝生を作ります。 Leafyが控えにいる間に味方がスキルを3回使います。",
+        "Leafyを控えにして味方がスキルを3回使います。芝生ができたら草属性の味方を近くへ寄せてVitality Bloomsを置きます。"
+      ]
+    },
+    "comparison": [
+      "crocobask",
+      "Crocobask reduces enemy Grass resistance, while Leafy supplies EP to Grass teammates in its field. Choose by whether the next cast is blocked by EP or by enemy resistance.",
+      "Crocobask 降低敌人草抗，Leafy 为场内草队友回 EP。按下一招受限于能量还是敌方抗性选择。",
+      "Crocobask 降低敵方草抗，Leafy 替場內草隊友回 EP。看下一招是缺能量還是被抗性拖住，再作選擇。",
+      "Crocobaskは敵の草耐性を下げ、Leafyは範囲内の草属性の味方のEPを回復します。次の攻撃がEPと敵耐性のどちらで止まっているかで選びます。"
+    ]
+  },
+  "10008842": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "One Sweet Blob appears and gives 5.6 Energy on pickup. At most once every eight seconds. A party member applies Ice Debuff, then the blob must be collected.",
+        "Use Sugar-Rush Tackle to apply Ice stacks, then identify which blobs you can collect before moving into the next attack. If pickups are out of reach, plan with the EP already available."
+      ],
+      "zh-CN": [
+        "生成1个甜团，拾取回5.6能量。每8秒最多触发一次。 队友施加冰减益后，要拾取甜团才回能。",
+        "用 Sugar-Rush Tackle 叠冰，接下一招前看哪些甜团能拾到。甜团够不到时，按手上已有的能量安排。"
+      ],
+      "zh-TW": [
+        "生成1個甜團，拾取可回5.6能量。每8秒最多觸發一次。 隊友施加冰減益後，須撿到甜團才回能。",
+        "用 Sugar-Rush Tackle 疊冰，出下一招前先看哪些甜團撿得到。撿不到時，按目前能量安排。"
+      ],
+      "ja": [
+        "甘いしずくを1個落とし、拾うとエナジーが5.6回復します。発動間隔は8秒です。 味方が氷デバフを付けた後、しずくを拾います。",
+        "Sugar-Rush Tackleで氷デバフを付け、次の攻撃前に拾えるしずくを確認します。届かない場合は今あるエナジーで行動を決めます。"
+      ]
+    },
+    "comparison": [
+      "sugartini",
+      "Sugartini can send fish to add Ice stacks during its buff window. Sugarslime adds stacks in one tackle and leaves Energy pickups.",
+      "Sugartini 能在增益窗口内借糖鱼叠冰，Sugarslime 则用一次冲撞叠层并留下能量拾取物。",
+      "Sugartini 可在增益期間用糖魚疊冰，Sugarslime 則用一次衝撞疊層，並留下能量拾取物。",
+      "Sugartiniは強化中に魚で氷デバフを付け、Sugarslimeは突進1回で層を付けて回復用のしずくを残します。"
+    ]
+  },
+  "10008850": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "The target loses 17% Grass resistance for ten seconds. Damage the target with a skill or Ultimate.",
+        "Apply the Gatorjaw Bite mark first. Assign five Grass damage instances to that target before the timer ends. Use Spring Renewal when fielded allies also need mitigation."
+      ],
+      "zh-CN": [
+        "目标草抗降低17%，持续10秒。 技能或终极技须造成伤害。",
+        "先用 Gatorjaw Bite 上标记，在计时结束前给同一目标打出5次草伤。出场队友还需要减伤时，再考虑 Spring Renewal。"
+      ],
+      "zh-TW": [
+        "目標草抗降低17%，維持10秒。 技能或終極技須造成傷害。",
+        "先用 Gatorjaw Bite 上標記，在時間到前對同一目標打出5次草傷。上場隊友也缺減傷時，可用 Spring Renewal。"
+      ],
+      "ja": [
+        "対象の草耐性を10秒間17%下げます。 スキルか必殺技でダメージを与えます。",
+        "先にGatorjaw Biteで印を付け、時間内に同じ対象へ草ダメージを5回当てます。出場中の味方を守るならSpring Renewalも候補です。"
+      ]
+    },
+    "comparison": [
+      "leafy",
+      "Leafy rewards keeping allies in a field. Crocobask’s mark rewards keeping successive Grass hits on one enemy.",
+      "Leafy 要让队友站场地内，Crocobask 要让草伤连续打同一个标记敌人。",
+      "Leafy 要讓隊友留在場地，Crocobask 則要把草傷集中在同一個標記敵人。",
+      "Leafyは味方が範囲に残ること、Crocobaskは同じ敵に草属性の攻撃を重ねることが重要です。"
+    ]
+  },
+  "10008856": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "Each pickup restores four Energy. Four pickups start eight seconds of 70% extra BREAK damage, with ten extra Energy per skill and no new Honeydew from hits. Land skill hits and collect the drops with Buffby.",
+        "Stop at three Honeydew if the BREAK opening is still far away. Collect the fourth near the opening, after checking you can afford the extra Energy per skill."
+      ],
+      "zh-CN": [
+        "每次拾取回4能量。拾取4个后8秒内击破伤害提高70%，每个技能多耗10能量，命中停止掉落。 用技能命中并让 Buffby 自己拾取。",
+        "若击破窗口还早，可以先留在3个蜜露。等窗口将开并确认够付额外能量，再拾第4个。"
+      ],
+      "zh-TW": [
+        "每次拾取回4能量。撿到4個後8秒內擊破傷害提高70%，每招多耗10能量，命中暫停掉落。 用技能命中，再讓 Buffby 自己拾取。",
+        "若擊破窗口還早，可以先停在3個蜜露。開窗口前確認夠付額外能量，再撿第4個。"
+      ],
+      "ja": [
+        "拾うたびにエナジーが4回復します。4個で8秒間ブレイクダメージが70%増え、技の消費が10増えて命中での追加生成が止まります。 スキルを当て、Buffby自身が落ちた品を拾います。",
+        "ブレイクの機会がまだ先なら蜜を3個で止めます。機会が近づいたら追加消費を払えるか確認し、4個目を拾います。"
+      ]
+    },
+    "comparison": [
+      "tubster",
+      "Tubster checks whether its shield is active for BREAK efficiency. Buffby checks pickups and pays more Energy during its BREAK damage window.",
+      "Tubster 的击破效率看护盾是否生效。Buffby 看拾取量，在击破伤害窗口里每招还更耗能。",
+      "Tubster 的擊破效率看護盾是否生效。Buffby 看拾取數量，進入擊破傷害窗口後每招還會更耗能。",
+      "Tubsterのブレイク効率はシールドの有無が条件です。Buffbyは拾った数が条件で、ブレイクダメージ強化中は消費も増えます。"
+    ]
+  },
+  "10008862": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "The team heals for 4% of the caster’s max HP. Each absorbed puddle doubles healing, with up to four puddles absorbed at once. Cast within 10 m of water to enable the absorption bonus.",
+        "Compare the immediate team heal with a setup cast. If allies can wait, use Surf to create puddles, then confirm you are within ten metres of water before using Surge."
+      ],
+      "zh-CN": [
+        "全队回复施放者生命上限的4%。每吸收1个水洼，治疗量翻倍，一次最多吸收4个。 要用吸水加成，在水域10米内施放。",
+        "先判断全队是否急需补血。还能等的话，用 Surf 造水洼，施放 Surge 前确认离水域不超过10米。"
+      ],
+      "zh-TW": [
+        "全隊回復施放者生命上限的4%。每吸收1個水窪，治療量翻倍，一次最多吸收4個。 要用吸水加成，在水域10公尺內施放。",
+        "先看全隊是否急需補血。還能等的話，用 Surf 造水窪，施放 Surge 前確認離水域不超過10公尺。"
+      ],
+      "ja": [
+        "チーム全体が使用者の最大HPの4%を回復します。水たまりを1つ吸収するごとに回復量が倍になり、一度に最大4つ吸収します。 吸収を狙うなら水場から10 m以内で使います。",
+        "すぐ回復が必要かを判断します。待てるならSurfで水たまりを作り、水場から10 m以内であることを確認してからSurgeを使います。"
+      ]
+    },
+    "comparison": [
+      "panpanta",
+      "Piopiota can turn nearby puddles into extra team healing. Panpanta can use water to support BREAK. Choose which recovery or BREAK window is missing.",
+      "Piopiota 能把水洼转化为额外队伍治疗，Panpanta 能利用水来支持击破。先看队伍缺哪种窗口。",
+      "Piopiota 能把水窪轉成額外隊伍治療，Panpanta 能利用水來幫助擊破。先看隊伍缺哪種窗口。",
+      "Piopiotaは水たまりでチーム回復を強化し、Panpantaは吸水をブレイクに生かせます。必要な方を選びます。"
+    ]
+  },
+  "10008868": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "The caster deals 30% extra damage against targets beyond the Fire stack threshold. The target must have more than five Fire Debuff stacks.",
+        "Start with breath to apply eight Fire stacks. Before the second claw, check whether you need to preserve more than five stacks for damage or spend two for the claw’s bonus."
+      ],
+      "zh-CN": [
+        "对符合火层数的目标额外造成30%伤害。 目标火减益须超过5层。",
+        "先喷火叠8层。第二段爪击前先看要保留超过5层的增伤，还是花2层来换这段附伤。"
+      ],
+      "zh-TW": [
+        "對火層數達標的目標額外造成30%傷害。 目標火減益必須超過5層。",
+        "先噴火疊8層。第二段爪擊前先看是留超過5層吃增傷，還是花2層換這一段附傷。"
+      ],
+      "ja": [
+        "火デバフのしきい値を超えた敵へのダメージが30%増えます。 対象に火デバフが5層より多く必要です。",
+        "ブレスで火デバフを8層付けます。爪の2撃目の前に、5層を超える状態を残すか、2層使って追加ダメージを取るかを決めます。"
+      ]
+    },
+    "comparison": [
+      "magmarex",
+      "Infergon’s claw can spend two stacks per swing. Magmarex’s Lava Punch removes all Fire stacks. Order the spenders before handing off the target.",
+      "Infergon 每段爪击可花2层。Magmarex 的 Lava Punch 会清掉所有火层，换人前先排好消耗顺序。",
+      "Infergon 每段爪擊可花2層。Magmarex 的 Lava Punch 會清掉所有火層，換人前先排好順序。",
+      "Infergonの爪は1撃につき2層使えます。MagmarexのLava Punchはすべて消すため、交代前に順番を決めます。"
+    ]
+  },
+  "10008872": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "Coraliz gains four EP per Earth Aniimo on the team. The trigger has a 15-second cooldown. Count Earth teammates when entering battle.",
+        "Mark an enemy with Coral Spike, then aim the team’s Earth hits at that enemy for the six-second window. Use Coral Prison if you need a separate recovery option."
+      ],
+      "zh-CN": [
+        "阵中每有一个岩属性伊莫，Coraliz 回4点 EP，冷却15秒。 进战时按队伍岩属性数量计。",
+        "先给敌人上珊瑚标记，6秒窗口内把队伍的岩伤集中在它身上。需要另一种回能手段时，可考虑 Coral Prison。"
+      ],
+      "zh-TW": [
+        "隊伍每有一個岩屬伊莫，Coraliz 回4點 EP，冷卻15秒。 進戰時按隊伍中的岩屬數量計。",
+        "先給敵人上珊瑚標記，6秒窗口內把隊伍的岩傷集中在它身上。另需回能時，可考慮 Coral Prison。"
+      ],
+      "ja": [
+        "編成の岩属性Aniimo1体につきEPが4回復し、クールダウンは15秒です。 戦闘に入るときに岩属性の数を確認します。",
+        "敵に珊瑚の印を付けてから、6秒間はその敵に岩ダメージを集中します。別のEP回復が必要ならCoral Prisonを検討します。"
+      ]
+    },
+    "comparison": [
+      "bailite",
+      "Bailite reduces Earth resistance on hits. Coraliz counts Earth damage during its mark. Put the resistance setup and damage burst on the same target.",
+      "Bailite 命中可降岩抗，Coraliz 按标记期间的岩伤计数。把降抗和后续输出放在同一目标。",
+      "Bailite 命中可降岩抗，Coraliz 計算標記期間的岩傷。讓降抗和後續輸出都打同一目標。",
+      "Bailiteは命中で岩耐性を下げ、Coralizは印がある間の岩ダメージを数えます。耐性低下と追撃は同じ敵に合わせます。"
+    ]
+  },
+  "10008901": {
+    "guide": "elements-roles",
+    "notes": {
+      "en": [
+        "Each hit lowers Earth resistance by 2% for 20 seconds, stacking up to ten times. Hit with a skill or Ultimate.",
+        "Use skill hits to build Earth resistance reduction before switching to the Earth attacker. If EP is scarce, use the coordinated Cozite attack instead of continuously firing Cannon Mode."
+      ],
+      "zh-CN": [
+        "每次命中降2%岩抗，持续20秒，至多10层。 用技能或终极技命中。",
+        "先连续命中叠岩抗减益，再换岩属性输出。EP 紧缺时，可试 Cozite 协同攻击，不必一直用炮击模式。"
+      ],
+      "zh-TW": [
+        "每次命中降2%岩抗，維持20秒，最多10層。 用技能或終極技命中。",
+        "先以技能命中降岩抗，再換上岩屬輸出。EP 不足時，可改用 Cozite 協同攻擊。"
+      ],
+      "ja": [
+        "命中ごとに岩耐性が20秒間2%下がります。最大10層です。 スキルか必殺技を当てます。",
+        "スキルを当てて岩耐性を下げてから、岩属性のアタッカーへ交代します。EPが少なければ連続砲撃の代わりにCoziteの連携を使えます。"
+      ]
+    },
+    "comparison": [
+      "coraliz",
+      "Cannon Mode spends Bailite’s EP. Coraliz can recover its own Energy when an Earth-mark sequence pays out.",
+      "Bailite 的炮击花自己的 EP。Coraliz 在岩伤标记结算时能为自己回能。",
+      "Bailite 的砲擊花自己的 EP。Coraliz 可在岩傷標記結算時替自己回能。",
+      "Bailiteの砲撃は自身のEPを消費します。Coralizは岩ダメージを集めた印が消えると自身のエナジーを回復できます。"
+    ]
+  },
+  "10008972": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "BREAK damage gains 2% per 1,000 max HP. One Hummin joins at battle entry, then another every ten seconds, up to three. Enter combat to start the summoning schedule.",
+        "Count the summoned Hummin before triggering Haunting Choir. If you need the full group immediately, use Breaking Roar instead of waiting for the ten-second intervals."
+      ],
+      "zh-CN": [
+        "每1000点生命上限增加2%击破伤害。开战召1个 Hummin，之后每10秒再召1个，最多3个。 进入战斗后开始召唤计时。",
+        "施放 Haunting Choir 前先数在场的 Hummin。需要立即补足时，可用 Breaking Roar，缩短等待召唤的时间。"
+      ],
+      "zh-TW": [
+        "每1000點生命上限增加2%擊破傷害。開戰召1個 Hummin，再每10秒召1個，最多3個。 進戰後開始計算召喚間隔。",
+        "用 Haunting Choir 前先數在場的 Hummin。若要立刻補足，可用 Breaking Roar，不必等逐次召喚。"
+      ],
+      "ja": [
+        "最大HPが1000増えるごとにブレイクダメージが2%増えます。開戦時にHumminが1体出て、その後10秒ごとに増え、最大3体になります。 戦闘に入ると召喚が始まります。",
+        "Haunting Choirの前に出ているHumminの数を確認します。すぐにそろえるなら、10秒ごとの召喚を待たずBreaking Roarを使います。"
+      ]
+    },
+    "comparison": [
+      "hummin",
+      "Hummin’s own BREAK trait can be used directly. Tuckin’s Choir first depends on summoned units, so plan for setup time.",
+      "Hummin 可直接使用自己的击破特性。Tuckin 的合唱依靠召唤物，需要准备时间。",
+      "Hummin 自己就有擊破特性。Tuckin 的合唱依靠召喚物，需要先安排準備時間。",
+      "Hummin自身のブレイク特性は直接使えます。Tuckinの合唱は召喚済みの数に依存するため準備時間が必要です。"
+    ]
+  },
+  "10008974": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Each Battlelust stack boosts damage by 25% for 20 seconds. Up to two stacks. Defeat a target to gain a stack.",
+        "If there are small enemies, try building Battlelust before switching attention to the main target. In a lone-target fight, use Dark Dash to plan a basic-attack window without waiting for a defeat."
+      ],
+      "zh-CN": [
+        "每层战意增伤25%，持续20秒，最多2层。 击败目标获得1层。",
+        "有小怪时可先击败它们攒战意，再转主目标。单体战则先用 Dark Dash 开普攻窗口。"
+      ],
+      "zh-TW": [
+        "每層戰意增傷25%，維持20秒，最多2層。 打倒目標獲得1層。",
+        "有小怪時可先打倒它們攢戰意，再轉主目標。單體戰則先用 Dark Dash 開普攻窗口。"
+      ],
+      "ja": [
+        "Battlelustは1層につき20秒間ダメージを25%上げます。最大2層です。 敵を倒すと1層獲得します。",
+        "小型の敵がいる場合は先に倒してBattlelustをため、主目標へ移ります。単体戦ではDark Dashから通常攻撃の時間を作ります。"
+      ]
+    },
+    "comparison": [
+      "ignitis",
+      "Ignitis also rewards a finishing blow, but Dark Dash is an alternative when there is no enemy to finish.",
+      "Ignitis 同样能从击败中获益。如果附近没有能收掉的敌人，Wisptis 可改用 Dark Dash。",
+      "Ignitis 同樣能從擊敗中受益。若沒有能收掉的敵人，Wisptis 可用 Dark Dash。",
+      "Ignitisもとどめで恩恵を得ます。倒せる敵がいないときはWisptisのDark Dashで別の準備ができます。"
+    ]
+  },
+  "10009000": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "Skills add Fire Debuff. Trick Fire Ring adds four stacks, while Fire Orb adds three. The caster permanently holds 20 stacks. Read the target’s stacks separately from the caster’s own stacks.",
+        "Apply Fire to enemies with the ring or orb, then use Phantom Barrage for EP. Check the enemy’s stacks and stand far enough for the ring bonus without losing the hit."
+      ],
+      "zh-CN": [
+        "技能叠火。Trick Fire Ring 加4层，Fire Orb 加3层。施放者自身常驻20层。 敌方与自身层数要分别看。",
+        "先用火环或火球给敌人叠火，再用 Phantom Barrage 回 EP。看敌方层数，打火环时在能命中的前提下留出距离。"
+      ],
+      "zh-TW": [
+        "技能疊火。Trick Fire Ring 加4層，Fire Orb 加3層。施放者常駐20層。 敵方與施放者的層數要分開看。",
+        "先用火環或火球替敵人疊火，再以 Phantom Barrage 回 EP。查看敵方層數，打火環時在能命中的前提下留出距離。"
+      ],
+      "ja": [
+        "スキルで火デバフを付けます。Trick Fire Ringは4層、Fire Orbは3層です。使用者自身は20層を常時持ちます。 敵と自分の層は別々に確認します。",
+        "火の輪や火球で敵に火デバフを付け、Phantom BarrageでEPを回復します。輪は届く範囲で距離を取り、敵側の層を確認します。"
+      ]
+    },
+    "comparison": [
+      "magmarex",
+      "Magmarex spends enemy Fire stacks with Lava Punch. Flamerion’s Barrage uses those stacks to calculate recovery, so plan recovery before the full clear.",
+      "Magmarex 的 Lava Punch 会清空敌方火层。Flamerion 的 Barrage 按层数计算回能，可先安排回能再清层。",
+      "Magmarex 的 Lava Punch 會清空敵方火層。Flamerion 的 Barrage 依層數回能，可先安排回能再清層。",
+      "MagmarexのLava Punchは敵の火デバフをすべて消します。Flamerionは層の数で回復するので、消す前に回復を済ませます。"
+    ]
+  },
+  "10009004": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "Pawney gains 30% Damage Amp against eligible targets. Deal damage while the target is controlled or in BREAK.",
+        "Use a party BREAK window if the target ignores your own stun. If your third smash can control it, keep the sequence on that target before using a follow-up damage skill."
+      ],
+      "zh-CN": [
+        "Pawney 对符合条件的目标获得30%增伤。 在目标受控或击破时造成伤害。",
+        "敌人不吃自身眩晕时，用队伍创造的击破窗口。第三次砸击能控住时，连段打同一个目标，再接伤害技能。"
+      ],
+      "zh-TW": [
+        "Pawney 對符合條件的目標獲得30%增傷。 目標受控或擊破時造成傷害。",
+        "敵人不吃自身暈眩時，改利用隊伍打出的擊破窗口。若第三次砸擊能控住，就把三段留在同一目標後再接傷害技。"
+      ],
+      "ja": [
+        "条件を満たす敵へのダメージ増幅が30%上がります。 制御中かブレイク中の敵へダメージを与えます。",
+        "スタンが通らない敵には味方が作ったブレイクに合わせます。3撃目で制御できるなら、同じ敵へ連撃を続けてから追撃します。"
+      ]
+    },
+    "comparison": [
+      "rookey",
+      "Both Pawney and Rookey can apply control through a third hit. Pawney also has a damage condition against controlled or Broken targets.",
+      "Pawney 和 Rookey 都可在第三击控场。Pawney 对受控或击破目标还有增伤条件。",
+      "Pawney 和 Rookey 都能在第三擊控場。Pawney 對受控或擊破目標另有增傷條件。",
+      "PawneyもRookeyも3撃目で制御できます。Pawneyは制御中かブレイク中の敵へのダメージも強化されます。"
+    ]
+  },
+  "10009007": {
+    "guide": "alpha-omega-boss-preparation",
+    "notes": {
+      "en": [
+        "Tunneling blocks ranged attacks while continuously spending stamina. Pound skills can still launch the caster. Enter Tunneling for ranged pressure and watch for pound attacks.",
+        "Build Momentum with damage before the planned BREAK window. Tunnel can speed this up against ranged attacks. Use surface positioning when the enemy relies on pound attacks."
+      ],
+      "zh-CN": [
+        "钻地持续消耗体力并免疫远程攻击，仍会被重砸技能击飞。 可用钻地应付远程攻击，同时留意重砸。",
+        "在计划的击破窗口前先打伤害攒动量。面对远程攻击时可钻地加快速度，敌人常用重砸时改用地面站位。"
+      ],
+      "zh-TW": [
+        "鑽地持續消耗體力並免疫遠程攻擊，仍可能被重砸技能擊飛。 可用鑽地應付遠程攻擊，同時留意重砸。",
+        "在計畫的擊破窗口前，先打傷害攢動量。面對遠程攻擊可鑽地加快速度，若敵人常用重砸就回到地面調整站位。"
+      ],
+      "ja": [
+        "潜行中はスタミナを使い続け、遠距離攻撃を無効化します。叩きつけでは打ち上げられます。 遠距離攻撃には潜行し、叩きつけには注意します。",
+        "ブレイクを狙う前にダメージでMomentumをためます。遠距離攻撃には潜行で早くためられます。叩きつけが多い敵には地上で位置を取ります。"
+      ]
+    },
+    "comparison": [
+      "shrubclaw",
+      "Compare Budclaw and Shrubclaw at the same Momentum cap, then choose the form’s actual skills and route to reach it.",
+      "先拿 Budclaw 与 Shrubclaw 的动量上限做对照，再按形态选择具体技能与攒层方式。",
+      "先比較 Budclaw 和 Shrubclaw 的動量上限，再按形態選實際技能與疊層方式。",
+      "BudclawとShrubclawを同じ上限条件で比べ、実際に使う技とため方をフォルム別に選びます。"
+    ]
+  },
+  "10009049": {
+    "guide": "beginner-mistakes",
+    "notes": {
+      "en": [
+        "Each active feather gives 6% Crit Rate. They last 15 seconds and cap at three. A basic hit can drop a feather behind the target once per three seconds.",
+        "Count three active feathers before firing Dazzling Prismglare. If the target leaves the array’s edge, use the listed chase move to relocate the array. Check the current Handbook before looking for the form."
+      ],
+      "zh-CN": [
+        "场上每根羽毛提供6%暴击率。羽毛持续15秒，最多3根。 普攻命中可在目标背后掉羽毛，每3秒最多一次。",
+        "放 Dazzling Prismglare 前查是否有3根羽毛。目标离开阵边时，参考追击技能移动羽阵。获取方面先查当前手册。"
+      ],
+      "zh-TW": [
+        "場上每根羽毛提供6%暴擊率。羽毛維持15秒，最多3根。 普攻命中會在目標背後掉羽毛，每3秒最多一次。",
+        "施放 Dazzling Prismglare 前先數3根羽毛。目標離開陣邊時，可用所列追擊技移動羽陣。要取得此形態，先查目前手冊。"
+      ],
+      "ja": [
+        "羽1枚につき会心率が6%上がります。羽は15秒続き、最大3枚です。 通常攻撃を当てると対象の背後に羽が落ちます。間隔は3秒です。",
+        "Dazzling Prismglareの前に羽が3枚あるか確認します。敵が陣の外周から離れたら追撃技で陣を移動できます。入手は現行のハンドブックを確認します。"
+      ]
+    },
+    "comparison": [
+      "mesmerowl",
+      "Mesmerowl checks an enemy’s BREAK or Bewilder state for extra team recovery. Hypnyto checks its own feather count and where the target stands.",
+      "Mesmerowl 的团队回能强化看敌人的击破或 Bewilder 状态。Hypnyto 看自己的羽毛数和敌人站位。",
+      "Mesmerowl 的團隊回能強化看敵人的擊破或 Bewilder 狀態。Hypnyto 看自己的羽毛數與目標站位。",
+      "Mesmerowlは敵のブレイクやBewilderで回復効果を強化します。Hypnytoは羽の枚数と敵の位置を確認します。"
+    ],
+    "acquisition": {
+      "source": "https://www.aniimo.com/newslist/detail/100244",
+      "en": [
+        "Dated Handbook acquisition",
+        "The October 2026 Part 2 notice lists a Hypnyto Egg on the Standard Companion Handbook track. Check the current phase and reward listing before claiming."
+      ],
+      "zh-CN": [
+        "版本限定手册获取",
+        "2026年10月下篇公告把 Hypnyto 蛋列在同行手册标准档。领取前检查当前阶段及奖励显示。"
+      ],
+      "zh-TW": [
+        "版本限定手冊取得",
+        "2026年10月下篇公告把 Hypnyto 蛋列在同行手冊標準檔。領取前查看目前階段及獎勵顯示。"
+      ],
+      "ja": [
+        "告知に記載された入手方法",
+        "2026年10月のPart 2告知では、ハンドブックの標準枠にHypnytoの卵が含まれます。受け取る前に現在の開催期と報酬を確認してください。"
+      ]
+    }
+  },
+  "10009050": {
+    "guide": "core-gameplay",
+    "notes": {
+      "en": [
+        "The next basic goes straight to its last hit and raises its Might from 4 to 25. Use a skill, then start a basic within ten seconds.",
+        "Use Pinecone Bomb to mark the target. Spend the mark with Heavy Tail Strike for control, or use Blazing Fist Barrage before a 60-Might Punch Rush. Choose before spending the mark."
+      ],
+      "zh-CN": [
+        "下次普攻直接打末段，威能从4提高到25。 先放技能，随后10秒内打普攻。",
+        "先用 Pinecone Bomb 上标记。要控制就用 Heavy Tail Strike 消耗标记，要连拳就先放 Blazing Fist Barrage 再接60威能普攻。消耗前先选。"
+      ],
+      "zh-TW": [
+        "下次普攻直接打末段，威能從4提高到25。 先用技能，10秒內接普攻。",
+        "先用 Pinecone Bomb 上標記。要控制就用 Heavy Tail Strike 消耗標記，要連拳就先用 Blazing Fist Barrage 再接60威能普攻。花標記前先選。"
+      ],
+      "ja": [
+        "次の通常攻撃が最終段から始まり、Mightが4から25になります。 スキルを使い、10秒以内に通常攻撃を出します。",
+        "Pinecone Bombで印を付けます。制御ならHeavy Tail Strike、連続パンチならBlazing Fist BarrageからMight 60の通常攻撃を選びます。印を使う前に決めます。"
+      ]
+    },
+    "comparison": [
+      "emberpup",
+      "Emberpup’s Fire Kick needs an actual dodge for the extra effects. Squashel’s marked punch instead checks whether the target still carries Pinecone.",
+      "Emberpup 的火焰踢要成功闪避才有额外效果。Squashel 的强化拳看目标是否还带松果标记。",
+      "Emberpup 的火焰飛踢要成功閃避才有額外效果。Squashel 的強化拳看目標還有沒有松果標記。",
+      "EmberpupのFire Kickは回避成功で追加効果が出ます。Squashelの強化パンチは敵の松ぼっくりの印が条件です。"
+    ]
+  }
+}

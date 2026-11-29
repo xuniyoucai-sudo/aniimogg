@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import {p2b13SkillCopy} from './p2b13-skills.mjs';
 
 const workflows=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b15-guide-workflows.json',import.meta.url)));
+const furtherWorkflows=JSON.parse(fs.readFileSync(new URL('../src/locales/p2b16-guide-workflows.json',import.meta.url)));
 const compass={
   en:['Plan a confirmed island habitat','Open the area for its level and source, then open the named form to check its Wiki habitats. Use the in-game distribution before leaving.','For the Home stop, check usable inventory and purchase limits against the server cutoff before redeeming.'],
   'zh-CN':['按已确认栖息地规划群岛路线','打开区域核对等级和来源，再打开角色看官方栖息地。出发前核对游戏内分布。','去家园兑换前，按本服截止时间对照可用库存和限购。'],
@@ -27,10 +28,10 @@ export function p2b15Editorial(l,e,urlPath){
   return {
     atlas:`<section class="region-overview"><h2>${e(heading)}</h2><p>${e(routeNote)}</p><dl>${targets.map(([id,name,forms])=>`<div><dt>${link('map',name,'#'+id)}</dt><dd>${forms.map(([slug,name])=>link('aniimo/'+slug,name)).join(' · ')}</dd></div>`).join('')}</dl><p>${e(home)} ${link('guides/regions-world',title('guides/regions-world'))}</p></section>`,
     guide(id){
-      const row=workflows[id];
+      const row=furtherWorkflows[id]??workflows[id];
       if(!row)return '';
       const [heading,...steps]=row[l.lang];
-      return `<section class="november-update" id="p2b15-workflow"><h2>${e(heading)}</h2><ol>${steps.map(step=>`<li>${e(step)}</li>`).join('')}</ol><p><a href="${e(row.source)}">${e(l.common.officialSource)}</a> · ${row.links.map(route=>link(route,title(route))).join(' · ')}</p></section>`;
+      return `<section class="november-update" id="${furtherWorkflows[id]?'p2b16-workflow':'p2b15-workflow'}"><h2>${e(heading)}</h2><ol>${steps.map(step=>`<li>${e(step)}</li>`).join('')}</ol><p><a href="${e(row.source)}">${e(l.common.officialSource)}</a> · ${row.links.map(route=>link(route,title(route))).join(' · ')}</p></section>`;
     },
   };
 }

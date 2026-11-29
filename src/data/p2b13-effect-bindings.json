@@ -35,6 +35,23 @@
       "original": "Throws a missile condensed from clouds at the target. If the user is [Shrouded in Mist], the missile creates a larger explosion on hit, dealing damage equal to 180% Might."
     }
   },
+  "10008797": {
+    "Battle Fervor": {
+      "note": "10008974:Battle Fervor",
+      "sha256": "9c5f4f518b612c58d9443efd3e3d1baa07964c73342b1de43742e2a3ade96896",
+      "original": "Defeating a target grants 1 stack of Battlelust, increasing damage by 25% for 20s. Stacks up to 2 times."
+    },
+    "Scythe Dance": {
+      "note": "10008974:Scythe Dance",
+      "sha256": "c0f8ac652c2717813e33438a866af755e72dfc2b51aa6535290b7b4e96d2fdb7",
+      "original": "Spins to slash, dealing Dark damage 4 times to all nearby targets. Each hit increases own damage by 4%, up to 32%, for 10s."
+    },
+    "Dark Dash": {
+      "note": "10008974:Dark Dash",
+      "sha256": "3a5504ea8cea1f7fc9efe173a5b3924193da3d14a316641999dac5a0e98012d1",
+      "original": "Tackles the target with the power of shadows, increasing basic attack damage by 40% for 10s after casting."
+    }
+  },
   "10008801": {
     "Sun-Kissed": {
       "note": "10008801",
@@ -57,6 +74,11 @@
       "note": "10008801:Light Bombardment",
       "sha256": "00712719806e1d17d505760f2fd380a1f50226d5c945f57b4ab89b1aaa6355c5",
       "original": "Dives from the air at the target, causing a Holy Light explosion upon landing. If you have Ring of the Golden Sun, this damage is increased by 30%."
+    },
+    "Helios’ Judgment": {
+      "note": "10008801:Helios’ Judgment",
+      "sha256": "8c1ff34e401583955384709f80f8c56296354bb804a874dd3e964205301a627f",
+      "original": "Unleashes Helios’ Judgment on nearby targets, dealing massive damage. Evolves into Soleon, increases its own Damage Amp by 15% until leaving combat, and gains  Ring of the Golden Sun."
     }
   },
   "10008802": {
@@ -213,6 +235,40 @@
       "original": "Fires a wave of bubbly water, damaging targets hit and siphoning 50% of the Shield value from every target along its path to gain a Shield that lasts 10s. While in the [Energy Full] state, the percentage of Shield siphoned increases to 80%."
     }
   },
+  "10008840": {
+    "Power of Nature": {
+      "note": "10008840:Power of Nature",
+      "sha256": "95bea948c1297bd0ff333176046143685e9d07ae8af035608a2ed40003ea1267",
+      "original": "While off field, creates a patch of Turf under a teammate after they cast 3 skills."
+    },
+    "Vitality Blooms": {
+      "note": "10008840:Vitality Blooms",
+      "sha256": "8c76a68884c1363208f2ac7ebe936fc4c07257df1009845610636f1c8a182f06",
+      "original": "Creates a circular magic field underfoot, restoring 2.4 EP every second to Grass-type teammates within range for 12s. The field also upgrades nearby Turf into Vitality Blooms, restoring 1% HP every second to Grass-type teammates within range."
+    },
+    "Vine Entanglement": {
+      "note": "10008840:Vine Entanglement",
+      "sha256": "6e1628d80445fea5cdaf31af1ffa13022d32696412b874593d1a8109bc4b66e9",
+      "original": "Launches a circular magic attack around the target. If affected targets are on grass, they are bound by vines and enter a [Stunned] state for 3s."
+    }
+  },
+  "10008842": {
+    "Sugary Sharing": {
+      "note": "10008842:Sugary Sharing",
+      "sha256": "03b0d11e434887eaf384afb8fbde21d4e40f73ee9d0bf68bdbc6c93140b3c34f",
+      "original": "When an Aniimo in the party applies [Ice Debuff], scatters 1 [Sweet Blob] around it. Picking it up restores 5.6 Energy. Can only trigger once every 8s."
+    },
+    "Sugar-Rush Tackle": {
+      "note": "10008842:Sugar-Rush Tackle",
+      "sha256": "2adaeefcf2c7032c0da51e267bff22e88570fca5b4a00ca2ef5a52a1f44bf1a9",
+      "original": "Charges forward with gusto, applying 5 stacks of [Ice Debuff] to the target. Then tosses 2 [Sweet Blob] around. Picking it up restores 5.6 Energy."
+    },
+    "Sugary Gravity": {
+      "note": "10008842:Sugary Gravity",
+      "sha256": "b598c82ecb534bf3db3ecbf0b4d0a8ea31831f78c3a5318881452bc74b034b5a",
+      "original": "Fires a sugar cone to create a slowing zone of Sweet Blob, reducing Movement Speed by 50% for targets within range and blocking jumping for 2s. When the effect ends, pulls targets to the center and deals AoE damage."
+    }
+  },
   "10008844": {
     "Knuckle Burst": {
       "note": "10008844:Knuckle Burst",
@@ -247,6 +303,40 @@
       "original": "Fires an Ice Orb at the target, putting the target into a [Frozen] state for 2.5s. Hold the skill key to aim."
     }
   },
+  "10008850": {
+    "Withered Wood Rot": {
+      "note": "10008850:Withered Wood Rot",
+      "sha256": "e4931e6fc7c5cfea07680b94239c7fb06606b27506c3c2305a2c5ae58e18ce38",
+      "original": "Skill and Ultimate damage dealt to a target reduces its Grass Resistance by 17% for 10s."
+    },
+    "Gatorjaw Bite": {
+      "note": "10008850:Gatorjaw Bite",
+      "sha256": "65bccf21f30f2f377901b68be2d122f2e7f467f313312bdc9daa0877e7652f19",
+      "original": "Pulls the target in front, then sprays forward, applying [Withered Wood Attachment] to 1 hit target for 15s. When a target with [Withered Wood Attachment] takes 5 instances of Grass-type Damage, triggers an AoE blast at the target’s location equal to 30 Might."
+    },
+    "Spring Renewal": {
+      "note": "10008850:Spring Renewal",
+      "sha256": "09e3cad53acafb858ac03167f306d14309e4c97442962934bf9737fc3e89de2b",
+      "original": "Creates a Withered Wood zone underfoot, granting allied deployed Aniimo 16% Damage Reduction. Also, heals the deployed Grass-type Aniimo for 1% of the caster’s Max HP each second for 20s."
+    }
+  },
+  "10008856": {
+    "Honeydew Hauling": {
+      "note": "10008856:Honeydew Hauling",
+      "sha256": "aa1e0c0f887f54e1bf3e624687e12c66745880ebc2480c370ce8b95d902ba535",
+      "original": "Hitting a target with a skill generates Honeydew that only the caster can pick up. Picking it up restores 4 Energy. After picking up 4 of them, Break Damage dealt is increased by 70%. However, using skills additionally costs 10 Energy, and hits will no longer generate [Honeydew]. These effects last 8s."
+    },
+    "Majestic Stance": {
+      "note": "10008856:Majestic Stance",
+      "sha256": "50a1da3663b8b6cfc91627bc2ee1bf53b29526ae012ce836c67edc1d42d8cbc5",
+      "original": "Deals damage to nearby targets and grants a shield equal to 12% of max HP for 10s."
+    },
+    "Super Mega Spin-Bee": {
+      "note": "10008856:Super Mega Spin-Bee",
+      "sha256": "3ad5d9c35975f19b7404e9539fcf11681f4d38e9eb2f6887a2f9e01fdd8c1524",
+      "original": "Leads two Puffbies to rotate, dealing damage over time during the effect, and produces 2 [Honeydew]."
+    }
+  },
   "10008857": {
     "Lightning Blade Impact": {
       "note": "10008857",
@@ -275,6 +365,23 @@
       "original": "Spits Dark Element bubbles at the target, dealing damage and inflicting [Silence] for 8s."
     }
   },
+  "10008862": {
+    "Surge": {
+      "note": "10008862:Surge",
+      "sha256": "765b8fa4b815ec7ccd7550e36d8b1b3b76ddd13489a9849d02af2b034a024be6",
+      "original": "Restores HP to the entire team based on 4% of the Aniimo’s max HP. If within 10m of a water environment, absorbs water to boost healing—each puddle absorbed doubles the healing, up to 4 puddles at once."
+    },
+    "Dark Tide": {
+      "note": "10008862:Dark Tide",
+      "sha256": "9fcbb63de5564654db2738c40bd197586e99bcbecf40d1fe3129a81c7d92f97f",
+      "original": "Gains 15% BREAK Damage Reduction for 20s. If within 10m of a water environment, absorbs water to gain additional stacks of the effect—each puddle absorbed grants one additional stack, up to 4 puddles at once."
+    },
+    "Surf": {
+      "note": "10008862:Surf",
+      "sha256": "ccf5f28b703d27f8b7aea4593b4b0fa0b7a2da02a10fc9d7909bd4685d81b04a",
+      "original": "Summons a wave underfoot, rides it toward the target to deal damage, and creates 4 puddles."
+    }
+  },
   "10008866": {
     "Coin Boost": {
       "note": "10008866:Coin Boost",
@@ -290,6 +397,40 @@
       "note": "10008866:High-Roller Toss",
       "sha256": "ea47b18d4cd62263c6f6576970c48792500c26b85b6a6d9bb73e5601b5dcb861",
       "original": "Throws a giant Pennywisp that explodes on hit, dealing AoE damage and applying [Charm] to nearby targets for 3s."
+    }
+  },
+  "10008868": {
+    "Power of Fire": {
+      "note": "10008868:Power of Fire",
+      "sha256": "0bfb6ac3bae82a265bfc852ca2e7383842d222643b13fb92b861a0021628b54f",
+      "original": "Deals 30% extra damage to targets with more than 5 stacks of Fire Debuff."
+    },
+    "Flaming Claws": {
+      "note": "10008868:Flaming Claws",
+      "sha256": "ba7309a5d85288cf10bb5e1ed0de7f2aef8ce1448f165c53ec45088f18a694e9",
+      "original": "Casts Flaming Claws at the target. A powerful claw strike can be cast again within 5s. Both 2 claw strikes can consume 2 stacks of [Fire Debuff] from the target to deal additional damage equal to 30% Might."
+    },
+    "Lava Breath": {
+      "note": "10008868:Lava Breath",
+      "sha256": "ec22bcff97fcb575e635d97161e49f7f9974b06c40cc87033dc4aea62438cc6a",
+      "original": "Breathes fire forward, attacking targets and applying 8 stacks of [Fire Debuff]."
+    }
+  },
+  "10008872": {
+    "Coral Cluster Reef": {
+      "note": "10008872:Coral Cluster Reef",
+      "sha256": "706613c4152e4854c1c55af71e50cc3632c9c2b6ef740f8fdc3780a34f24d9c0",
+      "original": "When entering battle, restores 4 EP for each Earth-type Aniimo on the team. Cooldown: 15s."
+    },
+    "Coral Spike Growth": {
+      "note": "10008872:Coral Spike Growth",
+      "sha256": "f73a35f1f49d2d65ff465ed5cbd77ec0b0892bd160ef7f83d2aeaca52f1ff870",
+      "original": "Deals damage to the target and applies [Coral Spike] for 6s. When [Coral Spike] is removed, for each instance of Earth Element damage the target took for the duration, deals extra damage equal to 3 Might to the target and restores 0.8 Energy to the caster, up to a maximum of 24 Energy."
+    },
+    "Coral Prison": {
+      "note": "10008872:Coral Prison",
+      "sha256": "40f1958f5e922dd60017e61062424baae7e401fa9451bab0582235afd0e0f6f3",
+      "original": "Deals wide-area damage to targets in front and restores 30 EP after 3s. Hit targets are affected by [Stun] for 1.5s, then take additional damage equal to 23 Might."
     }
   },
   "10008877": {
@@ -340,6 +481,11 @@
       "note": "10008887:Moon Impact",
       "sha256": "6d08200fedcb980cae9bf029cf683c171611525339f3919cd713aa379583a1f3",
       "original": "Drops a full moon onto the target, triggering an explosion and dealing damage. If it hits a target with [Fox Mark], deals additional small-area damage around the target equal to 10%."
+    },
+    "Selene’s Judgment": {
+      "note": "10008887:Selene’s Judgment",
+      "sha256": "ebb3358eab0f2e39ee5e830b01e03bc066013a219e1c7bff7ada7df806bc624b",
+      "original": "Unleashes Selene’s Judgment on nearby targets, dealing massive damage, evolves into Fennelun, and increases its Damage Amp by 15% until combat ends. Also gains 4 stacks of Silvermoon Mark."
     }
   },
   "10008896": {
@@ -357,6 +503,23 @@
       "original": "Launches a lightning dart at the target, dealing damage to all targets along the way while drawing them closer over time."
     }
   },
+  "10008901": {
+    "Potent Erosion": {
+      "note": "10008901:Potent Erosion",
+      "sha256": "d10be371e60aaedb162777e48fbfd83704390a6602389673ab343cc8e05c7ab5",
+      "original": "When a skill or an Ultimate hits a target, reduces the target’s Earth Resistance by 2% for 20s. Stacks up to 10 times."
+    },
+    "Cannon Mode": {
+      "note": "10008901:Cannon Mode",
+      "sha256": "4ba3882b50f180bf9ab6e31baad217c5e443f21ff2079919447a8145d3cc3539",
+      "original": "Lowers its chassis and grips the ground. During this state, basic attacks are replaced with cannon fire that consumes EP and deals AoE damage."
+    },
+    "Cozite Nest Sentry": {
+      "note": "10008901:Cozite Nest Sentry",
+      "sha256": "0d5e88ce04b9e7e168c397a13c7967c3ea630f5d4a31c74c701df993e9ff3703",
+      "original": "Launches Cozite to hover around itself. When a party member uses a Skill or Ultimate, Cozite performs a coordinated attack. Lasts 15s."
+    }
+  },
   "10008921": {
     "Malicious Outburst": {
       "note": "10008921",
@@ -371,6 +534,16 @@
       "note": "10008921:Oozing Malice",
       "sha256": "44e88447573f3864fbfef69bd4a4bb45c855715fb13c7483c4b57e1ea9f6d219",
       "original": "Releases an energy shock wave around the target, dealing damage to enemies hit and reducing their healing received by 44% for 20s."
+    },
+    "Black Hole Domain": {
+      "note": "10008921:Black Hole Domain",
+      "sha256": "0779bc2981d723554798be5f709241c900f2e97cdf8179253e69292d40171cb1",
+      "original": "Quickly backsteps a short distance, leaving a black hole beneath the target that continuously pulls the target in and deals damage."
+    },
+    "Shard Impact": {
+      "note": "10008921:Shard Impact",
+      "sha256": "bdca87060138d8dfa5b32cfdd3462cb453cc6bec9ff82aadfb7b46c84540f7aa",
+      "original": "Quickly steps back while leaving an Earthen sigil beneath the target—shrapnel continuously launches from the sigil to strike and Stun them for 2s."
     }
   },
   "10008922": {
@@ -472,6 +645,11 @@
       "note": "10008946:Spring of Life",
       "sha256": "b32a39e82bf7979ad7145435dc53766b10f382686207d7f5c368346f9dc826cf",
       "original": "Creates a circular water zone at a fixed location. While within the area, allies are healed for 36% of the caster’s Max HP over 6s."
+    },
+    "Bubble Rush": {
+      "note": "10008946:Bubble Rush",
+      "sha256": "d79ed656d472f0837704776a0a76c73c68d1f987d533068c78d520ce34d44df0",
+      "original": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit."
     }
   },
   "10008968": {
@@ -486,6 +664,23 @@
       "original": "Enters the [Jet Flight] state for 10s. During this time, basic attacks are enhanced, each dealing damage equal to 30 Might. Exits [Jet Flight] when time runs out or after being hit 15 times."
     }
   },
+  "10008972": {
+    "Prank Master": {
+      "note": "10008972:Prank Master",
+      "sha256": "782a6e906f189a8f9c46c52773a8167e8478f996cb5023cb6ae593eee7cd08af",
+      "original": "Increases BREAK damage by 2% for every 1,000 max HP. Upon entering battle, summons 1 Hummin to assist. An additional Hummin is summoned every 10s, up to a maximum of 3."
+    },
+    "Haunting Choir": {
+      "note": "10008972:Haunting Choir",
+      "sha256": "425b65226e5f6ad8fd924f54137562eaa953693e08d16b8e3b2478dd31ac587c",
+      "original": "Causes all Hummins to blink next to the target and unleash sonic attacks, dealing area damage and inflicting [Stun] for 1s."
+    },
+    "Breaking Roar": {
+      "note": "10008972:Breaking Roar",
+      "sha256": "6ee8a98a334678a6b7e2f196a5875674e4b221a4eb42631530091b4b1fba76c5",
+      "original": "Restores Hummin units to their maximum number, then roars with them to release a massive shockwave at the target."
+    }
+  },
   "10008973": {
     "Surging Wave": {
       "note": "10008973:Surging Wave",
@@ -496,6 +691,23 @@
       "note": "10008973:High-Speed Cut",
       "sha256": "ccc19af7a0b883984ddf2eebb750d8b519cda7113ddbf8afdb812a614e148fba",
       "original": "Spins rapidly, slashing all nearby targets. Reduces the distance required to enter [Frenzied Assault] by 50% for 15s."
+    }
+  },
+  "10008974": {
+    "Battle Fervor": {
+      "note": "10008974:Battle Fervor",
+      "sha256": "9c5f4f518b612c58d9443efd3e3d1baa07964c73342b1de43742e2a3ade96896",
+      "original": "Defeating a target grants 1 stack of Battlelust, increasing damage by 25% for 20s. Stacks up to 2 times."
+    },
+    "Scythe Dance": {
+      "note": "10008974:Scythe Dance",
+      "sha256": "c0f8ac652c2717813e33438a866af755e72dfc2b51aa6535290b7b4e96d2fdb7",
+      "original": "Spins to slash, dealing Dark damage 4 times to all nearby targets. Each hit increases own damage by 4%, up to 32%, for 10s."
+    },
+    "Dark Dash": {
+      "note": "10008974:Dark Dash",
+      "sha256": "3a5504ea8cea1f7fc9efe173a5b3924193da3d14a316641999dac5a0e98012d1",
+      "original": "Tackles the target with the power of shadows, increasing basic attack damage by 40% for 10s after casting."
     }
   },
   "10008984": {
@@ -536,6 +748,28 @@
       "note": "10008996:Splash Shield",
       "sha256": "0b577419ff8c997866e46b9557726fd896f83ae7ff195bcc25d91bcf26f705dd",
       "original": "Gains a Water Shield equal to 11% of max HP for 15s. While active, each skill hit deals one additional instance of skill damage to the target. Trigger interval: 0.5s."
+    },
+    "Water Cannonade": {
+      "note": "10008996:Water Cannonade",
+      "sha256": "fe0f922af8009757c62ac7eabdf588d212dde20f0fa70e1ae04fd46a7d1edd58",
+      "original": "Jumps up and hurls a huge water ball at the target, dealing AoE damage, creating a water puddle, and applying 5 stacks of Water Debuff to targets hit."
+    }
+  },
+  "10008997": {
+    "Tunnel": {
+      "note": "10009007:Tunnel",
+      "sha256": "7a6626d95cb1d8fcee825c73f2b35833c79c3ec9341ca4bfeec5cad06b3d2a06",
+      "original": "Enters the Tunneling state, becoming immune to ranged attacks while continuously consuming stamina, but can be knocked into the air by pound skills."
+    },
+    "Stealth": {
+      "note": "10009007:Stealth",
+      "sha256": "fa6cac828aeaa49f70bace76e2716cf71281a56d48315807c60f574dab7b599e",
+      "original": "Builds Momentum when dealing damage, up to 6 stacks. Momentum gain is doubled while tunneling. At max stacks, BREAK efficiency increases by 30% for 20s."
+    },
+    "Verdant Beam": {
+      "note": "10009007:Verdant Beam",
+      "sha256": "0acf7c58b6f997e08770b9d769054606aae7dacd645bd14db415a29ae62c4041",
+      "original": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might."
     }
   },
   "10008999": {
@@ -554,6 +788,23 @@
       "original": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s."
     }
   },
+  "10009000": {
+    "Blazing Flames": {
+      "note": "10009000:Blazing Flames",
+      "sha256": "662037ca9a6e6878c87a08a7b83093f5b4b01ce7dbba28e38a9bd2aaabb768eb",
+      "original": "Skills inflict [Fire Debuff] on the target. [Trick Fire Ring] applies 4 stacks, and [Fire Orb] applies 3 stacks. Also, permanently has 20 stacks of [Fire Debuff]."
+    },
+    "Phantom Barrage": {
+      "note": "10009000:Phantom Barrage",
+      "sha256": "c3aecde6c3426763f625dddea64145b017c52d0ea3ebc19cabcfb72c47f5e96a",
+      "original": "Slams all targets within range that are affected by [Fire Debuff] from a distance. Restores 3.2 EP for each stack of [Fire Debuff] on the target, up to 28.8 EP."
+    },
+    "Trick Fire Ring": {
+      "note": "10009000:Trick Fire Ring",
+      "sha256": "60869a1e4c07d48733955915bb9be5055882bd40f0808ca9e76509ea65db600a",
+      "original": "Launches a fire ring that expands then contracts to attack the target. The farther the target is, the more damage it will take, up to 50% increased damage."
+    }
+  },
   "10009001": {
     "Wind Counter": {
       "note": "10009001:Wind Counter",
@@ -564,6 +815,40 @@
       "note": "10009001:Counter Strike",
       "sha256": "445607c1a9ab3d3a4f96f3de14973bc05d848a68f6e8f17484a5d188233153de",
       "original": "After being attacked, increases BREAK efficiency by 25% for 10s."
+    }
+  },
+  "10009004": {
+    "Pursuit": {
+      "note": "10009004:Pursuit",
+      "sha256": "7152d9244cd942badbbbd4b6620eee063bb0b018de84441275e8065d0be23027",
+      "original": "When dealing damage to targets in Controlled or Break State, increases an additional 30% Damage Amp."
+    },
+    "Weakening Smash": {
+      "note": "10009004:Weakening Smash",
+      "sha256": "3f215c2823150e22d452dc53632ed99ae43af64ed989df3521f7a98531384e2f",
+      "original": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s."
+    },
+    "Ironclad Armament": {
+      "note": "10009004:Ironclad Armament",
+      "sha256": "d32e26bf22fd031a868690576606602496b2f5a715f342f62c91d20834e409ba",
+      "original": "Lowers the mask and hardens the body, increasing EP recovery rate by 10% and dealing 30% extra damage to BREAK targets for 15s. During this effect, the Ultimate can be used again to unleash Dragon Slayer Strike, dealing heavy damage to targets ahead."
+    }
+  },
+  "10009007": {
+    "Tunnel": {
+      "note": "10009007:Tunnel",
+      "sha256": "7a6626d95cb1d8fcee825c73f2b35833c79c3ec9341ca4bfeec5cad06b3d2a06",
+      "original": "Enters the Tunneling state, becoming immune to ranged attacks while continuously consuming stamina, but can be knocked into the air by pound skills."
+    },
+    "Stealth": {
+      "note": "10009007:Stealth",
+      "sha256": "fa6cac828aeaa49f70bace76e2716cf71281a56d48315807c60f574dab7b599e",
+      "original": "Builds Momentum when dealing damage, up to 6 stacks. Momentum gain is doubled while tunneling. At max stacks, BREAK efficiency increases by 30% for 20s."
+    },
+    "Verdant Beam": {
+      "note": "10009007:Verdant Beam",
+      "sha256": "0acf7c58b6f997e08770b9d769054606aae7dacd645bd14db415a29ae62c4041",
+      "original": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might."
     }
   },
   "10009034": {
@@ -589,6 +874,40 @@
     "Rock Tackle": {
       "note": "10009038",
       "sha256": "5e3fc1e91e42a493a7e274aaf6f65fa2c2c033c4708fb497d5774d06ef533846"
+    }
+  },
+  "10009049": {
+    "Refracted Feather Array": {
+      "note": "10009049:Refracted Feather Array",
+      "sha256": "e2564b0022a58ded2e910abab955227987a3f2f06f406ceca2c593e4830ad97e",
+      "original": "When a Basic Attack lands a hit, drops 1 [Refracting Feather] behind the target. The feather lasts 15s. This effect can trigger only once every 3s. Up to 3 instances of [Refracting Feather] can exist at the same time. No more feathers will drop while 3 are already present. For each [Refracting Feather] present, increases the caster’s Crit Rate by 6%."
+    },
+    "Dazzling Prismglare": {
+      "note": "10009049:Dazzling Prismglare",
+      "sha256": "4b427c53aae724c403ff9206b8d1440f159a1702bb5712ae9c6d04313fb477a9",
+      "original": "Fires a beam forward from both eyes and wings, dealing damage to the target. If there are 3 instances of [Refracting Feather] on the field, relocates them all to the area near the target. Beams link between the [Refracting Feather] to form a closed area, creating a [Refracted Feather Array] that lasts 8s. Every 0.3s, it deals 1 hit with damage equal to 8 Might to targets on the edge of the span."
+    },
+    "Gleamwing Chase": {
+      "note": "10009049:Gleamwing Chase",
+      "sha256": "00800e7d11a2a389d120cb5e5e67b9ceaae4391e458f5cd9e5f4c81ad0b40df7",
+      "original": "Removes debuffs on the caster, then fires feathers to deal damage and drops [Refracted Feathers] on the left and right sides of the locked-on target. If there is a [Refracted Feather Array] on the field, moves the [Refracted Feather Array] under the target."
+    }
+  },
+  "10009050": {
+    "Raging Fire": {
+      "note": "10009050:Raging Fire",
+      "sha256": "2096fc3d56dfaf1fb245b80fa1e67adf674f70a7134132b75dd917138708ea37",
+      "original": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25."
+    },
+    "Heavy Tail Strike": {
+      "note": "10009050:Heavy Tail Strike",
+      "sha256": "2e63ac29b6d6bce72516237963ba226ead3e9929a548429056404b4f2dfa9d82",
+      "original": "Throws a punch forward. If the target hit has a [Pinecone] Mark, consumes the Mark to deal 50% more damage, launch the target, and stuns it for [Stun]2.5s."
+    },
+    "Blazing Fist Barrage": {
+      "note": "10009050:Blazing Fist Barrage",
+      "sha256": "0e3eab9da80da058ddb3367f7b9ed1a76062845a2d3e8a5248e5b6816df261de",
+      "original": "Throws a two-hit punch forward. If the target hit carries the Pinecone mark, consumes the mark and empowers the next basic attack into [Punch Rush].[Punch Rush]: Continuously throws punches forward, dealing damage equal to 60 Might."
     }
   }
 }

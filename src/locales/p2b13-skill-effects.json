@@ -1940,5 +1940,1076 @@
       "霧で強化した弾は広い範囲で爆発し、Mightの180%分のダメージを与えます。",
       "Shrouded in Mist中に弾を当てます。"
     ]
+  },
+  "10008840:Power of Nature": {
+    "skill": "Power of Nature",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Creates Turf below the teammate.",
+      "Leafy is off field and the teammate casts three skills."
+    ],
+    "zh-CN": [
+      "在队友脚下生成草地。",
+      "Leafy 离场，队友施放3次技能。"
+    ],
+    "zh-TW": [
+      "在隊友腳下生成草地。",
+      "Leafy 離場，隊友施放3次技能。"
+    ],
+    "ja": [
+      "味方の足元に芝生を作ります。",
+      "Leafyが控えにいる間に味方がスキルを3回使います。"
+    ]
+  },
+  "10008840:Vitality Blooms": {
+    "skill": "Vitality Blooms",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "In the field, Grass teammates gain 2.4 EP per second for 12 seconds. Upgraded nearby Turf heals Grass teammates by 1% HP per second.",
+      "Keep eligible teammates within range. Place the field near Turf for the healing effect."
+    ],
+    "zh-CN": [
+      "场内草属性队友每秒回2.4点 EP，持续12秒。附近草地升级后，每秒为范围内草队友回复1%生命。",
+      "让草队友留在范围内。想要治疗时把场地放在草地旁。"
+    ],
+    "zh-TW": [
+      "場內草屬隊友每秒回2.4點 EP，維持12秒。附近草地升級後，每秒替範圍內的草屬隊友回復1%生命。",
+      "讓草屬隊友留在範圍內。要補血時把場地放在草地旁。"
+    ],
+    "ja": [
+      "草属性の味方は範囲内で12秒間、毎秒EPが2.4回復します。強化された芝生では草属性の味方が毎秒HPを1%回復します。",
+      "対象の味方を範囲内に置きます。回復も狙うなら芝生の近くで使います。"
+    ]
+  },
+  "10008840:Vine Entanglement": {
+    "skill": "Vine Entanglement",
+    "group": "control",
+    "original": true,
+    "en": [
+      "The attack binds and stuns targets on grass for three seconds.",
+      "Check the target’s footing before casting."
+    ],
+    "zh-CN": [
+      "攻击束缚草地上的目标，并使其眩晕3秒。",
+      "施放前确认目标脚下是草地。"
+    ],
+    "zh-TW": [
+      "攻擊束縛草地上的目標，並使其暈眩3秒。",
+      "施放前確認目標站在草地上。"
+    ],
+    "ja": [
+      "草地にいる対象を拘束し、3秒間スタンさせます。",
+      "使用前に敵の足元を確認します。"
+    ]
+  },
+  "10008842:Sugary Sharing": {
+    "skill": "Sugary Sharing",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "One Sweet Blob appears and gives 5.6 Energy on pickup. At most once every eight seconds.",
+      "A party member applies Ice Debuff, then the blob must be collected."
+    ],
+    "zh-CN": [
+      "生成1个甜团，拾取回5.6能量。每8秒最多触发一次。",
+      "队友施加冰减益后，要拾取甜团才回能。"
+    ],
+    "zh-TW": [
+      "生成1個甜團，拾取可回5.6能量。每8秒最多觸發一次。",
+      "隊友施加冰減益後，須撿到甜團才回能。"
+    ],
+    "ja": [
+      "甘いしずくを1個落とし、拾うとエナジーが5.6回復します。発動間隔は8秒です。",
+      "味方が氷デバフを付けた後、しずくを拾います。"
+    ]
+  },
+  "10008842:Sugar-Rush Tackle": {
+    "skill": "Sugar-Rush Tackle",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "Applies five Ice stacks and drops two Sweet Blobs that each restore 5.6 Energy on pickup.",
+      "Hit with the charge for the stacks. Pick up the blobs for Energy."
+    ],
+    "zh-CN": [
+      "冲撞施加5层冰减益并丢出2个甜团，拾取每个回5.6能量。",
+      "冲撞须命中才叠层，回能需要拾取。"
+    ],
+    "zh-TW": [
+      "衝撞施加5層冰減益並丟出2個甜團，每個拾取後回5.6能量。",
+      "衝撞要命中才疊層，回能則要拾取甜團。"
+    ],
+    "ja": [
+      "突進で氷デバフ5層を付け、拾うとエナジーが5.6回復するしずくを2個出します。",
+      "層を付けるには突進の命中、回復には拾う操作が必要です。"
+    ]
+  },
+  "10008842:Sugary Gravity": {
+    "skill": "Sugary Gravity",
+    "group": "control",
+    "original": true,
+    "en": [
+      "The field slows targets by 50% and blocks jumping for two seconds. It pulls targets inward and damages them when it ends.",
+      "Enemies must be inside the zone for its effects."
+    ],
+    "zh-CN": [
+      "区域令范围内目标减速50%，并封锁跳跃2秒。结束时向中心聚拢并造成伤害。",
+      "目标须在区域内。"
+    ],
+    "zh-TW": [
+      "區域使範圍內目標減速50%，並封鎖跳躍2秒。結束時把目標拉向中心並造成傷害。",
+      "目標須在區域內。"
+    ],
+    "ja": [
+      "範囲内の敵を50%減速し、2秒間ジャンプを封じます。終了時に中心へ引き寄せてダメージを与えます。",
+      "対象を範囲内に入れます。"
+    ]
+  },
+  "10008850:Withered Wood Rot": {
+    "skill": "Withered Wood Rot",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "The target loses 17% Grass resistance for ten seconds.",
+      "Damage the target with a skill or Ultimate."
+    ],
+    "zh-CN": [
+      "目标草抗降低17%，持续10秒。",
+      "技能或终极技须造成伤害。"
+    ],
+    "zh-TW": [
+      "目標草抗降低17%，維持10秒。",
+      "技能或終極技須造成傷害。"
+    ],
+    "ja": [
+      "対象の草耐性を10秒間17%下げます。",
+      "スキルか必殺技でダメージを与えます。"
+    ]
+  },
+  "10008850:Gatorjaw Bite": {
+    "skill": "Gatorjaw Bite",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The spray marks one target for 15 seconds. The fifth Grass damage instance triggers an area blast for 30 Might.",
+      "Land the spray, then count Grass damage instances on the marked target."
+    ],
+    "zh-CN": [
+      "喷射给1个目标上标记15秒。第5次草伤触发30威能范围爆炸。",
+      "先打中喷射，再数标记目标受到的草伤次数。"
+    ],
+    "zh-TW": [
+      "噴射為1個目標上標記15秒。第5次草傷觸發30威能範圍爆炸。",
+      "噴射命中後，確認標記目標承受的草傷次數。"
+    ],
+    "ja": [
+      "噴射が当たった敵1体に15秒間印を付けます。草ダメージ5回でMight 30相当の範囲爆発が発生します。",
+      "噴射を当ててから、印のある敵への草ダメージを数えます。"
+    ]
+  },
+  "10008850:Spring Renewal": {
+    "skill": "Spring Renewal",
+    "group": "healing",
+    "original": true,
+    "en": [
+      "Deployed allied Aniimo gain 16% damage reduction. Deployed Grass Aniimo heal for 1% of the caster’s max HP per second for 20 seconds.",
+      "Cast the zone and distinguish the allies eligible for healing from those receiving damage reduction."
+    ],
+    "zh-CN": [
+      "出场的友方伊莫获得16%减伤。出场的草属性伊莫在20秒内每秒回复施放者生命上限的1%。",
+      "展开区域，分别核对减伤对象和治疗对象。"
+    ],
+    "zh-TW": [
+      "上場的友方伊莫獲得16%減傷。上場的草屬伊莫在20秒內每秒回復施放者生命上限的1%。",
+      "展開區域後，分別看減傷對象和補血對象。"
+    ],
+    "ja": [
+      "出場中の味方Aniimoの被ダメージが16%減ります。出場中の草属性は20秒間、毎秒使用者の最大HPの1%を回復します。",
+      "範囲を展開し、軽減と回復の対象を分けて確認します。"
+    ]
+  },
+  "10008856:Honeydew Hauling": {
+    "skill": "Honeydew Hauling",
+    "group": "break",
+    "original": true,
+    "en": [
+      "Each pickup restores four Energy. Four pickups start eight seconds of 70% extra BREAK damage, with ten extra Energy per skill and no new Honeydew from hits.",
+      "Land skill hits and collect the drops with Buffby."
+    ],
+    "zh-CN": [
+      "每次拾取回4能量。拾取4个后8秒内击破伤害提高70%，每个技能多耗10能量，命中停止掉落。",
+      "用技能命中并让 Buffby 自己拾取。"
+    ],
+    "zh-TW": [
+      "每次拾取回4能量。撿到4個後8秒內擊破傷害提高70%，每招多耗10能量，命中暫停掉落。",
+      "用技能命中，再讓 Buffby 自己拾取。"
+    ],
+    "ja": [
+      "拾うたびにエナジーが4回復します。4個で8秒間ブレイクダメージが70%増え、技の消費が10増えて命中での追加生成が止まります。",
+      "スキルを当て、Buffby自身が落ちた品を拾います。"
+    ]
+  },
+  "10008856:Majestic Stance": {
+    "skill": "Majestic Stance",
+    "group": "shield",
+    "original": true,
+    "en": [
+      "Hits nearby enemies and gives the caster a shield for 12% max HP for ten seconds.",
+      "Cast before the hit you want the shield to absorb."
+    ],
+    "zh-CN": [
+      "攻击附近敌人，施放者获得持续10秒、相当于生命上限12%的护盾。",
+      "要挡伤害时，可在受击前使用。"
+    ],
+    "zh-TW": [
+      "攻擊附近敵人，施放者獲得持續10秒、相當於生命上限12%的護盾。",
+      "需要擋傷害時，可在受擊前施放。"
+    ],
+    "ja": [
+      "周囲を攻撃し、使用者に最大HPの12%分のシールドを10秒付けます。",
+      "防ぎたい攻撃を受ける前に使います。"
+    ]
+  },
+  "10008856:Super Mega Spin-Bee": {
+    "skill": "Super Mega Spin-Bee",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The spinning attack deals damage over time and produces two Honeydew.",
+      "Collect the two drops before counting them toward the trait."
+    ],
+    "zh-CN": [
+      "旋转持续造成伤害并产生2个蜜露。",
+      "要计入特性，先把两个蜜露拾起来。"
+    ],
+    "zh-TW": [
+      "旋轉持續造成傷害並生成2個蜜露。",
+      "要算入特性，須先撿起蜜露。"
+    ],
+    "ja": [
+      "回転中に継続ダメージを与え、蜜を2個作ります。",
+      "特性に数えるには蜜を拾います。"
+    ]
+  },
+  "10008862:Surge": {
+    "skill": "Surge",
+    "group": "healing",
+    "original": true,
+    "en": [
+      "The team heals for 4% of the caster’s max HP. Each absorbed puddle doubles healing, with up to four puddles absorbed at once.",
+      "Cast within 10 m of water to enable the absorption bonus."
+    ],
+    "zh-CN": [
+      "全队回复施放者生命上限的4%。每吸收1个水洼，治疗量翻倍，一次最多吸收4个。",
+      "要用吸水加成，在水域10米内施放。"
+    ],
+    "zh-TW": [
+      "全隊回復施放者生命上限的4%。每吸收1個水窪，治療量翻倍，一次最多吸收4個。",
+      "要用吸水加成，在水域10公尺內施放。"
+    ],
+    "ja": [
+      "チーム全体が使用者の最大HPの4%を回復します。水たまりを1つ吸収するごとに回復量が倍になり、一度に最大4つ吸収します。",
+      "吸収を狙うなら水場から10 m以内で使います。"
+    ]
+  },
+  "10008862:Dark Tide": {
+    "skill": "Dark Tide",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Grants 15% BREAK damage reduction for 20 seconds. Each puddle absorbed adds a stack, up to four puddles.",
+      "Cast within 10 m of water to absorb puddles."
+    ],
+    "zh-CN": [
+      "获得15%击破减伤，持续20秒。每吸收一个水洼增加1层，一次最多4个。",
+      "在水域10米内施放才可吸收水洼。"
+    ],
+    "zh-TW": [
+      "獲得15%擊破減傷，維持20秒。每吸收一個水窪加1層，一次最多4個。",
+      "在水域10公尺內施放才可吸水。"
+    ],
+    "ja": [
+      "ブレイク被ダメージを20秒間15%減らします。吸収した水たまり1つにつき1層増え、一度に最大4つ吸収します。",
+      "吸収には水場から10 m以内で使います。"
+    ]
+  },
+  "10008862:Surf": {
+    "skill": "Surf",
+    "group": "mobility",
+    "original": true,
+    "en": [
+      "Rides a damaging wave toward the target and creates four puddles.",
+      "Check the resulting puddles before planning a water-absorption skill."
+    ],
+    "zh-CN": [
+      "乘浪攻向目标，并生成4个水洼。",
+      "准备吸水技能前，先确认留下的水洼。"
+    ],
+    "zh-TW": [
+      "乘浪攻向目標，並生成4個水窪。",
+      "安排吸水技能前，先確認留下的水窪。"
+    ],
+    "ja": [
+      "波に乗って対象を攻撃し、水たまりを4つ作ります。",
+      "吸収する技の前に、水たまりを確認します。"
+    ]
+  },
+  "10008868:Power of Fire": {
+    "skill": "Power of Fire",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The caster deals 30% extra damage against targets beyond the Fire stack threshold.",
+      "The target must have more than five Fire Debuff stacks."
+    ],
+    "zh-CN": [
+      "对符合火层数的目标额外造成30%伤害。",
+      "目标火减益须超过5层。"
+    ],
+    "zh-TW": [
+      "對火層數達標的目標額外造成30%傷害。",
+      "目標火減益必須超過5層。"
+    ],
+    "ja": [
+      "火デバフのしきい値を超えた敵へのダメージが30%増えます。",
+      "対象に火デバフが5層より多く必要です。"
+    ]
+  },
+  "10008868:Flaming Claws": {
+    "skill": "Flaming Claws",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Both swings can spend two enemy Fire stacks each for an extra 30% Might.",
+      "Recast within five seconds for the second swing. Check the remaining stacks before it hits."
+    ],
+    "zh-CN": [
+      "两段各可消耗目标2层火减益，追加30%威能伤害。",
+      "5秒内再按可打第二段，命中前确认剩余层数。"
+    ],
+    "zh-TW": [
+      "兩段各可消耗目標2層火減益，追加30%威能傷害。",
+      "5秒內再按可打第二段，命中前確認剩餘層數。"
+    ],
+    "ja": [
+      "2回の爪撃はそれぞれ敵の火デバフを2層使ってMightの30%分を追加できます。",
+      "5秒以内に再使用して2撃目を出します。残りの層も確認します。"
+    ]
+  },
+  "10008868:Lava Breath": {
+    "skill": "Lava Breath",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "Breath hits enemies ahead and adds eight Fire stacks.",
+      "Face the target and land the breath before using a spender."
+    ],
+    "zh-CN": [
+      "喷火命中前方目标并叠8层火减益。",
+      "先对准目标命中，再安排消耗层数的技能。"
+    ],
+    "zh-TW": [
+      "噴火命中前方目標時疊8層火減益。",
+      "先對準目標命中，再安排消耗層數的技能。"
+    ],
+    "ja": [
+      "前方へのブレスで、当たった敵に火デバフを8層付けます。",
+      "消費技の前に対象へ向けて当てます。"
+    ]
+  },
+  "10008872:Coral Cluster Reef": {
+    "skill": "Coral Cluster Reef",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "Coraliz gains four EP per Earth Aniimo on the team. The trigger has a 15-second cooldown.",
+      "Count Earth teammates when entering battle."
+    ],
+    "zh-CN": [
+      "阵中每有一个岩属性伊莫，Coraliz 回4点 EP，冷却15秒。",
+      "进战时按队伍岩属性数量计。"
+    ],
+    "zh-TW": [
+      "隊伍每有一個岩屬伊莫，Coraliz 回4點 EP，冷卻15秒。",
+      "進戰時按隊伍中的岩屬數量計。"
+    ],
+    "ja": [
+      "編成の岩属性Aniimo1体につきEPが4回復し、クールダウンは15秒です。",
+      "戦闘に入るときに岩属性の数を確認します。"
+    ]
+  },
+  "10008872:Coral Spike Growth": {
+    "skill": "Coral Spike Growth",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "Each Earth damage instance during the six-second mark contributes 3 Might extra damage and 0.8 Energy on removal. Energy recovery caps at 24.",
+      "Apply Coral Spike, then land Earth damage before the mark is removed."
+    ],
+    "zh-CN": [
+      "珊瑚标记存续6秒，每次岩伤在标记移除时贡献3威能附伤和0.8能量。回能最多24。",
+      "先上珊瑚标记，再在移除前打岩伤。"
+    ],
+    "zh-TW": [
+      "珊瑚標記持續6秒，每次岩傷會在移除標記時提供3威能附傷及0.8能量。回能最多24。",
+      "先上標記，再於移除前打出岩傷。"
+    ],
+    "ja": [
+      "印の6秒間に受けた岩ダメージ1回につき、解除時にMight 3相当の追加ダメージとエナジー0.8回復が発生します。回復の上限は24です。",
+      "印を付けて、消える前に岩ダメージを当てます。"
+    ]
+  },
+  "10008872:Coral Prison": {
+    "skill": "Coral Prison",
+    "group": "control",
+    "original": true,
+    "en": [
+      "Enemies hit are stunned for 1.5 seconds, then take 23 Might extra damage. Coraliz gains 30 EP after three seconds.",
+      "Position hit targets in the frontal area."
+    ],
+    "zh-CN": [
+      "命中令目标眩晕1.5秒，随后追加23威能伤害。Coraliz 施放后3秒回30点 EP。",
+      "让目标留在前方攻击范围。"
+    ],
+    "zh-TW": [
+      "命中令目標暈眩1.5秒，之後追加23威能傷害。Coraliz 施放3秒後回30點 EP。",
+      "讓目標位於前方攻擊範圍。"
+    ],
+    "ja": [
+      "命中した敵を1.5秒スタンさせ、続けてMight 23相当のダメージを与えます。使用3秒後にEPが30回復します。",
+      "前方の攻撃範囲に敵を入れます。"
+    ]
+  },
+  "10008901:Potent Erosion": {
+    "skill": "Potent Erosion",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "Each hit lowers Earth resistance by 2% for 20 seconds, stacking up to ten times.",
+      "Hit with a skill or Ultimate."
+    ],
+    "zh-CN": [
+      "每次命中降2%岩抗，持续20秒，至多10层。",
+      "用技能或终极技命中。"
+    ],
+    "zh-TW": [
+      "每次命中降2%岩抗，維持20秒，最多10層。",
+      "用技能或終極技命中。"
+    ],
+    "ja": [
+      "命中ごとに岩耐性が20秒間2%下がります。最大10層です。",
+      "スキルか必殺技を当てます。"
+    ]
+  },
+  "10008901:Cannon Mode": {
+    "skill": "Cannon Mode",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Basic attacks become area cannon shots that spend EP.",
+      "Enter Cannon Mode and check EP before firing consecutive basics."
+    ],
+    "zh-CN": [
+      "普攻变为消耗 EP 的范围炮击。",
+      "进入炮击模式后，连续普攻前先看 EP。"
+    ],
+    "zh-TW": [
+      "普攻改為消耗 EP 的範圍砲擊。",
+      "進入砲擊模式後，連續普攻前先看 EP。"
+    ],
+    "ja": [
+      "通常攻撃がEPを消費する範囲砲撃に変わります。",
+      "砲撃状態に入り、続けて撃つ前にEPを確認します。"
+    ]
+  },
+  "10008901:Cozite Nest Sentry": {
+    "skill": "Cozite Nest Sentry",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Cozite stays for 15 seconds and performs coordinated attacks.",
+      "A party member uses a skill or Ultimate while Cozite is out."
+    ],
+    "zh-CN": [
+      "Cozite 存在15秒，期间可协同攻击。",
+      "Cozite 在场时，队友施放技能或终极技。"
+    ],
+    "zh-TW": [
+      "Cozite 留場15秒，期間可協同攻擊。",
+      "Cozite 在場時，隊友使用技能或終極技。"
+    ],
+    "ja": [
+      "Coziteが15秒間展開され、連携攻撃を行います。",
+      "展開中にパーティーのメンバーがスキルか必殺技を使います。"
+    ]
+  },
+  "10008972:Prank Master": {
+    "skill": "Prank Master",
+    "group": "break",
+    "original": true,
+    "en": [
+      "BREAK damage gains 2% per 1,000 max HP. One Hummin joins at battle entry, then another every ten seconds, up to three.",
+      "Enter combat to start the summoning schedule."
+    ],
+    "zh-CN": [
+      "每1000点生命上限增加2%击破伤害。开战召1个 Hummin，之后每10秒再召1个，最多3个。",
+      "进入战斗后开始召唤计时。"
+    ],
+    "zh-TW": [
+      "每1000點生命上限增加2%擊破傷害。開戰召1個 Hummin，再每10秒召1個，最多3個。",
+      "進戰後開始計算召喚間隔。"
+    ],
+    "ja": [
+      "最大HPが1000増えるごとにブレイクダメージが2%増えます。開戦時にHumminが1体出て、その後10秒ごとに増え、最大3体になります。",
+      "戦闘に入ると召喚が始まります。"
+    ]
+  },
+  "10008972:Haunting Choir": {
+    "skill": "Haunting Choir",
+    "group": "control",
+    "original": true,
+    "en": [
+      "All summoned Hummin move to the target and deal area damage with a one-second stun.",
+      "Use the skill with Hummin already summoned."
+    ],
+    "zh-CN": [
+      "所有召来的 Hummin 闪到目标旁，造成范围伤害和1秒眩晕。",
+      "先有 Hummin 在场，再施放技能。"
+    ],
+    "zh-TW": [
+      "所有叫出的 Hummin 閃到目標旁，造成範圍傷害和1秒暈眩。",
+      "確認 Hummin 在場後再用。"
+    ],
+    "ja": [
+      "召喚済みのHumminが対象のそばに移動し、範囲攻撃で1秒スタンさせます。",
+      "Humminを出してから使います。"
+    ]
+  },
+  "10008972:Breaking Roar": {
+    "skill": "Breaking Roar",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Refills the summoned Hummin count, then uses their combined roar for a shockwave.",
+      "Consider the Ultimate when the summoned count is below its cap."
+    ],
+    "zh-CN": [
+      "把召唤的 Hummin 补满，再一起吼出冲击波。",
+      "召唤数量未满时可以考虑交终极技。"
+    ],
+    "zh-TW": [
+      "把召喚的 Hummin 補到上限，再一同吼出衝擊波。",
+      "召喚數量不足時可考慮用終極技。"
+    ],
+    "ja": [
+      "召喚数を上限まで戻し、Humminと一緒に衝撃波を放ちます。",
+      "召喚数が足りない場合に必殺技を使う選択肢があります。"
+    ]
+  },
+  "10008974:Battle Fervor": {
+    "skill": "Battle Fervor",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Each Battlelust stack boosts damage by 25% for 20 seconds. Up to two stacks.",
+      "Defeat a target to gain a stack."
+    ],
+    "zh-CN": [
+      "每层战意增伤25%，持续20秒，最多2层。",
+      "击败目标获得1层。"
+    ],
+    "zh-TW": [
+      "每層戰意增傷25%，維持20秒，最多2層。",
+      "打倒目標獲得1層。"
+    ],
+    "ja": [
+      "Battlelustは1層につき20秒間ダメージを25%上げます。最大2層です。",
+      "敵を倒すと1層獲得します。"
+    ]
+  },
+  "10008974:Scythe Dance": {
+    "skill": "Scythe Dance",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Four Dark hits strike nearby targets. Each hit adds 4% personal damage for ten seconds, up to 32%.",
+      "Keep enemies in the spin to build the hit bonus."
+    ],
+    "zh-CN": [
+      "对附近目标打4段暗伤。每次命中使自身增伤4%，持续10秒，上限32%。",
+      "让敌人留在旋斩内多吃命中。"
+    ],
+    "zh-TW": [
+      "對附近目標打4段暗傷。每次命中使自身增傷4%，維持10秒，上限32%。",
+      "讓敵人留在旋斬內以累積命中。"
+    ],
+    "ja": [
+      "周囲の敵を闇属性で4回攻撃します。1ヒットにつき自身のダメージが10秒間4%上がり、上限は32%です。",
+      "敵を回転の範囲に入れて命中を重ねます。"
+    ]
+  },
+  "10008974:Dark Dash": {
+    "skill": "Dark Dash",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "After the shadow tackle, basic attack damage is 40% higher for ten seconds.",
+      "Cast the dash before the basic attack window."
+    ],
+    "zh-CN": [
+      "暗影冲撞后，10秒内普攻伤害提高40%。",
+      "打普攻前先用冲撞开启窗口。"
+    ],
+    "zh-TW": [
+      "暗影衝撞後，10秒內普攻傷害提高40%。",
+      "先用衝撞，再趁增益打普攻。"
+    ],
+    "ja": [
+      "闇の突進後、通常攻撃ダメージが10秒間40%上がります。",
+      "通常攻撃を続ける前に突進を使います。"
+    ]
+  },
+  "10009000:Blazing Flames": {
+    "skill": "Blazing Flames",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "Skills add Fire Debuff. Trick Fire Ring adds four stacks, while Fire Orb adds three. The caster permanently holds 20 stacks.",
+      "Read the target’s stacks separately from the caster’s own stacks."
+    ],
+    "zh-CN": [
+      "技能叠火。Trick Fire Ring 加4层，Fire Orb 加3层。施放者自身常驻20层。",
+      "敌方与自身层数要分别看。"
+    ],
+    "zh-TW": [
+      "技能疊火。Trick Fire Ring 加4層，Fire Orb 加3層。施放者常駐20層。",
+      "敵方與施放者的層數要分開看。"
+    ],
+    "ja": [
+      "スキルで火デバフを付けます。Trick Fire Ringは4層、Fire Orbは3層です。使用者自身は20層を常時持ちます。",
+      "敵と自分の層は別々に確認します。"
+    ]
+  },
+  "10009000:Phantom Barrage": {
+    "skill": "Phantom Barrage",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "Hits targets in range carrying Fire Debuff, returning 3.2 EP per target stack, up to 28.8 EP.",
+      "Stack Fire on enemies before casting."
+    ],
+    "zh-CN": [
+      "打击范围内带火减益的目标，按目标每层回3.2点 EP，最多回28.8点。",
+      "先往敌人身上叠火，再施放。"
+    ],
+    "zh-TW": [
+      "打擊範圍內帶火減益的目標，依目標每層回3.2點 EP，最多回28.8點。",
+      "先替敵人疊火，再施放。"
+    ],
+    "ja": [
+      "範囲内の火デバフ付きの対象を攻撃し、敵の1層につきEPを3.2回復します。上限は28.8です。",
+      "使う前に敵へ火デバフを重ねます。"
+    ]
+  },
+  "10009000:Trick Fire Ring": {
+    "skill": "Trick Fire Ring",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The ring expands and contracts. Greater target distance increases damage up to 50%.",
+      "Leave space while keeping the target in reach."
+    ],
+    "zh-CN": [
+      "火环先扩张再收缩。目标越远伤害越高，加成最高50%。",
+      "留出距离，并确保火环仍能命中。"
+    ],
+    "zh-TW": [
+      "火環先擴張後收縮。距離越遠傷害越高，最多加50%。",
+      "留出距離，並確保目標仍在攻擊範圍。"
+    ],
+    "ja": [
+      "火の輪は広がってから縮みます。遠い対象ほどダメージが上がり、最大50%です。",
+      "届く範囲で距離を取ります。"
+    ]
+  },
+  "10009004:Pursuit": {
+    "skill": "Pursuit",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Pawney gains 30% Damage Amp against eligible targets.",
+      "Deal damage while the target is controlled or in BREAK."
+    ],
+    "zh-CN": [
+      "Pawney 对符合条件的目标获得30%增伤。",
+      "在目标受控或击破时造成伤害。"
+    ],
+    "zh-TW": [
+      "Pawney 對符合條件的目標獲得30%增傷。",
+      "目標受控或擊破時造成傷害。"
+    ],
+    "ja": [
+      "条件を満たす敵へのダメージ増幅が30%上がります。",
+      "制御中かブレイク中の敵へダメージを与えます。"
+    ]
+  },
+  "10009004:Weakening Smash": {
+    "skill": "Weakening Smash",
+    "group": "control",
+    "original": true,
+    "en": [
+      "Allows up to three consecutive smashes. The third stuns for one second.",
+      "Land the third strike for the stun."
+    ],
+    "zh-CN": [
+      "可连续砸击最多3次，第3次使目标眩晕1秒。",
+      "眩晕需要第3段命中。"
+    ],
+    "zh-TW": [
+      "可連續砸擊最多3次，第3次使目標暈眩1秒。",
+      "暈眩需要第3段命中。"
+    ],
+    "ja": [
+      "最大3回まで連続で叩きつけ、3回目は1秒スタンさせます。",
+      "スタンを狙うなら3段目を当てます。"
+    ]
+  },
+  "10009004:Ironclad Armament": {
+    "skill": "Ironclad Armament",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "For 15 seconds, EP recovery rate rises 10% and damage against Broken targets increases 30%.",
+      "Recast during this state for Dragon Slayer Strike."
+    ],
+    "zh-CN": [
+      "15秒内回能速度提高10%，对击破目标伤害提高30%。",
+      "状态中再次施放可打出 Dragon Slayer Strike。"
+    ],
+    "zh-TW": [
+      "15秒內回能速度提高10%，對擊破目標傷害提高30%。",
+      "狀態中再施放可打出 Dragon Slayer Strike。"
+    ],
+    "ja": [
+      "15秒間エナジー回復速度が10%上がり、ブレイク中の敵へのダメージが30%増えます。",
+      "効果中に再使用するとDragon Slayer Strikeが出ます。"
+    ]
+  },
+  "10009007:Tunnel": {
+    "skill": "Tunnel",
+    "group": "mobility",
+    "original": true,
+    "en": [
+      "Tunneling blocks ranged attacks while continuously spending stamina. Pound skills can still launch the caster.",
+      "Enter Tunneling for ranged pressure and watch for pound attacks."
+    ],
+    "zh-CN": [
+      "钻地持续消耗体力并免疫远程攻击，仍会被重砸技能击飞。",
+      "可用钻地应付远程攻击，同时留意重砸。"
+    ],
+    "zh-TW": [
+      "鑽地持續消耗體力並免疫遠程攻擊，仍可能被重砸技能擊飛。",
+      "可用鑽地應付遠程攻擊，同時留意重砸。"
+    ],
+    "ja": [
+      "潜行中はスタミナを使い続け、遠距離攻撃を無効化します。叩きつけでは打ち上げられます。",
+      "遠距離攻撃には潜行し、叩きつけには注意します。"
+    ]
+  },
+  "10009007:Stealth": {
+    "skill": "Stealth",
+    "group": "break",
+    "original": true,
+    "en": [
+      "At six Momentum stacks, gain 30% BREAK efficiency for 20 seconds. Tunneling doubles Momentum gain.",
+      "Deal damage to build Momentum."
+    ],
+    "zh-CN": [
+      "动量满6层时击破效率提高30%，持续20秒。钻地时动量获取翻倍。",
+      "造成伤害以积累动量。"
+    ],
+    "zh-TW": [
+      "動量滿6層時擊破效率提高30%，維持20秒。鑽地時動量增加速度翻倍。",
+      "造成傷害以累積動量。"
+    ],
+    "ja": [
+      "Momentumが6層になると20秒間ブレイク効率が30%上がります。潜行中は獲得量が倍になります。",
+      "ダメージを与えて層をためます。"
+    ]
+  },
+  "10009007:Verdant Beam": {
+    "skill": "Verdant Beam",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The beam deals sustained damage, with higher Might as hits accumulate.",
+      "Aim the camera toward targets and keep them in beam range."
+    ],
+    "zh-CN": [
+      "光束持续造成伤害，连续命中逐步提升威能。",
+      "将镜头转向目标，让目标留在光束范围。"
+    ],
+    "zh-TW": [
+      "光束持續造成傷害，連續命中逐步提升威能。",
+      "把鏡頭轉向目標，讓目標留在光束範圍內。"
+    ],
+    "ja": [
+      "光線で継続ダメージを与え、連続命中でMightが上がります。",
+      "カメラを敵に向け、敵を光線の範囲に入れ続けます。"
+    ]
+  },
+  "10009049:Refracted Feather Array": {
+    "skill": "Refracted Feather Array",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Each active feather gives 6% Crit Rate. They last 15 seconds and cap at three.",
+      "A basic hit can drop a feather behind the target once per three seconds."
+    ],
+    "zh-CN": [
+      "场上每根羽毛提供6%暴击率。羽毛持续15秒，最多3根。",
+      "普攻命中可在目标背后掉羽毛，每3秒最多一次。"
+    ],
+    "zh-TW": [
+      "場上每根羽毛提供6%暴擊率。羽毛維持15秒，最多3根。",
+      "普攻命中會在目標背後掉羽毛，每3秒最多一次。"
+    ],
+    "ja": [
+      "羽1枚につき会心率が6%上がります。羽は15秒続き、最大3枚です。",
+      "通常攻撃を当てると対象の背後に羽が落ちます。間隔は3秒です。"
+    ]
+  },
+  "10009049:Dazzling Prismglare": {
+    "skill": "Dazzling Prismglare",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "With three feathers, the beam moves them near the target into an eight-second array. Its edge hits for 8 Might every 0.3 seconds.",
+      "Count three active feathers before firing for the array."
+    ],
+    "zh-CN": [
+      "有3根羽毛时，光束会把它们移到目标附近成阵，持续8秒，阵边每0.3秒打8威能。",
+      "想成阵，开光束前确认场上有3根羽毛。"
+    ],
+    "zh-TW": [
+      "有3根羽毛時，光束會把它們移到目標附近成陣，維持8秒，陣邊每0.3秒造成8威能傷害。",
+      "要成陣，施放前確認場上有3根羽毛。"
+    ],
+    "ja": [
+      "羽が3枚あると対象の周囲に移して8秒の陣を作ります。外周は0.3秒ごとにMight 8相当を与えます。",
+      "陣を作るならビームを使う前に羽を3枚確認します。"
+    ]
+  },
+  "10009049:Gleamwing Chase": {
+    "skill": "Gleamwing Chase",
+    "group": "cleanse",
+    "original": true,
+    "en": [
+      "Cleanses the caster and drops feathers on either side of the locked target. It also moves an existing array under that target.",
+      "Lock the target you want to reposition the array around."
+    ],
+    "zh-CN": [
+      "净化施放者，在锁定目标两侧落羽，并把已有羽阵移到其脚下。",
+      "先锁定要移动羽阵覆盖的目标。"
+    ],
+    "zh-TW": [
+      "淨化施放者，在鎖定目標兩側落羽，並把既有羽陣移到其腳下。",
+      "先鎖定希望羽陣轉移到的目標。"
+    ],
+    "ja": [
+      "使用者の弱体を解除し、ロックした敵の左右に羽を落とします。既存の陣は対象の足元へ移ります。",
+      "陣を移したい敵をロックします。"
+    ]
+  },
+  "10009050:Raging Fire": {
+    "skill": "Raging Fire",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The next basic goes straight to its last hit and raises its Might from 4 to 25.",
+      "Use a skill, then start a basic within ten seconds."
+    ],
+    "zh-CN": [
+      "下次普攻直接打末段，威能从4提高到25。",
+      "先放技能，随后10秒内打普攻。"
+    ],
+    "zh-TW": [
+      "下次普攻直接打末段，威能從4提高到25。",
+      "先用技能，10秒內接普攻。"
+    ],
+    "ja": [
+      "次の通常攻撃が最終段から始まり、Mightが4から25になります。",
+      "スキルを使い、10秒以内に通常攻撃を出します。"
+    ]
+  },
+  "10009050:Heavy Tail Strike": {
+    "skill": "Heavy Tail Strike",
+    "group": "control",
+    "original": true,
+    "en": [
+      "Spending Pinecone Mark adds 50% damage, launches, and stuns for 2.5 seconds.",
+      "Hit a marked target with the punch for the extra effects."
+    ],
+    "zh-CN": [
+      "消耗松果标记后增伤50%，并击飞及眩晕目标2.5秒。",
+      "用拳击命中带松果标记的目标。"
+    ],
+    "zh-TW": [
+      "消耗松果標記後增傷50%，並擊飛目標、使其暈眩2.5秒。",
+      "用拳擊命中有松果標記的目標。"
+    ],
+    "ja": [
+      "松ぼっくりの印を消費するとダメージが50%増え、打ち上げて2.5秒スタンさせます。",
+      "印の付いた敵にパンチを当てます。"
+    ]
+  },
+  "10009050:Blazing Fist Barrage": {
+    "skill": "Blazing Fist Barrage",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Spending Pinecone Mark on the two-hit punch makes the next basic a 60-Might Punch Rush.",
+      "Hit the marked enemy with the skill before pressing basic attack."
+    ],
+    "zh-CN": [
+      "两段拳消耗松果标记，使下次普攻变为60威能连拳。",
+      "先用技能打中标记目标，再按普攻。"
+    ],
+    "zh-TW": [
+      "兩段拳消耗松果標記，讓下次普攻變成60威能連拳。",
+      "先用技能打中標記目標，再接普攻。"
+    ],
+    "ja": [
+      "2連パンチが印を消費すると次の通常攻撃がMight 60の連続パンチになります。",
+      "印のある敵に技を当ててから通常攻撃を使います。"
+    ]
+  },
+  "10008801:Helios’ Judgment": {
+    "skill": "Helios’ Judgment",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The area hit changes Helion into Soleon in combat, gives Ring of the Golden Sun and raises damage by 15% until leaving combat.",
+      "Use the Ultimate against nearby targets. This is the skill’s combat effect."
+    ],
+    "zh-CN": [
+      "范围攻击使 Helion 在战斗中变为 Soleon、获得金日之环，并增伤15%至离战。",
+      "对附近目标放终极技。这是技能的战斗效果。"
+    ],
+    "zh-TW": [
+      "範圍攻擊讓 Helion 在戰鬥中變為 Soleon、獲得金日之環，並增傷15%直到離戰。",
+      "對附近目標用終極技。這是招式的戰鬥效果。"
+    ],
+    "ja": [
+      "範囲攻撃で戦闘中にSoleonへ変わり、Ring of the Golden Sunを得ます。戦闘が終わるまでダメージが15%上がります。",
+      "周囲の敵に必殺技を使います。これは技の戦闘効果です。"
+    ]
+  },
+  "10008887:Selene’s Judgment": {
+    "skill": "Selene’s Judgment",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The area hit changes Lunara into Fennelun in combat, raising Damage Amp by 15% until combat ends and granting four Silvermoon Marks.",
+      "Use the Ultimate against nearby targets, then check the marks before following with basics."
+    ],
+    "zh-CN": [
+      "范围攻击使 Lunara 在战斗中变为 Fennelun，增伤15%至战斗结束，并获得4层银月标记。",
+      "对附近目标放终极技，接普攻前查看标记。"
+    ],
+    "zh-TW": [
+      "範圍攻擊使 Lunara 在戰鬥中變為 Fennelun，增傷15%直到戰鬥結束，並獲得4層銀月標記。",
+      "對附近目標用終極技，接普攻前查看標記。"
+    ],
+    "ja": [
+      "範囲攻撃で戦闘中にFennelunへ変わり、戦闘終了までダメージ増幅が15%上がって銀月の印を4層得ます。",
+      "周囲の敵に必殺技を使い、通常攻撃の前に印を確認します。"
+    ]
+  },
+  "10008996:Water Cannonade": {
+    "skill": "Water Cannonade",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "The water ball deals area damage, creates a puddle and applies five Water Debuff stacks to targets hit.",
+      "Land the area hit for the stacks. Check the new puddle separately before using an absorption skill."
+    ],
+    "zh-CN": [
+      "水球打范围伤害、造水洼，并给命中的敌人加5层水减益。",
+      "先命中才叠层。用吸水技前另外检查新水洼。"
+    ],
+    "zh-TW": [
+      "水球造成範圍傷害並造出水窪，命中的敵人增加5層水減益。",
+      "命中才會疊層。用吸水技前另看新水窪。"
+    ],
+    "ja": [
+      "水球で範囲を攻撃して水たまりを作り、命中した敵に水デバフを5層付けます。",
+      "層を付けるには命中が必要です。吸収する技の前には水たまりも確認します。"
+    ]
+  },
+  "10008921:Black Hole Domain": {
+    "skill": "Black Hole Domain",
+    "group": "control",
+    "original": true,
+    "en": [
+      "Hexxin steps back and leaves a damaging black hole beneath the target that keeps pulling it in.",
+      "Choose the target’s current position before using the backstep."
+    ],
+    "zh-CN": [
+      "Hexxin 后撤，在目标脚下留下持续拉拽并造成伤害的黑洞。",
+      "后撤出招前，确认目标当前位置。"
+    ],
+    "zh-TW": [
+      "Hexxin 後撤，在目標腳下留下持續拉扯並造成傷害的黑洞。",
+      "後撤出招前先確認目標的位置。"
+    ],
+    "ja": [
+      "Hexxinは後ろへ下がり、敵の足元に引き寄せとダメージを持つブラックホールを残します。",
+      "後退する技なので、先に敵の位置を確認します。"
+    ]
+  },
+  "10008921:Shard Impact": {
+    "skill": "Shard Impact",
+    "group": "control",
+    "original": true,
+    "en": [
+      "Hexxin steps back and leaves an Earth sigil under the target. The shrapnel stuns for two seconds.",
+      "Keep the target over the sigil so it can be struck."
+    ],
+    "zh-CN": [
+      "Hexxin 后撤并在目标脚下留岩印，碎片击中可眩晕2秒。",
+      "让目标留在岩印上方以便命中。"
+    ],
+    "zh-TW": [
+      "Hexxin 後撤並在目標腳下留岩印，碎片命中可暈眩2秒。",
+      "讓目標留在岩印上方以便命中。"
+    ],
+    "ja": [
+      "Hexxinは後退して敵の足元に岩の印を残します。破片が当たると2秒スタンします。",
+      "印の上に敵を留めて破片を当てます。"
+    ]
+  },
+  "10008946:Bubble Rush": {
+    "skill": "Bubble Rush",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Holding the skill continues throwing bubbles and spending EP, dealing damage to everything hit.",
+      "Hold to sustain the attack. Check available EP before committing to the hold."
+    ],
+    "zh-CN": [
+      "长按会持续吐泡泡、消耗 EP，并伤害所有被击中的目标。",
+      "想延长攻击就长按，开始前先看 EP。"
+    ],
+    "zh-TW": [
+      "長按會持續吐泡泡、消耗 EP，並傷害所有被打中的目標。",
+      "要延長攻擊可長按，開始前先看 EP。"
+    ],
+    "ja": [
+      "長押し中はEPを使い続け、泡が当たったすべての敵にダメージを与えます。",
+      "継続するなら長押しし、始める前にEPを確認します。"
+    ]
   }
 }

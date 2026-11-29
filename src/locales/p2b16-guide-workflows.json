@@ -1,0 +1,264 @@
+{
+  "alpha-omega-boss-preparation": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "links": [
+      "aniimo/infergon",
+      "aniimo/buffby",
+      "aniimo/pawney",
+      "skills",
+      "team-builder"
+    ],
+    "en": [
+      "Prepare for a short BREAK opening",
+      "Use the November 26 notice to distinguish Infergon Omega (Lv. 48) from the form’s general Wiki entry. On the encounter screen, check the exact opponent and the level before choosing a team.",
+      "Choose one setup you can finish before the opening. Buffby needs four Honeydew pickups and the extra Energy cost lasts eight seconds. If the opening is delayed, hold the fourth pickup until you can use the bonus.",
+      "If the boss does not take stun, leave Pawney’s third-hit stun out of the plan. Save EP and attack after the party produces a real BREAK window. The sequence is planning advice, and the Wiki does not verify boss susceptibility."
+    ],
+    "zh-CN": [
+      "为短击破窗口提前准备",
+      "用11月26日公告确认 Infergon Omega 的48级记录。选队前，在遭遇界面核对目标名称和等级。",
+      "选择能在窗口前完成的准备。Buffby 要捡4个蜜露，额外能耗持续8秒。如果窗口延后，可等接近时再拾第4个。",
+      "首领不吃眩晕时，放弃 Pawney 第三段眩晕的计划。预留 EP，等队伍打出实际击破再进攻。首领是否受控还需按遭遇确认。"
+    ],
+    "zh-TW": [
+      "為短擊破窗口先準備",
+      "用11月26日公告核對 Infergon Omega 的48級記錄。選隊前，在遭遇畫面確認目標名稱及等級。",
+      "選在窗口前能完成的準備。Buffby 要撿4個蜜露，額外能耗維持8秒。若窗口延後，等接近時再拾第4個。",
+      "首領不受暈眩時，就把 Pawney 第三段暈眩移出計畫。預留 EP，等隊伍真正打出擊破再攻擊。是否能控制，仍要按遭遇查證。"
+    ],
+    "ja": [
+      "短いブレイクの前に準備する",
+      "11月26日の告知でInfergon OmegaのLv.48を確認します。編成前には遭遇画面で対象名とレベルを照合します。",
+      "ブレイク前に間に合う準備を選びます。Buffbyには蜜4個が必要で、追加のエナジー消費は8秒間です。ブレイクが遅れそうなら4個目を拾うのを待ちます。",
+      "スタンが通らないならPawneyの3撃目を制御手段から外します。EPを残し、実際にブレイクしてから攻撃に回します。制御が効くかは遭遇ごとに確認します。"
+    ]
+  },
+  "core-gameplay": {
+    "source": "https://wiki.aniimo.com/item/027/basic-form",
+    "links": [
+      "aniimo/flamerion",
+      "aniimo/infergon",
+      "aniimo/magmarex",
+      "skills"
+    ],
+    "en": [
+      "Sequence Fire setup, recovery and spending",
+      "Read the enemy’s Fire stacks separately from your own. Flamerion’s passive gives its own stacks, while Phantom Barrage uses enemy stacks in range for EP recovery.",
+      "If EP is the bottleneck, land a Fire-stacking attack and use Phantom Barrage before a teammate clears those stacks. Infergon spends two per eligible claw swing. Magmarex’s Lava Punch clears all stacks from the target.",
+      "If you cannot keep one target in range, use the recovery window when a marked target is available, or save the spender and run a shorter sequence. Check the actual form names in the skill cards before rehearsing."
+    ],
+    "zh-CN": [
+      "把叠火、回能和消耗排在合适的顺序",
+      "分开看敌方和自身火层。Flamerion 的特性会给自己火层，Phantom Barrage 的回能却看范围内敌方层数。",
+      "缺 EP 时，先用叠火攻击，再在队友清层前用 Phantom Barrage。Infergon 每段爪击可消耗2层，Magmarex 的 Lava Punch 会清掉目标所有层数。",
+      "如果很难留住同一个目标，就等有带火的目标再回能，或保留消耗技改打短连段。练习前先在技能卡确认形态。"
+    ],
+    "zh-TW": [
+      "把疊火、回能與消耗排好順序",
+      "敵方和自身的火層分開看。Flamerion 的特性讓自己帶火層，Phantom Barrage 的回能卻看範圍內敵方層數。",
+      "缺 EP 時，先用疊火攻擊，再於隊友清層前用 Phantom Barrage。Infergon 每段爪擊可用掉2層，Magmarex 的 Lava Punch 則會清掉目標所有層數。",
+      "很難留住同一目標時，可等身上有火層的目標出現再回能，或留著消耗招、改打短連段。練習前，用技能卡確認形態。"
+    ],
+    "ja": [
+      "火デバフの付与、回復、消費の順を決める",
+      "敵と自分の火デバフを別々に見ます。Flamerionの特性は自分にも層を付けますが、Phantom BarrageのEP回復は範囲内の敵の層を参照します。",
+      "EPが足りないなら、先に敵に火デバフを付け、味方が消す前にPhantom Barrageを使います。Infergonの爪は1撃につき2層、MagmarexのLava Punchは全層を消費します。",
+      "同じ敵を範囲に留められなければ、層がある敵を狙って回復するか、消費技を温存して短い連携に切り替えます。練習前にフォルム別のカードで確認します。"
+    ]
+  },
+  "elements-roles": {
+    "source": "https://wiki.aniimo.com/item/019/basic-form/300301",
+    "links": [
+      "aniimo/crocobask",
+      "aniimo/leafy",
+      "aniimo/coraliz",
+      "aniimo/bailite",
+      "skills"
+    ],
+    "en": [
+      "Match a support skill to who receives it",
+      "Start with the team’s bottleneck. Low EP on a Grass ally points to Leafy’s field, which needs the ally inside it. High enemy Grass resistance points to Crocobask’s enemy debuff instead.",
+      "For a Grass damage burst, mark one enemy and keep five Grass damage instances on it within Crocobask’s 15-second mark. If the fight keeps splitting targets, use the simpler resistance debuff instead of counting on the mark explosion.",
+      "Test the same question on an Earth team. Bailite lowers enemy Earth resistance after hits. Coraliz’s mark returns Energy to Coraliz, so account for who needs the Energy before planning the swap."
+    ],
+    "zh-CN": [
+      "先看辅助技能给谁生效",
+      "先定位瓶颈。草属性队友缺 EP 时，考虑 Leafy 的场地并让队友站在范围内。需要压敌方草抗时，考虑 Crocobask 的敌方减益。",
+      "需要集中草伤时，给一个敌人上标记，在 Crocobask 的15秒标记内对它打5次草伤。目标总被分散时，可以先用更简单的降抗方案。",
+      "岩队也按同一方法判断。Bailite 命中后降低敌方岩抗。Coraliz 的标记回能给 Coraliz，换人前先看看谁缺能量。"
+    ],
+    "zh-TW": [
+      "先看輔助技能對誰生效",
+      "先找隊伍卡在哪。草屬隊友缺 EP 時，可用 Leafy 的場地並讓隊友留在範圍內。要降低敵方草抗時，可用 Crocobask 的減益。",
+      "要集中草傷時，給一個敵人上標記，在 Crocobask 的15秒標記內對它打5次草傷。目標總是分散時，可改用比較簡單的降抗。",
+      "岩隊也先問同一問題。Bailite 命中會降低敵方岩抗，Coraliz 的標記則回能給 Coraliz。切換前先確定誰需要能量。"
+    ],
+    "ja": [
+      "支援効果を受ける相手からスキルを選ぶ",
+      "まず何が足りないかを見ます。草属性の味方のEP不足ならLeafyの範囲に入れます。敵の草耐性を下げたいならCrocobaskの弱体を選びます。",
+      "草ダメージを集中するなら、敵1体に印を付け、15秒以内に草ダメージを5回当てます。敵が分散しやすければ、印の爆発を当てにせず耐性低下を使います。",
+      "岩編成も同じように考えます。Bailiteは敵の岩耐性を下げ、Coralizの印はCoraliz自身の回復です。交代前に誰のEPが必要か確かめます。"
+    ]
+  },
+  "level-titles-elite-training": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "links": [
+      "map",
+      "guides/regions-world",
+      "guides/resonance-ascension"
+    ],
+    "en": [
+      "Choose the next training chapter by your goal",
+      "If you are working through Chapter of Breezy Chapter 6 and want the story, the November 26 update allows you to continue. On reaching the isles, check for Chapter of Whisperwake.",
+      "If you finished Whisperwake Chapter 1 and want title promotion, follow the client guidance back to Breezy Chapter 6. Once you reach Grade I Trailblazer, check the Whisperwake promotion path again.",
+      "If the blocker is the Aniimo’s own level rather than the Pathfinder title, close Elite Training and check the Aniimo’s upgrade screen. Read the level and the requirement name before spending."
+    ],
+    "zh-CN": [
+      "按目标选择精英训练章节",
+      "正在做风吻篇第6章、目标是主线时，11月26日更新允许继续剧情。到群岛后查潮音篇。",
+      "已完成潮音篇第1章、目标是称号晋升时，按客户端引导回风吻篇第6章。达到 Grade I Trailblazer 后，再查潮音篇晋升。",
+      "卡住的是伊莫等级时，离开精英训练，去看伊莫升级界面。花材料前确认等级和界面写的要求。"
+    ],
+    "zh-TW": [
+      "按目標選精英訓練章節",
+      "正在做風吻篇第6章，又想推主線時，11月26日更新允許繼續劇情。到群島後查看潮音篇。",
+      "已完成潮音篇第1章，目標是稱號晉升時，按客戶端指引回風吻篇第6章。達 Grade I Trailblazer 後再查潮音篇晉升。",
+      "若卡的是伊莫等級，就離開精英訓練，去看伊莫升級畫面。花素材前確認等級和畫面上的需求名稱。"
+    ],
+    "ja": [
+      "目的に合わせて次のエリートトレーニングを選ぶ",
+      "Breezy編の第6章を進めていてストーリーが目的なら、11月26日の更新後は先へ進めます。群島に着いたらWhisperwake編を確認します。",
+      "Whisperwake第1章を終え、称号昇格を進めたいなら案内に従ってBreezy第6章へ戻ります。Grade I Trailblazerに達したらWhisperwakeの昇格を再確認します。",
+      "止まっているのがAniimo自身のレベルなら、エリートトレーニングを閉じて育成画面を見ます。素材を使う前にレベルと条件名を確認します。"
+    ]
+  },
+  "inherit-training": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "links": [
+      "aniimo/gracewing",
+      "guides/potential-personality",
+      "guides/resonance-ascension"
+    ],
+    "en": [
+      "Check whether Gracewing qualifies for the dated reset",
+      "For the November 26 reset, check the Gracewing form and when you obtained it. The announcement lists Basic, Sea of Flowers, Nighttime and Mountain Woods for specimens obtained before the balance update.",
+      "Read the server’s deadline and check the preview before proceeding. The announcement describes EXP removal and item refunds, reset Star Up and Capability Awakening, and Capafruit restoration with its effects removed.",
+      "If the specimen or deadline is ineligible, leave the build intact and inspect ordinary Inherit separately. Record the source and destination conditions before using it. The event refund does not establish Inherit’s current costs."
+    ],
+    "zh-CN": [
+      "先确认 Gracewing 是否符合限时重置",
+      "查 Gracewing 的形态和取得日期。11月26日公告列出平衡更新前取得的基础、花海、夜间和山林形态。",
+      "按本服截止时间查重置预览。公告写明扣除经验并返还道具，共鸣升星与能力唤醒复位，Capafruit 会返还且原效果移除。",
+      "形态或日期不合资格时，先保留培养结果，另查普通继承。操作前记下来源和目标条件。限时退还规则不能用来判断普通继承成本。"
+    ],
+    "zh-TW": [
+      "先確認 Gracewing 是否符合限時重置",
+      "查看 Gracewing 的形態和取得日。11月26日公告列有平衡更新前取得的基礎、花海、夜間和山林形態。",
+      "按本服截止時間查重置預覽。公告寫明扣經驗並退道具、重置升星與能力喚醒，以及返還 Capafruit、移除其效果。",
+      "形態或日期不符時，先保留培養結果，另查普通繼承。操作前記下來源與接收條件。限時退還規則不能用來判斷普通繼承成本。"
+    ],
+    "ja": [
+      "Gracewingが期間限定リセットの対象か確かめる",
+      "Gracewingのフォルムと入手日を確認します。11月26日の告知では調整前に入手した基本、Sea of Flowers、Nighttime、Mountain Woodsが対象です。",
+      "サーバーの締切と確認画面を見ます。告知では経験値が差し引かれて素材が返却され、星上げと能力覚醒がリセットされ、Capafruitも効果を取り消して返却されます。",
+      "対象外なら育成を維持し、通常の継承を別に調べます。使う前に素材側と継承先の条件を記録します。期間限定の返却規則から通常継承の費用は判断できません。"
+    ]
+  },
+  "multiplayer": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "links": [
+      "events",
+      "guides/egg-heist",
+      "guides/crossplay-cross-save"
+    ],
+    "en": [
+      "Check which friend action actually advances the event",
+      "In Fantasy Resonance, verify Student I and the event window for your server. Open the current Fantasy Investigation task and find the Jaguaraun catching objective before joining Companion Mode.",
+      "A friend’s caught Jaguaraun can count for the relevant Companion Mode tasks. After the catch, reopen your own objective to check progress before changing modes or repeating the run.",
+      "If the task stays unchanged, check whether it calls for a designated catch in this round. Try the task yourself during the event window if the shared route cannot be confirmed. General multiplayer and Egg Heist objectives have separate rules."
+    ],
+    "zh-CN": [
+      "先确认好友的哪项操作会推进活动",
+      "参加 Fantasy Resonance 前看 Student I 和本服活动期。进同行模式前，先打开本轮调查任务核对 Jaguaraun 捕捉目标。",
+      "同行模式中，好友捕到的 Jaguaraun 可计入相关捕捉任务。捕捉后先打开自己的目标查看进度，再决定是否切模式或重跑。",
+      "没涨进度时，确认本轮是否指定某次捕捉。共享流程无法确认时，可在活动期内自己尝试完成该任务。普通多人玩法和 Egg Heist 另有规则。"
+    ],
+    "zh-TW": [
+      "先確認好友的哪項操作會推進活動",
+      "參加 Fantasy Resonance 前查看 Student I 及本服活動期間。進同行模式前，先打開本輪調查任務核對 Jaguaraun 捕捉目標。",
+      "同行模式中，好友捕到的 Jaguaraun 可計入相關捕捉任務。捕捉後先查看自己的目標進度，再決定要不要換模式或重跑。",
+      "若沒增加進度，確認本輪是否有指定捕捉。無法確認共享進度時，可在活動期間自己完成該任務。一般多人玩法與 Egg Heist 有各自規則。"
+    ],
+    "ja": [
+      "フレンドのどの行動がイベント進捗になるか確認する",
+      "Fantasy ResonanceではStudent Iとサーバーの開催期間を確認します。同行モードに入る前に、今期の調査でJaguaraun捕獲の項目を探します。",
+      "同行モードでフレンドが捕まえたJaguaraunも、対応する捕獲課題の進捗に含まれます。モードを変える前に自分の進捗を開き直します。",
+      "進捗しなければ今期の対象条件を確認します。共有進捗が確認できない場合は、期間中に自分で課題を試します。通常のマルチとEgg Heistには別のルールがあります。"
+    ]
+  },
+  "beginner-mistakes": {
+    "source": "https://www.aniimo.com/newslist/detail/100244",
+    "links": [
+      "aniimo/hypnyto",
+      "events",
+      "guides/free-to-play"
+    ],
+    "en": [
+      "Check the free Handbook reward before spending",
+      "Open the active Companion Handbook and verify its period and reward tier. In the October Part 2 notice, the Standard track listed a basic Hypnyto Egg, while the Advanced track listed a Prismana egg.",
+      "Follow the eligible tasks and check the exact reward in the client before claiming. Check the named form again afterward, especially if you intend to plan around the feather array.",
+      "If the Handbook phase has changed or the item is absent, treat the old reward as historical. Check the current event archive and train an available teammate instead of buying a tier based on the old table."
+    ],
+    "zh-CN": [
+      "付费前先查免费手册奖励",
+      "打开正在开放的同行手册，核对阶段和奖励档位。10月下篇公告中，标准档列基础形态 Hypnyto 蛋，高级档列 Prismana 蛋。",
+      "按符合条件的任务推进，在客户端确认具体奖励后再领取。领取后再核对形态，尤其是要围绕羽阵配队时。",
+      "如果手册已换期或奖励不存在，就按历史资料处理。查当前活动档案，先培养已有队友，避免按旧表购买档位。"
+    ],
+    "zh-TW": [
+      "付費前先查免費手冊獎勵",
+      "打開目前開放的同行手冊，確認階段與獎勵檔位。10月下篇公告的標準檔列基礎形態 Hypnyto 蛋，高級檔列 Prismana 蛋。",
+      "照符合條件的任務推進，在客戶端確認具體獎勵後再領取。領完再核對形態，尤其是要以羽陣組隊時。",
+      "若手冊已換期或獎勵已不在，當作歷史資料處理。查目前的活動檔案，先培養現有隊友，避免依舊表購買檔位。"
+    ],
+    "ja": [
+      "購入前に無料ハンドブック枠を確認する",
+      "配信中のハンドブックを開き、期間と報酬の枠を確認します。10月のPart 2告知では、標準枠に基本Hypnytoの卵、上位枠にPrismanaの卵がありました。",
+      "対象の課題を進め、受け取る前にゲーム内で報酬を確認します。羽の陣を使った編成を考える場合は、受け取り後のフォルムも確かめます。",
+      "期が変わったり品がなかったりしたら過去の情報として扱います。現行イベントを確認し、旧一覧で購入する前に手持ちを育てます。"
+    ]
+  },
+  "research-aniilog": {
+    "source": "https://wiki.aniimo.com/item/016/basic-form",
+    "links": [
+      "aniimo/leafy",
+      "aniimo/crocobask",
+      "map",
+      "skills"
+    ],
+    "en": [
+      "Separate the research clue from a habitat or skill effect",
+      "Pin the existing Aniilog research entry in the client and read the requested action before heading out. Then check that the form matches. Leafy’s Wiki entry lists The Mistwoods as a habitat, which helps narrow the search.",
+      "Use the client prompt to decide what counts. If the clue asks for an action, complete it once and check the counter before repeating. A skill card answers what the move does and cannot establish a research increment.",
+      "If the counter stays unchanged, compare the form and action with the clue. Try a listed task whose conditions you can confirm while leaving the stuck clue unresolved."
+    ],
+    "zh-CN": [
+      "把研究线索和栖息地、技能效果分开",
+      "出发前先在客户端打开当前 Aniilog 研究条目，读清要求的操作并核对形态。Leafy 的图鉴列出 The Mistwoods，可用于缩小搜寻范围。",
+      "按客户端提示判断计数条件。要求做某个动作时，先做一次看计数再重复。技能卡能说明招式效果，研究是否计数仍需看任务。",
+      "计数不动时，重新对照形态和动作。可以先做另一项条件明确的任务，保留卡住的线索待查。"
+    ],
+    "zh-TW": [
+      "把研究線索與棲息地、招式效果分開",
+      "出發前先在遊戲打開目前的 Aniilog 研究條目，讀清要求的操作並核對形態。Leafy 圖鑑列的 The Mistwoods 可用來縮小搜尋範圍。",
+      "依客戶端提示判斷計數條件。要求做動作時，先做一次看計數再重複。技能卡說明招式效果，研究是否計數仍要看任務。",
+      "計數不動時，比對形態與動作。可先做另一項條件明確的任務，保留卡住的線索待查。"
+    ],
+    "ja": [
+      "研究のヒントと生息地・技の効果を分けて調べる",
+      "出発前にゲーム内のAniilogで研究項目を開き、求められる行動とフォルムを確認します。Leafyの図鑑にあるThe Mistwoodsは探す範囲を絞る手掛かりです。",
+      "進捗条件はゲーム内の表示で判断します。行動が指定されている場合は、1回だけ実行してカウントを見ます。技カードには性能が載りますが、研究の進捗は課題側で確認します。",
+      "カウントが増えなければ、フォルムと行動をヒントに照らします。条件が確認できる別の課題を進め、元の項目はあとで確認します。"
+    ]
+  }
+}
