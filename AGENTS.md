@@ -1,5 +1,16 @@
 # Aniimo.GG 工作约定
 
+## 第一阶段冻结与运营交接（2026-11-29）
+
+本节优先于下方历史常规发布授权。第一阶段内容候选已冻结，生产发布暂缓。
+
+- 生产固定为 `4a9d1844b4bc811464d90b935a86781972755107`；冻结 Preview 为 `71cb1e41638b5e1bd1d116e0a30671e46d7d4d24`（https://cffcf4b5.aniimogg.pages.dev/）。
+- 不合并或推送 main，不执行生产部署；不修改生产广告、CSP、DNS、业务代码或用户数据。
+- 不启动大规模内容扩建，不自动创建 P2-B25 或后续重复调查，不重复 WebKit/SODAR 实验。只有新的第三方修复、浏览器版本变化或独立技术证据出现，才记录重新评估依据。
+- 日常工作仅限交接清单中的只读巡检、官方版本/活动核验及独立待审运营补丁；不得改动冻结候选，未经新发布决定不得上线。
+- 不改变原SEO索引策略、不新增付费服务、不发布未核实游戏资料。原始搜索/行为/测试数据留在私有目录。
+- 收尾文档：`docs/quality/ANIIMOGG_PHASE1_PROJECT_CLOSURE.md`、`ANIIMOGG_PRODUCTION_BASELINE.md`、`ANIIMOGG_WEBKIT_KNOWN_ISSUE.md`、`ANIIMOGG_OPERATIONS_HANDOFF.md`。完整提交在 `codex/p2-b`；现有工作树为 `/private/tmp/aniimogg-p2-b`，不得清理或覆盖。
+
 ## 验证与发布
 
 - 用户已授权：后续在本项目完成用户要求或既有定时任务授权范围内的修改后，验证通过即提交并推送到 `main`，触发上线，无需重复询问常规发布许可。
