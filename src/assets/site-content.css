@@ -79,3 +79,33 @@
   overflow-wrap: anywhere;
 }
 .profile-stats dd { margin: 0.25rem 0 0; font-size: 1.35rem; font-weight: 700; }
+
+.species-profile article {
+  --line: #395366;
+  background: #122433;
+  color: #f0f6f8;
+  box-shadow: 0 20px 55px #12243333;
+}
+.species-profile article :is(p, li, small) { color: #c6d6dc; }
+.species-profile article .label { color: #8ce6c5; }
+.species-profile article :where(a:not(.primary, .index-entry)) { color: #91edca; }
+.species-profile article :where(p a, td a, figcaption a) { text-decoration: underline; }
+.species-profile .species-hero img {
+  width: 100%;
+  max-height: 23rem;
+  object-fit: contain;
+}
+.species-profile .species-hero figcaption { font-size: 0.875rem; margin-top: 0.75rem; }
+.species-profile .species-overview .support-matrix { margin: 0; }
+.species-profile .species-overview .support-matrix h2 { margin-top: 0; }
+.species-profile .support-matrix > div,
+.species-profile .support-matrix :is(th, td) { border-color: var(--line); }
+.species-profile .support-matrix th { color: #d9eee8; background: #203c4b; }
+.species-profile .support-matrix td { background: #172d3d; }
+.species-profile .profile-stats > div,
+.species-profile .profile-skill-groups > div,
+.species-profile .related-guides > div > a { background: #1a3243; border-color: var(--line); }
+.species-profile .index-entry small { color: #48625c; }
+@media (max-width: 650px) {
+  .species-profile .species-hero img { max-height: 17rem; }
+}
