@@ -1,0 +1,261 @@
+{
+  "resonance-ascension": {
+    "source": "https://www.aniimo.com/newslist/detail/100244",
+    "links": [
+      "aniimo/sugartini",
+      "aniimo/dewple",
+      "skills"
+    ],
+    "en": [
+      "Diagnose the blocked upgrade before spending",
+      "Read the button and the level first. For an Aniimo at Lv. 60 with leveling blocked, inspect Ascension and the evolution item for its main element.",
+      "If you are on Resonance Star Up, check Season Tag and crystal eligibility in that screen. A Season Tag allows regional Dewdrop Crystals from any region. Do not substitute the Phenomena Crystal listed for a Wiki resonance rank.",
+      "For Sugartini or Dewple, compare the exact form’s Wiki rank panel with what the client requests. If either screen names a different material, keep both materials until you have identified the upgrade you intend to perform."
+    ],
+    "zh-CN": [
+      "先找出卡住的是哪一步，再花材料",
+      "先看当前按钮和等级。伊莫60级且升级停住时，检查升阶与主属性所需的进化道具。",
+      "如果当前操作是共鸣升星，就在该界面核对赛季标签和结晶资格。有赛季标签可用任意地区的露滴结晶。图鉴共鸣等级要求里的万象源晶不是同一项。",
+      "以 Sugartini 或 Dewple 为例，用具体形态的图鉴等级面板核对客户端需求。如果两个界面显示不同材料，先保留两份材料，确认要做的是哪项培养。"
+    ],
+    "zh-TW": [
+      "先找出卡在哪一步，再花材料",
+      "先看按鈕與等級。伊莫60級且無法繼續升級時，查看升階及主屬性需要的進化道具。",
+      "若目前是共鳴升星，就在該畫面核對賽季標籤和結晶資格。有賽季標籤可用任一地區的露滴結晶。圖鑑共鳴等級中的萬象源晶是另一項需求。",
+      "以 Sugartini 或 Dewple 為例，把形態的圖鑑等級面板與客戶端需求對照。兩個畫面若要求不同材料，先保留材料，確認要進行哪一項。"
+    ],
+    "ja": [
+      "素材を使う前に、止まっている育成を見分ける",
+      "ボタン名とレベルを確認します。Lv.60でレベル上げが止まったら、昇格と主属性に対応する進化素材を調べます。",
+      "共鳴の星上げなら、同じ画面でシーズンタグと結晶の条件を確認します。タグがあれば地域を問わずDewdrop Crystalを使えます。図鑑の共鳴ランクにある万象クリスタルとは別の要求です。",
+      "SugartiniやDewpleなら、フォルム別の図鑑とゲーム内の要求を突き合わせます。素材名が異なる場合は、実行する育成が決まるまでどちらも残します。"
+    ]
+  },
+  "free-to-play": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "links": [
+      "guides/resonance-ascension",
+      "guides/regions-world",
+      "events"
+    ],
+    "en": [
+      "Separate expiring claims from permanent upgrades",
+      "On the event list, write down the server deadline and whether a reward needs a daily claim. For Annual Carnival, the November notice describes daily event-page claims and a separate free pack in the shop.",
+      "Open the pack description before claiming and check you are on the character you actually use. Record owned quantities before spending anything on training or Home exchange.",
+      "If the event window has closed, move on to permanent progression and plan around materials already in your inventory. Check the event archive before expecting a replacement claim."
+    ],
+    "zh-CN": [
+      "把限时领取和长期培养分开安排",
+      "先在活动页记下本服截止时间，以及是否需要每天领取。11月公告中的年度庆典同时有活动页日领和商店免费礼包。",
+      "领取前打开礼包详情，核对是不是平时用的角色。决定培养或家园兑换前，先查看自己持有多少材料。",
+      "活动已结束时，改按现有库存继续常驻培养。先查活动档案，再判断是否还有补领渠道。"
+    ],
+    "zh-TW": [
+      "把限時領取與長期培養分開安排",
+      "先在活動清單記下本服截止時間，確認獎勵是否每天領取。11月公告的年度慶典同時有活動頁每日獎勵和商店免費禮包。",
+      "領取前先打開禮包說明，確認是平常使用的角色。做培養或家園兌換前，先看看材料庫存。",
+      "若活動已結束，就用目前庫存繼續常駐培養。查過活動檔案再決定是否還能補領。"
+    ],
+    "ja": [
+      "期限のある受け取りと長期育成を分ける",
+      "イベント一覧でサーバーごとの締切と毎日の受け取りが必要かを確認します。11月告知のAnnual Carnivalには、イベント画面の日次報酬とショップの無料パックがあります。",
+      "受け取る前にパックの説明を開き、普段使うキャラクターか確認します。育成やホーム交換の前に、素材の所持数を確認します。",
+      "期間が終わったら、手持ちの素材で恒常育成を進めます。後から受け取れるかはイベント履歴で確認します。"
+    ]
+  },
+  "catching-twine": {
+    "source": "https://wiki.aniimo.com/item/017/basic-form/300301",
+    "links": [
+      "aniimo/scrubbit",
+      "map",
+      "guides/prismana-rare-forms"
+    ],
+    "en": [
+      "Check the form and the habitat before using an Aniipod",
+      "For basic Scrubbit, open its official record and note Rosy Mirelands. Match the name and form on your target before preparing an Aniipod.",
+      "Use the in-game distribution and capture prompt as the final checks. A Wiki habitat tells you where to look, while the prompt is where you can verify eligibility for that encounter.",
+      "If the target is missing, recheck story access and the form you selected. If the goal is a Prismana form, use the rare-form entry and its source instead of reusing the basic habitat as an acquisition route."
+    ],
+    "zh-CN": [
+      "用捕捉球前核对形态和栖息地",
+      "寻找基础形态 Scrubbit 时，打开官方条目，记下 Rosy Mirelands。准备捕捉球前先核对目标名称和形态。",
+      "最后查游戏内分布和面前的捕捉提示。图鉴地名能缩小范围，当前遭遇是否能捕捉要看客户端。",
+      "没遇到目标就检查主线和所选形态。若目标是 Prismana，改查稀有形态的条目和来源。"
+    ],
+    "zh-TW": [
+      "用捕捉裝置前先核對形態和棲息地",
+      "要找基礎形態 Scrubbit，先打開官方條目並記下 Rosy Mirelands。準備捕捉裝置前，確認目標的名稱及形態。",
+      "最後看遊戲內分布與這次遭遇的捕捉提示。圖鑑棲息地提供搜尋範圍，能否捕捉則要看遊戲提示。",
+      "找不到時，先確認主線和所選形態。目標若是 Prismana，就查稀有形態的條目及來源。"
+    ],
+    "ja": [
+      "捕獲アイテムを使う前にフォルムと生息地を確認する",
+      "基本フォルムのScrubbitなら、公式図鑑でRosy Mirelandsを確認します。捕獲を準備する前に、目の前の名前とフォルムを照合します。",
+      "最後にゲーム内の分布と捕獲表示を確認します。図鑑の生息地は探す範囲、捕獲表示はその遭遇の可否を判断するために使います。",
+      "対象がいなければ、ストーリーの解放状況と選んだフォルムを確認します。Prismanaが目的なら、レアフォルムの項目と出典を使います。"
+    ]
+  },
+  "evolution-forms": {
+    "source": "https://wiki.aniimo.com/item/006/basic-form/300301",
+    "links": [
+      "aniimo/dewple",
+      "aniimo/erlath",
+      "guides/resonance-ascension"
+    ],
+    "en": [
+      "Read the tree and the materials in two separate checks",
+      "Start with the exact Dewple entry. Use its evolution tree to identify family members, then use the current evolution screen to check the action and requirements for the form you own.",
+      "If the screen instead labels the action Ascension, check the level checkpoint and record the named material before confirming. The family tree does not list what this screen will charge.",
+      "If the destination is already in your collection, open its skill profile and compare the role you need now before spending. For example, Dewple applies Water stacks to enemies, while Erlath can recover Energy through teammates casting in a field."
+    ],
+    "zh-CN": [
+      "分两次核对进化树和材料",
+      "先打开 Dewple 的准确条目，确认进化树里的家族成员，再进游戏当前进化界面，查自己持有形态的操作和条件。",
+      "如果界面写的是升阶，就先核对等级门槛并记录界面要求的材料。家族树只证明进化关系。",
+      "如果已经拥有目标形态，花材料前先打开技能资料比较用途。例如 Dewple 给敌人叠水，Erlath 则能用队友在场内出招来积攒回能。"
+    ],
+    "zh-TW": [
+      "分開核對進化樹和材料",
+      "先打開 Dewple 的正確條目，確認進化樹上的家族成員，再到遊戲目前的進化畫面查持有形態的操作及條件。",
+      "如果畫面寫的是升階，先看等級門檻和畫面要求的材料。家族樹只證明形態關係。",
+      "若已擁有目標形態，花材料前可以先開技能資料比較用途。例如 Dewple 替敵人疊水，Erlath 則可透過隊友在場內出招儲存回能。"
+    ],
+    "ja": [
+      "進化ツリーと要求素材を別々に確認する",
+      "Dewpleの正しい項目を開いて進化ツリーの仲間を調べます。次にゲーム内の進化画面で、持っているフォルムの条件を確認します。",
+      "画面に昇格とある場合は、レベル条件とその画面に表示された素材を確認してから実行します。進化ツリーで確認できるのは系統です。",
+      "目的のフォルムをすでに持っているなら、消費前に用途を比べます。Dewpleは敵に水デバフを重ね、Erlathは味方の範囲内での使用をエナジー回復につなげます。"
+    ]
+  },
+  "regions-world": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "links": [
+      "map",
+      "aniimo/glameep",
+      "aniimo/jabster",
+      "aniimo/jeburst"
+    ],
+    "en": [
+      "Choose a story step before a Home errand or island hunt",
+      "For the islands, check Lv. 50 and Wayfarer III. If you meet both and have completed A New Journey, check the quest list for A Song from the Sea.",
+      "Match the target habitat with the region panel before going. Try Crescent Bay for the listed Glameep habitat or Wildwater Gorge for Jabster. The recommended level ranges help choose an initial route.",
+      "If the quest or route is blocked, check the previous story or finish a Home errand. In the November 26 version rain waters Home crops automatically. For a resource exchange, check the item limit, your available quantity and your own server’s cutoff before redeeming."
+    ],
+    "zh-CN": [
+      "先选主线，再安排家园和群岛搜寻",
+      "去群岛前看是否达到50级及 Wayfarer III。两项满足且完成 A New Journey 后，在任务列表里核对 A Song from the Sea。",
+      "出发前把目标栖息地与区域面板对上。Glameep 可先查 Crescent Bay，Jabster 则查 Wildwater Gorge。用公告等级范围挑一条起步路线。",
+      "任务或路线被卡时，先看上一步主线，也可先处理家园。11月26日版本中，雨天会自动给家园作物浇水。换资源前对照道具限购、可用数量和本服截止时间。"
+    ],
+    "zh-TW": [
+      "先確認主線，再安排家園和群島搜尋",
+      "前往群島前查看是否達50級及 Wayfarer III。兩項都達成且完成 A New Journey 後，在任務清單查看 A Song from the Sea。",
+      "出發前把目標棲息地和地區面板對上。Glameep 先查 Crescent Bay，Jabster 可查 Wildwater Gorge。按公告等級範圍選起步路線。",
+      "任務或路線沒開時，先查前面的主線，也可先處理家園。11月26日版本中下雨會替家園作物澆水。兌換前對照限購、可用數量與本服截止時間。"
+    ],
+    "ja": [
+      "ストーリーを確認してからホームと群島の予定を決める",
+      "群島へ向かう前にLv.50とWayfarer IIIを確認します。両方を満たしA New Journeyが完了済みなら、クエスト一覧でA Song from the Seaを探します。",
+      "目的の生息地と地域パネルを照合します。GlameepはCrescent Bay、JabsterはWildwater Gorgeを調べます。告知のレベル帯を見て最初に行く場所を決めます。",
+      "クエストやルートが開かない場合は前のストーリーを確認するか、先にホームの用事を済ませます。11月26日版では雨が作物に自動で水をやります。交換前には上限と手持ち、サーバーの締切を確認します。"
+    ]
+  },
+  "egg-heist": {
+    "source": "https://www.aniimo.com/newslist/detail/100312",
+    "links": [
+      "guides/multiplayer",
+      "events",
+      "team-builder"
+    ],
+    "en": [
+      "Choose a collectible route before queueing",
+      "Confirm the event period for your server and select Team Mode. The announced bonus covers chests and defeated Umbral Aniimo on all Team Mode difficulties within that period.",
+      "If you are after Prismatic Iris · Dark specifically, open the Chaos Team Mode entry. The addition of that collectible and the general drop-rate event are separate conditions.",
+      "When your inventory is full, decide what to swap before taking the next collectible. If you only need the general event pool, try a Team Mode difficulty you can finish reliably. Check the event listing when the bonus expires."
+    ],
+    "zh-CN": [
+      "排队前确定要找哪类收藏品",
+      "核对本服活动期并选择组队模式。公告加成在该时段覆盖所有组队难度的开箱和击败 Umbral 伊莫。",
+      "目标若是 Prismatic Iris · Dark，就检查组队混沌模式入口。该收藏品的新增条件和通用掉率活动是两件事。",
+      "背包满时，拾取下一件前先决定替换哪件。只需要通用活动掉落时，选有把握打完的组队难度。加成到期就重新核对活动条目。"
+    ],
+    "zh-TW": [
+      "排隊前先決定要找哪類收藏品",
+      "核對本服活動期間並選擇組隊模式。公告加成在這段時間涵蓋所有組隊難度的開箱及擊敗 Umbral 伊莫。",
+      "若指定想要 Prismatic Iris · Dark，就查看組隊混沌模式入口。新收藏品的條件和一般掉落率活動要分開看。",
+      "背包滿時，拾取下一件前先決定要換掉哪件。只需要一般活動掉落時，選有把握通關的組隊難度。加成到期後再查活動條目。"
+    ],
+    "ja": [
+      "マッチング前に狙うコレクションを決める",
+      "サーバー別の開催期間を確認してチームモードを選びます。告知のボーナス対象は、期間内の全チーム難度における宝箱とUmbral Aniimoの討伐です。",
+      "Prismatic Iris · Darkが目的なら、チームモードのChaosを確認します。この追加アイテムの条件と全般のドロップイベントの条件は別です。",
+      "持ち物がいっぱいなら次を拾う前に入れ替える品を決めます。一般のイベント報酬が目的なら、クリアしやすいチーム難度を選びます。期限後はイベント情報を確認します。"
+    ]
+  },
+  "prismana-rare-forms": {
+    "source": "https://www.aniimo.com/newslist/detail/100244",
+    "links": [
+      "aniimo/ekrim",
+      "aniimo/glameep",
+      "guides/evolution-forms"
+    ],
+    "en": [
+      "Decide whether to unlock a form or switch an owned Aniimo",
+      "Start from the desired form and check its route. The October notice distinguishes regional forms, season-exclusive forms, and season-achievement Prismana Ekrim.",
+      "If you already own the Aniimo and want to switch its form, check whether Prismana is unlocked and read the Orb’s eligibility in the client. The notice says acquired Potential, Mutation and Personality are retained for the described Orb change.",
+      "If the form is still locked, follow its unlock route first. Compare the actual skills after selecting the form. The basic Ekrim and Glameep profiles help identify which details belong to the base forms."
+    ],
+    "zh-CN": [
+      "先判断要解锁形态，还是给已有伊莫换形态",
+      "从想要的形态查获取路线。10月公告分别列出地区形态、赛季限定形态以及赛季成就 Prismana Ekrim。",
+      "已有伊莫想换形态时，先看 Prismana 是否已解锁，再查客户端的宝珠适用条件。公告说明，按描述换形态会保留后天潜能、变异及个性。",
+      "形态未解锁时先走各自的解锁路线。选定形态后再比较实际技能。基础 Ekrim 和 Glameep 的图鉴可用来确认哪些数据属于基础形态。"
+    ],
+    "zh-TW": [
+      "先分清解鎖形態和替已有伊莫換形態",
+      "由想要的形態查取得途徑。10月公告將地區形態、賽季限定形態，以及賽季成就 Prismana Ekrim 分開。",
+      "已有伊莫想轉形態時，先看 Prismana 是否解鎖，再查遊戲顯示的寶珠適用條件。公告說明這項轉換會保留後天潛能、變異及個性。",
+      "形態仍鎖定時先走對應解鎖途徑。選好形態後再比較實際技能。基礎 Ekrim 和 Glameep 圖鑑可確認基礎形態的資料。"
+    ],
+    "ja": [
+      "フォルムの解放と所持個体の変更を分ける",
+      "狙っているフォルムから入手経路を調べます。10月の告知では地域フォルム、シーズン限定、シーズン実績のPrismana Ekrimが別に案内されています。",
+      "所持個体を変更するなら、Prismanaが解放済みか、オーブが対象に使えるかをゲーム内で確認します。告知で説明された変更では後天ポテンシャル、変異、性格が引き継がれます。",
+      "未解放なら先に対応する解放手順を進めます。比較はフォルム選択後のスキルで行います。基本フォルムのEkrimとGlameepの図鑑では、基本側の資料を確認できます。"
+    ]
+  },
+  "team-setup": {
+    "source": "https://wiki.aniimo.com/item/006/basic-form/300301",
+    "links": [
+      "aniimo/dewple",
+      "aniimo/scrubbit",
+      "aniimo/erlath",
+      "skills",
+      "team-builder"
+    ],
+    "en": [
+      "Build around two Water stack pools",
+      "Look at the enemy’s stacks first. For Dewtide Surge, a Water teammate must damage an enemy with at least ten stacks. Use Dewple’s field or the listed stacking skills to reach that point.",
+      "Schedule the Water hit before a spender if the stack count is near ten. Scrubbit’s Frogs Love Baths spends enemy stacks. Current Jet spends Dewple’s own stacks instead.",
+      "If keeping the enemy in a field is impractical, build around an immediate Water hit or Erlath’s ally-cast EP field. Check the specific equipped skills in the linked form records before saving the plan."
+    ],
+    "zh-CN": [
+      "围绕两份水减益层数配队",
+      "先看敌方层数。触发 Dewtide Surge 需要水属性队友打中至少有10层水减益的敌人。可用 Dewple 的场地和叠层技能先准备。",
+      "敌方层数刚到10时，可以先打水属性伤害，再用会消耗层数的招。Scrubbit 的 Frogs Love Baths 花敌方层数，Current Jet 花 Dewple 自身层数。",
+      "如果很难把敌人留在场地里，可改用即时水属性攻击，或围绕 Erlath 让队友出招回能。保存队伍前，按形态核对实际装上的技能。"
+    ],
+    "zh-TW": [
+      "依兩份水減益層數規劃隊伍",
+      "先看敵方層數。要觸發 Dewtide Surge，水屬隊友要攻擊至少有10層水減益的敵人。先用 Dewple 的場地或疊層技能準備。",
+      "敵方層數剛到10時，可先打水屬傷害，再出會消耗層數的招。Scrubbit 的 Frogs Love Baths 花敵方層數，Current Jet 花 Dewple 自身層數。",
+      "如果很難讓敵人留在場地，可改成即時水屬攻擊，或依 Erlath 的隊友出招回能安排。儲存隊伍前，按形態核對實際裝備的技能。"
+    ],
+    "ja": [
+      "敵と自分の水デバフを分けて編成する",
+      "最初に敵の層を見ます。Dewtide Surgeには水デバフ10層以上の敵に水属性の味方がダメージを与える必要があります。Dewpleの設置技などで準備します。",
+      "敵が10層ぎりぎりなら、消費する技より先に水属性攻撃を当てます。ScrubbitのFrogs Love Bathsは敵、Current JetはDewple自身の層を使います。",
+      "敵を設置範囲に留めにくいなら、即座に当てる水攻撃や、Erlathの味方が範囲内で使う技によるEP回復を軸にします。編成を保存する前にフォルム別の装備スキルを確認します。"
+    ]
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "10008813": {
+    "notes": {
+      "en": [
+        "The final basic hit places the mark on the far side. Sludge Clearing’s mark adds six Water Debuff stacks when removed with a skill.",
+        "Circle the marked target before spending a skill. With Frogs Love Baths equipped, check for ten Water stacks before trying to spend three."
+      ],
+      "zh-CN": [
+        "普攻末段从远侧施加标记。用技能打掉 Sludge Clearing 的标记可加6层水减益。",
+        "先绕到标记一侧再交技能。装了 Frogs Love Baths 时，看清目标已有10层水减益再尝试消耗其中3层。"
+      ],
+      "zh-TW": [
+        "普攻最後一擊從遠側上標記。用技能打掉 Sludge Clearing 的標記可加6層水減益。",
+        "先繞到有標記的一側再出招。裝了 Frogs Love Baths 時，先確定目標有10層水減益，才會消耗其中3層。"
+      ],
+      "ja": [
+        "通常攻撃の最後の一撃で、対象の奥側に印を付けます。Sludge Clearingの印をスキルで消すと水デバフが6スタック付きます。",
+        "先に印の側へ回り込みます。Frogs Love Bathsを装備する場合は、対象に水デバフが10スタックあるか確認してから3スタックを消費します。"
+      ]
+    },
+    "comparison": [
+      "dewple",
+      "Dewple can apply Water stacks at range with its field. Pick Scrubbit when moving to the marked side is practical.",
+      "Dewple 能用场地技能远程叠水。可以绕到标记侧时再考虑 Scrubbit。",
+      "Dewple 能用場地技能遠程疊水。容易繞到標記側時再考慮 Scrubbit。",
+      "Dewpleは設置技で離れた位置から水デバフを重ねられます。裏に回りやすい相手にはScrubbitも候補です。"
+    ]
+  },
+  "10008825": {
+    "notes": {
+      "en": [
+        "Wind critical hits can return Energy to the ally that dealt them. Mesmerwave Recharge has a larger team bonus against a Bewildered or Broken target.",
+        "If the goal is team Energy, wait for BREAK before firing Mesmerwave Recharge. For immediate healing, use the returning bomb instead."
+      ],
+      "zh-CN": [
+        "风属性暴击可为造成暴击的队友回能。Mesmerwave Recharge 命中 Bewilder 或击破状态的目标，给队伍更强的回复加成。",
+        "想帮全队回能，可以等击破后再放 Mesmerwave Recharge。急需治疗时改用会弹回的风弹。"
+      ],
+      "zh-TW": [
+        "風屬性暴擊可讓打出暴擊的隊友回能。Mesmerwave Recharge 命中 Bewilder 或擊破狀態的目標時，隊伍可得到較高的回能增益。",
+        "以隊伍回能為目標，可以等擊破再放 Mesmerwave Recharge。急需補血時，可改用會彈回的風彈。"
+      ],
+      "ja": [
+        "風属性の会心を出した味方はエナジーを回復できます。Mesmerwave RechargeはBewilder状態かブレイク中の敵に当てると、味方への回復速度の上昇幅が大きくなります。",
+        "チームのエナジー補助を優先するならブレイクに重ねます。HP回復が急ぎなら、跳ね返る風弾を選びます。"
+      ]
+    },
+    "comparison": [
+      "royalby",
+      "Royalby’s Royal Pressure checks a swapped-in Wind Aniimo’s skill. Mesmerowl checks a hit and the enemy’s state.",
+      "Royalby 的 Royal Pressure 看换上的风属性伊莫是否出招。Mesmerowl 看是否命中以及敌方状态。",
+      "Royalby 的 Royal Pressure 看換上來的風屬性伊莫是否出招。Mesmerowl 則看有沒有命中及敵方狀態。",
+      "RoyalbyのRoyal Pressureは交代後の風属性Aniimoのスキル、Mesmerowlは命中と敵の状態を確認します。"
+    ]
+  },
+  "10008833": {
+    "notes": {
+      "en": [
+        "Ten Bubble Energy enhances Glameep’s next skill. Baa Bubble Wave’s shield rises from 7% to 14% of the caster’s maximum HP.",
+        "Build Bubble Energy through skill hits, then line up allies along the wave before spending the enhancement on shielding."
+      ],
+      "zh-CN": [
+        "10点泡泡能量会强化 Glameep 的下一招。Baa Bubble Wave 的护盾从施放者生命上限的7%提高到14%。",
+        "先用技能命中积累能量。强化就绪后调整方向，让波浪穿过要保护的队友。"
+      ],
+      "zh-TW": [
+        "10點泡泡能量會強化 Glameep 的下一招。Baa Bubble Wave 的護盾從施放者生命上限的7%增到14%。",
+        "先用技能命中累積能量。要交強化護盾時，轉向讓波浪經過要保護的隊友。"
+      ],
+      "ja": [
+        "Glameepはバブルエナジーが10たまると次の技が強化されます。Baa Bubble Waveのシールド量は使用者の最大HPの7%から14%になります。",
+        "スキルを当ててエナジーをため、守りたい味方が波の進路上に入るように向きを調整します。"
+      ]
+    },
+    "comparison": [
+      "nimbi",
+      "Nimbi can spend Mist on a personal shield. Compare this with Glameep shielding allies in the wave path.",
+      "Nimbi 可以用迷雾加厚自身护盾。对照 Glameep 沿波浪路线为队友上盾。",
+      "Nimbi 能以迷霧加強自身護盾。Glameep 則可以替波浪路徑上的隊友上盾。",
+      "Nimbiは霧を消費して自身のシールドを強化できます。Glameepは波の進路上の味方を守れます。"
+    ]
+  },
+  "10008844": {
+    "notes": {
+      "en": [
+        "At six Strike Points, Knuckle Burst lets Jabster enhance skills without charging for six seconds. Hammer Strike can spend five Ice Debuff stacks to freeze.",
+        "Charge before the burst to build Strike Points faster. Check the enemy has five Ice stacks before using the hammer for control."
+      ],
+      "zh-CN": [
+        "达到6点打击点数后，Jabster 可在6秒内免蓄力强化技能。重锤可消耗5层冰减益来冻结。",
+        "进入爆发前先用蓄力首击加快攒点。如果重锤要用来控场，先确认敌人有5层冰减益。"
+      ],
+      "zh-TW": [
+        "打擊點數達6點後，Jabster 可在6秒內免蓄力強化技能。重錘可消耗5層冰減益來凍結。",
+        "爆發前先用蓄力首擊加快累積點數。若要用重錘控場，先確認敵人有5層冰減益。"
+      ],
+      "ja": [
+        "打撃ポイントが6になると、Jabsterは6秒間チャージなしでスキルを強化できます。ハンマーは氷デバフ5スタックを消費して凍結を追加できます。",
+        "爆発状態に入るまではチャージ初撃でポイントをためます。足止めにハンマーを使う前に、敵の氷デバフが5以上あるか確認します。"
+      ]
+    },
+    "comparison": [
+      "bonesky",
+      "Bonesky can set up Ice stacks with Ice Strikes. Compare the hammer’s consumption with Bonesky’s need to keep stacks for a critical bonus.",
+      "Bonesky 可以用 Ice Strikes 叠冰，但要保留层数吃暴击收益。和 Jabster 配队时注意消耗时机。",
+      "Bonesky 能用 Ice Strikes 疊冰，也要留著層數吃暴擊收益。搭配 Jabster 時先安排消耗時機。",
+      "BoneskyのIce Strikesは氷デバフを重ねます。会心強化用に層を残すか、Jabsterの凍結に使うかを決めます。"
+    ]
+  },
+  "10008859": {
+    "notes": {
+      "en": [
+        "Five bubbles of one color or gold start a ten-second Jackpot. Basic attacks hit harder and stop making draws until it ends.",
+        "Check the color slots before using Rigged Draw. When Jackpot starts, Enhanced Bubble guarantees rainbow, so choose whether to spend Energy on that shot or use the enhanced basic attacks."
+      ],
+      "zh-CN": [
+        "同色泡泡累计5颗或出现金色，会进入10秒 Jackpot。期间普攻增伤，暂停抽泡泡。",
+        "用 Rigged Draw 前看颜色槽。Jackpot 期间 Enhanced Bubble 必出彩色，按能量选择打彩泡还是用强化普攻。"
+      ],
+      "zh-TW": [
+        "同色泡泡累計5顆或出現金色，就會進入10秒 Jackpot。期間普攻增傷，暫停抽泡泡。",
+        "用 Rigged Draw 前先看顏色欄。Jackpot 期間 Enhanced Bubble 必出彩色，再按能量決定打彩泡或用強化普攻。"
+      ],
+      "ja": [
+        "同色の泡が5つそろうか金色が出ると、Jackpotが10秒続きます。この間は通常攻撃が強化され、抽選は止まります。",
+        "Rigged Drawの前に色スロットを確認します。Jackpot中のEnhanced Bubbleは虹色が確定するので、エナジーを使うか強化通常攻撃でつなぐかを選べます。"
+      ]
+    },
+    "comparison": [
+      "stellarys",
+      "Stellarys starts its normal-hit window after a skill. Gachapus must meet a color condition or draw gold first.",
+      "Stellarys 放技能后即可开始普攻窗口。Gachapus 要凑颜色或先抽到金色。",
+      "Stellarys 放技能後就能接強化普攻。Gachapus 要先湊顏色或抽到金色。",
+      "Stellarysはスキル直後に通常攻撃を強化できます。Gachapusは同色をそろえるか金色を引く必要があります。"
+    ]
+  },
+  "10008866": {
+    "notes": {
+      "en": [
+        "Coin Boost’s mark restores Energy to its applier and transfers if the enemy is Broken or defeated during the mark. The transfer has a 15-second interval.",
+        "Mark a target that is about to Break, with another enemy nearby for the transfer. Against a lone target, plan your Energy around the party trait instead of a chain of transfers."
+      ],
+      "zh-CN": [
+        "标记期间敌人被击破或击败时，Coin Boost 可转移标记并为施加者回能，间隔15秒。",
+        "给快被击破的敌人上标记，并确认附近有其他敌人。面对单个敌人，把回能计划放在队伍特性上。"
+      ],
+      "zh-TW": [
+        "標記期間敵人被擊破或打倒時，Coin Boost 可轉移標記並替施加者回能，間隔15秒。",
+        "對快被擊破的敵人上標記，並確認附近還有敵人。只有單一敵人時，可先依隊伍特性規劃回能。"
+      ],
+      "ja": [
+        "Coin Boostの印が付いた敵がブレイクするか倒れると、印が移り、付与者がエナジーを回復します。再発動には15秒必要です。",
+        "ブレイク直前の敵に印を付け、近くに別の敵がいるか確認します。単体戦では特性による回復を基準にします。"
+      ]
+    },
+    "comparison": [
+      "mesmerowl",
+      "Mesmerowl’s passive returns Energy to Wind allies that hit critically. Compare the beneficiary with the applier getting Energy from Pouchwisp’s mark.",
+      "Mesmerowl 给打出风暴击的队友回能。Pouchwisp 的标记回能给到施加者。",
+      "Mesmerowl 讓打出風暴擊的隊友回能。Pouchwisp 的標記讓施加者回能。",
+      "Mesmerowlの回復先は風属性会心を出した味方です。Pouchwispの印は付与者に戻ります。"
+    ]
+  },
+  "10008877": {
+    "notes": {
+      "en": [
+        "Dewtide Surge checks for ten Water Debuff stacks on the target. Current Jet can consume the caster’s own Water Debuff for extra damage.",
+        "Open with a stacking move before planning a Water ally’s hit. Check enemy and caster stacks separately before using Current Jet."
+      ],
+      "zh-CN": [
+        "Dewtide Surge 检查目标是否有10层水减益。Current Jet 消耗的是施放者身上的水减益，用于追加伤害。",
+        "先叠水再接队友的水属性攻击。用 Current Jet 前把敌方与自身的层数分开看。"
+      ],
+      "zh-TW": [
+        "Dewtide Surge 檢查目標有沒有10層水減益。Current Jet 則消耗施放者自己的水減益來追加傷害。",
+        "先疊水，再接隊友的水屬性攻擊。使用 Current Jet 前，分別看敵我兩邊的層數。"
+      ],
+      "ja": [
+        "Dewtide Surgeは敵の水デバフが10スタック以上かを確認します。Current Jetは使用者自身の水デバフを消費して追加ダメージを出します。",
+        "先に敵の層をためて水属性の味方につなぎます。Current Jet前には敵と自分の層を分けて確認します。"
+      ]
+    },
+    "comparison": [
+      "scrubbit",
+      "Scrubbit’s Frogs Love Baths spends the target’s stacks. Use the Water team’s hit before consuming them if they are near the ten-stack threshold.",
+      "Scrubbit 的 Frogs Love Baths 消耗的是敌方层数。刚够10层时，可先让水队友输出再消耗。",
+      "Scrubbit 的 Frogs Love Baths 會用掉敵方的層數。剛滿10層時，可以先讓水屬隊友輸出再消耗。",
+      "ScrubbitのFrogs Love Bathsは敵の層を消費します。10層ぎりぎりなら先に水属性の味方で攻撃します。"
+    ]
+  },
+  "10008923": {
+    "notes": {
+      "en": [
+        "Skill or Ultimate damage gives Ice allies a six-second skill-damage bonus. Sugarfish Wave can add two Ice Debuff stacks per fish with a two-second trigger interval.",
+        "Hit with Sugartini shortly before the Ice ally’s skill sequence. Space casts if your aim is to produce fish rather than spend every skill at once."
+      ],
+      "zh-CN": [
+        "技能或终极技造成伤害后，为冰队友提供6秒技能增伤。Sugarfish Wave 每条鱼可加2层冰减益，触发间隔2秒。",
+        "冰队友开始连段前，用 Sugartini 先打中一招。想多出糖鱼，就把施放分开。"
+      ],
+      "zh-TW": [
+        "技能或終極技造成傷害後，冰屬隊友可獲得6秒技能增傷。Sugarfish Wave 每條魚可加2層冰減益，觸發間隔2秒。",
+        "在冰屬隊友開始連段前，先用 Sugartini 打中一招。想多叫糖魚，就把技能錯開。"
+      ],
+      "ja": [
+        "スキルか必殺技でダメージを与えると、氷属性の味方のスキルダメージが6秒上がります。Sugarfish Waveの魚は2秒間隔で発動し、1匹につき氷デバフを2スタック付けます。",
+        "氷属性の味方が連携を始める直前に命中させます。魚を増やしたいときはスキルの間隔を空けます。"
+      ]
+    },
+    "comparison": [
+      "jabster",
+      "Jabster can freeze by consuming Ice stacks. Check the enemy stack count after Sugarfish Wave before planning the hammer.",
+      "Jabster 可消耗冰层来冻结。糖鱼叠层后检查敌方层数，再决定是否出锤。",
+      "Jabster 可以消耗冰層造成凍結。糖魚疊完後看敵人層數，再決定是否出錘。",
+      "Jabsterは氷デバフを使って凍結させます。魚が付けた層を確認してからハンマーにつなげます。"
+    ]
+  },
+  "10008935": {
+    "notes": {
+      "en": [
+        "Royal Pressure gives a 20-second domain that reacts to the switched-in Wind Aniimo’s skills. Queen’s Blessing heals Wind allies.",
+        "Set the domain, switch to a Wind teammate and start their skill sequence. If the team needs healing across elements, plan a separate healing option."
+      ],
+      "zh-CN": [
+        "Royal Pressure 展开20秒领域，换上的风属性伊莫用技能可触发。Queen’s Blessing 治疗风属性友方。",
+        "先开领域，再换风属性队友打技能。如果队伍需要跨属性治疗，预留另一种治疗手段。"
+      ],
+      "zh-TW": [
+        "Royal Pressure 展開20秒領域，換上的風屬性伊莫出招可觸發。Queen’s Blessing 治療風屬性友方。",
+        "先開領域，再換風屬隊友放技能。若需要不同屬性的隊友都能補血，另外準備治療。"
+      ],
+      "ja": [
+        "Royal Pressureは20秒間の領域を展開し、交代で出た風属性Aniimoのスキルに反応します。Queen’s Blessingは風属性の味方を回復します。",
+        "領域を出し、風属性に交代してスキルを使います。別属性の味方にも回復が必要なら、回復手段を追加します。"
+      ]
+    },
+    "comparison": [
+      "mesmerowl",
+      "Mesmerowl’s returning bomb heals the whole team. Compare eligible recipients before giving the only healing slot to Royalby.",
+      "Mesmerowl 的风弹回弹治疗全队。只留一个治疗位前，确认 Royalby 能覆盖哪些队友。",
+      "Mesmerowl 的風彈回彈可治療全隊。只有一個治療位時，先看 Royalby 能涵蓋哪些隊友。",
+      "Mesmerowlの風弾は戻るとチーム全体を回復します。回復枠が1つなら効果対象を比べます。"
+    ]
+  },
+  "10008938": {
+    "notes": {
+      "en": [
+        "Bubbles stores up to six bubbles from teammates’ Water skills inside the field. Recast to restore 4 EP per bubble, with another 10 EP after absorbing a puddle.",
+        "Place the field before the Water teammate casts. Check the stored bubbles and the puddle condition before detonating."
+      ],
+      "zh-CN": [
+        "队友在 Bubbles 场内施放水技能时可积攒泡泡，最多6个。再按一次每个泡泡回4点 EP，吸收水洼后额外回10点。",
+        "先放场地，再让水属性队友出招。引爆前看存了几个泡泡，以及是否已吸收水洼。"
+      ],
+      "zh-TW": [
+        "隊友在 Bubbles 場內使用水技能會累積泡泡，最多6個。再按一次，每個泡泡回4點 EP。吸收水窪後額外回10點。",
+        "先放場地，再請水屬隊友出招。引爆前確認泡泡數，以及是否已經吸收水窪。"
+      ],
+      "ja": [
+        "味方がBubblesの範囲内で水属性スキルを使うと、泡が最大6個たまります。再使用すると1個につきEPを4回復し、水たまりを吸収済みならさらに10回復します。",
+        "先に設置してから水属性の味方にスキルを使ってもらいます。起爆前に泡の数と水たまりの条件を確認します。"
+      ]
+    },
+    "comparison": [
+      "dewple",
+      "Erlath recovers EP from a field and a recast. Dewple’s field instead applies debuffs to enemies, so plan ally locations and enemy locations separately.",
+      "Erlath 的场地和再次施放用于回能。Dewple 的场地给敌人叠减益，安排时分别看队友和敌人站位。",
+      "Erlath 用場地和再次施放回能。Dewple 的場地替敵人疊減益，規劃時分開看隊友和敵人站位。",
+      "Erlathは設置と再使用でEPを回復し、Dewpleは設置技で敵にデバフを付けます。確認すべき立ち位置が異なります。"
+    ]
+  },
+  "10008968": {
+    "notes": {
+      "en": [
+        "Using a skill or Ultimate prepares the next basic attack for extra damage and BREAK. Opening combat also provides a periodically available free Ultimate.",
+        "Check whether the free Ultimate is ready. Insert basic attacks between skills to use Turbo Boost without leaving stacks at the two-stack cap."
+      ],
+      "zh-CN": [
+        "技能或终极技为下一次普攻追加伤害与击破。进入战斗还可获得一招按周期刷新的免耗终极技。",
+        "开战前确认免耗终极技是否就绪。技能间穿插普攻，避免把 Turbo Boost 堆在2层上限。"
+      ],
+      "zh-TW": [
+        "技能或終極技會讓下次普攻追加傷害與擊破。進入戰鬥也可獲得週期重置的免耗終極技。",
+        "開打前先看免耗終極技是否可用。技能間穿插普攻，別讓 Turbo Boost 卡在2層上限。"
+      ],
+      "ja": [
+        "スキルか必殺技の後、次の通常攻撃のダメージとブレイク効果が強化されます。戦闘開始時には、一定間隔でコストなしの必殺技も使えます。",
+        "無料の必殺技が使えるか確認します。スキルの合間に通常攻撃を挟み、2スタックの上限に張り付かないようにします。"
+      ]
+    },
+    "comparison": [
+      "tubster",
+      "Tubster ties a BREAK benefit to shielding. Jeburst puts its extra BREAK on a basic attack after a skill or Ultimate.",
+      "Tubster 的击破增益和护盾有关。Jeburst 要用技能或终极技后的普攻来打额外击破。",
+      "Tubster 的擊破增益依賴護盾。Jeburst 的額外擊破落在技能或終極技後的普攻。",
+      "Tubsterはシールドがブレイク強化の条件です。Jeburstはスキルや必殺技後の通常攻撃でブレイクを補います。"
+    ]
+  },
+  "10008973": {
+    "notes": {
+      "en": [
+        "Moving 40 m starts a ten-second Frenzied Assault. High-Speed Cut temporarily halves the required distance, and Hunter’s Feast starts the state immediately.",
+        "Use High-Speed Cut when there is room to move. Where the arena limits movement, consider the Ultimate as an immediate trigger."
+      ],
+      "zh-CN": [
+        "累计移动40米可开启10秒狂袭。High-Speed Cut 临时让所需距离减半，Hunter’s Feast 可立刻开启。",
+        "有跑动空间时，用 High-Speed Cut 降门槛。场地狭窄时可考虑用终极技直接触发。"
+      ],
+      "zh-TW": [
+        "累計移動40公尺可開啟10秒狂襲。High-Speed Cut 暫時把門檻減半，Hunter’s Feast 則可直接開啟。",
+        "有移動空間時，可用 High-Speed Cut 壓低門檻。場地狹窄時可以考慮用終極技直接觸發。"
+      ],
+      "ja": [
+        "合計40 m移動するとFrenzied Assaultが10秒発動します。High-Speed Cutは一時的に必要距離を半分にし、Hunter’s Feastは即時発動させます。",
+        "移動できる場面ではHigh-Speed Cutで距離を短縮します。狭い場面では必殺技から即時発動する手もあります。"
+      ]
+    },
+    "comparison": [
+      "dewple",
+      "Dewple builds stacks in a stationary field. Whirlbite’s movement trigger makes arena layout part of the skill choice.",
+      "Dewple 在固定场地积攒水层数。Whirlbite 要把场地能否跑动也纳入技能选择。",
+      "Dewple 用固定場地疊水。Whirlbite 得把場地的移動空間也納入技能選擇。",
+      "Dewpleは固定範囲で水デバフを重ねます。Whirlbiteでは移動スペースも技選びの条件です。"
+    ]
+  },
+  "10008984": {
+    "notes": {
+      "en": [
+        "Eight critical stacks enhance the next basic attack. A critical on Shadow Avatar’s second hit reaches eight immediately, with higher bonus Crit Rate at longer distance.",
+        "Read the second-hit distance and check stacks before casting again. Use the enhanced basic on your intended locked target once ready."
+      ],
+      "zh-CN": [
+        "暴击累计8层后强化下次普攻。Shadow Avatar 二段打出暴击可直接叠满，离目标越远二段暴击率加成越高。",
+        "再出手前看清二段距离和层数。强化就绪后，先锁定想打的目标再普攻。"
+      ],
+      "zh-TW": [
+        "暴擊疊滿8層會強化下次普攻。Shadow Avatar 第二段暴擊可直接疊滿，離目標越遠，第二段額外暴擊率越高。",
+        "再出招前先看二段距離和層數。強化就緒後，先鎖定要打的目標再普攻。"
+      ],
+      "ja": [
+        "会心で8スタックためると、次の通常攻撃が強化されます。Shadow Avatarの2段目で会心を出すと即座に8までたまり、距離が遠いほど2段目の会心率補正が大きくなります。",
+        "再使用する前に2段目の距離とスタックを確認します。強化が入ったら、狙った敵をロックして通常攻撃を出します。"
+      ]
+    },
+    "comparison": [
+      "fulmintis",
+      "Fulmintis gets immediate Energy from skill criticals. Ekrim converts accumulated criticals into a marked next basic attack.",
+      "Fulmintis 的技能暴击直接回能。Ekrim 累积暴击来强化下一次普攻。",
+      "Fulmintis 靠技能暴擊直接回能。Ekrim 累積暴擊來強化下一次普攻。",
+      "Fulmintisはスキル会心で即座にEPを回復します。Ekrimは会心を重ねて次の通常攻撃につなぎます。"
+    ]
+  },
+  "10008995": {
+    "notes": {
+      "en": [
+        "Tidal Heart grants a 25% Water boost in water terrain or after absorbing water. Flowing Water Slash needs all three hits to add a fourth.",
+        "For a single-target opening, line up the first three hits. Check terrain separately before counting on the water-blade bonus."
+      ],
+      "zh-CN": [
+        "处在水域或吸水后，Tidal Heart 提供25%水属性增益。Flowing Water Slash 要前三段全中才追加一斩。",
+        "打单体前给前三段对准位置。要算水刃加成，另检查附近是否有可吸收的水。"
+      ],
+      "zh-TW": [
+        "在水域或吸水後，Tidal Heart 給25%水屬性增益。Flowing Water Slash 前三段全中才會追加一斬。",
+        "打單體前先把前三段對準。要算水刃加成，另外確認附近是否有能吸收的水。"
+      ],
+      "ja": [
+        "水地形にいるか吸水すると、Tidal Heartで水属性効果が25%上がります。Flowing Water Slashは最初の3撃をすべて当てると追加の斬撃が出ます。",
+        "単体戦ではまず3撃を当てられる位置を取ります。水刃の追加効果は近くの水環境を別途確認します。"
+      ]
+    },
+    "comparison": [
+      "panpanta",
+      "Panpanta also has water-absorption conditions. Compare by using the same terrain and checking each form’s own benefit.",
+      "Panpanta 也有吸水条件。对比时用相同地形，再看两者各自的收益。",
+      "Panpanta 也有吸水條件。比較時用同樣的地形，再看兩個形態各自的收益。",
+      "Panpantaにも吸水条件があります。同じ地形を使い、それぞれに何が強化されるかを比べます。"
+    ]
+  },
+  "10009001": {
+    "notes": {
+      "en": [
+        "Being attacked increases BREAK efficiency. Wind Counter provides damage reduction in stance, and a hit at cast adds a BREAK bonus and stun.",
+        "Use a readable attack for the cast-time window. If timing is uncertain, treat the stance as damage reduction and confirm the bonus before committing the follow-up."
+      ],
+      "zh-CN": [
+        "受击可提升击破效率。Wind Counter 架势提供减伤，施放瞬间受击可再加击破效率并使对手眩晕。",
+        "先选前摇清晰的攻击练习。掌握不好窗口时，先用架势减伤，确认增益触发后再安排追击。"
+      ],
+      "zh-TW": [
+        "受擊可提升擊破效率。Wind Counter 架勢提供減傷，施放瞬間挨打可再加擊破效率並暈眩對手。",
+        "先挑前搖清楚的攻擊練習。時間抓不準時，先用架勢減傷，確認觸發增益再接追擊。"
+      ],
+      "ja": [
+        "攻撃を受けるとブレイク効率が上がります。Wind Counterの構えは被ダメージを減らし、発動の瞬間に被弾するとブレイク強化とスタンが追加されます。",
+        "予兆が読みやすい攻撃で発動の瞬間を合わせます。難しい場合は軽減を優先し、強化を確認してから反撃を続けます。"
+      ]
+    },
+    "comparison": [
+      "thornblade",
+      "Thornblade also checks a hit at cast for its timed defense effect. Compare each trigger’s payoff within the same incoming attack.",
+      "Thornblade 的定时防御也看出招时是否受击。可用同一类来袭攻击对照两者的回报。",
+      "Thornblade 的時機防禦同樣看出招時是否受擊。可用同一類來襲攻擊比較各自的效果。",
+      "Thornbladeも発動時の被弾が防御技の条件です。同じ種類の攻撃に合わせ、それぞれの効果を比べます。"
+    ]
+  }
+}

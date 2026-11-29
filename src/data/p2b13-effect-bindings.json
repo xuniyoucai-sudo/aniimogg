@@ -1,4 +1,11 @@
 {
+  "10008267": {
+    "Grand Sorcerer": {
+      "note": "10008819:Grand Sorcerer",
+      "sha256": "ccf496d0f98b13eaabbcca37b30728dd478248315b82a2978af7fea3f713ef28",
+      "original": "For 5s after using a skill, basic attack hits deal additional damage equal to 6 Might."
+    }
+  },
   "10008794": {
     "Arc Strike": {
       "note": "10008794",
@@ -35,6 +42,11 @@
     "Holy Storm": {
       "note": "10008801:Holy Storm",
       "sha256": "ca13d4b076189c103d00267daf3483e2babca4ace4735ac257ed64ac2ea61b34"
+    },
+    "Solar Grace": {
+      "note": "10008801:Solar Grace",
+      "sha256": "4cf9d155d8a11430d79718de36149c198ac0eafd0947ed5f4cecde7fb72496b1",
+      "original": "When not attacking with an advantageous element, final damage increases by 30%. Every 4 basic attacks grants [Solar Halo], enhancing the next skill."
     }
   },
   "10008802": {
@@ -53,6 +65,11 @@
     "Rose Garden": {
       "note": "10008802:Rose Garden",
       "sha256": "e3d850857dba7b6e4e6af6418980f082ea687c5f3d19ca3868c86713e10ee683"
+    },
+    "Thorny Blessing": {
+      "note": "10008802:Thorny Blessing",
+      "sha256": "aa7749c8c2279c3054a9230e5b9523d2169bef438d30a5d5966637875ed2836b",
+      "original": "Grants Thorny Blessing to the whole team. When dealing Grass Crit Damage to a target, creates thorns beneath it that deal damage. Triggers up to 1 time every 0.5s for 15s."
     }
   },
   "10008803": {
@@ -63,6 +80,28 @@
     "Thunderbond": {
       "note": "10008803:Thunderbond",
       "sha256": "22326b92ba66377d0eb4205c516a5ffc5e499519495a47c04df3fcdeeea6f895"
+    },
+    "Lightning Dart": {
+      "note": "10008803:Lightning Dart",
+      "sha256": "16b56b2bb133bbb422a5fa6e2d2c8eaae3e8a12194f4d96467daa4418acfcd0a",
+      "original": "Launches a lightning dart at the target, dealing damage to all targets along the way while drawing them closer over time."
+    }
+  },
+  "10008813": {
+    "Sludge Clearing": {
+      "note": "10008813:Sludge Clearing",
+      "sha256": "31b4af156e2fd61246d08e2051e73e7618c60ec09d3927bea89379970498a191",
+      "original": "The final hit of a basic attack marks the target on the side farther from the caster with [Bruise]. When a skill hits the [Bruise] side, removes [Bruise], deals damage equal to 35 Might, and applies 6 stacks of [Water Debuff]."
+    },
+    "Frogs Love Baths": {
+      "note": "10008813:Frogs Love Baths",
+      "sha256": "7f924e261969bfb26cc6f4934f747607fc81c5186b7d59cf52a7f469d6c92a33",
+      "original": "Swings forward to deal 3 hits of damage. If the target has at least 10 stacks of [Water Debuff], consumes 3 stacks to increase this skill’s Might by 35%."
+    },
+    "Rain-Pond Leaf Strike": {
+      "note": "10008813:Rain-Pond Leaf Strike",
+      "sha256": "8182c7a118d4fb66873154d6be50b829ec48ffcf6aec0bfaa20ef40c0c240e15",
+      "original": "Dashes forward and launches upward, reducing the target’s healing received by 70% for 20s."
     }
   },
   "10008815": {
@@ -77,12 +116,22 @@
     "Lava Punch": {
       "note": "10008815:Lava Punch",
       "sha256": "00fb39bbdb16a6b1ad0e3d32cff66bdc3e6ff0ac64683d0a843ba4fb5fa96e3e"
+    },
+    "Burning Sun": {
+      "note": "10008815:Burning Sun",
+      "sha256": "49fcc9ba5b7d3b6d66b0ed5d060d12df15caed0598995061d57a358d480b08ec",
+      "original": "The crystals on its elbows erupt with magma energy, hurling a massive molten boulder that explodes to deal wide-area damage. Damage increases by 2% for each stack of [Fire Debuff] on the target."
     }
   },
   "10008819": {
     "Shadow Magic": {
       "note": "10008819:Shadow Magic",
       "sha256": "c946cb99a5029ef68c94ff22e31a017e71875920502f0e3c1ab5fdefd05dbf1a"
+    },
+    "Grand Sorcerer": {
+      "note": "10008819:Grand Sorcerer",
+      "sha256": "ccf496d0f98b13eaabbcca37b30728dd478248315b82a2978af7fea3f713ef28",
+      "original": "For 5s after using a skill, basic attack hits deal additional damage equal to 6 Might."
     }
   },
   "10008824": {
@@ -93,6 +142,72 @@
     "Fire Bolt": {
       "note": "10008933",
       "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+    },
+    "Fire Kick": {
+      "note": "10008933:Fire Kick",
+      "sha256": "d657f581e9b4cfa06816d243f3cec5a3bb6ce4454f418b427cb8f4bb868cfd88",
+      "original": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s."
+    },
+    "Pebble Kick": {
+      "note": "10008933:Pebble Kick",
+      "sha256": "04cc1b4ec77df87dd5b114d0e4db34faaba49bb689b77d0c0e77e3c0ed92e182",
+      "original": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s."
+    },
+    "Lightning Kick": {
+      "note": "10008824:Lightning Kick",
+      "sha256": "dd1ce8637a559477e2cb94fbf10eb8f14b70d62b87ef8afce223a8cb41f9121e",
+      "original": "Jumps up to dodge an attack, allowing lightning to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts Paralysis on hit targets for 5s."
+    }
+  },
+  "10008825": {
+    "Windveil Harvest": {
+      "note": "10008825:Windveil Harvest",
+      "sha256": "ad82f59330d4f5dc273955b5bb60236f8b3218c93c8ebcc47ddd33a7df8f456b",
+      "original": "Each time an ally deals Wind Crit Damage to a target, they recover 1.5 Energy. Can trigger up to 1 times within 0.5s."
+    },
+    "Mesmerwave Recharge": {
+      "note": "10008825:Mesmerwave Recharge",
+      "sha256": "450d0e22a9c86aca1f90fd8e0b37869b68caaf1496d633ceae9c92295bdcb7e9",
+      "original": "The twin eyes release a Bewildering Wave. On hit, increases the whole team’s Energy recovery rate by 16%. When hitting targets affected by [Bewilder] or targets in a Break State, Energy recovery rate is increased to 27% for 20s."
+    },
+    "Wind Bomb Therapy": {
+      "note": "10008825:Wind Bomb Therapy",
+      "sha256": "d4f411a710fbf874f528bb578b0e975519f3705989061cbf4062842b4f4b9f5d",
+      "original": "Fires a wind bomb from its tail that bounces between the target and itself. When the bomb hits the target, it deals damage; when it bounces back to the caster, it heals the entire team for 5% of the caster’s Max HP. The bomb can bounce up to 5 times."
+    }
+  },
+  "10008833": {
+    "Bubble Energy": {
+      "note": "10008833:Bubble Energy",
+      "sha256": "8b9607aafcf4646719f859e9de6524d7e714cfe5d8e430fe138fa7e4801e129b",
+      "original": "After entering battle, restores 1 [Bubble Energy] every 4s, and restores 3 [Bubble Energy] each time your skills damage a target. After storing 10, enters the [Energy Full] state, enhancing your next skill."
+    },
+    "Baa Bubble Wave": {
+      "note": "10008833:Baa Bubble Wave",
+      "sha256": "4792a9fb4006f3f2514b7732d8294a948f331738f28c51d9be6a90ba46932a91",
+      "original": "Launches a bubble wave that deals damage to enemies hit, while also granting allies along its path a Shield worth 7.0% of the caster’s Max HP for 10s. In the [Energy Full] state, the Shield value is increased to 14.0%."
+    },
+    "Dark Tide Wave Assault": {
+      "note": "10008833:Dark Tide Wave Assault",
+      "sha256": "b1fe50443b30bb2242072e1096ba75074305419b58d36aaec447d632d1cab1e2",
+      "original": "Fires a wave of bubbly water, damaging targets hit and siphoning 50% of the Shield value from every target along its path to gain a Shield that lasts 10s. While in the [Energy Full] state, the percentage of Shield siphoned increases to 80%."
+    }
+  },
+  "10008844": {
+    "Knuckle Burst": {
+      "note": "10008844:Knuckle Burst",
+      "sha256": "5ef54b8bf435209213a0bd555e1663d80a4e9d3e8c6718f23bd2c9472840e4c5",
+      "original": "The first time a skill hits a target, gains 1 Strike Points. After charging, the skill’s first hit grants 2 points. After accumulating 6 Strike Points, enters [Knuckle Burst] for 6s. During [Knuckle Burst], skills can be enhanced without charging, and the first time a skill hits a target, it applies 2 stacks of [Ice Debuff]."
+    },
+    "Springloaded Hammer Strike": {
+      "note": "10008844:Springloaded Hammer Strike",
+      "sha256": "e2bcbd0b870058c2806bc02d18a711b211343c7bdb8dc3341e4e12318decf94d",
+      "original": "Swings the pincer arm to charge, then slams the ground to attack enemies in front. On hit, [slows] the target by 30% for 5s. Consumes 5 stacks of [Ice Debuff] on the target to additionally inflict [Freeze] for 3s. Charging increases the attack range and Might by 30%."
+    },
+    "Lightning Spring Fist": {
+      "note": "10008844:Lightning Spring Fist",
+      "sha256": "8e7b267d15b407f8c60615c3a7808a4deb59bf7ef8c5372ed9be04c7a07cef14",
+      "original": "Compresses the pincer-arm spring to charge up, then throws 3 punches. Each hit triggers its trait effect. After charging, the attack range increases and deals additional equal to 80% Might to shields. The first and second charged attacks knock the target back; after the third charged attack hits, dashes forward."
     }
   },
   "10008846": {
@@ -111,6 +226,57 @@
     "Lightning Blade Impact": {
       "note": "10008857",
       "sha256": "2649c85a39bd9638af7c0dc46daae50f25c73dc1d4ee6282c21decfe5b922c93"
+    }
+  },
+  "10008859": {
+    "Bubble Gachapon": {
+      "note": "10008859:Bubble Gachapon",
+      "sha256": "eeefffc537d59c26dbee3ba88684bd6b36064e6c79d234b4ef73781817d70ea2",
+      "original": "Each basic attack triggers the [Gacha] once, randomly firing an orange, purple, blue, or gold bubble and adding that bubble color to the gacha slots. Gold bubbles have a 1% chance to appear, while each other color has a 33% chance to appear. When the slots hold 5 bubbles of the same color, or when a gold bubble appears, all bubbles are cleared and [Jackpot] begins for 10s. While [Jackpot] is active, basic attacks no longer trigger the gacha, and basic attack damage increases by 60%."
+    },
+    "Enhanced Bubble": {
+      "note": "10008859:Enhanced Bubble",
+      "sha256": "ef76f10caaf695a955e76e11ccc184599c7f86b31d8554ab8c941eda94e65bbd",
+      "original": "Spits an Enhanced Bubble at the target and performs a [Gacha] run. Different effects are triggered based on the bubble’s color: Orange bubbles deal AoE damage; Blue bubbles restore 5 Energy on hit; Purple bubbles deal an additional 20% damage; Gold bubbles and rainbow bubbles have the effects of all three colors. While in the [Jackpot] state, every shot is guaranteed to be a rainbow bubble."
+    },
+    "Shadow Bubble": {
+      "note": "10008859:Shadow Bubble",
+      "sha256": "140c81e91e71d84e677ab4c048efd6c2bf9806f6c338cad353c978f1aa4ccc63",
+      "original": "Spits Dark Element bubbles at the target, dealing damage and inflicting [Silence] for 8s."
+    }
+  },
+  "10008866": {
+    "Coin Boost": {
+      "note": "10008866:Coin Boost",
+      "sha256": "8bbf531d58716080d44595c598aab79fa7fd8a341f08f8c4d9c54eb6d6a12dcb",
+      "original": "Applies a [Pennywisp Mark] to the target for 20s. If the target is put in the Break state or defeated during that time, its [Pennywisp Mark] transfers to another nearby target and its duration refreshes, restoring 16 Energy to the applier. Can only trigger once every 15s."
+    },
+    "The More, the Merrier": {
+      "note": "10008866:The More, the Merrier",
+      "sha256": "7d9eac2a99cfb65d968776897645c93a91337a2fb54f34c745d086269593ff32",
+      "original": "During battle, each Dark-type Aniimo in the party increases the entire party’s Energy Regeneration Rate by 4%."
+    },
+    "High-Roller Toss": {
+      "note": "10008866:High-Roller Toss",
+      "sha256": "ea47b18d4cd62263c6f6576970c48792500c26b85b6a6d9bb73e5601b5dcb861",
+      "original": "Throws a giant Pennywisp that explodes on hit, dealing AoE damage and applying [Charm] to nearby targets for 3s."
+    }
+  },
+  "10008877": {
+    "Dewtide Surge": {
+      "note": "10008877:Dewtide Surge",
+      "sha256": "2bf10712605f57ccc7fd3502af80d4a2fc9e9df2ed12291e54002c4dc01e951f",
+      "original": "When a Water-type Aniimo on the team deals damage to a target with at least 10 stacks of Water Debuff, each stack provides 1.2% Water Elemental Boost. Also, the caster permanently gains 20 stacks of [Water Debuff]."
+    },
+    "Current Jet": {
+      "note": "10008877:Current Jet",
+      "sha256": "575f102b648716192074c53467aa56dc0b7721650cba3c9557e35f1b08b8c091",
+      "original": "Continuously deals damage in a straight line ahead. Each hit can consume 2 stacks of the caster's [Water Debuff] to deal additional damage equal to 50% Might."
+    },
+    "Whirlpool Dewdrop": {
+      "note": "10008877:Whirlpool Dewdrop",
+      "sha256": "c5ff0d22c81cd5ca76367dba9b6e3aac97b761769ce9a3767bf2dd3dcf3be4d0",
+      "original": "Fires a dewdrop that creates a whirlpool field, pulling targets in the area toward the center once. The dewdrop deals damage to targets in the area every second and applies 1 stack(s) of [Water Debuff], lasting 6s."
     }
   },
   "10008879": {
@@ -139,6 +305,11 @@
     "Thunderbond": {
       "note": "10008803:Thunderbond",
       "sha256": "22326b92ba66377d0eb4205c516a5ffc5e499519495a47c04df3fcdeeea6f895"
+    },
+    "Lightning Dart": {
+      "note": "10008803:Lightning Dart",
+      "sha256": "16b56b2bb133bbb422a5fa6e2d2c8eaae3e8a12194f4d96467daa4418acfcd0a",
+      "original": "Launches a lightning dart at the target, dealing damage to all targets along the way while drawing them closer over time."
     }
   },
   "10008921": {
@@ -153,6 +324,23 @@
       "sha256": "dd1f4726e16a1f16ec5fe9f29008ec732db11d73fdfa7a01f7a36ad8c96ef28d"
     }
   },
+  "10008923": {
+    "Sugar Overload": {
+      "note": "10008923:Sugar Overload",
+      "sha256": "47de1199e3c030d6bb2ea69113dd9405a2479fb888c9d7cfb239eb72478f7258",
+      "original": "When Sugartini deals Skill Damage or Ultimate Damage, immediately increases Ice allies’ Skill Damage by 32% for 6s."
+    },
+    "Sugarfish Wave": {
+      "note": "10008923:Sugarfish Wave",
+      "sha256": "83629636aa6a43ac840e713280bc548174691d0098c5b1625a75b534dbe4824a",
+      "original": "Applies an inheritable [Sugarfish Wave] to the caster for 30s. With [Sugarfish Wave], casting skills will summon a small Sugarfish to rush the target, dealing damage and applying 2 stacks of [Ice Debuff]. This can trigger once every 2s, up to 6 fish."
+    },
+    "Soft Pudding": {
+      "note": "10008923:Soft Pudding",
+      "sha256": "d77b6cd48bef3f0cf49eb90ab466894f1911d8b864f733bbb7630dec541791c8",
+      "original": "Tosses a pudding to a designated location. It explodes on landing to deal AoE damage. The target at the center of the blast radius deals 50% less Physical Damage for 8s."
+    }
+  },
   "10008932": {
     "Purifying Dance": {
       "note": "10008932",
@@ -163,6 +351,45 @@
     "Fire Bolt": {
       "note": "10008933",
       "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+    },
+    "Fire Kick": {
+      "note": "10008933:Fire Kick",
+      "sha256": "d657f581e9b4cfa06816d243f3cec5a3bb6ce4454f418b427cb8f4bb868cfd88",
+      "original": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s."
+    },
+    "Pebble Kick": {
+      "note": "10008933:Pebble Kick",
+      "sha256": "04cc1b4ec77df87dd5b114d0e4db34faaba49bb689b77d0c0e77e3c0ed92e182",
+      "original": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s."
+    }
+  },
+  "10008935": {
+    "Royal Pressure": {
+      "note": "10008935:Royal Pressure",
+      "sha256": "5a09859fe3d874f511a3680d26f35ef1c2da4b7a6361ca4ca7ccd59400ee179f",
+      "original": "Expands [Queen’s Domain]. When the Wind-type Aniimo switched in uses a skill, it triggers the domain, dealing damage to targets within range. The trigger interval is no less than 0.5s, and the domain lasts 20s."
+    },
+    "Queen’s Blessing": {
+      "note": "10008935:Queen’s Blessing",
+      "sha256": "01f8ce8be6bbdc4b770e862de0b952a9264eb409df9715fd367bb90d2403b83e",
+      "original": "Restores HP to all allied Wind-type Aniimo. The amount restored equals 9% Max HP of the caster. If [Queen’s Domain] is expanded, it applies to all allies’ Wind-type Aniimo within the domain."
+    },
+    "Queen’s Protection": {
+      "note": "10008935:Queen’s Protection",
+      "sha256": "b05f5e8049dc87ff14b2c2aa395d5fe0635e9f2546404c237e0b384619f86ad5",
+      "original": "Royalby restores 4 EP when casting a skill. When its own skill damages a target, it restores 2 EP."
+    }
+  },
+  "10008938": {
+    "Bubbles": {
+      "note": "10008938:Bubbles",
+      "sha256": "841219da907be2f4bdf2fc925f7d1b27257895cca1396d3cd4317fabeb3b800f",
+      "original": "Creates a bubble field. Each time a teammate casts a Water skill inside the field, 1 bubble is generated, up to 6 bubbles. Lasts 15s. Press the skill button again to detonate all bubbles. Each bubble restores 4 EP. After absorbing a puddle, restores an additional 10 EP."
+    },
+    "Crazy Bubbles": {
+      "note": "10008938:Crazy Bubbles",
+      "sha256": "9f07332487c4931ad14fcb0ec6b45f025b7c2df6a8fe7fe8ddeae173907c870b",
+      "original": "Quickly creates 6 bubbles and increases party members’ Water damage by 16% for 30s."
     }
   },
   "10008943": {
@@ -177,6 +404,54 @@
       "sha256": "6fab17b65a60d1ba1ca1f0222c4b5b78eb2be6dc2d627487d20545dcba8cf84a"
     }
   },
+  "10008968": {
+    "Turbo Boost": {
+      "note": "10008968:Turbo Boost",
+      "sha256": "1cfab5951d901835fe75efec5caf095b8f9bf98cba092c64bf4bc37199406698",
+      "original": "Using a skill or Ultimate grants the caster 1 stack of [Turbo Boost], causing the next Basic Attack to deal an additional 65% damage and BREAK. Up to 2 stacks can exist at a time. Upon entering combat, Jeburst gains one Ultimate that costs no resources. This refreshes every 120s."
+    },
+    "Skyward Torrent": {
+      "note": "10008968:Skyward Torrent",
+      "sha256": "c5c4d5d1392082721447fe1438c6243a216d0bc077960ec17cc217871b147203",
+      "original": "Enters the [Jet Flight] state for 10s. During this time, basic attacks are enhanced, each dealing damage equal to 30 Might. Exits [Jet Flight] when time runs out or after being hit 15 times."
+    }
+  },
+  "10008973": {
+    "Surging Wave": {
+      "note": "10008973:Surging Wave",
+      "sha256": "712b9322150bfc4e6fbbf6e6e0bc18b17fac01eed29bb5a97263fc84103b22ef",
+      "original": "When a skill deals damage, it additionally inflicts 2 stacks of [Water Debuff]. After moving a total of 40m, enters [Frenzied Assault], gaining a 25% Water Elemental Boost for 10s."
+    },
+    "High-Speed Cut": {
+      "note": "10008973:High-Speed Cut",
+      "sha256": "ccc19af7a0b883984ddf2eebb750d8b519cda7113ddbf8afdb812a614e148fba",
+      "original": "Spins rapidly, slashing all nearby targets. Reduces the distance required to enter [Frenzied Assault] by 50% for 15s."
+    }
+  },
+  "10008984": {
+    "Heart Spike": {
+      "note": "10008984:Heart Spike",
+      "sha256": "5dd6531f5b8035a39d14689c8489c7bc70f0f2322fdfd789492c29168346beab",
+      "original": "Landing a CRIT grants 1 stack of [Shadow]. Accumulating 8 stacks of [Shadow] turns the next Basic Attack into an enhanced Tail Hook attack, dealing damage equal to 45 Might to the locked-on target and restoring 3% of the caster’s lost HP."
+    },
+    "Shadow Avatar": {
+      "note": "10008984:Shadow Avatar",
+      "sha256": "c512becd6dd796aed3fcbd01cd3573cc545298784505d3506a783b63da04fbc2",
+      "original": "Blinks to the target and deals damage once. Cast the second stage to slam the ground. If the second-stage damage lands a Crit, immediately gains max stacks of [Shadow] (8 stacks). The second-stage skill grants additional Crit Rate ranging from 0% to 30%; the farther the target, the higher the bonus."
+    }
+  },
+  "10008995": {
+    "Tidal Heart": {
+      "note": "10008995:Tidal Heart",
+      "sha256": "95a846cc1496fb0b9c497db725ef8225b37110abd4912fbddfeab6d42f94f441",
+      "original": "While in water terrain or after absorbing water, increases Water Elemental Boost by 25% for 20s."
+    },
+    "Flowing Water Slash": {
+      "note": "10008995:Flowing Water Slash",
+      "sha256": "d257cd7e370064b670b7d2babf73e0c6ca52246866c03a190b1530f719f2f401",
+      "original": "Gathers water and unleashes 3 consecutive slashes. Hitting the target with all slashes triggers an additional powerful slash. When near a water environment, absorbs water and empowers the slashes into water blade slashes, dealing additional damage equal to 30% Might."
+    }
+  },
   "10008996": {
     "Hydro Roll": {
       "note": "10008996",
@@ -187,6 +462,28 @@
     "Fire Bolt": {
       "note": "10008933",
       "sha256": "8396fdc79bc1fb9b69906be913f4edfab6ab465e7dbd68e48c1efdf71de928fd"
+    },
+    "Fire Kick": {
+      "note": "10008933:Fire Kick",
+      "sha256": "d657f581e9b4cfa06816d243f3cec5a3bb6ce4454f418b427cb8f4bb868cfd88",
+      "original": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s."
+    },
+    "Pebble Kick": {
+      "note": "10008933:Pebble Kick",
+      "sha256": "04cc1b4ec77df87dd5b114d0e4db34faaba49bb689b77d0c0e77e3c0ed92e182",
+      "original": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s."
+    }
+  },
+  "10009001": {
+    "Wind Counter": {
+      "note": "10009001:Wind Counter",
+      "sha256": "18125d3ba909706f905e28cd27197c2aa12d2877cb569d0241fec2608ec6649c",
+      "original": "Enters a defensive stance, increasing Damage Reduction by 30% and immediately counterattacking when hit. If attacked at the moment the skill is cast, additionally increases BREAK Efficiency by 20% for 10s and [stuns] the target for 1.5s."
+    },
+    "Counter Strike": {
+      "note": "10009001:Counter Strike",
+      "sha256": "445607c1a9ab3d3a4f96f3de14973bc05d848a68f6e8f17484a5d188233153de",
+      "original": "After being attacked, increases BREAK efficiency by 25% for 10s."
     }
   },
   "10009034": {

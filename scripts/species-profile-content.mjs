@@ -4,6 +4,9 @@ import {p2bProfileNotes} from './p2b-profile-notes.mjs';
 
 const evidence = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-profile-evidence.json', import.meta.url)));
 const batch2 = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-batch2-evidence.json', import.meta.url)));
+const batch4 = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-batch4-evidence.json', import.meta.url)));
+const batch4Editorial = JSON.parse(fs.readFileSync(new URL('../src/locales/aniimo-batch4-editorial.json', import.meta.url)));
+export const batch4Ids = new Set(Object.keys(batch4.profiles));
 const batch3 = JSON.parse(fs.readFileSync(new URL('../src/data/aniimo-batch3-evidence.json', import.meta.url)));
 const batch3Comparisons = JSON.parse(fs.readFileSync(new URL('../src/locales/aniimo-batch3-comparisons.json', import.meta.url)));
 const batch3Notes = JSON.parse(fs.readFileSync(new URL('../src/locales/aniimo-batch3-notes.json', import.meta.url)));
@@ -54,16 +57,17 @@ const copy = {
 };
 
 export function profileSkillReference(wikiId,lang){
-  const record=(batch3.profiles[wikiId]||batch2.profiles[wikiId]||evidence.profiles[wikiId])?.[lang];
+  const record=(batch4.profiles[wikiId]||batch3.profiles[wikiId]||batch2.profiles[wikiId]||evidence.profiles[wikiId])?.[lang];
   if(!record)return [];
   const skills=record.skills||record.groups.flatMap((group,i)=>group.skills.map((name,j)=>[name,...reviewedTraining.records[wikiId].groups[i][j]]));
   return skills.filter(([,cost,power])=>cost!==null&&power!==null&&power>0).slice(0,2);
 }
 
 export function speciesProfileContent(wikiId, lang, escape, trainingGuide, profileUrl) {
-  const third = batch3Ids.has(wikiId);
+  const fourth = batch4Ids.has(wikiId);
+  const third = fourth || batch3Ids.has(wikiId);
   const extra = third || batch2Ids.has(wikiId);
-  const source = third ? batch3 : extra ? batch2 : evidence;
+  const source = fourth ? batch4 : third ? batch3 : extra ? batch2 : evidence;
   const record = source.profiles[wikiId]?.[lang];
   const identity = localizations.records[wikiId]?.localizationEvidence[lang];
   assert.ok(record && identity?.status === 'official', `Missing Wiki profile ${wikiId} in ${lang}`);
@@ -98,17 +102,17 @@ export function speciesProfileContent(wikiId, lang, escape, trainingGuide, profi
   const skills = section(q.skillList, `<div class="profile-skill-groups">${record.groups.map((group,groupIndex) => `<div><h3>${escape(group.heading)}</h3>${list(group.skills,(skill,index)=>skillLine(skill,groupIndex,index))}</div>`).join('')}</div>`,third?'FIELD_SPECIFIC':'');
   const training = (extra&&!record.resonance)?'':section(trainingTitle,`<dl class="profile-stats">${reviewedTraining.training.map(([tier,required,quantity])=>`<div><dt>${escape(rank)} ${tier}</dt><dd>${escape(level)} ${required}</dd><p>${escape(item)}: ${escape(extra?batchCopy[lang][3]:'Phenomena Crystal')} ×${quantity}</p></div>`).join('')}</dl><p><a href="${escape(trainingGuide)}">${escape(guideLabel)}</a></p>`,verified);
 
-  const habitats = record.habitats.length ? section(q.habitats, list(record.habitats, escape),verified) : '';
+  const habitats = record.habitats.length ? section(q.habitats, list(record.habitats, escape),verified) : fourth?section(q.habitats,'<p>UNKNOWN</p>','UNKNOWN'):'';
   const evolution = record.evolution ? section(q.evolution, list([record.evolution], node),verified) : '';
   const example = extra ? (() => {
     const [verifiedLabel,analysisLabel,unknown]=batchCopy[lang];
-    const [mechanism,analysis]=(third?batch3Notes:batchNotes)[wikiId][lang];
+    const [mechanism,analysis]=(fourth?batch4Editorial[wikiId].notes:(third?batch3Notes:batchNotes)[wikiId])[lang];
     return section(verifiedLabel,`<p>${escape(mechanism)} <a href="${escape(record.source)}">Wiki</a></p>`,verified)
       + section(analysisLabel,`<p>${escape(analysis)}</p><p>${escape(unknown)}${third?' <small>UNKNOWN</small>':''}</p>`,third?'EDITORIAL':'');
   })() : p2bProfileNotes(wikiId, lang, record, evidence.profiles[wikiId].en, escape);
   const compareLabels={en:'Compare the trigger', 'zh-CN':'对照触发条件','zh-TW':'比較觸發條件',ja:'発動条件を比べる'};
   const comparison=third?(()=>{
-    const [slug,...cases]=batch3Comparisons[wikiId];
+    const [slug,...cases]=fourth?batch4Editorial[wikiId].comparison:batch3Comparisons[wikiId];
     return section(compareLabels[lang],`<p>${escape(cases[Object.keys(batchCopy).indexOf(lang)])}</p><p><a href="${profileUrl(slug)}">${escape(slug[0].toUpperCase()+slug.slice(1))}</a></p>`,'EDITORIAL');
   })():'';
   return {

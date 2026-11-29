@@ -34,7 +34,7 @@ const matches=row=>{
 const comparisonButton=row=>`<button type="button" data-skill-id="${esc(row.id)}" aria-pressed="${selected.has(row.id)}">${esc(selected.has(row.id)?text.remove:text.compare)}<span class="sr-only"> ${esc(row.name)} · ${esc(row.formName)}</span></button>`;
 const stats=row=>`<dl class="skill-metrics"><div><dt>${esc(text.cost)}</dt><dd>${esc(row.cost)}</dd></div><div><dt>${esc(text.power)}</dt><dd>${esc(row.power)}</dd></div></dl>`;
 const explanation=row=>`<p><strong>${esc(text.effect)}</strong> ${esc(row.effect)}</p><p><strong>${esc(text.trigger)}</strong> ${esc(row.trigger)}</p>`;
-const card=row=>`<article><h2>${esc(row.name)}</h2><p><a href="${esc(row.profile)}">${esc(row.formName)}</a> · ${esc(row.groupName)}</p>${stats(row)}<details open><summary>${esc(row.effect?text.official:text.detail)}</summary>${explanation(row)}<p><a href="${esc(row.source)}">Wiki</a></p></details>${comparisonButton(row)}</article>`;
+const card=row=>`<article><h2>${esc(row.name)}</h2><p><a href="${esc(row.profile)}">${esc(row.formName)}</a> · ${esc(row.groupName)}</p>${stats(row)}<details open><summary>${esc(row.effect?text.official:text.detail)}</summary>${explanation(row)}${row.original?`<details lang="en"><summary><span lang="${esc(document.documentElement.lang)}">${esc(text.originalText)}</span></summary><blockquote>${esc(row.original)}</blockquote></details>`:''}<p><a href="${esc(row.source)}">Wiki</a></p></details>${comparisonButton(row)}</article>`;
 function render(message=''){
   const filtered=rows.filter(matches).sort((a,b)=>Number(Boolean(b.effect))-Number(Boolean(a.effect)));
   results.innerHTML=filtered.length?filtered.slice(0,limit).map(card).join(''):`<p>${esc(text.empty)}</p>`;

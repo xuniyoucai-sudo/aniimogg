@@ -638,5 +638,992 @@
       "行動制限を解除して後退し、20秒間分身を残します。分身は攻撃を受けず、通常攻撃とスキルをまねて元の20%のダメージを与えます。",
       "再使用で位置を交換します。使用者から20 mを超えて離れると分身は消えます。"
     ]
+  },
+  "10008813:Sludge Clearing": {
+    "skill": "Sludge Clearing",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "A skill hit on the bruised side adds six Water stacks and 35 Might damage, removing the mark.",
+      "Place the mark on the far side with the last basic hit."
+    ],
+    "zh-CN": [
+      "技能从瘀痕一侧命中后，移除标记、叠6层水减益，并造成35威能伤害。",
+      "普攻末段在远侧留下标记。"
+    ],
+    "zh-TW": [
+      "技能從瘀痕側命中時，移除標記、疊6層水減益，並造成35威能傷害。",
+      "普攻末段在遠側留下標記。"
+    ],
+    "ja": [
+      "あざの側にスキルを当てると印が消え、水デバフ6層とMight 35相当のダメージが入ります。",
+      "通常攻撃の最終段で奥側に印が付きます。"
+    ]
+  },
+  "10008813:Frogs Love Baths": {
+    "skill": "Frogs Love Baths",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Swings for three hits. Consuming three Water stacks increases this skill’s Might by 35%.",
+      "Check for at least ten Water Debuff stacks on the target."
+    ],
+    "zh-CN": [
+      "向前连打3次。消耗3层水减益后，本技能威能提高35%。",
+      "目标至少要有10层水减益。"
+    ],
+    "zh-TW": [
+      "向前連打3次。消耗3層水減益後，這招的威能增加35%。",
+      "目標至少須有10層水減益。"
+    ],
+    "ja": [
+      "前方に3回攻撃します。水デバフを3層消費するとこの技のMightが35%上がります。",
+      "対象の水デバフは10層以上必要です。"
+    ]
+  },
+  "10008813:Rain-Pond Leaf Strike": {
+    "skill": "Rain-Pond Leaf Strike",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "The upward strike reduces the target’s healing received by 70% for 20 seconds.",
+      "Hit the target after the forward dash."
+    ],
+    "zh-CN": [
+      "上挑使目标受到的治疗降低70%，持续20秒。",
+      "前冲后命中目标。"
+    ],
+    "zh-TW": [
+      "上挑使目標受到的治療降低70%，維持20秒。",
+      "向前衝刺後命中目標。"
+    ],
+    "ja": [
+      "打ち上げで、対象が受ける回復量を20秒間70%下げます。",
+      "前進後に対象へ当てます。"
+    ]
+  },
+  "10008825:Windveil Harvest": {
+    "skill": "Windveil Harvest",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "Returns 1.5 Energy to the ally who dealt the hit. It can trigger once per 0.5 seconds.",
+      "An ally deals Wind critical damage."
+    ],
+    "zh-CN": [
+      "打出这次攻击的队友回复1.5能量，每0.5秒最多触发一次。",
+      "队友造成风属性暴击伤害。"
+    ],
+    "zh-TW": [
+      "打出這次攻擊的隊友回復1.5能量，每0.5秒最多觸發一次。",
+      "隊友造成風屬性暴擊傷害。"
+    ],
+    "ja": [
+      "攻撃した味方がエナジーを1.5回復します。発動間隔は0.5秒です。",
+      "味方が風属性の会心ダメージを与えます。"
+    ]
+  },
+  "10008825:Mesmerwave Recharge": {
+    "skill": "Mesmerwave Recharge",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "On hit, the team gains 16% Energy recovery rate. The stronger bonus is 27% for 20 seconds.",
+      "Hit a target under Bewilder or in Break for the stronger effect."
+    ],
+    "zh-CN": [
+      "命中为全队提供16%回能速度加成。强化效果为27%，持续20秒。",
+      "命中处于 Bewilder 或击破状态的目标可触发强化。"
+    ],
+    "zh-TW": [
+      "命中可讓全隊回能速度提高16%。強化後提高27%，維持20秒。",
+      "命中處於 Bewilder 或擊破狀態的目標可觸發強化。"
+    ],
+    "ja": [
+      "命中でチームのエナジー回復速度が16%上がります。強化時は20秒間27%です。",
+      "Bewilderかブレイク中の敵に当てると強化されます。"
+    ]
+  },
+  "10008825:Wind Bomb Therapy": {
+    "skill": "Wind Bomb Therapy",
+    "group": "healing",
+    "original": true,
+    "en": [
+      "The bomb hurts its target and heals the team on return for 5% of the caster’s maximum HP. Up to five bounces.",
+      "The bomb must bounce back to Mesmerowl for healing."
+    ],
+    "zh-CN": [
+      "风弹去程伤敌，回弹按施放者生命上限的5%治疗全队，最多弹跳5次。",
+      "风弹须弹回 Mesmerowl 才会治疗。"
+    ],
+    "zh-TW": [
+      "風彈去程傷敵，回彈依施放者生命上限的5%回復全隊，最多彈跳5次。",
+      "風彈彈回 Mesmerowl 才會治療。"
+    ],
+    "ja": [
+      "風弾は敵にダメージを与え、戻る際に使用者の最大HPの5%分をチーム全体に回復します。最大5回跳ね返ります。",
+      "回復は弾がMesmerowlへ戻ると発生します。"
+    ]
+  },
+  "10008833:Bubble Energy": {
+    "skill": "Bubble Energy",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "In battle, gain one Bubble Energy every four seconds and three when a skill damages a target.",
+      "Stored Bubble Energy reaches ten to enhance the next skill."
+    ],
+    "zh-CN": [
+      "战斗中每4秒获得1点泡泡能量，技能造成伤害可获得3点。",
+      "泡泡能量攒到10点后强化下一招。"
+    ],
+    "zh-TW": [
+      "戰鬥中每4秒獲得1點泡泡能量，技能造成傷害時獲得3點。",
+      "累計10點後強化下一招。"
+    ],
+    "ja": [
+      "戦闘中は4秒ごとに1、スキルでダメージを与えると3バブルエナジーを得ます。",
+      "10たまると次のスキルが強化されます。"
+    ]
+  },
+  "10008833:Baa Bubble Wave": {
+    "skill": "Baa Bubble Wave",
+    "group": "shield",
+    "original": true,
+    "en": [
+      "Allies in the wave path gain a 10-second shield for 7% of the caster’s max HP, or 14% when Energy Full.",
+      "Send the wave through allies. Check Energy Full before the cast for the larger shield."
+    ],
+    "zh-CN": [
+      "沿波浪路线的队友获得持续10秒、相当于施放者生命上限7%的护盾，满能时为14%。",
+      "波浪要经过队友。想要大盾，施放前检查是否满能。"
+    ],
+    "zh-TW": [
+      "沿波浪路徑的隊友獲得10秒護盾，護盾量為施放者生命上限7%，滿能時為14%。",
+      "讓波浪經過隊友。要上較厚的護盾，施放前先確認滿能。"
+    ],
+    "ja": [
+      "波の進路上の味方に、使用者の最大HPの7%分のシールドを10秒付与します。Energy Full中は14%です。",
+      "味方が波の進路に入るようにし、強化する場合は発動前にEnergy Fullを確認します。"
+    ]
+  },
+  "10008833:Dark Tide Wave Assault": {
+    "skill": "Dark Tide Wave Assault",
+    "group": "shield",
+    "original": true,
+    "en": [
+      "The wave takes 50% of shields along its path, or 80% when Energy Full, to make the caster a 10-second shield.",
+      "Enemies along the wave must have shields to siphon."
+    ],
+    "zh-CN": [
+      "波浪吸取沿途护盾值的50%，满能时为80%，为施放者形成10秒护盾。",
+      "波浪路径上要有带护盾的目标。"
+    ],
+    "zh-TW": [
+      "波浪吸取沿途護盾值的50%，滿能時為80%，使施放者獲得10秒護盾。",
+      "波浪路徑上須有帶護盾的目標。"
+    ],
+    "ja": [
+      "波の進路上のシールドを50%、Energy Full中は80%吸収し、使用者に10秒のシールドを張ります。",
+      "進路上にシールドを持つ対象が必要です。"
+    ]
+  },
+  "10008844:Knuckle Burst": {
+    "skill": "Knuckle Burst",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Six Strike Points grant six seconds of enhanced skills without charging. First skill hits in that window add two Ice stacks.",
+      "A skill’s first hit gives one point, or two after charging."
+    ],
+    "zh-CN": [
+      "6点打击点数开启6秒免蓄力强化，期间技能首击加2层冰减益。",
+      "技能首击给1点，蓄力后的首击给2点。"
+    ],
+    "zh-TW": [
+      "6點打擊點數可開啟6秒免蓄力強化，期間技能首擊加2層冰減益。",
+      "技能首擊給1點，蓄力後首擊給2點。"
+    ],
+    "ja": [
+      "打撃ポイント6で6秒間チャージ不要になり、技の初撃で氷デバフを2層付けます。",
+      "技の最初の命中で1ポイント、チャージ後は2ポイント得ます。"
+    ]
+  },
+  "10008844:Springloaded Hammer Strike": {
+    "skill": "Springloaded Hammer Strike",
+    "group": "control",
+    "original": true,
+    "en": [
+      "A hit slows by 30% for five seconds. Spending five Ice stacks adds a three-second freeze. Charging increases range and Might by 30%.",
+      "Hit the enemy and check five Ice stacks if you need the freeze."
+    ],
+    "zh-CN": [
+      "锤击命中减速30%，持续5秒。消耗5层冰减益可再冻结3秒。蓄力增加30%范围和威能。",
+      "要冻结时，确认命中的敌人有5层冰减益。"
+    ],
+    "zh-TW": [
+      "鎚擊命中時減速30%，維持5秒。消耗5層冰減益可追加3秒凍結。蓄力增加30%範圍與威能。",
+      "需要凍結時，先確認命中的敵人有5層冰減益。"
+    ],
+    "ja": [
+      "命中で5秒間30%減速します。氷デバフ5層を使えば3秒凍結を追加できます。チャージで範囲とMightが30%上がります。",
+      "凍結を狙うなら、命中する敵に氷デバフが5層必要です。"
+    ]
+  },
+  "10008844:Lightning Spring Fist": {
+    "skill": "Lightning Spring Fist",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The charged three-hit sequence extends reach and adds 80% Might damage to shields. Hits one and two knock back. Hit three makes Jabster dash.",
+      "Charge before the punches to get these extra effects."
+    ],
+    "zh-CN": [
+      "蓄力三连拳增加射程，对盾追加80%威能伤害。前两击击退，第三击命中时前冲。",
+      "出拳前蓄力以获得额外效果。"
+    ],
+    "zh-TW": [
+      "蓄力三連拳拉長攻擊範圍，對護盾追加80%威能傷害。前兩擊擊退，第三擊命中時衝刺。",
+      "出拳前蓄力才有這些額外效果。"
+    ],
+    "ja": [
+      "チャージした3連撃は範囲が広がり、シールドにMightの80%分を追加します。1、2撃目はノックバックし、3撃目が当たると前進します。",
+      "追加効果にはパンチ前のチャージが必要です。"
+    ]
+  },
+  "10008859:Bubble Gachapon": {
+    "skill": "Bubble Gachapon",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Jackpot clears the slots and gives ten seconds of 60% more basic attack damage while draws stop.",
+      "Basic attacks draw a color until you get five of one color or a gold bubble."
+    ],
+    "zh-CN": [
+      "Jackpot 清空颜色槽，暂停抽泡泡，普攻伤害提高60%，持续10秒。",
+      "普攻抽取颜色，凑满5个同色或抽到金色便触发。"
+    ],
+    "zh-TW": [
+      "Jackpot 清空顏色欄，暫停抽泡泡，普攻傷害提高60%，維持10秒。",
+      "普攻會抽顏色，集滿5個同色或抽到金色就觸發。"
+    ],
+    "ja": [
+      "Jackpotになると色スロットが空になり、抽選が止まり、通常攻撃ダメージが10秒間60%上がります。",
+      "通常攻撃で抽選し、同色5個か金色1個を出します。"
+    ]
+  },
+  "10008859:Enhanced Bubble": {
+    "skill": "Enhanced Bubble",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Orange hits an area, blue returns five Energy on hit and purple adds 20% damage. Gold and rainbow combine all three.",
+      "The draw determines the effect. Jackpot guarantees rainbow."
+    ],
+    "zh-CN": [
+      "橙色打范围，蓝色命中回5点能量，紫色追加20%伤害。金色和彩色兼有三种效果。",
+      "颜色由抽取决定，Jackpot 期间必出彩色。"
+    ],
+    "zh-TW": [
+      "橙色打範圍，藍色命中回5點能量，紫色追加20%傷害。金色和彩色都有三種效果。",
+      "效果看抽到的顏色，Jackpot 期間必出彩色。"
+    ],
+    "ja": [
+      "橙は範囲攻撃、青は命中でエナジー5回復、紫は20%の追加ダメージです。金と虹には3つすべてが付きます。",
+      "通常は抽選で決まり、Jackpot中は虹が確定します。"
+    ]
+  },
+  "10008859:Shadow Bubble": {
+    "skill": "Shadow Bubble",
+    "group": "control",
+    "original": true,
+    "en": [
+      "The Dark bubble deals damage and silences its target for eight seconds.",
+      "Hit the target with Shadow Bubble."
+    ],
+    "zh-CN": [
+      "暗属性泡泡造成伤害，并让目标沉默8秒。",
+      "Shadow Bubble 须命中目标。"
+    ],
+    "zh-TW": [
+      "暗屬性泡泡造成傷害，並使目標沉默8秒。",
+      "Shadow Bubble 必須命中。"
+    ],
+    "ja": [
+      "闇属性の泡でダメージを与え、対象を8秒間沈黙させます。",
+      "Shadow Bubbleを対象に当てます。"
+    ]
+  },
+  "10008866:Coin Boost": {
+    "skill": "Coin Boost",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "A 20-second mark transfers to a nearby enemy and refreshes, returning 16 Energy to its applier. Once per 15 seconds.",
+      "The marked enemy must Break or be defeated during the mark."
+    ],
+    "zh-CN": [
+      "标记持续20秒。转移到附近敌人时刷新，并为施加者回16点能量，每15秒最多触发一次。",
+      "标记期间，目标须被击破或击败。"
+    ],
+    "zh-TW": [
+      "標記維持20秒。轉移到附近敵人時刷新，並替施加者回復16點能量，每15秒最多觸發一次。",
+      "標記期間，目標須被擊破或打倒。"
+    ],
+    "ja": [
+      "印は20秒間持続し、近くの敵へ移ると時間を更新して付与者にエナジーを16戻します。再発動まで15秒かかります。",
+      "印がある敵がブレイクするか倒れることが条件です。"
+    ]
+  },
+  "10008866:The More, the Merrier": {
+    "skill": "The More, the Merrier",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "The group gains 4% Energy recovery rate per Dark Aniimo in the party.",
+      "Active in battle. Count the party’s Dark forms."
+    ],
+    "zh-CN": [
+      "队伍里每有一名暗属性伊莫，全队回能速度提高4%。",
+      "战斗中生效，按队伍中暗属性形态计数。"
+    ],
+    "zh-TW": [
+      "隊伍每有一名暗屬性伊莫，全隊回能速度提高4%。",
+      "戰鬥中生效，依隊伍內暗屬性形態計算。"
+    ],
+    "ja": [
+      "パーティーの闇属性Aniimo1体につき、全員のエナジー回復速度が4%上がります。",
+      "戦闘中に適用されます。編成内の闇属性を数えます。"
+    ]
+  },
+  "10008866:High-Roller Toss": {
+    "skill": "High-Roller Toss",
+    "group": "control",
+    "original": true,
+    "en": [
+      "The exploding Pennywisp damages an area and charms nearby targets for three seconds.",
+      "Land the toss to start the explosion."
+    ],
+    "zh-CN": [
+      "Pennywisp 爆炸造成范围伤害，并魅惑附近目标3秒。",
+      "让投掷物命中后爆炸。"
+    ],
+    "zh-TW": [
+      "Pennywisp 爆炸造成範圍傷害，並魅惑附近目標3秒。",
+      "投擲物命中後才會爆炸。"
+    ],
+    "ja": [
+      "Pennywispの爆発は範囲ダメージを与え、周囲の対象を3秒間魅了します。",
+      "投げたPennywispを当てると爆発します。"
+    ]
+  },
+  "10008877:Dewtide Surge": {
+    "skill": "Dewtide Surge",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Each stack on the enemy provides 1.2% Water Elemental Boost for a Water ally’s damage. Dewple also permanently holds 20 Water stacks.",
+      "A Water teammate damages an enemy with at least ten Water Debuff stacks."
+    ],
+    "zh-CN": [
+      "敌方每层水减益为水队友提供1.2%水属性增益。Dewple 自身还常驻20层水减益。",
+      "水队友造成伤害，且敌方至少有10层水减益。"
+    ],
+    "zh-TW": [
+      "敵方每層水減益為水屬隊友提供1.2%水屬性增益。Dewple 自己也常駐20層水減益。",
+      "水屬隊友造成傷害，且敵方至少有10層水減益。"
+    ],
+    "ja": [
+      "敵の層1つにつき、水属性の味方に水属性効果が1.2%加わります。Dewple自身は水デバフ20層を常時持ちます。",
+      "水属性の味方が、水デバフ10層以上の敵にダメージを与えます。"
+    ]
+  },
+  "10008877:Current Jet": {
+    "skill": "Current Jet",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The forward jet can spend two of the caster’s Water stacks per hit to add 50% Might damage.",
+      "Keep the target in the line and check the caster’s own stacks."
+    ],
+    "zh-CN": [
+      "前方水柱每次命中可消耗自身2层水减益，追加50%威能伤害。",
+      "让目标留在直线内，并查看施放者自己的层数。"
+    ],
+    "zh-TW": [
+      "前方水柱每次命中可消耗自身2層水減益，追加50%威能傷害。",
+      "讓目標留在直線內，並查看施放者自己的層數。"
+    ],
+    "ja": [
+      "前方の水流は、1ヒットごとに自分の水デバフを2層消費し、Mightの50%分を追加できます。",
+      "攻撃の直線上に敵を入れ、自分の層を確認します。"
+    ]
+  },
+  "10008877:Whirlpool Dewdrop": {
+    "skill": "Whirlpool Dewdrop",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "The six-second field pulls targets inward once, then damages and applies one Water stack per second.",
+      "Targets need to be in the field to take its pulses."
+    ],
+    "zh-CN": [
+      "场地持续6秒，先聚拢一次，随后每秒造成伤害并叠1层水减益。",
+      "目标要在场地内才能受到持续攻击。"
+    ],
+    "zh-TW": [
+      "場地維持6秒，先聚攏一次，接著每秒造成傷害並疊1層水減益。",
+      "目標在場地裡才會受到後續攻擊。"
+    ],
+    "ja": [
+      "6秒間の渦が敵を一度引き寄せ、その後は毎秒ダメージと水デバフ1層を与えます。",
+      "継続効果は範囲内の対象に当たります。"
+    ]
+  },
+  "10008923:Sugar Overload": {
+    "skill": "Sugar Overload",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Ice allies gain 32% more skill damage for six seconds.",
+      "Sugartini deals skill or Ultimate damage."
+    ],
+    "zh-CN": [
+      "冰属性队友技能伤害提高32%，持续6秒。",
+      "Sugartini 的技能或终极技造成伤害。"
+    ],
+    "zh-TW": [
+      "冰屬隊友技能傷害提高32%，維持6秒。",
+      "Sugartini 用技能或終極技造成傷害。"
+    ],
+    "ja": [
+      "氷属性の味方のスキルダメージが6秒間32%上がります。",
+      "Sugartiniがスキルか必殺技でダメージを与えます。"
+    ]
+  },
+  "10008923:Sugarfish Wave": {
+    "skill": "Sugarfish Wave",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "The 30-second effect summons up to six fish, each applying two Ice stacks. At most one fish per two seconds.",
+      "Use skills while Sugarfish Wave is active."
+    ],
+    "zh-CN": [
+      "状态维持30秒，最多召出6条鱼，每条施加2层冰减益。每2秒最多1条。",
+      "Sugarfish Wave 生效时施放技能。"
+    ],
+    "zh-TW": [
+      "狀態維持30秒，最多叫出6條魚，每條施加2層冰減益。每2秒最多1條。",
+      "Sugarfish Wave 生效時使用技能。"
+    ],
+    "ja": [
+      "30秒間に最大6匹の魚を呼び、1匹につき氷デバフを2層付けます。間隔は2秒です。",
+      "Sugarfish Wave中にスキルを使います。"
+    ]
+  },
+  "10008923:Soft Pudding": {
+    "skill": "Soft Pudding",
+    "group": "debuff",
+    "original": true,
+    "en": [
+      "The central target deals 50% less physical damage for eight seconds. The landing also deals area damage.",
+      "Land the pudding so the intended target is at the blast center."
+    ],
+    "zh-CN": [
+      "爆炸中心的目标物理伤害降低50%，持续8秒。落地时还会造成范围伤害。",
+      "让目标处于布丁落点的爆炸中心。"
+    ],
+    "zh-TW": [
+      "爆炸中心的目標物理傷害降低50%，維持8秒。落地時也會造成範圍傷害。",
+      "讓目標位於布丁落點的爆炸中心。"
+    ],
+    "ja": [
+      "爆発の中心にいる対象の物理ダメージが8秒間50%低下します。着弾時は範囲ダメージも発生します。",
+      "狙う敵が爆発の中心に入るように投げます。"
+    ]
+  },
+  "10008935:Royal Pressure": {
+    "skill": "Royal Pressure",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The domain damages enemies within range for up to 20 seconds, with at least 0.5 seconds between triggers.",
+      "Switch to a Wind Aniimo and cast a skill while the domain is active."
+    ],
+    "zh-CN": [
+      "领域持续20秒，触发时对范围内敌人造成伤害，触发间隔至少0.5秒。",
+      "开领域后切到风属性伊莫并施放技能。"
+    ],
+    "zh-TW": [
+      "領域維持20秒，觸發時傷害範圍內敵人，間隔至少0.5秒。",
+      "開領域後切換風屬性伊莫並使用技能。"
+    ],
+    "ja": [
+      "領域は20秒間続き、発動時に範囲内の敵を攻撃します。間隔は最短0.5秒です。",
+      "領域中に風属性のAniimoへ交代してスキルを使います。"
+    ]
+  },
+  "10008935:Queen’s Blessing": {
+    "skill": "Queen’s Blessing",
+    "group": "healing",
+    "original": true,
+    "en": [
+      "Heals eligible Wind allies for 9% of the caster’s maximum HP.",
+      "With Queen’s Domain expanded, check that the Wind allies are inside it."
+    ],
+    "zh-CN": [
+      "按施放者生命上限的9%治疗符合条件的风属性友方。",
+      "女王领域展开时，确认风属性友方在领域内。"
+    ],
+    "zh-TW": [
+      "依施放者生命上限的9%治療符合條件的風屬友方。",
+      "女王領域展開時，確認風屬隊友在領域內。"
+    ],
+    "ja": [
+      "条件を満たす風属性の味方を使用者の最大HPの9%分回復します。",
+      "Queen’s Domainが展開中なら、風属性の味方が範囲内にいるか確認します。"
+    ]
+  },
+  "10008935:Queen’s Protection": {
+    "skill": "Queen’s Protection",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "Casting restores four EP. Damage from Royalby’s own skill restores two EP.",
+      "Casting and damaging the target are separate checks."
+    ],
+    "zh-CN": [
+      "施放技能回4点 EP，自身技能造成伤害可回2点 EP。",
+      "施放和造成伤害分别判定。"
+    ],
+    "zh-TW": [
+      "使用技能回4點 EP，自身技能造成傷害可回2點 EP。",
+      "施放與造成傷害各自判定。"
+    ],
+    "ja": [
+      "スキルを使うとEPが4、自分のスキルでダメージを与えるとEPが2回復します。",
+      "使用とダメージは別々に判定されます。"
+    ]
+  },
+  "10008938:Bubbles": {
+    "skill": "Bubbles",
+    "group": "recovery",
+    "original": true,
+    "en": [
+      "A 15-second field stores up to six bubbles. Detonation returns four EP per bubble, plus ten after puddle absorption.",
+      "Teammates cast Water skills inside the field. Press again to detonate."
+    ],
+    "zh-CN": [
+      "场地持续15秒，最多存6个泡泡。引爆时每个回4点 EP，吸收水洼后额外回10点。",
+      "队友在场内施放水技能，再按一次引爆。"
+    ],
+    "zh-TW": [
+      "場地維持15秒，最多存6個泡泡。引爆時每個回4點 EP，吸收水窪後額外回10點。",
+      "隊友在場內使用水技能，再按一次引爆。"
+    ],
+    "ja": [
+      "15秒のフィールドに泡を最大6個ためます。起爆で1個につきEPが4、水たまり吸収後なら追加で10回復します。",
+      "味方が範囲内で水スキルを使うと泡が増えます。再使用で起爆します。"
+    ]
+  },
+  "10008938:Crazy Bubbles": {
+    "skill": "Crazy Bubbles",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Creates six bubbles and gives party members 16% more Water damage for 30 seconds.",
+      "Use Crazy Bubbles for the immediate six bubbles."
+    ],
+    "zh-CN": [
+      "一次产生6个泡泡，给队伍16%水伤加成，持续30秒。",
+      "施放 Crazy Bubbles 即可生成6个泡泡。"
+    ],
+    "zh-TW": [
+      "一次產生6個泡泡，給隊伍16%水傷加成，維持30秒。",
+      "使用 Crazy Bubbles 就會生成6個泡泡。"
+    ],
+    "ja": [
+      "泡を6個作り、30秒間チームの水属性ダメージを16%上げます。",
+      "Crazy Bubblesを使うと即座に6個生成します。"
+    ]
+  },
+  "10008968:Turbo Boost": {
+    "skill": "Turbo Boost",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The next basic gains 65% more damage and BREAK. Store up to two boosts. Combat entry can grant a free Ultimate, refreshing every 120 seconds.",
+      "Use a skill or Ultimate for one boost stack."
+    ],
+    "zh-CN": [
+      "下次普攻的伤害和击破提高65%，最多存2层。进入战斗可获得免耗终极技，每120秒刷新。",
+      "施放技能或终极技可获得1层。"
+    ],
+    "zh-TW": [
+      "下次普攻的傷害和擊破提高65%，最多存2層。進入戰鬥可獲得免耗終極技，每120秒重置。",
+      "使用技能或終極技可獲得1層。"
+    ],
+    "ja": [
+      "次の通常攻撃のダメージとブレイク効果が65%上がります。最大2層です。戦闘に入ると120秒ごとに無料の必殺技を得られます。",
+      "スキルか必殺技を使うと1層得ます。"
+    ]
+  },
+  "10008968:Skyward Torrent": {
+    "skill": "Skyward Torrent",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Each enhanced basic in Jet Flight deals 30 Might damage. Flight ends after ten seconds or after taking 15 hits.",
+      "Use Skyward Torrent to enter Jet Flight."
+    ],
+    "zh-CN": [
+      "飞行状态下，强化普攻每击为30威能伤害。10秒到期或被命中15次时退出。",
+      "施放 Skyward Torrent 进入飞行状态。"
+    ],
+    "zh-TW": [
+      "飛行狀態下，強化普攻每擊為30威能傷害。10秒到期或受到15次命中時結束。",
+      "使用 Skyward Torrent 進入飛行狀態。"
+    ],
+    "ja": [
+      "飛行中の強化通常攻撃は1撃につきMight 30相当です。10秒経過か15回被弾で終了します。",
+      "Skyward Torrentを使うと飛行状態に入ります。"
+    ]
+  },
+  "10008973:Surging Wave": {
+    "skill": "Surging Wave",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Frenzied Assault grants 25% Water Elemental Boost for ten seconds. Damaging skills also add two Water Debuff stacks.",
+      "Travel 40 m total to enter Frenzied Assault."
+    ],
+    "zh-CN": [
+      "狂袭提供25%水属性增益，持续10秒。技能造成伤害还会叠2层水减益。",
+      "累计移动40米进入狂袭。"
+    ],
+    "zh-TW": [
+      "狂襲提供25%水屬性增益，維持10秒。技能造成傷害也會疊2層水減益。",
+      "累計移動40公尺後進入狂襲。"
+    ],
+    "ja": [
+      "Frenzied Assaultは10秒間、水属性効果を25%上げます。スキルでダメージを与えると水デバフも2層付けます。",
+      "合計40 m移動すると発動します。"
+    ]
+  },
+  "10008973:High-Speed Cut": {
+    "skill": "High-Speed Cut",
+    "group": "mobility",
+    "original": true,
+    "en": [
+      "The spin hits nearby targets and halves the movement requirement for Frenzied Assault for 15 seconds.",
+      "Cast High-Speed Cut before covering the distance."
+    ],
+    "zh-CN": [
+      "旋斩可击中附近目标，并在15秒内把进入狂袭的移动距离减半。",
+      "跑动前先施放 High-Speed Cut。"
+    ],
+    "zh-TW": [
+      "旋斬可擊中附近目標，並在15秒內把進入狂襲的移動距離減半。",
+      "移動前先使用 High-Speed Cut。"
+    ],
+    "ja": [
+      "周囲を斬り、15秒間Frenzied Assaultに必要な移動距離を半分にします。",
+      "移動を始める前にHigh-Speed Cutを使います。"
+    ]
+  },
+  "10008984:Heart Spike": {
+    "skill": "Heart Spike",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The enhanced next basic deals 45 Might to the locked target and restores 3% of the caster’s missing HP.",
+      "A critical hit adds one Shadow stack. Reach eight to enhance the next basic."
+    ],
+    "zh-CN": [
+      "强化普攻对锁定目标造成45威能伤害，并回复施放者已损失生命的3%。",
+      "暴击增加1层暗影，叠满8层后强化下一次普攻。"
+    ],
+    "zh-TW": [
+      "強化普攻對鎖定目標造成45威能傷害，並回復施放者已損失生命的3%。",
+      "暴擊增加1層暗影，疊滿8層後強化下次普攻。"
+    ],
+    "ja": [
+      "強化通常攻撃はロックした敵にMight 45相当を与え、使用者の減ったHPの3%を回復します。",
+      "会心1回でShadowが1層たまり、8層で次の通常攻撃が強化されます。"
+    ]
+  },
+  "10008984:Shadow Avatar": {
+    "skill": "Shadow Avatar",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "A second-stage critical immediately gives eight Shadow stacks. The second hit adds up to 30% Crit Rate at longer distance.",
+      "Recast and land a critical on the second stage for the full stacks."
+    ],
+    "zh-CN": [
+      "二段暴击直接叠满8层暗影。二段随距离提高暴击率，最高额外30%。",
+      "再次施放，并让二段命中打出暴击。"
+    ],
+    "zh-TW": [
+      "第二段暴擊直接疊滿8層暗影。第二段隨距離提高暴擊率，最高額外30%。",
+      "再次施放，並讓第二段命中打出暴擊。"
+    ],
+    "ja": [
+      "2段目が会心ならShadowが即座に8層になります。2段目の追加会心率は距離に応じて最大30%です。",
+      "再使用し、2段目で会心を出します。"
+    ]
+  },
+  "10008995:Tidal Heart": {
+    "skill": "Tidal Heart",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "Water Elemental Boost increases by 25% for 20 seconds.",
+      "Stand in water terrain or absorb water."
+    ],
+    "zh-CN": [
+      "水属性增益提高25%，持续20秒。",
+      "处于水域或吸收水。"
+    ],
+    "zh-TW": [
+      "水屬性增益提高25%，維持20秒。",
+      "處於水域或吸收水。"
+    ],
+    "ja": [
+      "水属性効果が20秒間25%上がります。",
+      "水地形にいるか水を吸収します。"
+    ]
+  },
+  "10008995:Flowing Water Slash": {
+    "skill": "Flowing Water Slash",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Three consecutive hits can unlock an extra slash. Water-blade slashes add 30% Might damage.",
+      "Land all three for the extra slash. Absorb nearby water for the water blades."
+    ],
+    "zh-CN": [
+      "前三斩全中可追加一斩。水刃斩还会追加30%威能伤害。",
+      "追加斩要前三斩全中。水刃需要吸收附近的水。"
+    ],
+    "zh-TW": [
+      "前三斬全中會追加一斬。水刃斬也會追加30%威能傷害。",
+      "追加斬需要前三斬全中。水刃須吸收附近的水。"
+    ],
+    "ja": [
+      "最初の3撃が当たると追加斬撃が出ます。水刃はMightの30%分を追加します。",
+      "追加斬撃には3撃すべての命中、水刃には近くの水の吸収が必要です。"
+    ]
+  },
+  "10009001:Wind Counter": {
+    "skill": "Wind Counter",
+    "group": "control",
+    "original": true,
+    "en": [
+      "The stance gives 30% damage reduction and counters hits. Precise timing adds 20% BREAK efficiency for ten seconds and stuns for 1.5 seconds.",
+      "Be hit at cast time for the added BREAK and stun."
+    ],
+    "zh-CN": [
+      "架势提供30%减伤，受击会反击。精准时机额外提高20%击破效率10秒，并眩晕1.5秒。",
+      "额外击破和眩晕要求在施放瞬间受击。"
+    ],
+    "zh-TW": [
+      "架勢提供30%減傷，受擊會反擊。時機精準時，擊破效率提高20%並維持10秒，另造成1.5秒暈眩。",
+      "額外擊破和暈眩必須在施放瞬間受擊。"
+    ],
+    "ja": [
+      "構えで被ダメージを30%減らし、被弾時に反撃します。タイミングが合うとブレイク効率が10秒間20%上がり、敵を1.5秒スタンさせます。",
+      "追加効果は発動の瞬間に攻撃を受けると発生します。"
+    ]
+  },
+  "10009001:Counter Strike": {
+    "skill": "Counter Strike",
+    "group": "break",
+    "original": true,
+    "en": [
+      "Increases Helgon’s BREAK efficiency by 25% for ten seconds.",
+      "Helgon must be attacked."
+    ],
+    "zh-CN": [
+      "Helgon 的击破效率提高25%，持续10秒。",
+      "Helgon 受到攻击后触发。"
+    ],
+    "zh-TW": [
+      "Helgon 的擊破效率提高25%，維持10秒。",
+      "Helgon 受到攻擊後觸發。"
+    ],
+    "ja": [
+      "Helgonのブレイク効率が10秒間25%上昇します。",
+      "Helgonが攻撃を受けると発動します。"
+    ]
+  },
+  "10008933:Fire Kick": {
+    "skill": "Fire Kick",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The landing hits nearby targets. A successful dodge also deals 120% damage and raises damage by 20% for 20 seconds.",
+      "Use the jump to actually evade an incoming attack for the extra effects."
+    ],
+    "zh-CN": [
+      "落地攻击附近目标。成功闪避还会打出120%伤害，并提高20%伤害，持续20秒。",
+      "要追加效果，须用起跳成功避开来袭攻击。"
+    ],
+    "zh-TW": [
+      "落地攻擊附近目標。成功閃避還會造成120%傷害，並提高20%傷害，維持20秒。",
+      "要追加效果，必須用起跳閃過來襲攻擊。"
+    ],
+    "ja": [
+      "着地時に周囲を攻撃します。回避成功時は120%ダメージを与え、20秒間ダメージが20%上がります。",
+      "追加効果には、ジャンプで相手の攻撃を回避する必要があります。"
+    ]
+  },
+  "10008933:Pebble Kick": {
+    "skill": "Pebble Kick",
+    "group": "control",
+    "original": true,
+    "en": [
+      "The landing hits nearby enemies. A successful dodge also deals 120% damage and applies eight seconds of Lockdown to enemies hit.",
+      "Evade an incoming attack with the jump, then hit on landing."
+    ],
+    "zh-CN": [
+      "落地攻击附近敌人。成功闪避会打出120%伤害，对命中者施加8秒 Lockdown。",
+      "起跳时闪过敌人攻击，并让落地击命中。"
+    ],
+    "zh-TW": [
+      "落地攻擊附近敵人。成功閃避會造成120%傷害，對命中者施加8秒 Lockdown。",
+      "起跳時閃過敵人攻擊，再讓落地一擊命中。"
+    ],
+    "ja": [
+      "着地時に周囲を攻撃します。回避成功時は120%ダメージを与え、命中した敵に8秒間Lockdownを付けます。",
+      "ジャンプで攻撃を避け、着地攻撃を当てます。"
+    ]
+  },
+  "10008824:Lightning Kick": {
+    "skill": "Lightning Kick",
+    "group": "control",
+    "original": true,
+    "en": [
+      "A successful dodge adds 120% damage and five seconds of Paralysis to targets hit on landing.",
+      "Evade with the jump, then land the strike."
+    ],
+    "zh-CN": [
+      "成功闪避额外打出120%伤害，让落地击命中的目标麻痹5秒。",
+      "起跳成功闪避，随后用落地击命中。"
+    ],
+    "zh-TW": [
+      "成功閃避會打出120%傷害，讓落地擊命中的目標麻痺5秒。",
+      "起跳成功閃避，再讓落地攻擊命中。"
+    ],
+    "ja": [
+      "回避成功で120%ダメージを与え、着地攻撃が当たった敵に5秒間の麻痺を付けます。",
+      "ジャンプで避けてから、着地攻撃を当てます。"
+    ]
+  },
+  "10008801:Solar Grace": {
+    "skill": "Solar Grace",
+    "group": "buff",
+    "original": true,
+    "en": [
+      "The next skill is enhanced by Solar Halo. Final damage also rises by 30% when attacking without elemental advantage.",
+      "Every four basic attacks grant Solar Halo. The elemental bonus checks the attack matchup separately."
+    ],
+    "zh-CN": [
+      "日耀强化下一招。攻击没有属性优势时，最终伤害还会提高30%。",
+      "每4次普攻获得日耀。属性伤害加成按攻击克制关系另行判定。"
+    ],
+    "zh-TW": [
+      "日耀強化下一招。攻擊沒有屬性優勢時，最終傷害也會提高30%。",
+      "每4次普攻獲得日耀。屬性傷害加成另外依攻擊克制關係判定。"
+    ],
+    "ja": [
+      "Solar Haloが次の技を強化します。属性有利がない攻撃では最終ダメージが30%上がります。",
+      "通常攻撃4回ごとにSolar Haloを獲得します。属性の効果は攻撃相性を別に判定します。"
+    ]
+  },
+  "10008802:Thorny Blessing": {
+    "skill": "Thorny Blessing",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "Thorns form under the target, dealing damage. The whole-team effect lasts 15 seconds and can trigger every 0.5 seconds.",
+      "Deal Grass critical damage while the blessing is active."
+    ],
+    "zh-CN": [
+      "目标脚下长出荆棘并造成伤害。全队加持持续15秒，每0.5秒最多触发一次。",
+      "加持生效时打出草属性暴击伤害。"
+    ],
+    "zh-TW": [
+      "目標腳下長出荊棘並造成傷害。全隊加持維持15秒，每0.5秒最多觸發一次。",
+      "加持生效時打出草屬性暴擊傷害。"
+    ],
+    "ja": [
+      "対象の足元にいばらが出てダメージを与えます。チーム全体に15秒間適用され、発動間隔は0.5秒です。",
+      "加護中に草属性の会心ダメージを与えます。"
+    ]
+  },
+  "10008815:Burning Sun": {
+    "skill": "Burning Sun",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "The boulder explodes over a wide area, with 2% more damage per Fire Debuff stack on the target.",
+      "Check enemy stacks before using the blast. This description does not specify a consumption effect."
+    ],
+    "zh-CN": [
+      "岩弹爆炸造成大范围伤害，目标每有1层火减益，伤害增加2%。",
+      "出招前查敌方层数。官方说明未列出消耗层数的效果。"
+    ],
+    "zh-TW": [
+      "岩彈爆炸造成大範圍傷害，目標每有1層火減益，傷害增加2%。",
+      "出招前查敵方層數。官方說明未列出消耗層數的效果。"
+    ],
+    "ja": [
+      "岩が爆発して広範囲を攻撃し、対象の火デバフ1層につきダメージが2%上がります。",
+      "発動前に敵の層を確認します。公式説明には層の消費は記載されていません。"
+    ]
+  },
+  "10008803:Lightning Dart": {
+    "skill": "Lightning Dart",
+    "group": "control",
+    "original": true,
+    "en": [
+      "The dart damages targets along its path and draws them closer over time.",
+      "Line up targets along the dart’s trajectory."
+    ],
+    "zh-CN": [
+      "雷镖伤害沿途目标，并逐渐聚拢它们。",
+      "让雷镖路径穿过要聚拢的目标。"
+    ],
+    "zh-TW": [
+      "雷鏢傷害沿途目標，並逐漸聚攏它們。",
+      "讓雷鏢路徑經過要聚攏的目標。"
+    ],
+    "ja": [
+      "雷の矢は進路上の敵にダメージを与え、徐々に引き寄せます。",
+      "集めたい敵が矢の進路に入るようにします。"
+    ]
+  },
+  "10008819:Grand Sorcerer": {
+    "skill": "Grand Sorcerer",
+    "group": "damage",
+    "original": true,
+    "en": [
+      "For five seconds, basic hits add damage equal to six Might.",
+      "Start the window by using a skill, then land basics within it."
+    ],
+    "zh-CN": [
+      "随后5秒内，普攻命中追加6威能伤害。",
+      "先施放技能开启窗口，再在窗口内打中普攻。"
+    ],
+    "zh-TW": [
+      "接下來5秒內，普攻命中追加6威能傷害。",
+      "先使用技能開啟窗口，再趁這段時間打中普攻。"
+    ],
+    "ja": [
+      "5秒間、通常攻撃の命中にMight 6相当の追加ダメージが付きます。",
+      "スキルで効果を開始し、その時間内に通常攻撃を当てます。"
+    ]
   }
 }
